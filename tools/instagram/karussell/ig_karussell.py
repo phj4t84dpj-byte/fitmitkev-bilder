@@ -11,7 +11,7 @@ FONT=f"""@font-face{{font-family:P;src:url('{F}/poppins/Poppins-Bold.ttf');font-
 @font-face{{font-family:P;src:url('{F}/poppins/Poppins-SemiBold.ttf');font-weight:600}}
 @font-face{{font-family:I;src:url('{F}/inter/Inter[opsz,wght].ttf');font-weight:100 900}}
 *{{margin:0;padding:0;box-sizing:border-box}} body{{width:1080px;height:1440px;overflow:hidden;position:relative}}"""
-def slide(img,text,size,unten=None,usize=None):
+def slide(img,text,size,unten=None,usize=None,top=70):
     t=html.escape(text).replace('\\n','<br>').replace('\n','<br>')
     u='' if not unten else '<div class="t u" style="font-size:%dpx">%s</div>'%(usize or size, html.escape(unten).replace('\n','<br>'))
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{FONT}
@@ -19,7 +19,7 @@ def slide(img,text,size,unten=None,usize=None):
 .t{{position:absolute;left:60px;right:60px;top:70px;text-align:center;font-family:P;font-weight:700;font-size:{size}px;line-height:1.18;color:#fff;
   -webkit-text-stroke:7px #000;paint-order:stroke fill;text-shadow:0 4px 18px rgba(0,0,0,.45)}}
 .u{{top:auto;bottom:{{UB}}px}}
-</style></head><body><img class="bg" src="{img}"><div class="t">{t}</div>{u}</body></html>""".replace('{UB}','90')
+</style></head><body><img class="bg" src="{img}"><div class="t" style="top:{top}px">{t}</div>{u}</body></html>""".replace('{UB}','90')
 def liste(img):
     z=''.join(f'<div class="z"><span class="cb"></span><b>{html.escape(m)}</b>&nbsp;{html.escape(n)}</div>' for m,n in R['zutaten'])
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{FONT}
@@ -44,7 +44,7 @@ body{{background:#f6f5f2;font-family:I}}
 os.makedirs(f'{D}/out',exist_ok=True)
 with sync_playwright() as pw:
     b=pw.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1440},device_scale_factor=1)
-    pages=[slide(f"{D}/roh/{s['img']}.jpg",s['text'],s.get('size',74),s.get('unten'),s.get('usize')) for s in R['slides']]+[liste(f"{D}/roh/{R['listen_bild']}.jpg")]
+    pages=[slide(f"{D}/roh/{s["img"]}.jpg",s["text"],s.get("size",74),s.get("unten"),s.get("usize"),s.get("top",70)) for s in R['slides']]+[liste(f"{D}/roh/{R['listen_bild']}.jpg")]
     for i,h in enumerate(pages,1):
         open(f'{D}/out/_s.html','w').write(h); pg.goto(f'file://{D}/out/_s.html'); pg.wait_for_timeout(400)
         if i==len(pages):

@@ -30,7 +30,8 @@
  "slides": [
   {
    "img": "gb0_hook",
-   "text": "Ich wette, so cremig\nwar dein Grießbrei\nnoch nie."
+   "text": "Ich wette, so cremig\nwar dein Grießbrei\nnoch nie.",
+   "top": 110
   },
   {
    "img": "gb1_topf",
