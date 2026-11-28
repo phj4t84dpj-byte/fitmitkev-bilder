@@ -30,7 +30,7 @@ def desc(fc,b,suess,name):
     tags=' '+TAGS[b]; pre="Zutaten mit Mengen siehe Bild. So geht's: "
     S=lambda st:' '.join(f'{i}. {x}' for i,x in enumerate(st,1))
     clean=[re.sub(r'\s*\([^)]*\)','',x).replace(' Ober-/Unterhitze','') for x in steps]
-    for c in [pre+S(steps)+nwt+yt+tags, pre+S(clean)+nwt+yt+tags, pre+S(clean)+nwt+yt, pre+S(clean)+nwt]:
+    for c in [pre+S(steps)+nwt+yt+tags, pre+S(clean)+nwt+yt+tags, pre+S(clean)+nwt+yt]:
         if len(c)<=500: return c
     st=list(clean)
     while len(pre+S(st)+nwt+yt)>500:
