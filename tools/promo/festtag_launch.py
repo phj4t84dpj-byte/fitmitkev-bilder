@@ -38,6 +38,16 @@ SPEC = {
    mid='Zusammen 815 kcal pro Person.<br><span>Ein klassisches Festmenü hat schnell über 2.000.</span>',
    msg='Alle drei Rezepte stehen in meiner<br><span>„Festtagsküche in leicht“. Link im 1. Kommentar 👇</span>',
    css=ROWS_CSS.replace('width:108px;height:108px;overflow:hidden', 'width:150px;height:150px;overflow:hidden').replace('width:108px;height:108px;object-fit', 'width:150px;height:150px;object-fit') + '.rw{padding:16px 0}.r2{font-size:28px}'),
+ 'F4': dict(out='Buch-Mo-Festtag-Klassiker', hook='Weihnachten wie immer:', title=['FESTTAGS-KLASSIKER', 'IN LEICHT'], size=92,
+   secs=[dict(lab='AUS MEINER FESTTAGSKÜCHE, PRO PORTION', col=BORDEAUX, type='rows', d=[
+      (V + 'festtag-kraftbruehe.jpg', 'Vorspeise', 'Rinderkraftbrühe mit Eierstich', KC(95)),
+      (V + 'festtag-putenbraten.jpg', 'Braten', 'Putenbraten mit Rotkohl & Klößen', KC(530)),
+      (V + 'festtag-sauerbraten.jpg', 'Braten', 'Sauerbraten mit Klößen', KC(485)),
+      (V + 'festtag-raclette.jpg', 'Silvester', 'Raclette, pro Person', KC(485)),
+      (V + 'festtag-creme-brulee.jpg', 'Dessert', 'Crème brûlée', KC(160))])],
+   mid='37 Rezepte für Weihnachten & Silvester<br><span>plus Festtags-Planer mit Zeitplan.</span>',
+   msg='Nur 9,99 € als PDF.<br><span>Link im 1. Kommentar 👇</span>',
+   css=ROWS_CSS.replace('width:108px;height:108px;overflow:hidden', 'width:112px;height:112px;overflow:hidden').replace('width:108px;height:108px;object-fit', 'width:112px;height:112px;object-fit') + '.rw{padding:5px 0}.r2{font-size:26px}'),
 }
 
 G = '/usr/share/fonts/truetype/google-fonts'; O = '/home/claude/ebook/fonts/gf/ofl'
