@@ -1,0 +1,86 @@
+{
+ "slug": "IG-Quarkstollen-ohne-Hefe",
+ "name": "Quarkstollen ohne Hefe",
+ "info": "Einkaufsliste · 16 Scheiben · 180 °C · 45–50 Min.",
+ "zutaten": [
+  [
+   "250 g",
+   "Magerquark"
+  ],
+  [
+   "300 g",
+   "Dinkelmehl + 1 Pck. Backpulver"
+  ],
+  [
+   "80 g",
+   "Erythrit + 30 g Puder-Erythrit"
+  ],
+  [
+   "1",
+   "Ei"
+  ],
+  [
+   "80 g",
+   "Rosinen"
+  ],
+  [
+   "50 g",
+   "gemahlene Mandeln"
+  ],
+  [
+   "40 g",
+   "Butter"
+  ],
+  [
+   "2 TL",
+   "Stollengewürz"
+  ]
+ ],
+ "naehr": "Pro Scheibe: ca. 135 kcal · 5 g Eiweiß",
+ "listen_bild": "qs7_fertig",
+ "pos": "50% 50%",
+ "s_top": 680,
+ "l_top": 728,
+ "slides": [
+  {
+   "img": "qs0_hook",
+   "text": "Stollen ohne Hefe und\nohne Ruhezeit? So geht's:",
+   "top": 90,
+   "size": 70
+  },
+  {
+   "img": "qs1_schuessel",
+   "text": "Quark, Ei, Erythrit, etwas\nButter und Stollengewürz\nin die Schüssel.",
+   "size": 66
+  },
+  {
+   "img": "qs2_mehl",
+   "text": "Glatt rühren. Dann Mehl,\nBackpulver und\nMandeln dazu.",
+   "size": 68
+  },
+  {
+   "img": "qs3_teig",
+   "text": "Zu einem Teig kneten.\nDie Rosinen unterkneten.",
+   "size": 68
+  },
+  {
+   "img": "qs4_geformt",
+   "text": "Zum Laib formen, längs\neindrücken und eine\nSeite überklappen.",
+   "size": 66
+  },
+  {
+   "img": "qs5_gebacken",
+   "text": "45–50 Minuten bei\n180 Grad backen.\n(Umluft: 160 Grad)",
+   "size": 68
+  },
+  {
+   "img": "qs6_puder",
+   "text": "Noch warm mit Butter\nbestreichen und dick\nmit Puder bestäuben.",
+   "size": 66
+  },
+  {
+   "img": "qs7_fertig",
+   "text": "Fertig. Lass es dir\nschmecken."
+  }
+ ]
+}
