@@ -1,11 +1,11 @@
 {
- "slug": "IG-Quarkstollen-ohne-Hefe",
- "name": "Quarkstollen ohne Hefe",
+ "slug": "IG-Skyr-Stollen",
+ "name": "Skyr-Stollen ohne Hefe",
  "info": "Einkaufsliste · 16 Scheiben · 180 °C · 45–50 Min.",
  "zutaten": [
   [
    "250 g",
-   "Magerquark"
+   "Skyr"
   ],
   [
    "300 g",
@@ -43,14 +43,14 @@
  "l_top": 728,
  "slides": [
   {
-   "img": "qs0_hook",
-   "text": "Stollen ohne Hefe und\nohne Ruhezeit? So geht's:",
+   "img": "qs0_leer",
+   "text": "So einfach mache ich\nmir Skyr-Stollen:",
    "top": 90,
-   "size": 70
+   "size": 76
   },
   {
    "img": "qs1_schuessel",
-   "text": "Quark, Ei, Erythrit, etwas\nButter und Stollengewürz\nin die Schüssel.",
+   "text": "Skyr, Ei, Erythrit, etwas\nButter und Stollengewürz\nin die Schüssel.",
    "size": 66
   },
   {
