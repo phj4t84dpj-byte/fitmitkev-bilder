@@ -42,9 +42,10 @@
  "slides": [
   {
    "img": "cbk0_hook",
-   "text": "Cheeseburger-Kuchen\nmache ich nur noch so:",
+   "text": "Cheeseburger-Kuchen",
    "top": 90,
-   "badge": "265 kcal pro Stück"
+   "badge": "265 kcal pro Stück",
+   "size": 80
   },
   {
    "img": "cbk1_schuessel",
