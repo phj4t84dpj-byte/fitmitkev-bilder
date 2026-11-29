@@ -1,0 +1,87 @@
+{
+ "slug": "IG-Cheeseburger-Kuchen",
+ "name": "Cheeseburger-Kuchen",
+ "info": "Einkaufsliste · 8 Stücke · 200 °C · 30–35 Min.",
+ "zutaten": [
+  [
+   "250 g",
+   "Dinkelmehl (Type 630)"
+  ],
+  [
+   "250 g",
+   "Skyr + 1 TL Backpulver"
+  ],
+  [
+   "500 g",
+   "Rinderhack (mager)"
+  ],
+  [
+   "1",
+   "Zwiebel"
+  ],
+  [
+   "1 EL",
+   "Tomatenmark + 1 EL Senf"
+  ],
+  [
+   "4",
+   "Gewürzgurken"
+  ],
+  [
+   "6 Scheiben",
+   "Cheddar light"
+  ],
+  [
+   "1",
+   "Ei + 1 EL Sesam"
+  ]
+ ],
+ "naehr": "Pro Stück: ca. 265 kcal · 26 g Eiweiß",
+ "listen_bild": "cbk8_fertig",
+ "pos": "50% 62%",
+ "slides": [
+  {
+   "img": "cbk0_hook",
+   "text": "Cheeseburger-Kuchen\nmache ich nur noch so:",
+   "top": 90
+  },
+  {
+   "img": "cbk1_schuessel",
+   "text": "Skyr und Dinkelmehl\n1:1 in die Schüssel.\nBackpulver dazu."
+  },
+  {
+   "img": "cbk2_teig",
+   "text": "Alles zu einem glatten\nTeig kneten."
+  },
+  {
+   "img": "cbk3_pfanne",
+   "text": "Hack mit Zwiebel anbraten.\nTomatenmark und Senf\ndazu. Kräftig würzen.",
+   "size": 66
+  },
+  {
+   "img": "cbk4_form",
+   "text": "Teig ausrollen und\nin die Form legen.\nRand überstehen lassen.",
+   "size": 66
+  },
+  {
+   "img": "cbk5_fuellung",
+   "text": "Hack rein. Gurken und\nCheddar drauf."
+  },
+  {
+   "img": "cbk6_zu",
+   "text": "Teig rundum einschlagen.\nEi und Sesam drauf.",
+   "size": 70
+  },
+  {
+   "img": "cbk7_gebacken",
+   "text": "30–35 Minuten bei 200 Grad\nin den Ofen.\n(Umluft: 180 Grad)",
+   "size": 66
+  },
+  {
+   "img": "cbk8_fertig",
+   "text": "Fertig. Lass es dir\nschmecken."
+  }
+ ],
+ "s_top": 680,
+ "l_top": 728
+}
