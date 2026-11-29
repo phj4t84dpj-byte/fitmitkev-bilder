@@ -1,7 +1,7 @@
 {
  "slug": "IG-Cheeseburger-Kuchen",
  "name": "Cheeseburger-Kuchen",
- "info": "Einkaufsliste · 8 Stücke · 200 °C · 30–35 Min.",
+ "info": "Einkaufsliste · 8 Stücke · Springform 15 × 30 cm",
  "zutaten": [
   [
    "250 g",
@@ -38,7 +38,7 @@
  ],
  "naehr": "Pro Stück: ca. 265 kcal · 26 g Eiweiß",
  "listen_bild": "cbk8_fertig",
- "pos": "50% 62%",
+ "pos": "50% 55%",
  "slides": [
   {
    "img": "cbk0_hook",
@@ -60,7 +60,7 @@
   },
   {
    "img": "cbk4_form",
-   "text": "Teig ausrollen und\nin die Form legen.\nRand überstehen lassen.",
+   "text": "Teig ausrollen und in\ndie Springform legen.\nRand überstehen lassen.",
    "size": 66
   },
   {
@@ -74,7 +74,7 @@
   },
   {
    "img": "cbk7_gebacken",
-   "text": "30–35 Minuten bei 200 Grad\nin den Ofen.\n(Umluft: 180 Grad)",
+   "text": "35–40 Minuten bei 200 Grad\nin den Ofen.\n(Umluft: 180 Grad)",
    "size": 66
   },
   {
