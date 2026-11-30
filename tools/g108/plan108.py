@@ -60,8 +60,8 @@ for p in posts:
     assert 'Rezept im 1. Kommentar' in p['text'] and (p['kcal'] or 0)<=500, p['key']
 json.dump(posts,open(f"{D}/out/g108_posts.json","w"),ensure_ascii=False,indent=1)
 FEST_DI={'15:00':'YouTube-Reihe: Spekulatius-Cheesecake (schon eingeplant)','16:45':'Reel Skyr-Kuchen mit Spekulatius (schon eingeplant)',
-         '17:45':'Mehrwert-Beitrag (wird noch gebaut)','18:15':'Protein-Rezept Spekulatius-Tiramisu im Glas (schon eingeplant)',
-         '20:15':'Buch-Beitrag (wird noch gebaut)','20:45':'Protein-Rezept Erdbeer-Cheesecake im Glas (schon eingeplant)'}
+         '17:45':'Mehrwert MW11 „Weihnachtsbacken in leicht: 4 Tausch-Tricks“ (NEU)','18:15':'Protein-Rezept Spekulatius-Tiramisu im Glas (schon eingeplant)',
+         '20:15':'Buch F5 „Meine 3 Rezeptbücher“ (NEU, Link https://fitmitkev.de/rezeptbuecher?v=2)','20:45':'Protein-Rezept Erdbeer-Cheesecake im Glas (schon eingeplant)'}
 with open(f"{D}/out/Posting-Plan-Mo-Di.txt","w") as fh:
     fh.write("MONTAG 30.11. – Tausch ab 13 Uhr (Weihnachten)\n")
     for p in posts[:3]: fh.write(f"{p['date'][11:16]} · {p['alt']} · {p['kcal']} kcal · NEU · ersetzt {p['ersetzt_name']}\n")
