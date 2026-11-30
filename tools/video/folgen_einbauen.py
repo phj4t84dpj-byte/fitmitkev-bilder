@@ -1,0 +1,38 @@
+# /// script
+# dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow"]
+# ///
+# Folgen-Ende in fertige Reels einbauen (Kev 30.11.2026, 21:32): die letzten 3 Sekunden bekommen die Karte
+# „Folge für mehr Rezepte“ mit Seitenname und blauem Folgen-Knopf (aus tools/video/folgen_ende.py, Ordner folgen/).
+# env JOBS = JSON [{"name":..., "video":url, "seite":"Fitmitkev|Kuchenherz|Heissluftheld|OmasKochtopf", "ziel":"ordner"}]
+# env ENDE = Basis-URL des Ordners folgen/ (raw GitHub mit Commit).
+# Ergebnis: <ziel>/<name>_folgen.mp4 und <ziel>/<name>_folgen_check.jpg (Standbild 1,6 s vor Schluss).
+import os, json, re, subprocess, requests
+from huggingface_hub import HfApi
+import imageio_ffmpeg
+FF = imageio_ffmpeg.get_ffmpeg_exe(); api = HfApi(token=os.environ["HF_TOKEN"]); REPO = "kevrsztorm/fitmitkev-bilder"
+ENDE = os.environ["ENDE"].rstrip("/"); LANG = 3.0
+def lade(u, p): r = requests.get(u, timeout=300); r.raise_for_status(); open(p, "wb").write(r.content)
+def info(p):
+    e = subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
+    h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups()
+    w, hh = re.search(r"Video: .*?, (\d{3,4})x(\d{3,4})", e).groups()
+    return int(h) * 3600 + int(m) * 60 + float(s), int(w), int(hh)
+def ff(*a):
+    r = subprocess.run([FF, "-y", "-loglevel", "error", *a], capture_output=True, text=True)
+    if r.returncode: print(r.stderr); raise SystemExit(1)
+geladen = {}
+for j in json.loads(os.environ["JOBS"]):
+    n = j["name"]; lade(j["video"], "v.mp4")
+    s = j["seite"]
+    if s not in geladen: lade(f"{ENDE}/{s}_folgen.mov", f"{s}.mov"); geladen[s] = 1
+    dv, w, h = info("v.mp4"); start = max(0.0, dv - LANG); print(n, dv, w, h, "Start", round(start, 2), flush=True)
+    fc = (f"[1:v]scale={w}:{h}:flags=lanczos,format=rgba,setpts=PTS-STARTPTS+{start:.3f}/TB[o];"
+          f"[0:v][o]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]")
+    ff("-i", "v.mp4", "-i", f"{s}.mov", "-filter_complex", fc, "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
+       "-crf", "18", "-c:a", "copy", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
+    d2, _, _ = info("out.mp4")
+    if abs(d2 - dv) > 0.15: print("FEHLER Länge", dv, d2); raise SystemExit(1)
+    ff("-ss", f"{dv - 1.6:.2f}", "-i", "out.mp4", "-frames:v", "1", "-q:v", "3", "check.jpg")
+    api.upload_file(path_or_fileobj="out.mp4", path_in_repo=f"{j['ziel']}/{n}_folgen.mp4", repo_id=REPO, repo_type="dataset")
+    api.upload_file(path_or_fileobj="check.jpg", path_in_repo=f"{j['ziel']}/{n}_folgen_check.jpg", repo_id=REPO, repo_type="dataset")
+    print("OK", n, flush=True)
