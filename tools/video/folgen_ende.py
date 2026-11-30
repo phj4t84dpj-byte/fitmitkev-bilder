@@ -1,7 +1,7 @@
 # Folgen-Ende für Rezept-Reels (Kev 30.11.2026, 21:32): Am Ende des Reels erscheint eine Karte mit Seitenlogo,
 # Seitenname und blauem „Folgen“-Knopf, ein Finger tippt drauf, der Knopf wird zu „Gefolgt“.
 # Kev 30.11., 21:42: Die Karte darf das Rezept nicht verdecken -> Karte oben (Mitte bei 18 % der Höhe), kompakter.
-# Lokal ausführen: python3 tools/video/folgen_ende.py  -> folgen/<Seite>_folgen.mov (720x1280, 30 fps, 3 s, mit Alpha)
+# Lokal ausführen: python3 tools/video/folgen_ende.py  -> folgen/<Seite>_folgen.mov und folgen/<Seite>_hoch_folgen.mov (seite "<Seite>_hoch" im Einbau-Job) (720x1280, 30 fps, 3 s, mit Alpha)
 # Einbauen ins Reel: tools/video/folgen_einbauen.py (HF-Job).
 import os, math, subprocess, shutil
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -57,16 +57,18 @@ def knopf(gefolgt, skala):
     d.text((x0 + sym + gap, cy), txt, font=f, fill=farbe, anchor="lm")
     return k
 
-def bild(seite, t, lg, finger):
+def bild(seite, t, lg, finger, mitte=None, kopf=True):
+    mitte = MITTE if mitte is None else mitte
     can = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ein = ease(t / 0.35); cw, ch = 600, 120; cx = (W - cw) // 2; cy = int(H * MITTE - ch / 2 - (1 - ein) * 60)
+    ein = ease(t / 0.35); cw, ch = 600, 120; cx = (W - cw) // 2; cy = int(H * mitte - ch / 2 - (1 - ein) * 60)
     alpha = int(255 * ein)
     # Überschrift
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    fo = ImageFont.truetype(BOLD, 34); ty = cy - 44
-    sch = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sch).text((W / 2, ty + 3), seite["oben"], font=fo, fill=(0, 0, 0, 170), anchor="mm")
-    sch = sch.filter(ImageFilter.GaussianBlur(4)); lay.alpha_composite(sch)
-    d.text((W / 2, ty), seite["oben"], font=fo, fill=(255, 255, 255, 255), anchor="mm")
+    if kopf:
+        fo = ImageFont.truetype(BOLD, 34); ty = cy - 44
+        sch = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sch).text((W / 2, ty + 3), seite["oben"], font=fo, fill=(0, 0, 0, 170), anchor="mm")
+        sch = sch.filter(ImageFilter.GaussianBlur(4)); lay.alpha_composite(sch)
+        d.text((W / 2, ty), seite["oben"], font=fo, fill=(255, 255, 255, 255), anchor="mm")
     # Karte mit Schatten
     s = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(s).rounded_rectangle((cx, cy + 6, cx + cw, cy + ch + 6), 30, fill=(0, 0, 0, 110))
     lay.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
@@ -74,7 +76,7 @@ def bild(seite, t, lg, finger):
     ld = 84; lay.alpha_composite(lg.resize((ld, ld)), (cx + 20, cy + (ch - ld) // 2))
     fn = ImageFont.truetype(BOLD, 29); fu = ImageFont.truetype(SEMI, 20)
     d.text((cx + 20 + ld + 16, cy + ch / 2 - 16), seite["name"], font=fn, fill=(28, 30, 33, 255), anchor="lm")
-    d.text((cx + 20 + ld + 16, cy + ch / 2 + 22), seite["unter"], font=fu, fill=(101, 103, 107, 255), anchor="lm")
+    d.text((cx + 20 + ld + 16, cy + ch / 2 + 22), seite["unter"] if kopf else seite["oben"], font=fu, fill=(101, 103, 107, 255), anchor="lm")
     # Knopf: Tipp bei 1,25 s
     tap = 1.25; gefolgt = t >= tap + 0.12
     sk = 1.0 - 0.08 * max(0, 1 - abs(t - tap - 0.05) / 0.1) if t >= tap - 0.05 else 1.0
@@ -93,7 +95,7 @@ def bild(seite, t, lg, finger):
     # Finger: kommt 0,55–1,15 s von rechts unten, tippt, verschwindet ab 2,0 s
     if 0.55 <= t <= 2.4:
         p = ease((t - 0.55) / 0.6)
-        fx0, fy0 = W + 40, H * MITTE + 260; fx1, fy1 = mx - 18, my - 8
+        fx0, fy0 = W + 40, H * mitte + 260; fx1, fy1 = mx - 18, my - 8
         fx = fx0 + (fx1 - fx0) * p; fy = fy0 + (fy1 - fy0) * p
         druck = 1.0 - 0.12 * max(0, 1 - abs(t - tap) / 0.12)
         f = finger.resize((int(finger.width * druck), int(finger.height * druck)), Image.LANCZOS)
@@ -110,9 +112,14 @@ def main():
         lg = logo(seite, 184)
         for i in range(int(DAUER * FPS)):
             bild(seite, i / FPS, lg, finger).save(os.path.join(tmp, f"f{i:03d}.png"))
-        bild(seite, 1.9, lg, finger).save(os.path.join(aus, f"{key}_vorschau.png"))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%03d.png"),
                         "-c:v", "qtrle", "-pix_fmt", "argb", os.path.join(aus, f"{key}_folgen.mov")], check=True)
+        # Fassung „hoch“ (Kev 30.11., 23:30): ohne Überschrift, Karte ganz oben (Mitte 12 %), für Videos mit Essen bis weit nach oben
+        shutil.rmtree(tmp); os.makedirs(tmp)
+        for i in range(int(DAUER * FPS)):
+            bild(seite, i / FPS, lg, finger, mitte=0.12, kopf=False).save(os.path.join(tmp, f"f{i:03d}.png"))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%03d.png"),
+                        "-c:v", "qtrle", "-pix_fmt", "argb", os.path.join(aus, f"{key}_hoch_folgen.mov")], check=True)
         shutil.rmtree(tmp); print("OK", key)
 
 if __name__ == "__main__":
