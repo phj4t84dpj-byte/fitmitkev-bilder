@@ -5,7 +5,7 @@
 # „Folge für mehr Rezepte“ mit Seitenname und blauem Folgen-Knopf (aus tools/video/folgen_ende.py, Ordner folgen/).
 # env JOBS = JSON [{"name":..., "video":url, "seite":"Fitmitkev|Kuchenherz|Heissluftheld|OmasKochtopf", "ziel":"ordner"}]
 # env ENDE = Basis-URL des Ordners folgen/ (raw GitHub mit Commit).
-# Ergebnis: <ziel>/<name>_folgen.mp4 und <ziel>/<name>_folgen_check.jpg (Standbild 1,6 s vor Schluss).
+# Ergebnis: <ziel>/<name>_folgen.mp4 und <ziel>/<name>_folgen_check.jpg (3 Standbilder aus den letzten 3 s).
 import os, json, re, subprocess, requests
 from huggingface_hub import HfApi
 import imageio_ffmpeg
@@ -32,7 +32,13 @@ for j in json.loads(os.environ["JOBS"]):
        "-crf", "18", "-c:a", "copy", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
     d2, _, _ = info("out.mp4")
     if abs(d2 - dv) > 0.15: print("FEHLER Länge", dv, d2); raise SystemExit(1)
-    ff("-ss", f"{dv - 1.6:.2f}", "-i", "out.mp4", "-frames:v", "1", "-q:v", "3", "check.jpg")
+    from PIL import Image
+    ims = []
+    for i, a in enumerate([dv - 2.6, dv - 1.6, dv - 0.3]):
+        ff("-ss", f"{a:.2f}", "-i", "out.mp4", "-frames:v", "1", "-q:v", "3", f"c{i}.jpg"); ims.append(Image.open(f"c{i}.jpg").convert("RGB"))
+    sw, sh = ims[0].size; bogen = Image.new("RGB", (sw * 3, sh))
+    for i, im in enumerate(ims): bogen.paste(im, (i * sw, 0))
+    bogen.thumbnail((1440, 1440)); bogen.save("check.jpg", quality=85)
     api.upload_file(path_or_fileobj="out.mp4", path_in_repo=f"{j['ziel']}/{n}_folgen.mp4", repo_id=REPO, repo_type="dataset")
     api.upload_file(path_or_fileobj="check.jpg", path_in_repo=f"{j['ziel']}/{n}_folgen_check.jpg", repo_id=REPO, repo_type="dataset")
     print("OK", n, flush=True)

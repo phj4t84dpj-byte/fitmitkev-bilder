@@ -1,5 +1,6 @@
 # Folgen-Ende für Rezept-Reels (Kev 30.11.2026, 21:32): Am Ende des Reels erscheint eine Karte mit Seitenlogo,
 # Seitenname und blauem „Folgen“-Knopf, ein Finger tippt drauf, der Knopf wird zu „Gefolgt“.
+# Kev 30.11., 21:42: Die Karte darf das Rezept nicht verdecken -> Karte oben (Mitte bei 18 % der Höhe), kompakter.
 # Lokal ausführen: python3 tools/video/folgen_ende.py  -> folgen/<Seite>_folgen.mov (720x1280, 30 fps, 3 s, mit Alpha)
 # Einbauen ins Reel: tools/video/folgen_einbauen.py (HF-Job).
 import os, math, subprocess, shutil
@@ -9,7 +10,7 @@ HIER = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.pat
 W, H, FPS, DAUER = 720, 1280, 30, 3.0
 BOLD = os.path.join(ROOT, "tools/fonts/Poppins-Bold.ttf"); SEMI = os.path.join(ROOT, "tools/fonts/Poppins-SemiBold.ttf")
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-BLAU = (24, 119, 242); GRAU = (228, 230, 235)
+BLAU = (24, 119, 242); MITTE = 0.18; GRAU = (228, 230, 235)
 
 SEITEN = {
     "Fitmitkev": dict(name="Fitmitkev", unter="Jeden Tag neue Rezepte", oben="Folge mir für mehr Rezepte", logo="fitmitkev"),
@@ -58,11 +59,11 @@ def knopf(gefolgt, skala):
 
 def bild(seite, t, lg, finger):
     can = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ein = ease(t / 0.35); cw, ch = 640, 132; cx = (W - cw) // 2; cy = int(H * 0.60 - ch / 2 + (1 - ein) * 80)
+    ein = ease(t / 0.35); cw, ch = 600, 120; cx = (W - cw) // 2; cy = int(H * MITTE - ch / 2 - (1 - ein) * 60)
     alpha = int(255 * ein)
     # Überschrift
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    fo = ImageFont.truetype(BOLD, 40); ty = cy - 52
+    fo = ImageFont.truetype(BOLD, 34); ty = cy - 44
     sch = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sch).text((W / 2, ty + 3), seite["oben"], font=fo, fill=(0, 0, 0, 170), anchor="mm")
     sch = sch.filter(ImageFilter.GaussianBlur(4)); lay.alpha_composite(sch)
     d.text((W / 2, ty), seite["oben"], font=fo, fill=(255, 255, 255, 255), anchor="mm")
@@ -70,17 +71,17 @@ def bild(seite, t, lg, finger):
     s = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(s).rounded_rectangle((cx, cy + 6, cx + cw, cy + ch + 6), 30, fill=(0, 0, 0, 110))
     lay.alpha_composite(s.filter(ImageFilter.GaussianBlur(10)))
     d.rounded_rectangle((cx, cy, cx + cw, cy + ch), 30, fill=(255, 255, 255, 245))
-    ld = 92; lay.alpha_composite(lg.resize((ld, ld)), (cx + 20, cy + (ch - ld) // 2))
-    fn = ImageFont.truetype(BOLD, 31); fu = ImageFont.truetype(SEMI, 21)
+    ld = 84; lay.alpha_composite(lg.resize((ld, ld)), (cx + 20, cy + (ch - ld) // 2))
+    fn = ImageFont.truetype(BOLD, 29); fu = ImageFont.truetype(SEMI, 20)
     d.text((cx + 20 + ld + 16, cy + ch / 2 - 16), seite["name"], font=fn, fill=(28, 30, 33, 255), anchor="lm")
     d.text((cx + 20 + ld + 16, cy + ch / 2 + 22), seite["unter"], font=fu, fill=(101, 103, 107, 255), anchor="lm")
     # Knopf: Tipp bei 1,25 s
     tap = 1.25; gefolgt = t >= tap + 0.12
     sk = 1.0 - 0.08 * max(0, 1 - abs(t - tap - 0.05) / 0.1) if t >= tap - 0.05 else 1.0
-    k = knopf(gefolgt, sk); bx = cx + cw - 20 - 196 + (196 - k.width) // 2; by = cy + (ch - k.height) // 2
+    k = knopf(gefolgt, sk * 0.92); bx = cx + cw - 18 - 180 + (180 - k.width) // 2; by = cy + (ch - k.height) // 2
     lay.alpha_composite(k, (bx, by))
     # Welle beim Tippen
-    mx, my = cx + cw - 20 - 98, cy + ch // 2
+    mx, my = cx + cw - 18 - 90, cy + ch // 2
     if tap <= t <= tap + 0.45:
         p = (t - tap) / 0.45; r = 20 + 70 * p
         w = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(w).ellipse((mx - r, my - r, mx + r, my + r), outline=(255, 255, 255, int(220 * (1 - p))), width=6)
@@ -92,7 +93,7 @@ def bild(seite, t, lg, finger):
     # Finger: kommt 0,55–1,15 s von rechts unten, tippt, verschwindet ab 2,0 s
     if 0.55 <= t <= 2.4:
         p = ease((t - 0.55) / 0.6)
-        fx0, fy0 = W + 40, H * 0.60 + 330; fx1, fy1 = mx - 18, my - 8
+        fx0, fy0 = W + 40, H * MITTE + 260; fx1, fy1 = mx - 18, my - 8
         fx = fx0 + (fx1 - fx0) * p; fy = fy0 + (fy1 - fy0) * p
         druck = 1.0 - 0.12 * max(0, 1 - abs(t - tap) / 0.12)
         f = finger.resize((int(finger.width * druck), int(finger.height * druck)), Image.LANCZOS)
