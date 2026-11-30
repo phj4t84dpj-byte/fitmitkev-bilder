@@ -22,6 +22,7 @@ EMOS=['😍','🤤','🥰','😋','🤗']
 def alt_post(key):
     best=None
     for f in glob.glob(f'{REPO}/tools/g*/*posts*.json'):
+        if '/tools/g108/' in f: continue
         try: d=json.load(open(f))
         except Exception: continue
         if isinstance(d,dict): d=d.get('posts',[])
