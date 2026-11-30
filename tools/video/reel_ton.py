@@ -29,7 +29,9 @@ for j in json.loads(os.environ["JOBS"]):
         tempo = max(1.0, ds / ziel) if ds > ziel else 1.0; print(n, "Stimme", ds, "Tempo", round(tempo, 3), flush=True)
         AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
         # Stufe 1: Stimme und Musik einzeln auf volle Videolänge als WAV
-        ff("-i", "s.audio", "-af", f"{AF},atempo={tempo:.3f},adelay=300:all=1,volume=1.6,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "stimme.wav")
+        # Mikrofon-Ploppen und Knackser entfernen (wie tools/video/stimme_putzen.py)
+        PUTZEN = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
+        ff("-i", "s.audio", "-af", f"{AF},{PUTZEN},atempo={tempo:.3f},adelay=300:all=1,volume=1.6,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "stimme.wav")
         ff("-i", "m.audio", "-vn", "-af", f"{AF},atrim=0:{dv:.2f},asetpts=N/SR/TB,volume=0.22,{fade},apad,atrim=0:{dv:.2f}", "-ar", "44100", "-ac", "2", "musik.wav")
         # Stufe 2: mischen und an das Video hängen
         ff("-i", "stimme.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
