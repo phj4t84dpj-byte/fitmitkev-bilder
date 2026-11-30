@@ -35,7 +35,8 @@ for j in json.loads(os.environ["JOBS"]):
         ff("-i", "stimme.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
         ff("-i", "v.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "voice.mp4")
         # Prüfen: in jedem Abschnitt muss Ton sein
-        for a, b in [(0.5, 3), (3, 7), (7, 11), (11, dv - 1)]:
+        for a, b in [x for x in [(0.5, 3), (3, 7), (7, 11), (11, dv - 1)] if min(x[1], dv - 1) - x[0] > 0.5]:
+            b = min(b, dv - 1)
             r = subprocess.run([FF, "-ss", str(a), "-t", str(b - a), "-i", "voice.mp4", "-vn", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
             mv = [l.split("] ")[-1] for l in r.splitlines() if "mean_volume" in l]
             print(n, f"{a}-{b:.1f}s", mv, flush=True)
