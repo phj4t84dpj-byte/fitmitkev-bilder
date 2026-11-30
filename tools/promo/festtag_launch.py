@@ -48,13 +48,21 @@ SPEC = {
    mid='37 Rezepte für Weihnachten & Silvester<br><span>plus Festtags-Planer mit Zeitplan.</span>',
    msg='Nur 9,99 € als PDF.<br><span>Link im 1. Kommentar 👇</span>',
    css=ROWS_CSS.replace('width:108px;height:108px;overflow:hidden', 'width:112px;height:112px;overflow:hidden').replace('width:108px;height:108px;object-fit', 'width:112px;height:112px;object-fit') + '.rw{padding:5px 0}.r2{font-size:26px}'),
+ 'F5': dict(out='Buch-Di-3-Buecher', hook='Weihnachtszeit ist Backzeit:', title=['MEINE 3', 'REZEPTBÜCHER'], size=100,
+   secs=[dict(lab='JEDES REZEPT MIT FOTO, KALORIEN UND EIWEISS', col=BORDEAUX, type='rows', d=[
+      (V + 'cover-weihnachten.jpg', 'Weihnachtsbäckerei', '36 süße Rezepte: Plätzchen, Stollen, Kuchen', '9,99 €'),
+      (V + 'cover-wohlfuehlkueche.jpg', 'Wohlfühlküche', '36 herzhafte Gerichte unter 500 kcal', '9,99 €'),
+      (V + 'festtag-cover-festtagskueche.jpg', 'Festtagsküche', '37 Rezepte für Weihnachten & Silvester', '9,99 €')])],
+   mid='Alle 3 im Bundle für 24,99 €<br><span>109 Rezepte, du sparst 4,98 €.</span>',
+   msg='Sofort als PDF aufs Handy.<br><span>Link im 1. Kommentar 👇</span>',
+   css=ROWS_CSS.replace('width:108px;height:108px;overflow:hidden', 'width:130px;height:174px;overflow:hidden').replace('width:108px;height:108px;object-fit', 'width:130px;height:174px;object-fit') + '.rw{padding:8px 0}.r2{font-size:26px}'),
 }
 
-G = '/usr/share/fonts/truetype/google-fonts'; O = '/home/claude/ebook/fonts/gf/ofl'
-E.CSS = (E.CSS.replace(f"{E.F}/anton/Anton-Regular.ttf", f"{O}/anton/Anton-Regular.ttf")
-              .replace(f"{E.F}/kaushanscript/KaushanScript-Regular.ttf", f"{O}/kaushanscript/KaushanScript-Regular.ttf")
-              .replace(f"{E.F}/poppins/Poppins-Bold.ttf", f"{G}/Poppins-Bold.ttf")
-              .replace(f"{E.F}/poppins/Poppins-SemiBold.ttf", f"{G}/Poppins-Medium.ttf"))
+TF = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts'))
+E.CSS = (E.CSS.replace(f"{E.F}/anton/Anton-Regular.ttf", f"{TF}/Anton-Regular.ttf")
+              .replace(f"{E.F}/kaushanscript/KaushanScript-Regular.ttf", f"{TF}/KaushanScript-Regular.ttf")
+              .replace(f"{E.F}/poppins/Poppins-Bold.ttf", f"{TF}/Poppins-Bold.ttf")
+              .replace(f"{E.F}/poppins/Poppins-SemiBold.ttf", f"{TF}/Poppins-SemiBold.ttf"))
 
 if __name__ == '__main__':
     E.SPEC.update(SPEC)
