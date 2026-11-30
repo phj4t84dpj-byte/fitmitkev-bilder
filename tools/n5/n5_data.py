@@ -93,7 +93,7 @@ P('OK',0,1,'OKGulaschsuppe','Omas Gulaschsuppe','Gulaschsuppe',['Kräftig und w�
  'Gulaschsuppe: mit Brötchen oder mit Brot?','#gulaschsuppe #suppe #omasrezepte #hausmannskost',
  'A rustic bowl of thick dark red Hungarian goulash soup with tender beef cubes, potato cubes and red bell pepper pieces, a little sour cream on top, a crusty bread roll beside the bowl.'+PZ)
 P('OK',0,2,'OKBratkartoffeln','Bratkartoffeln mit Spiegelei','Bratkartoffeln',['Richtig knusprig!','Mit Speck und Zwiebeln!','Omas Geheimtipp!'],
- ['1 kg Kartoffeln (festkochend)','100 g Speckwürfel','2 Zwiebeln','4 Eier','3 EL Butterschmalz','1 Bund Schnittlauch'],['Salz, Pfeffer','1 TL Paprikapulver'],
+ ['1 kg Kartoffeln','100 g Speckwürfel','2 Zwiebeln','4 Eier','3 EL Butterschmalz','1 Bund Schnittlauch'],['Salz, Pfeffer','1 TL Paprikapulver','Kartoffeln am besten festkochend'],
  '4 Portionen','ca. 45 Minuten',
  'Knusprige Bratkartoffeln mit Speck und Zwiebeln, dazu ein Spiegelei mit flüssigem Eigelb. Omas Trick: die Kartoffeln am Vortag kochen.',
  ['Die Kartoffeln mit Schale kochen, abkühlen lassen (am besten über Nacht), pellen und in Scheiben schneiden.',
