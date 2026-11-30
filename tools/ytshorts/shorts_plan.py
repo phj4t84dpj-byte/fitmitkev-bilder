@@ -13,12 +13,12 @@ LANG={'kuchen':('3 Protein Kuchen zum Abnehmen','https://www.youtube.com/watch?v
 # (Schlüssel, Termin, Video, Titel, langes Video, Hashtags)
 PLAN=[
  ('MarmorBowl','2026-11-30T19:00:00','fmkreels/MiniMarmorkuchen_Kev_untertitel.mp4','Marmorkuchen nur für dich – 330 kcal, ohne Zucker','kuchen','#marmorkuchen #kuchen #abnehmen'),
- ('Mutzen','2026-11-30T20:00:00','fmkreels/Mutzen_Kev_untertitel.mp4','Mutzen ohne Fritteuse – nur 60 kcal pro Stück','markt','#mutzen #weihnachtsmarkt #abnehmen'),
+ ('Mutzen','2026-12-01T09:00:00','fmkreels/Mutzen_Kev_untertitel.mp4','Mutzen ohne Fritteuse – nur 60 kcal pro Stück','markt','#mutzen #weihnachtsmarkt #abnehmen'),
  ('SkyrKuchenSpekulatius','2026-12-01T19:00:00','topreels/SkyrKuchenSpekulatius_Kev_voiceover.mp4','Skyr-Kuchen mit Spekulatius – nur 130 kcal pro Stück','kuchen','#spekulatius #käsekuchen #abnehmen'),
  ('PuddingStreusel','2026-12-02T19:00:00','topreels/PuddingStreusel_voiceover.mp4','Pudding-Streuselkuchen vom Blech – nur 155 kcal','kuchen','#streuselkuchen #puddingkuchen #abnehmen'),
- ('SpekKaeseBowl','2026-12-02T20:00:00','topreels/SpekKaeseBowl_KevFood_voiceover.mp4','Spekulatius-Käsekuchen nur für dich – 37 g Eiweiß','kuchen','#spekulatius #käsekuchen #highprotein'),
+ ('SpekKaeseBowl','2026-12-02T09:00:00','topreels/SpekKaeseBowl_KevFood_voiceover.mp4','Spekulatius-Käsekuchen nur für dich – 37 g Eiweiß','kuchen','#spekulatius #käsekuchen #highprotein'),
  ('Vanillekipferl','2026-12-03T19:00:00','topreels/Vanillekipferl_voiceover.mp4','Vanillekipferl wie bei Oma – ohne Zucker, 70 kcal','kuchen','#vanillekipferl #plätzchen #weihnachtsbäckerei'),
- ('ZimtschneckenBowl','2026-12-03T20:00:00','topreels/ZimtschneckenBowl_KevFood_voiceover.mp4','Zimtschnecke als Bowl – 32 g Eiweiß, 5 Minuten','kuchen','#zimtschnecken #highprotein #abnehmen'),
+ ('ZimtschneckenBowl','2026-12-03T09:00:00','topreels/ZimtschneckenBowl_KevFood_voiceover.mp4','Zimtschnecke als Bowl – 32 g Eiweiß, 5 Minuten','kuchen','#zimtschnecken #highprotein #abnehmen'),
  ('CheeseburgerKuchen','2026-12-04T19:00:00','topreels/CheeseburgerKuchen2_Kev_voiceover.mp4','Cheeseburger als Kuchen – 265 kcal und 25 g Eiweiß','burger','#cheeseburger #highprotein #abnehmen'),
  ('Quarkbaellchen','2026-12-05T19:00:00','topreels/Quarkbaellchen_Kev_voiceover.mp4','Quarkbällchen ohne Fritteuse – nur 65 kcal','markt','#quarkbällchen #weihnachtsmarkt #abnehmen'),
  ('Nussecken','2026-12-06T19:00:00','topreels/Nussecken2_Kev_voiceover.mp4','Nussecken in leicht – 125 statt 300 kcal','kuchen','#nussecken #plätzchen #weihnachtsbäckerei'),
