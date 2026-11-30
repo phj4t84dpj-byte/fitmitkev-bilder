@@ -1,0 +1,65 @@
+MARMOR-GUGELHUPF IN LEICHT – 60-SEKUNDEN-REEL (Fitmitkev)
+Seedance 2.5 in Higgsfield, zwei Teile à 30 Sekunden
+
+EINSTELLUNGEN (beide Teile)
+- Modell: Seedance 2.5
+- Format: 9:16 (hochkant)
+- Länge: 30 Sekunden
+- Auflösung: 720p (oder 1080p, wenn kostenlos)
+- Ton/Audio: AUS (Stimme und Musik baue ich danach ein)
+
+SO GEHT'S
+1. Teil 1 mit Prompt 1 erstellen.
+2. Teil 2 am besten über „Verlängern“ (Extend / Video-Verlängerung) von Teil 1 mit Prompt 2 erstellen. Dann bleiben Küche, Schüsseln und Hände gleich.
+   Falls das nicht geht: Teil 2 als neues Video mit Prompt 2 erstellen.
+3. Mir Bescheid geben, dann hole ich beide Teile aus deinem Higgsfield-Konto, setze sie zusammen und baue Stimme, Musik und Folgen-Karte ein.
+
+Die Prompts sind absichtlich auf Englisch, damit Seedance sie am genauesten umsetzt.
+
+
+===== PROMPT 1 (0–30 Sekunden) =====
+
+Vertical 9:16 home-baking food video, cozy German home kitchen in Christmas season, warm soft daylight, light wooden table, white ceramic and clear glass bowls, shallow depth of field, realistic, appetizing, smooth slow camera moves. Only one person, never more than two hands in frame, short natural unpolished fingernails, no rings. 0-4s HOOK: a finished marble bundt cake (Gugelhupf) on a white cake stand, a cake server lifts out one thick slice revealing a beautiful dark and light marble swirl with a soft moist crumb, close-up at 45 degrees. 4-9s: top-down view, the hands crack three eggs into a large clear glass bowl with white granulated sweetener and whisk them until light and foamy. 9-15s: a spoon adds thick white skyr, then a little applesauce, then melted butter is poured in from a small jug and a splash of milk, everything whisked smooth. 15-21s: flour and baking powder are sifted into the bowl and folded into a smooth, thick, creamy batter with a hand whisk. 21-26s: half of the batter is poured into a second glass bowl, cocoa powder is sifted on top and stirred into a glossy dark chocolate batter. 26-30s: both bowls side by side, light vanilla batter and dark cocoa batter, slow push-in. No text, no logos, no packaging, no brand names, no labels, no glaze, no powdered sugar, no cream, no sauce.
+
+
+===== PROMPT 2 (30–60 Sekunden) =====
+
+Vertical 9:16 home-baking food video, same cozy German Christmas kitchen, warm soft daylight, light wooden table, same clear glass bowls with light vanilla batter and dark cocoa batter, shallow depth of field, realistic, appetizing, smooth slow camera moves. Only one person, never more than two hands in frame, short natural unpolished fingernails, no rings. 0-10s: a greased and floured metal bundt pan (Gugelhupf form, 22 cm), the hands spoon light and dark batter alternately into the pan in layers, top-down view. 10-15s: a fork is drawn once through the batter in a slow spiral, creating marble swirls. 15-20s: the pan goes into the oven, oven light on, time-lapse of the cake rising and turning golden brown. 20-25s: the pan comes out, is turned upside down onto a white cake stand and lifted off, revealing the golden marble bundt cake, light steam. 25-30s: a knife cuts a thick slice, the slice is lifted onto a small plate, extreme close-up of the dark and light marble pattern and the soft moist crumb, end on the slice. Keep the top quarter of the frame as calm, softly blurred kitchen background in the last 3 seconds. No text, no logos, no packaging, no brand names, no labels, no glaze, no powdered sugar, no cream, no sauce.
+
+
+===== SPRECHERTEXT (deine Stimme „Kev Reels Food“, ca. 55 Sekunden) =====
+
+Mein Marmorkuchen, nur in leicht. Bleib bis zum Schluss, dann sag ich dir, wie viel ein Stück wirklich hat.
+Drei Eier mit Erythrit schaumig schlagen. Statt viel Butter kommen Skyr und etwas Apfelmus rein, dazu nur sechzig Gramm Butter und ein Schuss Milch.
+Dann Mehl und Backpulver unterrühren, bis der Teig schön glatt ist.
+Die Hälfte vom Teig in eine zweite Schüssel, Kakao dazu, verrühren. Jetzt hast du hell und dunkel.
+Abwechselnd in die Gugelhupfform geben und mit einer Gabel einmal spiralförmig durchziehen. Genau das macht das Muster.
+Fünfzig Minuten bei hundertsiebzig Grad backen, kurz abkühlen lassen und stürzen.
+Und jetzt der Moment. Saftig, locker, wie bei Oma.
+Ein Stück hat nur hundertzwanzig Kalorien statt rund dreihundertdreißig vom Bäcker. Das Rezept steht im ersten Kommentar.
+
+
+===== REZEPT (für den 1. Kommentar) =====
+
+Marmorkuchen in leicht
+
+Zutaten (16 Stück, Gugelhupfform 22 cm):
+• 3 Eier
+• 150 g Erythrit (+ 20 g für den dunklen Teig)
+• 250 g Skyr
+• 100 g Apfelmus (ungesüßt)
+• 60 g Butter (geschmolzen)
+• 100 ml Milch (1,5 %)
+• 250 g Dinkelmehl (Type 630)
+• 1 Päckchen Backpulver
+• 25 g Backkakao
+
+So geht's:
+1. Eier mit 150 g Erythrit schaumig schlagen. Skyr, Apfelmus, geschmolzene Butter und Milch unterrühren.
+2. Mehl und Backpulver mischen und kurz unterrühren, bis der Teig glatt ist.
+3. Die Hälfte des Teigs abnehmen, mit Kakao und 20 g Erythrit verrühren.
+4. Hellen und dunklen Teig abwechselnd in die gefettete, bemehlte Form geben und mit einer Gabel spiralförmig durchziehen.
+5. Bei 170 °C Ober-/Unterhitze ca. 50 Minuten backen (Stäbchenprobe), 10 Minuten abkühlen lassen und stürzen.
+
+Nährwerte pro Stück: ca. 120 kcal | 5 g Eiweiß
+Statt rund 330 kcal für ein Stück Marmorkuchen vom Bäcker.
