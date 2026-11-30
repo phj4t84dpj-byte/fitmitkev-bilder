@@ -1,5 +1,5 @@
 {
- "hinweis": "Runde 2 (Kev 28.11., 21:45). Link https://www.youtube.com/@fitmitkev. Eingeplant 21:49-21:50 die 12 Pins von So 29.11. (n 1-12, Bilder Commit ca815fe). n 13-24 (Mo 30.11.) am 29.11. um 8:31 eingeplant. Offen: n 25-178 (ab Di 1.12.) ab Mo 30.11. (12 am Tag, Zeiten und Reihenfolge in pins2.json).",
+ "hinweis": "Runde 2 (Kev 28.11., 21:45). Link https://www.youtube.com/@fitmitkev. Eingeplant 21:49-21:50 die 12 Pins von So 29.11. (n 1-12, Bilder Commit ca815fe). n 13-24 (Mo 30.11.) am 29.11. um 8:31 eingeplant. Offen: n 25-178 (ab Di 1.12.) ab Mo 30.11. (12 am Tag, Zeiten und Reihenfolge in pins2.json). n 25-36 (Di 1.12.) am 30.11. um 8:24 eingeplant. Offen: n 37-178.",
  "eingeplant": {
   "1": 445807721,
   "2": 445807955,
@@ -24,6 +24,18 @@
   "21": 446170464,
   "22": 446170491,
   "23": 446170506,
-  "24": 446170528
+  "24": 446170528,
+  "25": 447280637,
+  "26": 447280685,
+  "27": 447280757,
+  "28": 447280846,
+  "29": 447280935,
+  "30": 447281003,
+  "31": 447281113,
+  "32": 447281186,
+  "33": 447281230,
+  "34": 447281292,
+  "35": 447281348,
+  "36": 447281396
  }
 }
