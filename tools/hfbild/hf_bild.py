@@ -2,14 +2,16 @@
 # dependencies = ["huggingface_hub>=0.34", "pillow"]
 # ///
 # Bilder über Hugging Face Inference (Guthaben von Kevs HF-Konto) erzeugen und als JPG 1024x1280 in den Datensatz legen.
-# env JOBS = JSON [[prompt, "ordner/<Key>_s1.jpg", "<modell oder leer>"], ...]; env MODEL = Standardmodell (z. B. Qwen/Qwen-Image)
+# env JOBS = JSON (oder JOBS_URL = Link auf eine JSON-Datei mit derselben Liste) [[prompt, "ordner/<Key>_s1.jpg", "<modell oder leer>"], ...]; env MODEL = Standardmodell (z. B. Qwen/Qwen-Image)
 import os, io, json, time
 from huggingface_hub import HfApi, InferenceClient
 from PIL import Image
 TOK = os.environ["HF_TOKEN"]; api = HfApi(token=TOK); REPO = "kevrsztorm/fitmitkev-bilder"
 MODEL = os.environ.get("MODEL", "Qwen/Qwen-Image"); PROVIDER = os.environ.get("PROVIDER", "auto")
 cli = InferenceClient(provider=PROVIDER, api_key=TOK)
-for item in json.loads(os.environ["JOBS"]):
+import urllib.request
+J = json.loads(urllib.request.urlopen(os.environ["JOBS_URL"]).read()) if os.environ.get("JOBS_URL") else json.loads(os.environ["JOBS"])
+for item in J:
     prompt, ziel = item[0], item[1]; model = (item[2] if len(item) > 2 and item[2] else MODEL)
     for versuch in range(3):
         try:
