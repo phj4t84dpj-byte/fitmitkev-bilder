@@ -30,7 +30,7 @@ P('KH',0,0,'KHBienenstich','Omas Bienenstich','Omas Bienenstich',['Mit Vanillecr
   'Bei 180 °C Ober-/Unterhitze ca. 25 Minuten goldbraun backen und auskühlen lassen.',
   'Den Pudding mit 800 ml Milch und 4 EL Zucker kochen und abkühlen lassen. Den Kuchen in Stücke schneiden, waagerecht halbieren, mit der Creme füllen und den Deckel wieder auflegen.'],
  'Bienenstich: mit Pudding- oder mit Sahnecreme?','#bienenstich #blechkuchen #backen #bäckerklassiker',
- 'Several square pieces of German Bienenstich cake: a fluffy golden yeast cake base cut horizontally and filled with a thick layer of pale yellow vanilla custard cream, topped with a crunchy shiny golden layer of caramelized sliced almonds, the pieces on a baking tray and one piece on a small plate in front seen from the side showing the three layers.'+PZ)
+ 'Several square pieces of German Bienenstich cake: a fluffy golden yeast cake base cut horizontally and filled with a thick layer of pale yellow vanilla custard cream, topped with a thick crunchy shiny golden caramel layer completely covered with many thin flaked sliced almond petals (no whole almonds), the pieces on a baking tray and one piece on a small plate in front seen from the side showing the three layers.'+PZ)
 P('KH',0,1,'KHVanillekipferl','Omas Vanillekipferl','Vanillekipferl',['Zart wie bei Oma!','Mit Vanillezucker!','Zergehen auf der Zunge!'],
  ['280 g Mehl','100 g gem. Mandeln','80 g Zucker','200 g Butter (kalt)','2 Eigelb','2 Pck. Vanillezucker','100 g Puderzucker'],['1 Prise Salz','1 Pck. Vanillezucker zum Wälzen'],
  'ca. 60 Stück, 2 Backbleche','ca. 1 Std. + 1 Std. Kühlzeit',
@@ -71,7 +71,7 @@ H(0,0,'HHGebrannteMandeln','Gebrannte Mandeln aus dem Airfryer','Wie vom Weihnac
   'Die Mandeln mit der Zuckermasse auf Backpapier in den Korb geben und im Airfryer bei 160 °C 12–14 Minuten rösten, dabei alle 4 Minuten gut durchschütteln.',
   'Sofort auf ein Backpapier schütten, mit zwei Gabeln auseinanderziehen und vollständig auskühlen lassen, bis die Zuckerschicht knackig ist.'],
  'Gebrannte Mandeln: mit Zimt oder mit Vanille?','#gebranntemandeln #airfryer #heißluftfritteuse #weihnachtsmarkt',
- 'A big heap of shiny caramelized cinnamon sugar coated almonds (German gebrannte Mandeln) with a crunchy brown sugar crust fills the foreground on a white plate and in a small paper cone, and more caramelized almonds are clearly visible inside the pulled-out drawer basket. The food is large and close to the camera, the air fryer is smaller in the background.'+PH)
+ 'A big heap of whole almonds each fully coated in a crunchy, rough, glossy reddish-brown caramelized cinnamon sugar crust (German Christmas market gebrannte Mandeln), no plain almonds visible, fills the foreground on a white plate and spills out of a small white paper cone, and more of the same sugar-coated almonds lie on baking paper inside the pulled-out drawer basket. The food is large and close to the camera, the air fryer is smaller in the background.'+PH)
 H(0,1,'HHSchlafrock','Würstchen im Schlafrock aus dem Airfryer','Der Party-Klassiker:',['WÜRSTCHEN IM','SCHLAFROCK'],
  [Z('1 Rolle','Blätterteig','blaetterteig'),Z('8 Stück','Wiener Würstchen','wiener_wuerstchen'),Z('1 Stück','Eigelb','eigelb'),Z('2 EL','Senf','senf'),Z('50 g','Reibekäse','reibekaese'),Z('1 EL','Sesam','sesam')],['Ketchup zum Dippen'],
  '8 Stück','ca. 20 Minuten',
@@ -80,4 +80,4 @@ H(0,1,'HHSchlafrock','Würstchen im Schlafrock aus dem Airfryer','Der Party-Klas
   'Jedes Würstchen spiralförmig mit einem Teigstreifen umwickeln, mit verquirltem Eigelb bestreichen und mit Sesam bestreuen.',
   'Auf Backpapier in den Korb legen und im Airfryer bei 180 °C 9–11 Minuten goldbraun backen. Mit Ketchup servieren.'],
  'Würstchen im Schlafrock: mit Senf oder mit Ketchup?','#würstchenimschlafrock #airfryer #heißluftfritteuse #fingerfood',
- 'Golden brown flaky puff pastry spirals wrapped around Wiener sausages and sprinkled with sesame seeds fill the foreground: five on a wooden board in front with a small bowl of ketchup, one cut in half showing the sausage inside, and three more clearly visible lying inside the pulled-out drawer basket. The food is large and close to the camera, the air fryer is smaller in the background.'+PH)
+ 'Wiener sausages each wrapped in a spiral of a long golden brown flaky puff pastry strip so that the sausage shows between the pastry windings, sprinkled with sesame seeds, fill the foreground: five on a wooden board in front with a small bowl of ketchup, and three more lying on baking paper directly in the black metal mesh drawer basket. The food is large and close to the camera, the air fryer is smaller in the background.'+PH)
