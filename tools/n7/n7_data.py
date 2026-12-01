@@ -46,7 +46,7 @@ P('KH',0,1,'KHEngelsaugen','Omas Engelsaugen','Engelsaugen',['Mit Marmelade!','Z
  'Many small round golden butter cookies, each with a hollow in the middle filled with glossy bright red currant jelly, the rims lightly dusted with white powdered sugar, piled on a vintage plate and a few lying on the cloth in front.'+PZ)
 # =============================== OMAS KOCHTOPF (Do 3.12.) ===============================
 P('OK',0,0,'OKKoenigsbergerKlopse','Omas Königsberger Klopse','Königsberger Klopse',['Mit Kapernsoße!','Butterzart!','Wie bei Oma!'],
- ['500 g gemischtes Hackfleisch','1 Brötchen vom Vortag','1 Ei','1 Zwiebel','1 l Brühe','40 g Butter','40 g Mehl','2 EL Kapern'],
+ ['500 g gem. Hackfleisch','1 Brötchen vom Vortag','1 Ei','1 Zwiebel','1 l Brühe','40 g Butter','40 g Mehl','2 EL Kapern'],
  ['100 ml Sahne','1 EL Zitronensaft','1 Lorbeerblatt','Salz und Pfeffer','Salzkartoffeln zum Servieren','Petersilie zum Bestreuen'],
  '4 Portionen','ca. 50 Minuten',
  'Zarte Fleischklößchen, in Brühe gegart, in einer cremigen hellen Soße mit Kapern und einem Spritzer Zitrone. Dazu Salzkartoffeln, so wie es sie bei Oma am Sonntag gab.',
@@ -57,7 +57,7 @@ P('OK',0,0,'OKKoenigsbergerKlopse','Omas Königsberger Klopse','Königsberger Kl
  'Königsberger Klopse: mit Kartoffeln oder mit Reis?','#königsbergerklopse #omasrezepte #hausmannskost #sonntagsessen',
  'A deep vintage plate with four tender pale boiled meatballs (German Königsberger Klopse, not browned) in a creamy light caper sauce with small green capers and chopped parsley, served with boiled peeled yellow potatoes, one meatball cut in half showing the tender inside, the pot with more meatballs blurred behind.'+PZ)
 P('OK',0,1,'OKBratwurstPueree','Omas Bratwurst mit Kartoffelpüree und Zwiebelsoße','Bratwurst mit Püree',['Mit Zwiebelsoße!','Cremiges Püree!','Wie bei Oma!'],
- ['4 grobe Bratwürste','1 kg Kartoffeln (mehligkochend)','200 ml Milch','50 g Butter','3 Zwiebeln','1 EL Mehl','400 ml Brühe','1 EL Öl'],
+ ['4 grobe Bratwürste','1 kg Kartoffeln','200 ml Milch','50 g Butter','3 Zwiebeln','1 EL Mehl','400 ml Brühe','1 EL Öl'],
  ['1 TL Senf','Salz, Pfeffer, Muskat','Petersilie zum Bestreuen'],
  '4 Portionen','ca. 40 Minuten',
  'Knusprig gebratene Bratwurst, ein Berg cremiges Kartoffelpüree und eine dunkle Zwiebelsoße dazu. Einfaches Essen, das satt und glücklich macht, genau wie früher bei Oma.',
