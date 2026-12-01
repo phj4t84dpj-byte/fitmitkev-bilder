@@ -56,15 +56,17 @@ P('OK',0,0,'OKKoenigsbergerKlopse','Omas Königsberger Klopse','Königsberger Kl
   'Die Klopse in der Soße kurz ziehen lassen und mit Salzkartoffeln und Petersilie servieren.'],
  'Königsberger Klopse: mit Kartoffeln oder mit Reis?','#königsbergerklopse #omasrezepte #hausmannskost #sonntagsessen',
  'A deep vintage plate with four tender pale boiled meatballs (German Königsberger Klopse, not browned) in a creamy light caper sauce with small green capers and chopped parsley, served with boiled peeled yellow potatoes, one meatball cut in half showing the tender inside, the pot with more meatballs blurred behind.'+PZ)
-P('OK',0,1,'OKSchupfnudeln','Omas Schupfnudeln mit Sauerkraut','Schupfnudeln mit Sauerkraut',['Wie vom Weihnachtsmarkt!','Mit Speck!','Schnell gemacht!'],
- ['800 g Schupfnudeln (Kühlregal)','500 g Sauerkraut','150 g Speckwürfel','1 Zwiebel','2 EL Butterschmalz'],['1 TL Kümmel','Salz und Pfeffer','Schnittlauch zum Bestreuen'],
- '4 Portionen','ca. 25 Minuten',
- 'Goldbraun gebratene Schupfnudeln mit Sauerkraut, Speck und Zwiebeln, so wie sie auf dem Weihnachtsmarkt aus der großen Pfanne kommen. Zu Hause in 25 Minuten auf dem Tisch.',
- ['Die Zwiebel in Streifen schneiden. Den Speck in einer großen Pfanne ohne Fett knusprig auslassen, die Zwiebel dazugeben und glasig dünsten.',
-  'Das Butterschmalz dazugeben und die Schupfnudeln darin rundherum 8–10 Minuten goldbraun braten.',
-  'Das Sauerkraut gut ausdrücken, mit dem Kümmel unterheben und alles 5 Minuten mitbraten. Mit Salz und Pfeffer abschmecken und mit Schnittlauch bestreuen.'],
- 'Schupfnudeln: mit Sauerkraut oder lieber süß mit Apfelmus?','#schupfnudeln #sauerkraut #weihnachtsmarkt #omasrezepte',
- 'A big black cast iron pan full of golden brown pan-fried German Schupfnudeln potato noodles mixed with pale sauerkraut, crispy bacon cubes and onion strips, sprinkled with chopped chives, a wooden spoon in the pan, a small portion on a vintage plate in front.'+PZ)
+P('OK',0,1,'OKBratwurstPueree','Omas Bratwurst mit Kartoffelpüree und Zwiebelsoße','Bratwurst mit Püree',['Mit Zwiebelsoße!','Cremiges Püree!','Wie bei Oma!'],
+ ['4 grobe Bratwürste','1 kg Kartoffeln (mehligkochend)','200 ml Milch','50 g Butter','3 Zwiebeln','1 EL Mehl','400 ml Brühe','1 EL Öl'],
+ ['1 TL Senf','Salz, Pfeffer, Muskat','Petersilie zum Bestreuen'],
+ '4 Portionen','ca. 40 Minuten',
+ 'Knusprig gebratene Bratwurst, ein Berg cremiges Kartoffelpüree und eine dunkle Zwiebelsoße dazu. Einfaches Essen, das satt und glücklich macht, genau wie früher bei Oma.',
+ ['Die Kartoffeln schälen, in Stücke schneiden und in Salzwasser 20 Minuten weich kochen. Milch mit der Hälfte der Butter erwärmen.',
+  'Die Bratwürste im Öl rundherum 12–15 Minuten goldbraun braten, herausnehmen und warm halten.',
+  'Die Zwiebeln in Ringe schneiden und im Bratfett mit der restlichen Butter goldbraun schmoren. Mit Mehl bestäuben, mit Brühe ablöschen, Senf einrühren und 5 Minuten köcheln lassen. Mit Salz und Pfeffer abschmecken.',
+  'Die Kartoffeln abgießen, mit der warmen Milch stampfen und mit Salz und Muskat würzen. Mit Bratwurst und Zwiebelsoße anrichten und mit Petersilie bestreuen.'],
+ 'Bratwurst: mit Püree oder mit Bratkartoffeln?','#bratwurst #kartoffelpüree #omasrezepte #hausmannskost',
+ 'A vintage plate with two golden brown pan-fried coarse German bratwurst sausages, a big mound of creamy mashed potatoes with a small hollow of melted butter, and plenty of dark brown onion gravy with soft braised onion rings poured over the sausages, sprinkled with chopped parsley, the pan with more sausages blurred behind.'+PZ)
 # =============================== HEISSLUFTHELD (Do 3.12.) ===============================
 H(0,0,'HHReibekuchen','Reibekuchen aus dem Airfryer','Wie vom Weihnachtsmarkt:',['REIBEKUCHEN','AUS DEM AIRFRYER'],
  [Z('1 kg','Kartoffeln (mehligkochend)','kartoffeln'),Z('1 Stück','Zwiebel','zwiebel'),Z('2 Stück','Eier','eier'),Z('3 EL','Mehl','mehl'),Z('1 TL','Salz','salz'),Z('3 EL','Öl','oel'),Z('1 Glas','Apfelmus','apfelmus')],['Pfeffer, Muskat'],
