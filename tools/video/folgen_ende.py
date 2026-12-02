@@ -28,7 +28,11 @@ def rund(im, d):
 
 def logo(seite, d):
     if seite["logo"] == "fitmitkev":
-        im = Image.open(os.path.join(ROOT, "mails/kev.jpg")).convert("RGB").crop((196, 0, 336, 140))
+        # Kev 2.12., 16:03: Küchenfoto mit Auflauf, Gesicht mittig im Kreis. Foto liegt NICHT im Repo (privat),
+        # sondern unter env KEV_AVATAR (Standard /home/claude/privat/kev_avatar.jpg, quadratischer Gesichtsausschnitt).
+        pfad = os.environ.get("KEV_AVATAR", "/home/claude/privat/kev_avatar.jpg")
+        if os.path.exists(pfad): im = Image.open(pfad).convert("RGB")
+        else: im = Image.open(os.path.join(ROOT, "mails/kev.jpg")).convert("RGB").crop((196, 0, 336, 140))
     else:
         im = Image.open(os.path.join(ROOT, seite["logo"]))
     return rund(im, d)
