@@ -1,5 +1,5 @@
 {
- "hinweis": "Runde 2 (Kev 28.11., 21:45). Link https://www.youtube.com/@fitmitkev. Eingeplant 21:49-21:50 die 12 Pins von So 29.11. (n 1-12, Bilder Commit ca815fe). n 13-24 (Mo 30.11.) am 29.11. um 8:31 eingeplant. Offen: n 25-178 (ab Di 1.12.) ab Mo 30.11. (12 am Tag, Zeiten und Reihenfolge in pins2.json). n 25-36 (Di 1.12.) am 30.11. um 8:24 eingeplant. Offen: n 37-178. 30.11. 16:24: n 19-36 auf isAiGenerated true umgestellt (Kev: korrekt kennzeichnen), neue IDs. AB JETZT jeden Pin mit isAiGenerated true anlegen.",
+ "hinweis": "Runde 2 (Kev 28.11., 21:45). Link https://www.youtube.com/@fitmitkev. Eingeplant 21:49-21:50 die 12 Pins von So 29.11. (n 1-12, Bilder Commit ca815fe). n 13-24 (Mo 30.11.) am 29.11. um 8:31 eingeplant. Offen: n 25-178 (ab Di 1.12.) ab Mo 30.11. (12 am Tag, Zeiten und Reihenfolge in pins2.json). n 25-36 (Di 1.12.) am 30.11. um 8:24 eingeplant. Offen: n 37-178. 30.11. 16:24: n 19-36 auf isAiGenerated true umgestellt (Kev: korrekt kennzeichnen), neue IDs. AB JETZT jeden Pin mit isAiGenerated true anlegen. 2.12. 21:05: Mi 2.12. war vergessen (keine Pins) -> ab n 37 alles um 1 Tag verschoben (Datum in pins2.json + 1 Tag). n 37-48 am Do 3.12., n 49-60 am Fr 4.12. eingeplant (isAiGenerated true). Offen: n 61-178 = Sa 5.12. bis Mo 14.12. (pins2-Datum + 1 Tag). Payloads: Skript wie in Session (raw main pins/<file>).",
  "eingeplant": {
   "1": 445807721,
   "2": 445807955,
@@ -36,6 +36,30 @@
   "33": 447931606,
   "34": 447931897,
   "35": 447931947,
-  "36": 447932088
+  "36": 447932088,
+  "37": 451558516,
+  "38": 451558621,
+  "39": 451558703,
+  "40": 451558796,
+  "41": 451558896,
+  "42": 451558991,
+  "43": 451559101,
+  "44": 451559215,
+  "45": 451559304,
+  "46": 451559392,
+  "47": 451559481,
+  "48": 451559596,
+  "49": 451559830,
+  "50": 451559925,
+  "51": 451560028,
+  "52": 451560116,
+  "53": 451560225,
+  "54": 451560340,
+  "55": 451560467,
+  "56": 451560572,
+  "57": 451560649,
+  "58": 451560730,
+  "59": 451560814,
+  "60": 451560935
  }
 }
