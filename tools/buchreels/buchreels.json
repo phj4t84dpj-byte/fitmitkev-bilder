@@ -1,5 +1,5 @@
 {
- "regel": "Kev 2.12.: Buch-Reels NUR Facebook, 18:00, ab Fr 4.12. je 1 pro Tag (Fr/Sa/So), danach 2-3 pro Woche, Bücher im Wechsel. Instagram/YouTube ohne Buch-Hinweis. 1. Kommentar = Rezept + 📖-Zeile + https://fitmitkev.de/rezeptbuecher?v=2. Freitag-Reel 16:45 '3 Rezepte in 20 Sekunden' entfällt.",
+ "regel": "Kev 2.12.: Buch-Reels NUR Facebook, 18:00, ab Fr 4.12. je 1 pro Tag (Fr/Sa/So), danach 2-3 pro Woche, Bücher im Wechsel. Instagram/YouTube ohne Buch-Hinweis. 1. Kommentar = Rezept + 📖-Zeile + https://fitmitkev.de/rezeptbuecher?v=2. Freitag-Reel 16:45 '3 Rezepte in 20 Sekunden' entfällt. Kev 2.12. 18:15: Buch-Karte (Cover + 'Link im 1. Kommentar') ins Video einblenden, weil viele ohne Ton schauen (tools/video/buch_karte.py + buch_einblenden.py, ab 0,8 s bis Ende).",
  "Fr 4.12.": {
   "key": "EierlikoerGugelhupf",
   "buch": "Weihnachtsbäckerei in leicht (36)",
@@ -8,23 +8,28 @@
   "voice_job": "81f17a73-af5f-43a5-bd8e-abd5a3183144",
   "status": "Video fertig, wartet auf Kevs Go",
   "ersetzt_fb": "Lebkuchen vom Blech 60s FB 449824347 (IG 449824513 bleibt) -> FB auf freien Platz naechste Woche",
-  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/buchreels/folgen2/EierlikoerGugelhupf_folgen.mp4",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/buchreels/folgen2/EierlikoerGugelhupf_buch_folgen.mp4",
   "voiceover": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/buchreels/EierlikoerGugelhupf_voiceover.mp4",
   "hf_job": "6b1051b9219d723235d47148",
-  "buchseite": "Weihnachtsbäckerei S. 27 (Bundle S. 83)"
+  "buchseite": "Weihnachtsbäckerei S. 27 (Bundle S. 83)",
+  "status_karte": "Karte eingebaut, wartet auf Kevs Go"
  },
  "Sa 5.12.": {
   "key": "Quarkbaellchen",
   "buch": "Weihnachtsbäckerei",
   "fb_id": 451324896,
   "uuid": "6213047526945345150",
-  "status": "FB-Kommentar exakt nach Buch (Bundle S. 86), 4 g Eiweiß + Milch zum Bepinseln"
+  "status": "FB-Kommentar exakt nach Buch (Bundle S. 86), 4 g Eiweiß + Milch zum Bepinseln",
+  "fb_video_neu": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/buchreels/Quarkbaellchen_buch.mp4",
+  "status_karte": "Karte eingebaut, wartet auf Kevs Go"
  },
  "So 6.12.": {
   "key": "Nussecken",
   "buch": "Weihnachtsbäckerei",
   "fb_id": 451325109,
   "uuid": "-7779449626261634534",
-  "status": "FB-Kommentar exakt nach Buch (Bundle S. 77), Rechteck 20x40 cm"
+  "status": "FB-Kommentar exakt nach Buch (Bundle S. 77), Rechteck 20x40 cm",
+  "fb_video_neu": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/buchreels/Nussecken_buch.mp4",
+  "status_karte": "Karte eingebaut, wartet auf Kevs Go"
  }
 }
