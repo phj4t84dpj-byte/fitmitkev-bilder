@@ -5,6 +5,7 @@
 # „Folge für mehr Rezepte“ mit Seitenname und blauem Folgen-Knopf (aus tools/video/folgen_ende.py, Ordner folgen/).
 # env JOBS = JSON [{"name":..., "video":url, "seite":"Fitmitkev|Kuchenherz|Heissluftheld|OmasKochtopf", "ziel":"ordner"}]
 # env ENDE = Basis-URL des Ordners folgen/ (raw GitHub mit Commit).
+# Kev 2.12.: Klick-Ton (folgen/klick.wav) genau beim Tipp auf „Folgen“ (1,25 s nach Kartenstart). env KLICK=0 schaltet ihn ab.
 # Ergebnis: <ziel>/<name>_folgen.mp4 und <ziel>/<name>_folgen_check.jpg (3 Standbilder aus den letzten 3 s).
 import os, json, re, subprocess, requests
 from huggingface_hub import HfApi
@@ -21,6 +22,9 @@ def ff(*a):
     r = subprocess.run([FF, "-y", "-loglevel", "error", *a], capture_output=True, text=True)
     if r.returncode: print(r.stderr); raise SystemExit(1)
 geladen = {}
+KLICK = os.environ.get("KLICK", "1") != "0"; TAP = 1.25
+if KLICK: lade(f"{ENDE}/klick.wav", "klick.wav")
+def hat_ton(p): return "Audio:" in subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
 for j in json.loads(os.environ["JOBS"]):
     n = j["name"]; lade(j["video"], "v.mp4")
     s = j["seite"]
@@ -28,8 +32,17 @@ for j in json.loads(os.environ["JOBS"]):
     dv, w, h = info("v.mp4"); start = max(0.0, dv - LANG); print(n, dv, w, h, "Start", round(start, 2), flush=True)
     fc = (f"[1:v]scale={w}:{h}:flags=lanczos,format=rgba,setpts=PTS-STARTPTS+{start:.3f}/TB[o];"
           f"[0:v][o]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]")
-    ff("-i", "v.mp4", "-i", f"{s}.mov", "-filter_complex", fc, "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
-       "-crf", "18", "-c:a", "copy", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
+    if KLICK:
+        ms = int((start + TAP) * 1000)
+        if hat_ton("v.mp4"):
+            fc += f";[2:a]volume=0.9,adelay={ms}|{ms}[k];[0:a][k]amix=inputs=2:duration=first:normalize=0[a]"
+        else:
+            fc += f";[2:a]volume=0.9,adelay={ms}|{ms},apad[a]"
+        ff("-i", "v.mp4", "-i", f"{s}.mov", "-i", "klick.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
+           "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
+    else:
+        ff("-i", "v.mp4", "-i", f"{s}.mov", "-filter_complex", fc, "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
+           "-crf", "18", "-c:a", "copy", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
     d2, _, _ = info("out.mp4")
     if abs(d2 - dv) > 0.15: print("FEHLER Länge", dv, d2); raise SystemExit(1)
     from PIL import Image

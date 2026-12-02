@@ -10,7 +10,9 @@ HIER = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.pat
 W, H, FPS, DAUER = 720, 1280, 30, 3.0
 BOLD = os.path.join(ROOT, "tools/fonts/Poppins-Bold.ttf"); SEMI = os.path.join(ROOT, "tools/fonts/Poppins-SemiBold.ttf")
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-BLAU = (24, 119, 242); MITTE = 0.18; GRAU = (228, 230, 235)
+BLAU = (24, 119, 242); MITTE = 0.22; GRAU = (228, 230, 235)
+# Kev 2.12., 15:32: Karte insgesamt kleiner und etwas weiter unten -> ganze Ebene auf 80 % skaliert, Mitte 22 % (hoch: 15 %)
+SKALA = 0.80
 
 SEITEN = {
     "Fitmitkev": dict(name="Fitmitkev", unter="Jeden Tag neue Rezepte", oben="Folge mir für mehr Rezepte", logo="fitmitkev"),
@@ -91,14 +93,18 @@ def bild(seite, t, lg, finger, mitte=None, kopf=True):
     # Gesamte Ebene einblenden
     if alpha < 255:
         a = lay.getchannel("A").point(lambda v: v * alpha // 255); lay.putalpha(a)
-    can.alpha_composite(lay)
+    # Ebene um die Kartenmitte verkleinern (Kev 2.12.)
+    kx, ky = W / 2, H * mitte
+    gross = lay.resize((int(W * SKALA), int(H * SKALA)), Image.LANCZOS)
+    can.alpha_composite(gross, (int(kx - kx * SKALA), int(ky - ky * SKALA)))
+    mx, my = kx + (mx - kx) * SKALA, ky + (my - ky) * SKALA
     # Finger: kommt 0,55–1,15 s von rechts unten, tippt, verschwindet ab 2,0 s
     if 0.55 <= t <= 2.4:
         p = ease((t - 0.55) / 0.6)
-        fx0, fy0 = W + 40, H * mitte + 260; fx1, fy1 = mx - 18, my - 8
+        fx0, fy0 = W + 40, H * mitte + 260; fx1, fy1 = mx - 18 * SKALA, my - 8 * SKALA
         fx = fx0 + (fx1 - fx0) * p; fy = fy0 + (fy1 - fy0) * p
         druck = 1.0 - 0.12 * max(0, 1 - abs(t - tap) / 0.12)
-        f = finger.resize((int(finger.width * druck), int(finger.height * druck)), Image.LANCZOS)
+        f = finger.resize((int(finger.width * druck * SKALA), int(finger.height * druck * SKALA)), Image.LANCZOS)
         if t > 2.0:
             fa = int(255 * (1 - (t - 2.0) / 0.4)); f.putalpha(f.getchannel("A").point(lambda v: v * fa // 255))
         can.alpha_composite(f, (int(fx), int(fy)))
@@ -114,10 +120,10 @@ def main():
             bild(seite, i / FPS, lg, finger).save(os.path.join(tmp, f"f{i:03d}.png"))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%03d.png"),
                         "-c:v", "qtrle", "-pix_fmt", "argb", os.path.join(aus, f"{key}_folgen.mov")], check=True)
-        # Fassung „hoch“ (Kev 30.11., 23:30): ohne Überschrift, Karte ganz oben (Mitte 12 %), für Videos mit Essen bis weit nach oben
+        # Fassung „hoch“ (Kev 30.11., 23:30): ohne Überschrift, Karte ganz oben (Mitte 15 %, vorher 12 %), für Videos mit Essen bis weit nach oben
         shutil.rmtree(tmp); os.makedirs(tmp)
         for i in range(int(DAUER * FPS)):
-            bild(seite, i / FPS, lg, finger, mitte=0.12, kopf=False).save(os.path.join(tmp, f"f{i:03d}.png"))
+            bild(seite, i / FPS, lg, finger, mitte=0.15, kopf=False).save(os.path.join(tmp, f"f{i:03d}.png"))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%03d.png"),
                         "-c:v", "qtrle", "-pix_fmt", "argb", os.path.join(aus, f"{key}_hoch_folgen.mov")], check=True)
         shutil.rmtree(tmp); print("OK", key)
