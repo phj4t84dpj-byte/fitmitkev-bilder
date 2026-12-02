@@ -10,7 +10,9 @@
   "tags_ig": "#kalterhund #kekskuchen #ohnebacken #kalorienarm #rezeptideen #fitmitkev",
   "sprecher": "Kalter Hund wie früher, nur mit Skyr statt Kokosfett. Schokolade schmelzen und mit Skyr und Kakao zu einer Creme verrühren. Immer abwechselnd Creme und Butterkekse in die Form. Über Nacht kalt stellen, stürzen... fertig. Eine Scheibe hat nur hundertfünfundzwanzig Kalorien.",
   "video_job": "d587ea72-8a25-49e2-baa5-8b2987b6f7e9",
-  "voice_job": "4fa8ccd2-ee37-418c-9fa6-c057cf4914c8"
+  "voice_job": "4fa8ccd2-ee37-418c-9fa6-c057cf4914c8",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/KalterHund_folgen.mp4",
+  "ig_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/KalterHund2_voiceover.mp4"
  },
  {
   "key": "Zimtsterne",
@@ -22,8 +24,10 @@
   "fc": "Zimtsterne aus Haferflocken\n\nZimtsterne ohne Mandeln: gemahlene Haferflocken statt teurer Nüsse, dadurch nur ein Drittel der Kalorien vom Original. Mit weißem Eiweiß-Guss wie vom Weihnachtsteller: 35 kcal und 2 g Eiweiß pro Stern statt 100 für den Zimtstern vom Bäcker!\n\nZutaten (30 Stück, Backblech):\n• 250 g Zarte Haferflocken\n• 2 Stück Eiweiß\n• 120 g Erythrit\n• 2 TL Zimt\n• 50 g Skyr\n\nSo geht's:\n1. Haferflocken im Mixer fein mahlen. Mit 1 Eiweiß, 100 g Erythrit, Zimt und Skyr zu einem festen Teig kneten und 30 Minuten kalt stellen.\n2. Teig zwischen Backpapier 7 mm dick ausrollen, 30 Sterne ausstechen und auf ein Backblech mit Backpapier legen.\n3. 1 Eiweiß steif schlagen, 20 g fein gemahlenes Erythrit unterrühren, die Sterne damit bestreichen und bei 150 °C Ober-/Unterhitze 15 Minuten backen.\n\nNährwerte pro Stück: ca. 35 kcal | 2 g Eiweiß | 5 g Kohlenhydrate | 1 g Fett\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\nZimtsterne: kaufen oder selbst backen?",
   "tags_ig": "#zimtsterne #plätzchen #weihnachtsbäckerei #kalorienarm #rezeptideen #fitmitkev",
   "sprecher": "Zimtsterne ohne Mandeln, dafür mit Haferflocken. Die Haferflocken fein mahlen und mit Eiweiß, Zimt, Skyr und etwas Süße verkneten. Ausrollen, Sterne ausstechen, Eischnee drauf und fünfzehn Minuten backen. Ein Stern hat nur fünfunddreißig Kalorien.",
-  "video_job": "75839f51-b395-4c98-b658-2494f1bcd5ce",
-  "voice_job": "f4dff598-6f12-4c4f-ac19-186da09abd3d"
+  "video_job": "6e9087ec-d59c-4958-a24c-98c3df7d8078",
+  "voice_job": "f4dff598-6f12-4c4f-ac19-186da09abd3d",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Zimtsterne_folgen.mp4",
+  "ig_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Zimtsterne2_voiceover.mp4"
  },
  {
   "key": "Gewuerzkuchen",
@@ -36,6 +40,8 @@
   "tags_ig": "#gewürzkuchen #blechkuchen #backen #kalorienarm #rezeptideen #fitmitkev",
   "sprecher": "Omas Gewürzkuchen vom Blech, saftig durch Apfelmus und Skyr. Eier schaumig schlagen, Skyr und Apfelmus rein, dann Mehl, Kakao und Lebkuchengewürz. Aufs Blech und zwanzig Minuten backen. Schokolade drüber... Ein Stück hat nur hundertzehn Kalorien.",
   "video_job": "ed01947b-24c5-4caa-b112-c6fb08be2d1a",
-  "voice_job": "2c0c559c-034d-4ca6-b30d-59ad0416bb07"
+  "voice_job": "2c0c559c-034d-4ca6-b30d-59ad0416bb07",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Gewuerzkuchen_folgen.mp4",
+  "ig_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Gewuerzkuchen_voiceover.mp4"
  }
 ]
