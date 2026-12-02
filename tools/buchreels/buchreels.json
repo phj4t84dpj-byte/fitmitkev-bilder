@@ -1,0 +1,6 @@
+{
+ "regel": "Kev 2.12.: Buch-Reels NUR Facebook, 18:00, ab Fr 4.12. je 1 pro Tag (Fr/Sa/So), danach 2-3 pro Woche, Bücher im Wechsel. Instagram/YouTube ohne Buch-Hinweis. 1. Kommentar = Rezept + 📖-Zeile + https://fitmitkev.de/rezeptbuecher?v=2. Freitag-Reel 16:45 '3 Rezepte in 20 Sekunden' entfällt.",
+ "Fr 4.12.": {"key": "EierlikoerGugelhupf", "buch": "Weihnachtsbäckerei in leicht (36)", "archiv": "G67EierGugelhupf", "video_job": "c3575607-c535-49db-9db6-6795d509e2f8", "voice_job": "81f17a73-af5f-43a5-bd8e-abd5a3183144", "status": "in Arbeit, Kev muss Video sehen", "ersetzt_fb": "Lebkuchen vom Blech 60s FB 449824347 (IG 449824513 bleibt) -> FB auf freien Platz naechste Woche"},
+ "Sa 5.12.": {"key": "Quarkbaellchen", "buch": "Weihnachtsbäckerei", "fb_id": 451311582, "uuid": "6213047526945345150", "status": "FB-Text+Kommentar auf Buch umgestellt"},
+ "So 6.12.": {"key": "Nussecken", "buch": "Weihnachtsbäckerei", "fb_id": 451311804, "uuid": "-7779449626261634534", "status": "FB-Text+Kommentar auf Buch umgestellt"}
+}
