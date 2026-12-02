@@ -2,6 +2,7 @@
 # dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg"]
 # ///
 # Buch-Karte (buch_overlay/<buch>.png aus tools/video/buch_karte.py) in ein Reel einblenden, ab AB Sekunden bis zum Ende.
+# Kev 2.12. 18:32: Karte immer nur in den letzten 5 Sekunden -> "letzte": 5 im Job.
 # env JOBS = JSON [{"name":..., "video":url, "buch":"weihnachtsbaeckerei|wohlfuehlkueche|festtagskueche", "ziel":"ordner", "ab":0.8}]
 # env OVL = Basis-URL des Ordners buch_overlay/ (raw GitHub mit Commit). Ergebnis: <ziel>/<name>_buch.mp4 + <name>_buch_check.jpg
 import os, json, re, subprocess, requests
@@ -20,7 +21,7 @@ def ff(*a):
     if r.returncode: print(r.stderr); raise SystemExit(1)
 for j in json.loads(os.environ["JOBS"]):
     n = j["name"]; lade(j["video"], "v.mp4"); lade(f"{OVL}/{j['buch']}.png", "o.png")
-    dv, w, h, ton = info("v.mp4"); ab = float(j.get("ab", 0.8)); print(n, dv, w, h, ton, flush=True)
+    dv, w, h, ton = info("v.mp4"); ab = max(0.0, dv - float(j["letzte"])) if j.get("letzte") else float(j.get("ab", 0.8)); print(n, dv, w, h, ton, flush=True)
     fc = (f"[1:v]scale={w}:{h}:flags=lanczos,format=rgba,fade=t=in:st={ab:.2f}:d=0.4:alpha=1[o];"
           f"[0:v][o]overlay=0:0:enable='gte(t,{ab:.2f})',format=yuv420p[v]")
     args = ["-i", "v.mp4", "-loop", "1", "-t", f"{dv:.2f}", "-i", "o.png", "-filter_complex", fc, "-map", "[v]"]
