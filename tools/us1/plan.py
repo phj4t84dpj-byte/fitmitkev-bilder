@@ -13,8 +13,9 @@ def build(key):
     if r['ex']: zut+="\n"+"\n".join(f"• {e}" for e in r['ex'])
     steps="\n".join(f"{j+1}. {s}" for j,s in enumerate(r['schritte']))
     text=f"{k} kcal {lab} {G.EMO[key]} Rezept im 1. Kommentar ⤵️\n\n{r['tags']}"
+    import suesse; zus=suesse.zeile(r,G.macros4)   # „Lieber mit Zucker? …“ mit den Nährwerten der Zucker-Variante (Kev 4.12., 00:10)
     fc=(f"{G.NAME[key]}\n\n{r['intro'].format(k=k,p=p)}\n\nZutaten ({G.MENGE[key]}):\n{zut}\n\nSo geht's:\n{steps}\n\n"
-        f"Nährwerte {lab}: ca. {k} kcal | {p} g Eiweiß | {c} g Kohlenhydrate | {f} g Fett\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{r['frage']}")
+        f"Nährwerte {lab}: ca. {k} kcal | {p} g Eiweiß | {c} g Kohlenhydrate | {f} g Fett"+(f"\n{zus}" if zus else "")+f"\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{r['frage']}")
     return dict(text=text,fc=fc,alt=G.NAME[key],kcal=k,suess=True,neu=True,zuletzt=None)
 posts=[dict(key=k,test='USA',us_name=G.USNAME[k],tag=VORSCHLAG[k][0],vorschlag=VORSCHLAG[k][1],media=URL.format(f'US1-{k}-ohneBox'),**build(k)) for k in G.NEU]
 for p in posts:

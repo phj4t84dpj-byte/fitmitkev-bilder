@@ -5,6 +5,7 @@
 # Keine YouTube-Zeile unter den Rezepten (Kev 1.12.). Buch-Kommentar wortgleich aus dem Buch.
 import json, os
 import g112_data as G
+import suesse
 D=os.path.dirname(os.path.abspath(__file__)); REPO='/home/claude/fitmitkev-bilder'
 URL="https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/boards/{}.jpg"
 MI=[('06:10','KaeseRosinen'),('06:50','MandarinStreusel'),('07:35','StollenSkyr'),('08:20','Vanillekipferl'),('09:00','Schulkuchen'),
@@ -39,8 +40,9 @@ def rezept(key):
 def build(key):
     r,k,p,c,f,lab,zut,steps=rezept(key)
     text=f"{k} kcal {lab} {EMO_NEU[key]} Rezept im 1. Kommentar ⤵️\n\n{r['tags']}"
+    zus=suesse.zeile(r,G.macros4)   # „Lieber mit Zucker? …“ mit den Nährwerten der Zucker-Variante (Kev 4.12., 00:10)
     fc=(f"{NAME[key]}\n\n{r['intro'].format(k=k,p=p)}\n\nZutaten ({MENGE[key]}):\n{zut}\n\nSo geht's:\n{steps}\n\n"
-        f"Nährwerte {lab}: ca. {k} kcal | {p} g Eiweiß | {c} g Kohlenhydrate | {f} g Fett\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{r['frage']}")
+        f"Nährwerte {lab}: ca. {k} kcal | {p} g Eiweiß | {c} g Kohlenhydrate | {f} g Fett"+(f"\n{zus}" if zus else "")+f"\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{r['frage']}")
     return dict(text=text,fc=fc,alt=NAME[key],kcal=k,suess=True,neu=True,zuletzt=None)
 TEST={'Schwimmbadtorte','Milchschnitten'}   # komplett neue Rezepte (liefen noch nie)
 posts=[]

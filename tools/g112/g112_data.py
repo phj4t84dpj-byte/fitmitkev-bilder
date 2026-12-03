@@ -303,6 +303,7 @@ NEU.update(
   prompt="Six rectangular homemade milk cream slices, each made of two thin soft dark brown cocoa sponge layers with a very thick white milk cream filling in between,"+BRETT+"clean cut edges clearly showing the thick white cream between the dark sponge layers, two slices stacked in the middle, one slice in front on a small white plate, plain and simple, nothing else on the board."+P_END),
 )
 for _k,_r in NEU.items(): _r['kurz']=['–','–','–']
+import suesse; suesse.wahl(NEU)   # „Erythrit oder … g Zucker“ auf Kachel und im Kommentar (Kev 4.12., 00:10 „Ok“); das Buch-Rezept (fix) bleibt wortgleich wie im Buch
 R=list(NEU.values())
 REP={}
 ALLE={**NEU,**REP}

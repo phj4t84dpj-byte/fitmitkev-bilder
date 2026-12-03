@@ -19,3 +19,8 @@ Arbeitsordner: /home/claude/ws/us1 (raw/, hero/, out/). Boards liegen in boards/
 Die Tagesbauten übernehmen einen USA-Test aus us1_posts.json (Feld „vorschlag“ = Termin) und rendern ihn nicht neu.
 Neue USA-Tests: Rezept in us1_data.py ergänzen, Foto erzeugen (Higgsfield), holen, prep, enger, render, linke Bildhälfte in voller Größe prüfen.
 Quellen und Kandidaten: Projekt-Dokument claude/us-trend-radar.md.
+
+Stand 4.12.2026, 00:10 (Kev „Ok“): Zutatenzeile mit Wahl. Neben Erythrit steht die Zucker-Menge („80 g Erythrit oder 60 g Zucker“),
+auf der Kachel und im 1. Kommentar; unter den Nährwerten steht die Zeile „Lieber mit Zucker? …“ mit den Werten der Zucker-Variante.
+Das macht tools/g112/suesse.py (suesse.wahl im Datenmodul, suesse.zeile im Plan-Skript). Kein Xylit nennen, nichts zu Studien schreiben.
+render.py prüft jetzt auch den Abstand zwischen Zutatenzeilen und Titel („TITEL ZU NAH“); bei einer Warnung die Reihenfolge über ORDER ändern.

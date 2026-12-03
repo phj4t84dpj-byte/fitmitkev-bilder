@@ -36,6 +36,7 @@ NEU=dict(
   prompt="A homemade apple cinnamon loaf cake"+BRETT+"golden brown crust with small cinnamon apple pieces baked into the top and a thin white icing drizzled over it, three thick slices cut off at the front showing two layers of small cinnamon apple pieces inside the light fluffy crumb, one of the slices lying on a small white plate in front of the board, one cinnamon stick next to the plate, plain and simple, nothing else on the board."+P_END),
 )
 for _k,_r in NEU.items(): _r['kurz']=['–','–','–']
+import suesse; suesse.wahl(NEU)   # „Erythrit oder … g Zucker“ auf Kachel und im Kommentar (Kev 4.12., 00:10 „Ok“), Modul liegt in tools/g112/
 R=list(NEU.values())
 ALLE=dict(NEU)
 PLURAL=set()

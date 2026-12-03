@@ -16,10 +16,11 @@ os.makedirs(f"{D}/out",exist_ok=True)
 NAVY="#12213f"; BLUE="#163b7d"; DARK="#0d1d42"; RED="#c1202b"; BADGE="#c61f27"
 HERO_SHIFT={}   # bleibt leer: Verschieben/Skalieren/Spiegeln passiert jetzt in prep.py direkt am Bild (keine Naht, Maske stimmt)
 # Kachel-Reihenfolge nur fürs Board (Rezepttext bleibt in Zubereitungs-Reihenfolge): kurze Beschriftungen in die Pfeil-Zeile
-ORDER={'MandarinStreusel':[0,1,6,3,4,5,2,7],'SpekBlech':[0,1,6,3,4,5,2,7],'Schulkuchen':[0,1,2,3,6,5,4,7],'StollenSkyr':[0,1,2,3,6,5,4,7],'Honigkuchen':[0,1,2,6,4,5,3,7],
-       'EierlikoerStreusel':[0,1,6,3,4,5,2,7],'Bienenstich':[0,1,6,3,4,5,2,7],'Spiegeleikuchen':[0,1,2,6,4,5,3,7],'Franzbroetchen':[0,1,2,3,4,6,5],
+ORDER={'MandarinStreusel':[0,1,6,3,4,5,2,7],'SpekBlech':[0,1,6,3,4,5,2,7],'Schulkuchen':[0,1,2,3,6,5,4,7],'StollenSkyr':[0,1,2,6,3,5,4,7],'Honigkuchen':[0,1,2,6,4,5,3,7],
+       'EierlikoerStreusel':[0,5,6,4,3,1,2,7],'Bienenstich':[0,1,6,3,4,5,2,7],'Spiegeleikuchen':[0,1,2,6,4,5,3,7],'Franzbroetchen':[0,1,2,3,4,6,5],
        'Lebkuchenherzen':[0,1,6,3,4,5,2,7],'Stollenkonfekt':[0,1,6,3,4,5,2,7],'LebkCookies':[0,1,2,6,4,5,3,7],'SpekMandel':[0,1,2,6,4,5,3,7],
-       'BratapfelBuch':[0,1,2,3,4,6,5,7],'Schwimmbadtorte':[0,1,2,6,4,5,3,7]}   # kurzes Etikett neben den Pfeil
+       'BratapfelBuch':[0,1,2,3,4,6,5,7],'Schwimmbadtorte':[0,1,2,6,3,5,4,7],
+       'Gluehkirsch':[0,1,2,4,3,5,6,7],'Milchschnitten':[0,4,2,3,1,5,6,7]}   # kurzes Etikett neben den Pfeil; lange Etiketten („Erythrit oder … g Zucker“) nicht auf Höhe des Titels (Prüfung „TITEL ZU NAH“)
 PLURAL=G.PLURAL
 XMP='''<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" photoshop:Credit="Fitmitkev"><Iptc4xmpExt:DigitalSourceType>http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia</Iptc4xmpExt:DigitalSourceType><dc:creator><rdf:Seq><rdf:li>Fitmitkev</rdf:li></rdf:Seq></dc:creator><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Rezeptgrafik, Foto KI-generiert</rdf:li></rdf:Alt></dc:description></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="w"?>'''
 
@@ -141,7 +142,12 @@ def render(keys):
               document.querySelectorAll('.amt,.nm').forEach(e=>{const r=document.createRange();r.selectNodeContents(e);
                 for(const b of r.getClientRects()){if(pts.some(p=>p[0]>b.left-10&&p[0]<b.right+10&&p[1]>b.top-3&&p[1]<b.bottom+3)){hits.push(e.textContent);break;}}});
               const col=document.querySelector('.col').getBoundingClientRect();let ov=0;document.querySelectorAll('.row').forEach(e=>{const b=e.getBoundingClientRect();if(b.bottom>col.bottom+2||b.top<col.top-2)ov++;});
-              if(ov)hits.push('SPALTE LÄUFT ÜBER');return hits;}''')
+              if(ov)hits.push('SPALTE LÄUFT ÜBER');
+              const T=[];document.querySelectorAll('.t-fi,.hook,.sub,.kc').forEach(e=>{const r=document.createRange();r.selectNodeContents(e);for(const b of r.getClientRects())T.push(b);});
+              document.querySelectorAll('.nm,.amt').forEach(e=>{const r=document.createRange();r.selectNodeContents(e);let d=999;
+                for(const b of r.getClientRects())for(const t of T){if(b.bottom>t.top-4&&b.top<t.bottom+4)d=Math.min(d,t.left-b.right);}
+                if(d<16)hits.push('TITEL ZU NAH ('+Math.round(d)+' px): '+e.textContent);});
+              return hits;}''')
             if hits: print('  !! Pfeil/Spalte kollidiert mit:',hits)
             if OHNE: pg.evaluate("()=>{document.querySelector('.rib').style.display='none'}")
             nm=f"G112-{key}"+('-ohneBox' if OHNE else '')
