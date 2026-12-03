@@ -1,0 +1,17 @@
+US1 – USA-Tests (US-Trend-Radar)
+
+Kev 3.12.2026: täglich virale Rezepte aus den USA recherchieren, bevor sie in Deutschland ankommen (20:51),
+Funde „immer automatisch direkt als test bauen“ (21:06). Eingeplant wird wie immer erst nach Kevs Go.
+
+Inhalt
+- us1_data.py     Rezepte (Zutaten, Schritte, Texte, Foto-Prompts), Nährwerte über die NUT-Tabelle aus g112_data
+- prep.py         Foto ins Board-Format bringen (Maßstab/Verschiebung je Motiv in T)
+- enger.py        engen Freisteller-Rahmen bestimmen -> rect.json
+- foodcut.py      Freisteller; RECT von Hand und TABLE_OFF (Tisch neben dem Gericht) je Motiv
+- render.py       Board rendern: OHNE_BOX=1 python3 render.py [Keys] -> out/US1-<Key>-ohneBox.jpg
+- plan.py         us1_posts.json (Text, 1. Kommentar, Bild-Link, vorgeschlagener Termin) und Texte-USA-Tests.txt
+
+Arbeitsordner: /home/claude/ws/us1 (raw/, hero/, out/). Boards liegen in boards/US1-*-ohneBox.jpg.
+Die Tagesbauten übernehmen einen USA-Test aus us1_posts.json (Feld „vorschlag“ = Termin) und rendern ihn nicht neu.
+Neue USA-Tests: Rezept in us1_data.py ergänzen, Foto erzeugen (Higgsfield), holen, prep, enger, render, linke Bildhälfte in voller Größe prüfen.
+Quellen und Kandidaten: Projekt-Dokument claude/us-trend-radar.md.

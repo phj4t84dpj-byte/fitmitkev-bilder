@@ -1,0 +1,18 @@
+{
+ "keys": [
+  "LoeffelCookie",
+  "ApfelZimtAmish"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "key": "LoeffelCookie",
+   "prompt": "A square white ceramic baking dish filled with one big thick chocolate chip cookie baked in the dish, golden brown and crisp at the edges, soft in the middle with many melted dark chocolate chips on top, one large spoonful already scooped out of one corner so the soft warm inside with melted chocolate is clearly visible, a single plain metal spoon resting in the dish, seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, in front of the dish a small white plate with one scooped portion of the soft warm cookie, plain and simple. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+  },
+  {
+   "index": 1,
+   "key": "ApfelZimtAmish",
+   "prompt": "A homemade apple cinnamon loaf cake on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, golden brown crust with small cinnamon apple pieces baked into the top and a thin white icing drizzled over it, three thick slices cut off at the front showing two layers of small cinnamon apple pieces inside the light fluffy crumb, one of the slices lying on a small white plate in front of the board, one cinnamon stick next to the plate, plain and simple, nothing else on the board. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+  }
+ ]
+}
