@@ -19,7 +19,7 @@ HERO_SHIFT={}   # bleibt leer: Verschieben/Skalieren/Spiegeln passiert jetzt in 
 ORDER={'MandarinStreusel':[0,1,6,3,4,5,2,7],'SpekBlech':[0,1,6,3,4,5,2,7],'Schulkuchen':[0,1,2,3,6,5,4,7],'StollenSkyr':[0,1,2,3,6,5,4,7],'Honigkuchen':[0,1,2,6,4,5,3,7],
        'EierlikoerStreusel':[0,1,6,3,4,5,2,7],'Bienenstich':[0,1,6,3,4,5,2,7],'Spiegeleikuchen':[0,1,2,6,4,5,3,7],'Franzbroetchen':[0,1,2,3,4,6,5],
        'Lebkuchenherzen':[0,1,6,3,4,5,2,7],'Stollenkonfekt':[0,1,6,3,4,5,2,7],'LebkCookies':[0,1,2,6,4,5,3,7],'SpekMandel':[0,1,2,6,4,5,3,7],
-       'BratapfelBuch':[0,1,2,3,4,6,5,7]}   # kurzes Etikett neben den Pfeil
+       'BratapfelBuch':[0,1,2,3,4,6,5,7],'Schwimmbadtorte':[0,1,2,6,4,5,3,7]}   # kurzes Etikett neben den Pfeil
 PLURAL=G.PLURAL
 XMP='''<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" photoshop:Credit="Fitmitkev"><Iptc4xmpExt:DigitalSourceType>http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia</Iptc4xmpExt:DigitalSourceType><dc:creator><rdf:Seq><rdf:li>Fitmitkev</rdf:li></rdf:Seq></dc:creator><dc:description><rdf:Alt><rdf:li xml:lang="x-default">Rezeptgrafik, Foto KI-generiert</rdf:li></rdf:Alt></dc:description></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="w"?>'''
 

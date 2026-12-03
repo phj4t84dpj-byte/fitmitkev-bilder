@@ -8,7 +8,8 @@ import sys, os
 _D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,_D)
 from g111_data import NUT, PIECE, nut, Z, P_END
 from g111_data import macros4 as _m4
-for _k,_v in {'griess':(350,10,72,1),'aprikosen_dose':(70,0.5,16,0.1),'filoteig':(290,8,58,2),'aprikosenmarmelade':(160,0.5,38,0.1)}.items(): NUT.setdefault(_k,_v)
+for _k,_v in {'griess':(350,10,72,1),'aprikosen_dose':(70,0.5,16,0.1),'filoteig':(290,8,58,2),'aprikosenmarmelade':(160,0.5,38,0.1),
+              'stachelbeeren_glas':(75,0.6,17,0.2),'gelatine':(340,84,0,0)}.items(): NUT.setdefault(_k,_v)
 def macros4(r):
     """Buch-Rezept: Werte fest wie im Buch gedruckt (fix), sonst gerechnet."""
     return r['fix'] if r.get('fix') else _m4(r)
@@ -273,11 +274,39 @@ NEU=dict(
   intro='', schritte=[], frage='Bratapfel: lieber im Ganzen aus dem Ofen oder als Kuchen vom Blech?', tags='#bratapfelkuchen #bratapfel #blechkuchen #rezeptbuch #fitmitkev',
   prompt=BLECH+"a German baked apple sheet cake seen from above at a 45 degree angle, the whole tray fully visible with empty table space left and right of it, a golden sponge covered with soft cinnamon apple cubes, dark raisins and golden sliced almonds, thin white vanilla glaze drizzled in fine lines over the top, cut into squares, one square on a small white plate in front clearly showing from the side a fluffy pale golden sponge with cinnamon apple cubes and raisins on top, plain top without any cream decoration."+P_END),
 )
+# ---------------- 2 KOMPLETT NEUE REZEPTE ALS TEST (Kev 3.12., 20:21: „täglich 2 komplett neue Rezepte als Test … gerne dafür 2 Kuchen weniger“) ----------------
+# Beide liefen noch nie (Archiv, G81–G111 und Mitbewerber-Liste geprüft). Feste Test-Plätze 11:00 und 13:00; dafür laufen Honigkuchen und Eierlikör-Streuselkuchen am Sa nicht (Boards bleiben als Reserve).
+NEU.update(
+ Schwimmbadtorte=dict(key='Schwimmbadtorte', suess=True, hook='Wie heißt sie bei euch?', titel=['SCHWIMMBAD-','TORTE'], portion='pro Stück', anzahl=12, vs=430,
+  zutaten=[Z('4 Stück','Eier','eier','ei',st=4), Z('400 g','Skyr (100 g Teig, 300 g Creme)','skyr','skyr',400), Z('40 g','Butter (weich)','butter','butter',40),
+           Z('160 g','Erythrit','erythrit','erythrit',160), Z('150 g','Dinkelmehl','dinkelmehl','dinkelmehl',150), Z('40 g','Mandelblättchen','mandelblaettchen','mandelblaettchen',40),
+           Z('1 Glas','Stachelbeeren (390 g abgetropft)','stachelbeeren','stachelbeeren_glas',390), Z('150 ml','Sahne (30 %)','sahne','sahne',150)],
+  ex=['2 TL Backpulver','3 EL Milch (1,5 %)','1 Päckchen klarer Tortenguss','Prise Salz'], exnut=[(21,1.5,2.2,0.7),(190,0,46,0)],
+  intro='Schwimmbadtorte, Himmelstorte oder Hansen-Jensen-Torte: zwei dünne Böden mit knuspriger Baiser-Mandel-Haube, dazwischen Stachelbeeren und eine dicke Creme. Mit Skyr statt der meisten Sahne und Erythrit im Baiser: {k} kcal und {p} g Eiweiß pro Stück statt rund 430 für ein Stück nach klassischem Rezept!',
+  schritte=['Eier trennen. Eigelb mit weicher Butter, 100 g Skyr, 60 g Erythrit und der Milch cremig rühren, Mehl und Backpulver unterrühren. Den Teig auf zwei Springformen (26 cm) mit Backpapier verteilen und dünn verstreichen (mit nur einer Form die Böden nacheinander backen).',
+            'Eiweiß mit einer Prise Salz steif schlagen, 80 g fein gemahlenes Erythrit einrieseln lassen. Das Baiser auf beiden Böden verstreichen und mit Mandelblättchen bestreuen. Bei 175 °C Ober-/Unterhitze je 20–25 Minuten backen, bis das Baiser goldbraun ist. Auskühlen lassen.',
+            'Stachelbeeren abtropfen lassen, 250 ml Saft auffangen. Den Tortenguss mit dem Saft nach Packungsanweisung kochen, die Stachelbeeren unterheben, auf dem ersten Boden verteilen und abkühlen lassen.',
+            'Sahne steif schlagen, 300 g Skyr und 20 g Erythrit unterheben und auf die Stachelbeeren streichen. Den zweiten Boden in 12 Stücke schneiden und als Deckel aufsetzen. 2 Stunden kalt stellen. Statt Stachelbeeren gehen auch Mandarinen aus der Dose.'],
+  frage='Schwimmbadtorte, Himmelstorte oder Hansen-Jensen-Torte: Wie heißt sie bei euch?', tags='#schwimmbadtorte #himmelstorte #baiser #wiebeioma #fitmitkev',
+  prompt="A round German meringue almond layer cake (Schwimmbadtorte) on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, the top is a crackled golden brown baked meringue crust sprinkled with golden toasted sliced almonds, one slice cut out and lying on a small white plate in front clearly showing the layers from the side: a thin golden sponge base with a thin baked meringue layer, a layer of pale green gooseberries in clear glaze, a thick white cream layer and a thin sponge lid with golden meringue and sliced almonds on top."+P_END),
+ Milchschnitten=dict(key='Milchschnitten', suess=True, hook='Dreimal so groß:', titel=['MILCHSCHNITTEN','SELBST GEMACHT'], portion='pro Stück', anzahl=12, vs=350,
+  zutaten=[Z('4 Stück','Eier','eier','ei',st=4), Z('100 g','Erythrit','erythrit','erythrit',100), Z('80 g','Dinkelmehl','dinkelmehl','dinkelmehl',80),
+           Z('25 g','Backkakao','backkakao','kakao',25), Z('500 g','Skyr','skyr','skyr',500), Z('100 ml','Sahne (30 %)','sahne','sahne',100),
+           Z('6 Blatt','Gelatine','gelatine','gelatine',10), Z('1 EL','Honig','honig','honig',20)],
+  ex=['1 TL Backpulver','1 TL Vanilleextrakt','Prise Salz'], exnut=[],
+  intro='Milchschnitten selbst gemacht: zwei Lagen dunkler Biskuit, dazwischen eine dicke Milchcreme mit einem Löffel Honig. Ein Stück ist so groß wie drei gekaufte und hat {k} kcal und {p} g Eiweiß statt rund 350!',
+  schritte=['Eier mit 70 g Erythrit 5 Minuten dickschaumig schlagen. Mehl, Kakao, Backpulver und eine Prise Salz mischen, darübersieben und unterheben. Auf ein Blech (30 × 40 cm) mit Backpapier streichen und bei 180 °C Ober-/Unterhitze 10–12 Minuten backen. Auskühlen lassen und quer halbieren.',
+            'Gelatine 5 Minuten in kaltem Wasser einweichen. Skyr mit 30 g Erythrit, Honig und Vanille glatt rühren. Die Gelatine tropfnass bei schwacher Hitze auflösen, erst 3 EL Skyr einrühren, dann alles zügig unter den restlichen Skyr rühren.',
+            'Sahne steif schlagen und unterheben. Die Creme auf eine Biskuithälfte streichen, die zweite Hälfte auflegen und leicht andrücken.',
+            'Mindestens 3 Stunden kalt stellen und in 12 Schnitten schneiden.'],
+  frage='Milchschnitte: aus dem Kühlregal oder lieber selbst gemacht?', tags='#milchschnitte #selbstgemacht #kindheit #snack #fitmitkev',
+  prompt="Six rectangular homemade milk cream slices, each made of two thin soft dark brown cocoa sponge layers with a very thick white milk cream filling in between,"+BRETT+"clean cut edges clearly showing the thick white cream between the dark sponge layers, two slices stacked in the middle, one slice in front on a small white plate, plain and simple, nothing else on the board."+P_END),
+)
 for _k,_r in NEU.items(): _r['kurz']=['–','–','–']
 R=list(NEU.values())
 REP={}
 ALLE={**NEU,**REP}
-PLURAL={'Vanillekipferl','Lebkuchenherzen','Franzbroetchen','LebkCookies','Rosinenschnecken','Cremeschnitten','SpekMandel','ApfelZimtMuffins'}
+PLURAL={'Vanillekipferl','Lebkuchenherzen','Franzbroetchen','LebkCookies','Rosinenschnecken','Cremeschnitten','SpekMandel','ApfelZimtMuffins','Milchschnitten'}
 TILES='/home/claude/fitmitkev-bilder/tools/tiles_orig'
 
 if __name__=='__main__':

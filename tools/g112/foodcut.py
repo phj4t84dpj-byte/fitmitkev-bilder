@@ -18,12 +18,12 @@ def text_zone_mask(w,h):
     return m
 # Bei hellen Tischen nimmt GrabCut die Tischplatte mit: sie läge dann unverblasst über dem Beige-Verlauf und stünde links unten
 # als heller Kasten zwischen Kachelspalte und Badge. Für diese Motive wird die Tischfläche wieder aus dem Freisteller genommen.
-TABLE_OFF=set()
-def table_mask(rgb,a):
+TABLE_OFF={'BratapfelSosse':[(290,335,880,1040),(305,430,800,935)]}   # Key -> Zonen (x0,x1,y0,y1 in Board-Pixeln), in denen sicher nur Tisch liegt: dort wird die Tischfarbe gemessen (heller Tisch, Schatten neben der Form)
+def table_mask(rgb,a,zone_px=(75,300,805,888)):
     """0..1: tischfarbene Fläche, die mit dem Bereich links zwischen Kachelspalte und Badge zusammenhängt (nur x < 560 Board-px)."""
     h,w=a.shape; sx,sy=w/1080,h/1350
     lab=cv2.cvtColor(cv2.GaussianBlur(np.ascontiguousarray(rgb[:,:,::-1]),(0,0),4),cv2.COLOR_BGR2LAB).astype(np.float32)
-    zone=np.zeros((h,w),bool); zone[int(805*sy):int(888*sy),int(75*sx):int(300*sx)]=True
+    zx0,zx1,zy0,zy1=zone_px; zone=np.zeros((h,w),bool); zone[int(zy0*sy):int(zy1*sy),int(zx0*sx):int(zx1*sx)]=True
     sel=zone&(a>0.5)
     if sel.sum()<0.3*zone.sum(): return np.zeros((h,w),np.float32)
     med=np.median(lab[sel],axis=0)
@@ -36,7 +36,7 @@ def table_mask(rgb,a):
     X=(np.arange(w)/sx)[None,:]
     t=t*np.clip((560-X)/40,0,1)
     return cv2.GaussianBlur(t,(0,0),10)
-RECT={}
+RECT={"KaeseRosinen": (280, 583, 1079, 1349), "MandarinStreusel": (280, 641, 1079, 1349), "StollenSkyr": (323, 604, 1049, 1349), "Vanillekipferl": (291, 687, 1079, 1349), "Schulkuchen": (281, 581, 1079, 1349), "Lebkuchenherzen": (280, 711, 1079, 1349), "SpekBlech": (280, 619, 1079, 1336), "Schwimmbadtorte": (280, 603, 1079, 1349), "BratapfelSosse": (280, 564, 1079, 1349), "Franzbroetchen": (280, 641, 1079, 1349), "Milchschnitten": (280, 723, 1079, 1349), "Stollenkonfekt": (280, 702, 1068, 1309), "Bienenstich": (280, 625, 1079, 1349), "Spiegeleikuchen": (280, 577, 1079, 1349), "LebkCookies": (307, 712, 1079, 1349), "Gluehkirsch": (280, 604, 1079, 1349), "Rosinenschnecken": (288, 642, 1068, 1349), "Cremeschnitten": (280, 639, 1079, 1349), "BratapfelBuch": (280, 587, 1079, 1349), "SpekMandel": (280, 775, 1079, 1349), "ApfelZimtMuffins": (280, 679, 1079, 1349), "Honigkuchen": (280, 615, 1079, 1349), "EierlikoerStreusel": (286, 671, 1079, 1349)}   # enger Rahmen je Motiv (enger.py): sonst nimmt GrabCut Wand und Tisch bis zum linken Bildrand mit (heller Kasten neben der Kachelspalte)
 def food_cut(key):
     dst=f'{D}/hero_cut_m/{key}.png'
     os.makedirs(f'{D}/hero_cut_m',exist_ok=True)
@@ -45,7 +45,8 @@ def food_cut(key):
     if os.path.exists(raw):
         rgba=np.asarray(Image.open(raw).convert('RGBA')).copy(); h,w=rgba.shape[:2]
         a=rgba[:,:,3].astype(np.float32)
-        if key in TABLE_OFF: a=a*(1-table_mask(rgba[:,:,:3],a/255))
+        if key in TABLE_OFF:
+            for _z in TABLE_OFF[key]: a=a*(1-table_mask(rgba[:,:,:3],a/255,_z))
         mp=f'{D}/hero/_meta.json'
         if os.path.exists(mp):
             import json

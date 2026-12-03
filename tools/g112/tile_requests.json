@@ -2,7 +2,9 @@
  "keys": [
   "aprikosenmarmelade",
   "aprikosenhaelften",
-  "filoteig"
+  "filoteig",
+  "stachelbeeren",
+  "gelatine"
  ],
  "requests": [
   {
@@ -27,6 +29,22 @@
     "model": "gpt_image_2_6",
     "aspect_ratio": "1:1",
     "prompt": "A small stack of paper-thin pale cream-colored raw filo pastry sheets lying on a small round wooden board, the top sheets loosely folded back at one corner so the thin layers are visible, seen from above at a slight angle, product photo, soft studio light, isolated on a pure white background, nothing else, no text, no packaging."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "1:1",
+    "prompt": "A small round wooden bowl filled with pale green cooked whole gooseberries from a jar, glossy, seen from directly above, product photo, soft studio light, isolated on a pure white background, nothing else, no text."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "1:1",
+    "prompt": "Six thin translucent pale yellow sheets of leaf gelatine with a fine diamond pattern, fanned out and overlapping, lying on a small round wooden board, seen from above at a slight angle, product photo, soft studio light, isolated on a pure white background, nothing else, no text, no packaging."
    }
   }
  ]
