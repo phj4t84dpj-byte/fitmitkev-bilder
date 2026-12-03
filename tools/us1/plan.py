@@ -22,6 +22,7 @@ for p in posts:
     low=(p['text']+p['fc']).lower()
     for w in ('esn','abnehm','höflich','melly','miracel','youtube','ohne zucker','http','📖'): assert w not in low,(p['key'],w)
     assert 'Rezept im 1. Kommentar' in p['text'] and p['kcal']<=500, p['key']
+    import re; assert not re.search(r'\bUSA\b|[Aa]merika', p['text']+p['fc']), (p['key'],'USA im Text')   # Kev 4.12., 00:54: auch im 1. Kommentar kein Hinweis auf die USA
 os.makedirs(f"{D}/out",exist_ok=True)
 json.dump(posts,open(f"{D}/out/us1_posts.json","w"),ensure_ascii=False,indent=1)
 with open(f"{D}/out/Texte-USA-Tests.txt","w") as fh:

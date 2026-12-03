@@ -9,18 +9,21 @@
    "serie": "us1",
    "key": "LoeffelCookie",
    "date": "2026-12-06T13:00:00+01:00",
-   "id": 453384423,
+   "id": 453387044,
    "uuid": "-5405591357356684312",
-   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-566915686759237953.jpeg"
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-566915686759237953.jpeg",
+   "id_alt": 453384423
   },
   {
    "n": 24,
    "serie": "us1",
    "key": "ApfelZimtAmish",
    "date": "2026-12-07T13:00:00+01:00",
-   "id": 453384573,
+   "id": 453387142,
    "uuid": "-6979157920628653343",
-   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-13300458025603157331.jpeg"
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-13300458025603157331.jpeg",
+   "id_alt": 453384573
   }
- ]
+ ],
+ "geaendert": "Fr 4.12.2026, 00:55 Uhr: 1. Kommentar ohne Hinweis auf die USA (Kev 00:54: „Ja raus diese info ist unnötig“), neue ids, uuids unverändert"
 }
