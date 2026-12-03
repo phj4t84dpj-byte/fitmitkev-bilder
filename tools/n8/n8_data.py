@@ -22,7 +22,7 @@ PH=(" The basket is the square pull-out drawer basket of a modern matte black ai
 
 # =============================== KUCHENHERZ (Fr 4.12.) ===============================
 P('KH',0,0,'KHMandarinenSchmand','Omas Mandarinen-Schmand-Kuchen','Mandarinen-Schmand',['Mit Mandarinen!','Cremiger Schmand-Guss!','Wie bei Oma!'],
- ['250 g Mehl','100 g Zucker','125 g Butter (weich)','1 Ei','1 TL Backpulver','2 Dosen Mandarinen (je 175 g)','2 Pck. Vanillepudding','600 g Schmand'],
+ ['250 g Mehl','100 g Zucker','125 g Butter (weich)','1 Ei','1 TL Backpulver','2 Dosen Mandarinen','2 Pck. Vanillepudding','600 g Schmand'],
  ['Für die Füllung: 500 ml Milch, 80 g Zucker','Für den Guss: 2 EL Zucker, 1 Pck. Vanillezucker','1 Prise Salz'],
  '1 Springform (26 cm), 12 Stücke','ca. 1 Std. 30 Min. + 3 Std. Kühlzeit',
  'Ein mürber Boden, darauf eine dicke Vanillepudding-Schicht voller Mandarinen und obendrauf ein cremiger, leicht säuerlicher Schmand-Guss. Der Klassiker von jeder Familienfeier.',
@@ -33,14 +33,14 @@ P('KH',0,0,'KHMandarinenSchmand','Omas Mandarinen-Schmand-Kuchen','Mandarinen-Sc
  'Mandarinen-Schmand-Kuchen: Gab es den bei euch auch auf jedem Geburtstag?','#mandarinenkuchen #schmandkuchen #omasrezepte #kuchenliebe',
  'A round German mandarin sour cream cake (Mandarinen-Schmand-Kuchen) on a cake plate: a golden shortcrust base with a high rim, a thick creamy pale yellow vanilla pudding layer with mandarin segments inside and a smooth white sour cream topping covered with shiny orange mandarin segments, one slice cut out and lying on a small plate in front clearly showing the layers.'+PZ)
 P('KH',0,1,'KHFlorentiner','Omas Florentiner','Florentiner',['Knusprige Mandeln!','Mit Schokoboden!','Wie vom Konditor!'],
- ['200 g Mandelblättchen','100 g Zucker','100 g Sahne','50 g Butter','2 EL Honig','50 g Orangeat','30 g Mehl','150 g Zartbitterschokolade'],
+ ['200 g Mandelblättchen','100 g Zucker','100 g Sahne','50 g Butter','2 EL Honig','50 g Orangeat','30 g Mehl','150 g Kuvertüre'],
  ['1 Pck. Vanillezucker','1 Prise Salz'],
  'ca. 25 Stück, 2 Backbleche','ca. 45 Minuten + Abkühlzeit',
- 'Hauchdünne, knusprige Mandeltaler mit Karamell und Orangeat, die Unterseite in Zartbitterschokolade getaucht. Bei Oma gab es sie nur in der Weihnachtszeit und sie waren immer als Erstes weg.',
+ 'Hauchdünne, knusprige Mandeltaler mit Karamell und Orangeat, die Unterseite in Zartbitter-Kuvertüre getaucht. Bei Oma gab es sie nur in der Weihnachtszeit und sie waren immer als Erstes weg.',
  ['Zucker, Sahne, Butter, Honig, Vanillezucker und Salz in einem Topf aufkochen und unter Rühren 2 Minuten köcheln lassen.',
   'Den Topf vom Herd nehmen, Mandelblättchen, fein gehacktes Orangeat und Mehl unterrühren.',
   'Mit einem Teelöffel kleine Häufchen mit viel Abstand auf Bleche mit Backpapier setzen und flach drücken. Bei 180 °C Ober-/Unterhitze 8–10 Minuten goldbraun backen und auf dem Blech abkühlen lassen.',
-  'Die Schokolade schmelzen, die Unterseiten der Florentiner hineintauchen und mit einer Gabel Wellen hineinziehen. Fest werden lassen.'],
+  'Die Zartbitter-Kuvertüre schmelzen, die Unterseiten der Florentiner hineintauchen und mit einer Gabel Wellen hineinziehen. Fest werden lassen.'],
  'Florentiner: mit oder ohne Orangeat?','#florentiner #plätzchen #weihnachtsbäckerei #omasrezepte',
  'Many thin round golden caramelized almond florentine cookies with sliced almonds and small pieces of candied orange peel, some turned over showing a dark chocolate underside with wavy fork lines, arranged on a vintage plate and a few lying on the cloth in front.'+PZ)
 # =============================== OMAS KOCHTOPF (Fr 4.12.) ===============================
