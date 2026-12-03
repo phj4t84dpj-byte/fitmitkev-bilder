@@ -1,0 +1,33 @@
+{
+ "keys": [
+  "aprikosenmarmelade",
+  "aprikosenhaelften",
+  "filoteig"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "1:1",
+    "prompt": "A small round wooden bowl filled with smooth glossy bright orange apricot jam, seen from directly above, product photo, soft studio light, isolated on a pure white background, nothing else, no text."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "1:1",
+    "prompt": "A small round wooden bowl filled with glossy orange canned apricot halves with the round sides up, seen from directly above, product photo, soft studio light, isolated on a pure white background, nothing else, no text."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "1:1",
+    "prompt": "A small stack of paper-thin pale cream-colored raw filo pastry sheets lying on a small round wooden board, the top sheets loosely folded back at one corner so the thin layers are visible, seen from above at a slight angle, product photo, soft studio light, isolated on a pure white background, nothing else, no text, no packaging."
+   }
+  }
+ ]
+}
