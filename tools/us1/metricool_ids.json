@@ -1,0 +1,26 @@
+{
+ "blogId": 7765790,
+ "eingeplant": "Fr 4.12.2026, 00:48–00:52 Uhr",
+ "go": "Kev Fr 4.12.2026, 00:46: „Go“",
+ "hinweis": "Jede Änderung über updateScheduledPost gibt eine neue id, die uuid bleibt.",
+ "beitraege": [
+  {
+   "n": 23,
+   "serie": "us1",
+   "key": "LoeffelCookie",
+   "date": "2026-12-06T13:00:00+01:00",
+   "id": 453384423,
+   "uuid": "-5405591357356684312",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-566915686759237953.jpeg"
+  },
+  {
+   "n": 24,
+   "serie": "us1",
+   "key": "ApfelZimtAmish",
+   "date": "2026-12-07T13:00:00+01:00",
+   "id": 453384573,
+   "uuid": "-6979157920628653343",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-13300458025603157331.jpeg"
+  }
+ ]
+}

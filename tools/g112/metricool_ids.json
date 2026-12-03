@@ -1,0 +1,206 @@
+{
+ "blogId": 7765790,
+ "eingeplant": "Fr 4.12.2026, 00:48–00:52 Uhr",
+ "go": "Kev Fr 4.12.2026, 00:46: „Go“",
+ "hinweis": "Jede Änderung über updateScheduledPost gibt eine neue id, die uuid bleibt.",
+ "beitraege": [
+  {
+   "n": 1,
+   "serie": "g112",
+   "key": "KaeseRosinen",
+   "date": "2026-12-05T06:10:00+01:00",
+   "id": 453381178,
+   "uuid": "5846861703264159549",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-4840823847863041259.jpeg"
+  },
+  {
+   "n": 2,
+   "serie": "g112",
+   "key": "MandarinStreusel",
+   "date": "2026-12-05T06:50:00+01:00",
+   "id": 453381282,
+   "uuid": "2680353960768848905",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-12071097603600915159.jpeg"
+  },
+  {
+   "n": 3,
+   "serie": "g112",
+   "key": "StollenSkyr",
+   "date": "2026-12-05T07:35:00+01:00",
+   "id": 453381390,
+   "uuid": "7820733167905162971",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-5812866846122524862.jpeg"
+  },
+  {
+   "n": 4,
+   "serie": "g112",
+   "key": "Vanillekipferl",
+   "date": "2026-12-05T08:20:00+01:00",
+   "id": 453381509,
+   "uuid": "-4193508843308889097",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-16288351377473622590.jpeg"
+  },
+  {
+   "n": 5,
+   "serie": "g112",
+   "key": "Schulkuchen",
+   "date": "2026-12-05T09:00:00+01:00",
+   "id": 453381605,
+   "uuid": "-2283066456282217071",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-5804728332598307586.jpeg"
+  },
+  {
+   "n": 6,
+   "serie": "g112",
+   "key": "Lebkuchenherzen",
+   "date": "2026-12-05T09:40:00+01:00",
+   "id": 453381709,
+   "uuid": "-634400389604947568",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-1417816735514812522.jpeg"
+  },
+  {
+   "n": 7,
+   "serie": "g112",
+   "key": "SpekBlech",
+   "date": "2026-12-05T10:20:00+01:00",
+   "id": 453382023,
+   "uuid": "-2780805209686326986",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-13270613096065600970.jpeg"
+  },
+  {
+   "n": 8,
+   "serie": "g112",
+   "key": "Schwimmbadtorte",
+   "date": "2026-12-05T11:00:00+01:00",
+   "id": 453382145,
+   "uuid": "-3298008041548330957",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-17523809017043147747.jpeg"
+  },
+  {
+   "n": 9,
+   "serie": "g112",
+   "key": "BratapfelSosse",
+   "date": "2026-12-05T11:40:00+01:00",
+   "id": 453382252,
+   "uuid": "-6105965691181445295",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-15453065257986912473.jpeg"
+  },
+  {
+   "n": 10,
+   "serie": "g112",
+   "key": "Franzbroetchen",
+   "date": "2026-12-05T12:20:00+01:00",
+   "id": 453382354,
+   "uuid": "-1066643041297936411",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-8811714549219245006.jpeg"
+  },
+  {
+   "n": 11,
+   "serie": "g112",
+   "key": "Milchschnitten",
+   "date": "2026-12-05T13:00:00+01:00",
+   "id": 453382507,
+   "uuid": "2649850566743707221",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-1239010030020391786.jpeg"
+  },
+  {
+   "n": 12,
+   "serie": "g112",
+   "key": "Stollenkonfekt",
+   "date": "2026-12-05T13:40:00+01:00",
+   "id": 453382613,
+   "uuid": "2463267692281415536",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-1482928665857646863.jpeg"
+  },
+  {
+   "n": 13,
+   "serie": "g112",
+   "key": "Bienenstich",
+   "date": "2026-12-05T14:20:00+01:00",
+   "id": 453382940,
+   "uuid": "-3674415681817587994",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-14711983890498218279.jpeg"
+  },
+  {
+   "n": 14,
+   "serie": "g112",
+   "key": "Spiegeleikuchen",
+   "date": "2026-12-05T15:40:00+01:00",
+   "id": 453383123,
+   "uuid": "5713597087146918202",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-13811687855581364832.jpeg"
+  },
+  {
+   "n": 15,
+   "serie": "g112",
+   "key": "LebkCookies",
+   "date": "2026-12-05T16:20:00+01:00",
+   "id": 453383242,
+   "uuid": "326776633080693434",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-4321691491341697258.jpeg"
+  },
+  {
+   "n": 16,
+   "serie": "g112",
+   "key": "Gluehkirsch",
+   "date": "2026-12-05T17:00:00+01:00",
+   "id": 453383380,
+   "uuid": "-3990871750153320434",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-4470899792183988262.jpeg"
+  },
+  {
+   "n": 17,
+   "serie": "g112",
+   "key": "MW13",
+   "date": "2026-12-05T17:45:00+01:00",
+   "id": 453383466,
+   "uuid": "4629913949631434225",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-16699005943922347226.jpeg"
+  },
+  {
+   "n": 18,
+   "serie": "g112",
+   "key": "Rosinenschnecken",
+   "date": "2026-12-05T18:15:00+01:00",
+   "id": 453383608,
+   "uuid": "-1797238254925691975",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-14537248000796190071.jpeg"
+  },
+  {
+   "n": 19,
+   "serie": "g112",
+   "key": "Cremeschnitten",
+   "date": "2026-12-05T19:15:00+01:00",
+   "id": 453383942,
+   "uuid": "822459063232644408",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-6380671231614449667.jpeg"
+  },
+  {
+   "n": 20,
+   "serie": "g112",
+   "key": "BratapfelBuch",
+   "date": "2026-12-05T20:15:00+01:00",
+   "id": 453384070,
+   "uuid": "-7765375608467796866",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-15667434020780965874.jpeg"
+  },
+  {
+   "n": 21,
+   "serie": "g112",
+   "key": "SpekMandel",
+   "date": "2026-12-05T20:45:00+01:00",
+   "id": 453384188,
+   "uuid": "5502471792798289609",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-6560099315361503101.jpeg"
+  },
+  {
+   "n": 22,
+   "serie": "g112",
+   "key": "ApfelZimtMuffins",
+   "date": "2026-12-05T21:30:00+01:00",
+   "id": 453384305,
+   "uuid": "-3278433574175554451",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-883726194131680333.jpeg"
+  }
+ ]
+}
