@@ -3,6 +3,10 @@ US1 – USA-Tests (US-Trend-Radar)
 Kev 3.12.2026: täglich virale Rezepte aus den USA recherchieren, bevor sie in Deutschland ankommen (20:51),
 Funde „immer automatisch direkt als test bauen“ (21:06). Eingeplant wird wie immer erst nach Kevs Go.
 
+Regel fürs Bild (Kev 3.12.2026, 21:44): „Bei den Bildern bitte nicht oben ‚trend aus den USA‘ schreiben“.
+Auf dem Board steht kein Hinweis auf die USA; die Schreibschrift-Zeile ist eine normale Zeile wie bei allen Rezepten
+(us1_data.py prüft das: kein „usa“ und kein „trend“ in der Zeile).
+
 Inhalt
 - us1_data.py     Rezepte (Zutaten, Schritte, Texte, Foto-Prompts), Nährwerte über die NUT-Tabelle aus g112_data
 - prep.py         Foto ins Board-Format bringen (Maßstab/Verschiebung je Motiv in T)

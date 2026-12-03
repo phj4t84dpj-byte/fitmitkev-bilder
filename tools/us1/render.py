@@ -47,6 +47,7 @@ def board_html(r,hero,herocut):
     lh=1.08 if any(ch in (r['titel'][1] if len(r['titel'])>1 else '') for ch in 'ÄÖÜ') else 1.0
     if any(ch in (r['titel'][1] if len(r['titel'])>1 else '') for ch in 'ÊÉÈÁ'): lh=1.14   # Akzente brauchen mehr Platz als Umlaut-Punkte
     verb='haben' if r['key'] in PLURAL else 'hat'
+    hmb=8 if len(r['hook'])<=20 else 8+2*(len(r['hook'])-20)   # sehr langer schräger Schriftzug: linkes Ende hängt tiefer, deshalb etwas mehr Abstand zum Titel
     tmt=24 if (any(ch in r['titel'][0] for ch in 'ÄÖÜ') and len(r['hook'])>=18) else 6   # langer, schräger Schriftzug über einer Titelzeile mit Umlaut: mehr Abstand, sonst sitzen die Umlaut-Punkte im Schriftzug
     title_layers=''.join(f'<div class="{cls}">{t1}<br>{t2}</div>' for cls in ('t-sh','t-ol','t-fi'))
     hook=html.escape(r['hook'])
@@ -71,7 +72,7 @@ body{{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:P
 .amt{{font-size:29px;font-weight:700;color:{NAVY};line-height:1.0}}
 .nm{{font-size:21px;font-weight:600;color:{NAVY};line-height:1.12;margin-top:3px}}
 .title{{position:absolute;left:400px;top:22px;width:650px;text-align:center}}
-.hookw{{display:inline-block;position:relative;transform:rotate(-4deg);margin-bottom:8px}}
+.hookw{{display:inline-block;position:relative;transform:rotate(-4deg);margin-bottom:{hmb}px}}
 .hook{{font-family:K;font-size:60px;color:#fff;line-height:1.15;position:relative;z-index:2;white-space:nowrap}}
 .hookb{{position:absolute;left:0;top:0;font-family:K;font-size:60px;line-height:1.15;color:{NAVY};-webkit-text-stroke:9px {NAVY};text-shadow:3px 4px 0 {NAVY};z-index:1;white-space:nowrap}}
 .tw{{position:relative;display:block;margin-top:{tmt}px}}

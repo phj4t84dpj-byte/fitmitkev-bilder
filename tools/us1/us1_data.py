@@ -3,12 +3,13 @@
 # Rezepte, die in den USA viral oder Dauerbrenner sind und die es bei uns noch nicht gibt, „in leicht“ nachgebaut.
 # Laufen als einer der zwei täglichen Test-Plätze (USA-Platz 13:00). Quellen und Kandidaten: claude/us-trend-radar.md.
 # Vergleichswert = dieselbe Portion nach dem klassischen US-Rezept (Butter + Zucker), siehe Intro.
+# AUF DEM BILD KEIN HINWEIS AUF DIE USA (Kev 3.12., 21:44: „Bei den Bildern bitte nicht oben ‚trend aus den USA‘ schreiben“): Schreibschrift-Zeile wie bei allen Rezepten.
 import sys, os
 _D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,_D)
 from g112_data import NUT, PIECE, nut, Z, P_END, macros4, BRETT, TELLER
 NEU=dict(
  # Scoopable cookie dough / scoop cookies: Crumbl 2.–7.11.2026 „TikTok viral“, Spoon University 9.2.2026. Klassisch (115 g Butter, 220 g Zucker, 150 g Schokolade) rund 490 kcal je Sechstel.
- LoeffelCookie=dict(key='LoeffelCookie', suess=True, hook='Der Trend aus den USA:', titel=['LÖFFEL-COOKIE','AUS DER FORM'], portion='pro Portion', anzahl=6, vs=450,
+ LoeffelCookie=dict(key='LoeffelCookie', suess=True, hook='Warm aus dem Ofen:', titel=['LÖFFEL-COOKIE','AUS DER FORM'], portion='pro Portion', anzahl=6, vs=450,
   zutaten=[Z('150 g','Dinkelmehl','dinkelmehl','dinkelmehl',150), Z('150 g','Skyr','skyr','skyr',150), Z('40 g','Butter (geschmolzen)','butter','butter',40),
            Z('80 g','Erythrit','erythrit','erythrit',80), Z('1 Stück','Ei','ei','ei',st=1), Z('60 g','Zartbitter-Schokodrops','zartbitter_schokodrops','schokodrops',60),
            Z('1 TL','Backpulver','backpulver','backpulver',5), Z('1 TL','Vanilleextrakt','vanilleextrakt','vanille',5)],
@@ -21,7 +22,7 @@ NEU=dict(
   frage='Cookie knusprig vom Blech oder warm aus der Form gelöffelt?', tags='#cookie #löffelcookie #schokolade #trendrezept #fitmitkev',
   prompt="A square white ceramic baking dish filled with one big thick chocolate chip cookie baked in the dish, golden brown and crisp at the edges, soft in the middle with many melted dark chocolate chips on top, one large spoonful already scooped out of one corner so the soft warm inside with melted chocolate is clearly visible, a single plain metal spoon resting in the dish, seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, in front of the dish a small white plate with one scooped portion of the soft warm cookie, plain and simple."+P_END),
  # Amish Apple Fritter Bread: Allrecipes „5 most-saved recipes last week“ (12.12.2025). Original (113 g Butter, rund 250 g Zucker, Puderzucker-Guss) rund 260 kcal je Scheibe (12 Scheiben).
- ApfelZimtAmish=dict(key='ApfelZimtAmish', suess=True, hook='In den USA ein Klassiker:', titel=['APFEL-ZIMT-KUCHEN','NACH AMISH-ART'], portion='pro Scheibe', anzahl=12, vs=260,
+ ApfelZimtAmish=dict(key='ApfelZimtAmish', suess=True, hook='Schmeckt wie Apfelkrapfen:', titel=['APFEL-ZIMT-KUCHEN','NACH AMISH-ART'], portion='pro Scheibe', anzahl=12, vs=260,
   zutaten=[Z('250 g','Dinkelmehl','dinkelmehl','dinkelmehl',250), Z('250 g','Skyr','skyr','skyr',250), Z('2 Stück','Eier','eier','ei',st=2),
            Z('40 g','Butter (weich)','butter','butter',40), Z('110 g','Erythrit','erythrit','erythrit',110), Z('2 Stück','Äpfel','aepfel','apfel',st=2),
            Z('2 TL','Zimt','zimt','zimt',6), Z('40 g','Puder-Erythrit','puderzucker','puderery',40)],
@@ -52,5 +53,6 @@ if __name__=='__main__':
         for z in r['zutaten']:
             if not os.path.exists(f"{TILES}/{z['tile']}.png"): print('   KACHEL FEHLT:',r['key'],z['tile'])
             assert len(z['name'])<=32, z['name']
+        assert 'usa' not in r['hook'].lower() and 'trend' not in r['hook'].lower(), r['hook']
         print(f"{r['key']:16s} {k:4d} kcal {p:3d}P {str(c):>4}K {str(f):>3}F {r['portion']} × {r['anzahl']} vs {r['vs']} | {r['hook']} {' '.join(r['titel'])}")
     print('ok', len(R))
