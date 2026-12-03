@@ -17,7 +17,7 @@ for r in sorted(N.R,key=lambda r:(r['tag'],r['seite'],r['slot'])):
     fc=f"{r['name']}\n\n{r['intro']}\n\nZutaten ({r['aus']}):\n{zut}\n\nSo geht's:\n{steps}\n\nZeit: {r['zeit']}\n\nGuten Appetit! 😋\n\n{r['frage']}"
     assert all(w not in (text+fc).lower() for w in ('kcal','abnehm','fitmitkev')),r['key']
     posts.append(dict(seite=r['seite'],blog=s['blog'],key=r['key'],date=f"{N.TAGE[r['tag']]}T{N.ZEITEN[r['slot']]}:00",text=text,fc=fc,media=URL.format(r['key']),alt=r['name']))
-json.dump(posts,open(f"{D}/out/n7_posts.json","w"),ensure_ascii=False,indent=1)
+json.dump(posts,open(f"{D}/out/n8_posts.json","w"),ensure_ascii=False,indent=1)
 with open(f"{D}/out/Texte-Nischenseiten-Freitag.txt","w") as fh:
     for p in posts:
         fh.write(f"===== {WT[0]} 4.12. · {N.SEITEN[p['seite']]['name']} · {p['date'][11:16]} · {p['alt']}\n\nTITEL:\n{p['text']}\n\n1. KOMMENTAR:\n{p['fc']}\n\n\n")
