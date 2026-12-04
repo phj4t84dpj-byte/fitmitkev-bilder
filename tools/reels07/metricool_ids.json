@@ -11,9 +11,28 @@
    "zeit": "2026-12-05T07:00"
   },
   "Gewuerzkuchen": {
-   "fb": 451296560,
-   "ig": 451296755,
-   "zeit": "2026-12-06T07:00"
+   "fb": 454098012,
+   "fb_uuid": "-710205204894955393",
+   "ig": 454098230,
+   "ig_uuid": "4963818681989549681",
+   "zeit": "2026-12-08T18:00",
+   "hinweis": "Fr 4.12., 14:11: von So 6.12. 07:00 verschoben (alte IDs fb 451296560, ig 451296755); Text an die Süße-Regel angepasst"
+  },
+  "LotusTiramisu": {
+   "fb": 454098517,
+   "fb_uuid": "2465968238714047426",
+   "ig": 454098733,
+   "ig_uuid": "-2910004290076196536",
+   "zeit": "2026-12-06T07:00",
+   "hinweis": "Fr 4.12., 14:12 eingeplant, mit Untertiteln (Kev 13:59 „Sieht gut aus“, 14:06 „schon Sonntag morgens“)"
+  },
+  "Kokosmakronen": {
+   "fb": 454099401,
+   "fb_uuid": "-5555755824849009546",
+   "ig": 454099660,
+   "ig_uuid": "-551689753414906902",
+   "zeit": "2026-12-07T18:00",
+   "hinweis": "Fr 4.12., 14:12 eingeplant, Fassung 2 MIT Untertiteln (Mo = erster Tag des Untertitel-Tests)"
   }
  }
 }
