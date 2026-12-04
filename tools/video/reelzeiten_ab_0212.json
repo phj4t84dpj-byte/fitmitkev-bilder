@@ -39,7 +39,8 @@
   "07:00": "OFFEN (FB+IG)",
   "18:00 Nussecken": {
    "fb": 449825255,
-   "ig": 449825412
+   "ig": 454548293,
+   "hinweis": "IG-Text am Fr 4.12.2026, 19:28 angepasst (Kev „Lieber oder“): ohne „ohne Zucker“, mit „80 g Erythrit oder 60 g Zucker“ und Zucker-Zeile; alte id 449825412, uuid -2329977571915448034. Facebook läuft dort das Buch-Reel (tools/buchreels/buchreels.json)."
   }
  },
  "geparkt (nicht anfassen)": [
