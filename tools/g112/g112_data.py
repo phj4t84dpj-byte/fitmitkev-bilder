@@ -9,7 +9,7 @@ _D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,_D)
 from g111_data import NUT, PIECE, nut, Z, P_END
 from g111_data import macros4 as _m4
 for _k,_v in {'griess':(350,10,72,1),'aprikosen_dose':(70,0.5,16,0.1),'filoteig':(290,8,58,2),'aprikosenmarmelade':(160,0.5,38,0.1),
-              'stachelbeeren_glas':(75,0.6,17,0.2),'gelatine':(340,84,0,0)}.items(): NUT.setdefault(_k,_v)
+              'stachelbeeren_glas':(75,0.6,17,0.2),'gelatine':(340,84,0,0),'gluehwein':(90,0,10,0)}.items(): NUT.setdefault(_k,_v)
 def macros4(r):
     """Buch-Rezept: Werte fest wie im Buch gedruckt (fix), sonst gerechnet."""
     return r['fix'] if r.get('fix') else _m4(r)
