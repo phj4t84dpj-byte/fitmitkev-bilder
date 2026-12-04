@@ -15,17 +15,22 @@
  "video_prompt": "Vertical 9:16 home-baking food video, cozy home kitchen at Christmas time, warm beige and caramel tones, rustic wooden table, warm golden fairy-light bokeh in the background, shallow depth of field, realistic, appetizing, smooth slow camera moves. Only one person, never more than two hands in frame, short natural unpolished fingernails, no rings. 0-3s HOOK: a baking tray lined with baking paper full of small golden-brown coconut macaroons, rough little heaps of shredded coconut with toasted golden tips, a hand lifts one macaroon and breaks it open so the moist white coconut inside is visible, close-up at 45 degrees. 3-6s: top-down view, a hand mixer whips egg whites in a glass bowl into stiff glossy white peaks while fine white granulated sweetener trickles in from a small bowl. 6-9s: white shredded coconut is poured into the stiff egg whites and gently folded in with a spatula. 9-11s: two teaspoons set small rough heaps of the white coconut mixture in neat rows on a baking tray lined with baking paper. 11-13s: the tray slides into a warm glowing oven. 13-15s: the tray of golden-brown coconut macaroons on the wooden table next to fir branches, slow push-in, end on the macaroons. Keep the top quarter of the frame as calm, softly blurred bokeh background in the last 3 seconds. No text, no logos, no packaging, no brand names, no labels, no chocolate, no icing, no sprinkles, no wafers, no powdered sugar.",
  "video_einstellung": "seedance_2_5, 9:16, 720p, 15 s",
  "musik": "Mutzen_musik.mp4",
- "status": "gebaut und geprüft, Kev gezeigt 4.12., NICHT eingeplant (wartet auf Go)",
+ "status": "Fassung 2 gebaut und geprüft, Kev gezeigt 4.12., NICHT eingeplant (wartet auf Go; rückt auf Di 8.12. 18:00, wenn das Lotus-Tiramisu Mo 18:00 läuft – dann ohne Untertitel)",
  "video_job": "f3d841b3-f5ed-4cba-bb2d-3933aff31d60",
  "voice_job": "52c8fccb-8a47-4aa2-a44d-5ba5de618194",
- "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen_untertitel_folgen.mp4",
- "ig_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen_untertitel.mp4",
- "ohne_untertitel": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen_voiceover.mp4",
+ "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen2_untertitel_folgen.mp4",
+ "ig_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_untertitel.mp4",
+ "ohne_untertitel": {
+  "fb": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen2_folgen.mp4",
+  "ig": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_voiceover.mp4"
+ },
  "pruefboegen": [
-  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen_bogen15.jpg",
-  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen_untertitel_check.jpg",
-  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen_untertitel_folgen_check.jpg"
+  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_bogen15.jpg",
+  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_hook.jpg",
+  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_untertitel_check.jpg",
+  "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen2_untertitel_folgen_check.jpg"
  ],
  "kosten": "105 Credits Video + 1,38 Stimme (Fr 4.12., 13:10)",
- "hinweis": "Prüfbögen 4.12.: nie mehr als zwei Hände, Nägel kurz, Folgen-Karte verdeckt kein Gebäck, Untertitel bei 71–79 % der Höhe. Im Video wird mit einem Portionierer statt mit zwei Teelöffeln portioniert. Stimme 16,77 s, Tempo 1,18 (wie beim Gewürzkuchen-Reel 1,17)."
+ "hinweis": "Prüfbögen 4.12. (Fassung 2): Hook ohne Hand; in drei Schritten je eine angeschnittene Hand am Rand (Schälchen, Schüssel, Portionierer); Folgen-Karte verdeckt kein Gebäck; Untertitel bei 71–79 % der Höhe. Portionierer statt zwei Teelöffel. Stimme 16,77 s, Tempo 1,18 (wie beim Gewürzkuchen-Reel 1,17).",
+ "umschnitt": "Fr 4.12., nach 13:43: Fassung 1 (Dateien Kokosmakronen_*.mp4) hatte als Hook eine Hand, die eine Makrone bricht – gegen Kevs Regel vom 2.12. (Hook ohne Hände). Fassung 2 (Kokosmakronen2_*) ohne neue Credits mit tools/video/umschnitt.py: Schlussbild (fertiges Blech, Kamerafahrt) als Hook, 0–3,25 s; Schritte unverändert auf ihrer Zeit. NUR Fassung 2 verwenden."
 }

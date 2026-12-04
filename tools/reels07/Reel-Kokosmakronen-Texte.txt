@@ -1,7 +1,12 @@
-REEL MONTAG 7.12., 18:00 – Kokosmakronen aus 3 Zutaten (mit Untertiteln)
+REEL – Kokosmakronen aus 3 Zutaten (Fassung 2: Einstieg ohne Hand)
 
-Facebook (mit Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen_untertitel_folgen.mp4
-Instagram (ohne Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen_untertitel.mp4
+Mit Untertiteln:
+Facebook (mit Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen2_untertitel_folgen.mp4
+Instagram (ohne Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_untertitel.mp4
+
+Ohne Untertitel:
+Facebook (mit Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/Kokosmakronen2_folgen.mp4
+Instagram (ohne Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/Kokosmakronen2_voiceover.mp4
 
 ==================== FACEBOOK: BEITRAGSTEXT ====================
 Kokosmakronen aus 3 Zutaten 🥥 55 kcal pro Makrone statt 110 für die Kokosmakrone vom Bäcker.
