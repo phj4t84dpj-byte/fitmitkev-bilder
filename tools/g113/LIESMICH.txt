@@ -1,0 +1,23 @@
+G113 – Sonntag 6.12.2026 (2. Advent, Nikolaus), Hauptseite FitMitKev
+====================================================================
+22 Beiträge wie am Samstag: 20 Rezepte (19 süß + 12:20 ein herzhafter Weihnachtsmarkt-Klassiker), Mehrwert 17:45, Buch-Rezept 20:15.
+
+In diesem Ordner gebaut (g113_posts.json, 20 Beiträge):
+- 10 neue Rezepte: Varianten der Treffer (Orangenkuchen ohne Mehl und Butter, Mohn-Kirsch-Kuchen, Lebkuchen-Schnitten mit Pflaumenmus,
+  Cola-Kuchen, Schmalzkuchen ohne Fritteuse, Eiweißbrötchen, Flammkuchen-Langos) und komplett neu (Raffaello-Torte ohne Backen = Test 11:00,
+  Florentiner, Haferflockenplätzchen).
+- 6 Wiederholer mit neuem Foto und neuem Schriftzug (Rezept unverändert aus dem genannten Ordner, zuletzt am oder vor dem 22.11.):
+  Blitz-Käsekuchen (g96), Donuts (gta), Kokosmakronen (g97), 1 Teig – 5 Sorten (g99), Crossies (g98), Zimtschnecken-Skyr-Kuchen (g96).
+- 2 fertige Boards aus dem Samstagsbau (tools/g112/g112_reserve.json): Honigkuchen 17:00, Eierlikör-Streuselkuchen 21:30.
+- Mehrwert MW14 Glühwein- und Punsch-Check (tools/mw/mw14_board.py, mehrwert/MW14-Gluehwein*.{jpg,txt}; Quellen im Skript-Kopf).
+- Buch-Rezept Dampfnudeln mit Vanillesoße (wortgleich aus „Festtagsküche in leicht“, Werte fest: fix).
+Schon vorher eingeplant und NICHT in g113_posts.json: 09:00 Glühwein-Skyr-Käsekuchen (tools/x1), 13:00 Löffel-Cookie (tools/us1).
+
+Ablauf (Arbeitsordner /home/claude/ws/g113, PYTHONPATH = dieser Ordner + alle tools/g*):
+  g113_data.py (prüft sich selbst)  ->  Bilder: img_requests.json (Higgsfield, 4:5) -> hole.json (HF-Job hole_bilder.py)
+  -> Mosaik (tools/higgsfield/mosaik.py) anhängen -> schneide.py <Blob> <Namen…> -> raw/
+  -> prep.py -> enger.py <Keys> (rect.json; schreibt nur die genannten Keys, alte Einträge vorher sichern und zusammenführen)
+  -> OHNE_BOX=1 render.py [Keys] (Warnzeilen „!!“ über ORDER im Datenmodul lösen) -> plan113.py -> sheet113.py
+Neu hier: Kachel cola_zero (aus fanta_zero umgefärbt, tools/tiles_orig/cola_zero.png). TABLE_OFF für BlitzKaesekuchen in foodcut.py.
+Welche Rezepte wann zuletzt liefen: python3 tools/laeufe.py <Namensteil> …
+Eingeplant wird erst nach Kevs Go; die Metricool-IDs kommen dann in metricool_ids.json.
