@@ -32,5 +32,6 @@
  ],
  "kosten": "105 Credits Video + 1,38 Stimme (Fr 4.12., 13:10)",
  "hinweis": "Prüfbögen 4.12. (Fassung 2): Hook ohne Hand; in drei Schritten je eine angeschnittene Hand am Rand (Schälchen, Schüssel, Portionierer); Folgen-Karte verdeckt kein Gebäck; Untertitel bei 71–79 % der Höhe. Portionierer statt zwei Teelöffel. Stimme 16,77 s, Tempo 1,18 (wie beim Gewürzkuchen-Reel 1,17).",
- "umschnitt": "Fr 4.12., nach 13:43: Fassung 1 (Dateien Kokosmakronen_*.mp4) hatte als Hook eine Hand, die eine Makrone bricht – gegen Kevs Regel vom 2.12. (Hook ohne Hände). Fassung 2 (Kokosmakronen2_*) ohne neue Credits mit tools/video/umschnitt.py: Schlussbild (fertiges Blech, Kamerafahrt) als Hook, 0–3,25 s; Schritte unverändert auf ihrer Zeit. NUR Fassung 2 verwenden."
+ "umschnitt": "Fr 4.12., nach 13:43: Fassung 1 (Dateien Kokosmakronen_*.mp4) hatte als Hook eine Hand, die eine Makrone bricht – gegen Kevs Regel vom 2.12. (Hook ohne Hände). Fassung 2 (Kokosmakronen2_*) ohne neue Credits mit tools/video/umschnitt.py: Schlussbild (fertiges Blech, Kamerafahrt) als Hook, 0–3,25 s; Schritte unverändert auf ihrer Zeit. NUR Fassung 2 verwenden.",
+ "short": "Sa 12.12.2026 19:00, id 454111021"
 }

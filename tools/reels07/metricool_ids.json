@@ -24,7 +24,10 @@
    "ig": 454098733,
    "ig_uuid": "-2910004290076196536",
    "zeit": "2026-12-06T07:00",
-   "hinweis": "Fr 4.12., 14:12 eingeplant, mit Untertiteln (Kev 13:59 „Sieht gut aus“, 14:06 „schon Sonntag morgens“)"
+   "hinweis": "Fr 4.12., 14:12 eingeplant, mit Untertiteln (Kev 13:59 „Sieht gut aus“, 14:06 „schon Sonntag morgens“)",
+   "short": 454110754,
+   "short_uuid": "248152723867388932",
+   "short_zeit": "2026-12-11T19:00"
   },
   "Kokosmakronen": {
    "fb": 454099401,
@@ -32,7 +35,10 @@
    "ig": 454099660,
    "ig_uuid": "-551689753414906902",
    "zeit": "2026-12-07T18:00",
-   "hinweis": "Fr 4.12., 14:12 eingeplant, Fassung 2 MIT Untertiteln (Mo = erster Tag des Untertitel-Tests)"
+   "hinweis": "Fr 4.12., 14:12 eingeplant, Fassung 2 MIT Untertiteln (Mo = erster Tag des Untertitel-Tests)",
+   "short": 454111021,
+   "short_uuid": "7198732570540589138",
+   "short_zeit": "2026-12-12T19:00"
   }
  }
 }

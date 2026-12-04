@@ -1,0 +1,17 @@
+Einplanen in Metricool (Marke 7765790) – kleine Helfer, seit Fr 4.12.2026
+
+Metricool lässt sich nur über das Werkzeug createScheduledPost ansprechen, nicht aus der Shell. Diese Skripte drucken deshalb
+das fertige info-JSON zum Einsetzen und führen Buch über die IDs. Reihenfolge: zeigen -> anlegen -> merken, immer 4 bis 6 Beiträge
+auf einmal, damit nach einer Unterbrechung klar ist, was schon drin ist (vor dem Weitermachen metricool_ids.json ansehen).
+
+  python3 zeig.py tools/gNNN/gNNN_posts.json <von> <bis>      Bildbeiträge n=von..bis (Facebook POST, 1. Kommentar)
+  python3 merke.py gNNN <Key> <id> <uuid> [...]               IDs nach tools/gNNN/metricool_ids.json, meldet fehlende Keys
+  python3 zeigreel.py <reel.json | reels07.json:Key> <YYYY-MM-DDTHH:MM:SS> [fb_url ig_url]
+                                                              Reel als Facebook-REEL (mit Titel, Rezept im 1. Kommentar) und Instagram-REEL
+                                                              (langer Text, KI-Kennzeichnung). Zum Verschieben eines Reels dieselben Daten mit
+                                                              neuem Datum an updateScheduledPost geben (id ändert sich, uuid bleibt).
+  python3 zeigshort.py <reel.json> <YYYY-MM-DDTHH:MM:SS> <video_url> <tag1,tag2,...>
+                                                              YouTube-Short (Titel yt_titel, Text yt), hängt ihn an tools/ytshorts/shorts_posts.json an
+
+Vor dem Anlegen je Platz prüfen, dass er leer ist: getScheduledPosts mit einem Fenster von wenigen Minuten (sonst kommen Dutzende
+Beiträge mit vollem Text zurück). Jede Antwort von createScheduledPost nennt id, uuid, Termin und Status PENDING.
