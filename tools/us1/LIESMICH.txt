@@ -27,3 +27,9 @@ render.py prüft jetzt auch den Abstand zwischen Zutatenzeilen und Titel („TIT
 
 Stand 4.12.2026, 00:54 (Kev: „Ja raus diese info ist unnötig“): Auch im 1. Kommentar steht kein Hinweis auf die USA.
 us1_data.py und plan.py brechen ab, wenn „USA“ oder „Amerika“ im Text steht. Beide Tests sind seit 4.12., 00:52 eingeplant (metricool_ids.json).
+
+Stand 4.12.2026, 08:45: dritter Test gebaut, NICHT eingeplant: Weißer Samtkuchen (White Velvet Cake; Quelle und Zahlen: claude/us-trend-radar.md).
+boards/US1-Samtkuchen-ohneBox.jpg, 150 kcal statt 450 pro Stück (12 Stücke, Springform 24 cm), mit Zucker 190 kcal. Vorschlag Di 8.12., 13:00.
+Foto: raw/Samtkuchen_s2.jpg (im Datensatz us1/Samtkuchen_s2.jpg). Die Creme liegt auf dem Foto oben und am Rand, so steht es auch in Schritt 4.
+foodcut.py: TABLE_OFF für Samtkuchen (Tisch links neben der Tortenplatte, sonst stand dort eine gezackte Kante). render.py: ORDER für Samtkuchen.
+NUT['buttermilch'] wird in us1_data.py ergänzt (Kachel: Schale Milch). Kein Hinweis auf die USA auf dem Bild und im Text.

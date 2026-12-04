@@ -19,7 +19,8 @@ def text_zone_mask(w,h):
 # Bei hellen Tischen nimmt GrabCut die Tischplatte mit: sie läge dann unverblasst über dem Beige-Verlauf und stünde links unten
 # als heller Kasten zwischen Kachelspalte und Badge. Für diese Motive wird die Tischfläche wieder aus dem Freisteller genommen.
 TABLE_OFF={'LoeffelCookie':[(380,405,820,990),(380,440,925,1000)],          # Tisch links neben der Form (Griff beginnt bei x≈412)
-           'ApfelZimtAmish':[(350,400,800,900),(350,420,985,1060)]}        # Tisch über und unter der linken Brett-Ecke (Ecke bei x≈388, y≈940)
+           'ApfelZimtAmish':[(350,400,800,900),(350,420,985,1060)],        # Tisch über und unter der linken Brett-Ecke (Ecke bei x≈388, y≈940)
+           'Samtkuchen':[(305,350,790,900),(335,480,1040,1300)]}           # Tisch links neben der Tortenplatte (Rand bei x≈362) und links neben dem kleinen Teller
 # Key -> Zonen (x0,x1,y0,y1 in Board-Pixeln), in denen sicher nur Tisch liegt
 def table_mask(rgb,a,zone_px=(75,300,805,888)):
     """0..1: tischfarbene Fläche, die mit dem Bereich links zwischen Kachelspalte und Badge zusammenhängt (nur x < 560 Board-px)."""

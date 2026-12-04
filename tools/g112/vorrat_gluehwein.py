@@ -22,5 +22,5 @@ GLUEHWEIN_KAESE=dict(key='GluehweinKaese', suess=True, hook='Mit Spekulatius-Bod
   # Im Bild darf nur liegen, was im Rezept steht: Spekulatius (dünn, flach, rechteckig, mit Relief), Zimtstange, Sternanis.
   prompt="A small tall round baked skyr cheesecake, about 20 cm wide,"+BRETT+"the top covered with a thick glossy layer of dark red sour cherries in dark red mulled wine sauce, a little sauce running down the side, one slice cut out and lying on a small white plate in front of the board clearly showing from the side the thin brown speculoos crust at the bottom and the creamy white filling, three thin flat rectangular speculoos biscuits with relief pattern, one cinnamon stick and one star anise lying next to the plate, plain and simple, nothing else on the board."+P_END)
 GW_NAME='Glühwein-Skyr-Käsekuchen mit Spekulatius-Boden'; GW_MENGE='8 Stücke, Springform 20 cm'; GW_EMO='😍'
-GW_ORDER=[0,1,2,4,3,5,7,6]   # Kachel-Reihenfolge fürs Board: kurzes Etikett in der Pfeil-Reihe, nichts berührt den Titel (am 4.12. mit dem Sa-Foto geprüft)
+GW_ORDER=[0,5,7,4,2,3,1,6]   # Kachel-Reihenfolge fürs Board (4.12., 08:40 mit dem neuen Foto und der Zucker-Zeile geprüft): neben dem Titel nur kurze Etiketten, „Eier“ in der Pfeil-Reihe
 # Gerechnet am 4.12.: 190 kcal und 14 g Eiweiß pro Stück, mit Zucker 210 kcal.

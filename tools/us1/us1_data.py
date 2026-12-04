@@ -34,16 +34,32 @@ NEU=dict(
             'Bei 175 °C Ober-/Unterhitze 55–60 Minuten backen (Stäbchenprobe) und auskühlen lassen. Puder-Erythrit mit 1 EL Milch glatt rühren und über den Kuchen ziehen. In 12 Scheiben schneiden.'],
   frage='Apfelkuchen aus der Kastenform: Kanntet ihr den schon?', tags='#apfelkuchen #zimt #kastenkuchen #apfelzimt #fitmitkev',
   prompt="A homemade apple cinnamon loaf cake"+BRETT+"golden brown crust with small cinnamon apple pieces baked into the top and a thin white icing drizzled over it, three thick slices cut off at the front showing two layers of small cinnamon apple pieces inside the light fluffy crumb, one of the slices lying on a small white plate in front of the board, one cinnamon stick next to the plate, plain and simple, nothing else on the board."+P_END),
+ # White Velvet Cake: Taste of Home bei Facebook, Woche 27.11.–3.12.2026, einer der stärksten Beiträge der Seite (Zahlen: claude/us-trend-radar.md). Deutsche Suche 3.12.: nur Red Velvet, „White Velvet“ nur auf US-Seiten.
+ # Klassisch (rund 170 g Butter, 350 g Zucker, Buttercreme) rund 450 kcal je Zwölftel. Samtig wird er durch Eischnee und Buttermilch; nur Eiweiß, deshalb bleibt die Krume weiß.
+ # Foto: Creme liegt oben UND am Rand → so steht es auch in Schritt 4. Prompt sinngemäß (der Wortlaut vom 4.12., 08:26 ist nicht gesichert, das Foto liegt in raw/Samtkuchen_s2.jpg).
+ Samtkuchen=dict(key='Samtkuchen', suess=True, hook='Zart wie Samt:', titel=['WEISSER','SAMTKUCHEN'], portion='pro Stück', anzahl=12, vs=450,
+  zutaten=[Z('250 g','Dinkelmehl','dinkelmehl','dinkelmehl',250), Z('4 Stück','Eiweiß','eiweiss','eiweiss',132), Z('250 g','Skyr (Teig und Creme)','skyr','skyr',250),
+           Z('150 ml','Buttermilch','milch','buttermilch',150), Z('50 g','Butter (weich)','butter','butter',50), Z('120 g','Erythrit','erythrit','erythrit',120),
+           Z('200 g','Frischkäse light','frischkaese_light','frischkaese',200), Z('30 g','Puder-Erythrit','puderzucker','puderery',30)],
+  ex=['2 TL Vanilleextrakt','1 Päckchen Backpulver','Prise Salz'], exnut=[],
+  intro='Weißer Samtkuchen: ein heller, ganz feiner Rührkuchen mit Vanille und einer weißen Frischkäse-Creme. Eischnee und Buttermilch machen ihn so zart, dass er auf der Zunge zergeht. Mit Skyr und Erythrit statt Zucker: {k} kcal und {p} g Eiweiß pro Stück statt rund 450 nach klassischem Rezept!',
+  schritte=['Eine Springform (24 cm) mit Backpapier auslegen. Die 4 Eiweiß mit einer Prise Salz steif schlagen.',
+            'Butter mit 120 g Erythrit cremig rühren. 150 g Skyr, die Buttermilch und 1 TL Vanilleextrakt unterrühren. Mehl und Backpulver mischen und kurz unterrühren, dann den Eischnee in zwei Portionen unterheben.',
+            'Den Teig in die Form füllen und bei 170 °C Ober-/Unterhitze 35–40 Minuten backen (Stäbchenprobe). Vollständig auskühlen lassen.',
+            'Frischkäse, 100 g Skyr, Puder-Erythrit und 1 TL Vanilleextrakt glatt rühren. Die Creme oben und am Rand auf dem kalten Kuchen verstreichen und bis zum Servieren kalt stellen.'],
+  frage='Kuchen mit Creme obendrauf oder lieber ganz pur?', tags='#samtkuchen #vanillekuchen #rührkuchen #frischkäsecreme #fitmitkev',
+  prompt="A round single-layer white velvet cake completely covered with a thin layer of smooth white cream cheese frosting, standing on a white cake plate"+TELLER+"one slice cut out showing the very white fine fluffy crumb inside, the slice lying on a small white plate in front of the cake plate, plain and simple, nothing else on the table."+P_END),
 )
+NUT.setdefault('buttermilch',(37,3.3,4,0.5))   # Buttermilch je 100 ml (Kachel: Schale Milch)
 for _k,_r in NEU.items(): _r['kurz']=['–','–','–']
 import suesse; suesse.wahl(NEU)   # „Erythrit oder … g Zucker“ auf Kachel und im Kommentar (Kev 4.12., 00:10 „Ok“), Modul liegt in tools/g112/
 R=list(NEU.values())
 ALLE=dict(NEU)
 PLURAL=set()
-NAME={'LoeffelCookie':'Löffel-Cookie aus der Form','ApfelZimtAmish':'Apfel-Zimt-Kuchen nach Amish-Art'}
-MENGE={'LoeffelCookie':'6 Portionen, Auflaufform ca. 20 × 20 cm','ApfelZimtAmish':'12 Scheiben, Kastenform 25 cm'}
-EMO={'LoeffelCookie':'🤤','ApfelZimtAmish':'😍'}
-USNAME={'LoeffelCookie':'scoopable cookie dough / scoop cookies','ApfelZimtAmish':'Amish Apple Fritter Bread'}
+NAME={'LoeffelCookie':'Löffel-Cookie aus der Form','ApfelZimtAmish':'Apfel-Zimt-Kuchen nach Amish-Art','Samtkuchen':'Weißer Samtkuchen'}
+MENGE={'LoeffelCookie':'6 Portionen, Auflaufform ca. 20 × 20 cm','ApfelZimtAmish':'12 Scheiben, Kastenform 25 cm','Samtkuchen':'12 Stücke, Springform 24 cm'}
+EMO={'LoeffelCookie':'🤤','ApfelZimtAmish':'😍','Samtkuchen':'🤍'}
+USNAME={'LoeffelCookie':'scoopable cookie dough / scoop cookies','ApfelZimtAmish':'Amish Apple Fritter Bread','Samtkuchen':'White Velvet Cake'}
 TILES='/home/claude/fitmitkev-bilder/tools/tiles_orig'
 
 if __name__=='__main__':

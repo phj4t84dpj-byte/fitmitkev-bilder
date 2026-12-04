@@ -1,0 +1,17 @@
+X1 – Einzel-Beiträge außer der Reihe (Wünsche von Kev)
+
+Gleiche Werkzeuge wie tools/us1 (prep, enger, foodcut, render, plan), Datenmodul x1_data.py. Arbeitsordner: /home/claude/ws/x1 (raw/, hero/, out/).
+Boards liegen in boards/X1-<Key>-ohneBox.jpg, Beitragsdaten in x1_posts.json (Feld „vorschlag“ = Termin). Eingeplant wird erst nach Kevs Go.
+Die Tagesbauten übernehmen einen Beitrag von hier und rendern ihn nicht neu.
+
+1) Glühwein-Skyr-Käsekuchen mit Spekulatius-Boden (Key GluehweinKaese), Vorschlag So 6.12.2026, 09:00
+   Kev 4.12.2026, 00:57: „Bitte plan am Wochenende noch ein: Glühwein Skyr Käsekuchen mit Spekulatius Boden, wenn er gut läuft bitte direkt 1 Tag später auch als reel“
+   Kev 4.12.2026, 01:04: „Zusätzlich bitte“ → läuft zusätzlich zum Glühkirsch-Skyr-Kuchen vom Sa 5.12., 17:00 (der bleibt), deshalb mit neuem Foto.
+   Rezept und Texte: tools/g112/vorrat_gluehwein.py (dort auch GW_ORDER, die Kachel-Reihenfolge). 190 kcal statt 380 pro Stück, mit Zucker 210 kcal.
+   Foto: im Datensatz x1/GluehweinKaese_s2.jpg (Holzbrett statt Tortenplatte, Spekulatius, Zimtstange, Sternanis). bild_pruefen: kleinster Abstand 68 (zum Sa-Board) → neu.
+   Stand 4.12.2026, 08:45: gebaut, Kev gezeigt, NICHT eingeplant.
+   Reel-Regel: am Mo 7.12. im Morgen-Check die Reichweite ansehen (gut = klar über dem üblichen Kuchen, Maßstab in claude/arbeitsstand-aktuell.md). Dann Reel bauen, Kev zeigen, nach Go einplanen.
+
+Aufruf (PYTHONPATH wie bei us1, nur mit /home/claude/ws/x1 vorn):
+  python3 prep.py <Key> && python3 enger.py <Key> && OHNE_BOX=1 python3 render.py <Key> && python3 plan.py
+Nach jedem Rendern das Protokoll auf „!!“ prüfen (Pfeil-Kollision, „TITEL ZU NAH“).

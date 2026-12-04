@@ -6,7 +6,7 @@ import json, os
 import us1_data as G
 D=os.path.dirname(os.path.abspath(__file__))
 URL="https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/boards/{}.jpg"
-VORSCHLAG={'LoeffelCookie':('So 6.12.','2026-12-06T13:00:00'),'ApfelZimtAmish':('Mo 7.12.','2026-12-07T13:00:00')}
+VORSCHLAG={'LoeffelCookie':('So 6.12.','2026-12-06T13:00:00'),'ApfelZimtAmish':('Mo 7.12.','2026-12-07T13:00:00'),'Samtkuchen':('Di 8.12.','2026-12-08T13:00:00')}
 def build(key):
     r=G.NEU[key]; k,p,c,f=G.macros4(r); lab=r['portion']
     zut="\n".join(f"• {z['menge']} {z['name']}" for z in r['zutaten'])
