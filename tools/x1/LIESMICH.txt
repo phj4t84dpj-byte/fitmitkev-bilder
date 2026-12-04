@@ -9,7 +9,7 @@ Die Tagesbauten übernehmen einen Beitrag von hier und rendern ihn nicht neu.
    Kev 4.12.2026, 01:04: „Zusätzlich bitte“ → läuft zusätzlich zum Glühkirsch-Skyr-Kuchen vom Sa 5.12., 17:00 (der bleibt), deshalb mit neuem Foto.
    Rezept und Texte: tools/g112/vorrat_gluehwein.py (dort auch GW_ORDER, die Kachel-Reihenfolge). 190 kcal statt 380 pro Stück, mit Zucker 210 kcal.
    Foto: im Datensatz x1/GluehweinKaese_s2.jpg (Holzbrett statt Tortenplatte, Spekulatius, Zimtstange, Sternanis). bild_pruefen: kleinster Abstand 68 (zum Sa-Board) → neu.
-   Stand 4.12.2026, 08:45: gebaut, Kev gezeigt, NICHT eingeplant.
+   Stand 4.12.2026, 11:15: EINGEPLANT für So 6.12., 09:00 (Kev 11:14 „go“), id in metricool_ids.json.
    Reel-Regel: am Mo 7.12. im Morgen-Check die Reichweite ansehen (gut = klar über dem üblichen Kuchen, Maßstab in claude/arbeitsstand-aktuell.md). Dann Reel bauen, Kev zeigen, nach Go einplanen.
 
 Aufruf (PYTHONPATH wie bei us1, nur mit /home/claude/ws/x1 vorn):
@@ -20,5 +20,5 @@ Nach jedem Rendern das Protokoll auf „!!“ prüfen (Pfeil-Kollision, „TITEL
    Kev 4.12.2026, 10:26: „Wegen Langos - lass dir verschiedene Varianten einfallen z.b Süßer Lotus Langos mit Lotus Creme“
    Teig wie beim Langos vom 3.12., auf 250 g Mehl gerechnet; Creme aus Skyr und Karamellkeks-Creme. 395 kcal statt 750 pro Stück, 17 g Eiweiß. Kein Erythrit, deshalb keine Zucker-Zeile.
    Foto: im Datensatz x1/LotusLangos_s1.jpg (weißer Teller, Kekse ohne Schrift). bild_pruefen: kleinster Abstand 64 → neu.
-   Stand 4.12.2026: gebaut, Kev gezeigt, NICHT eingeplant.
+   Stand 4.12.2026, 11:15: EINGEPLANT für Sa 5.12., 12:20 (Kev 11:14 „go“); Franzbrötchen dafür auf 18:45 verschoben.
    Weitere Varianten (Ideen): Zimt-Zucker-Langos mit Apfelmus, Kirsch-Vanille, Schoko-Banane, Bratapfel, Kokos (süß); Pizza-, Flammkuchen-, Döner-, Lachs-Langos (herzhaft).

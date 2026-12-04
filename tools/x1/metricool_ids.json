@@ -1,0 +1,24 @@
+{
+ "blogId": 7765790,
+ "go": "Kev Fr 4.12.2026, 11:14: „go“",
+ "eingeplant": "Fr 4.12.2026, 11:15 Uhr",
+ "hinweis": "Jede Änderung über updateScheduledPost gibt eine neue id, die uuid bleibt.",
+ "beitraege": [
+  {
+   "serie": "x1",
+   "key": "LotusLangos",
+   "date": "2026-12-05T12:20:00+01:00",
+   "id": 453868517,
+   "uuid": "-2182374770864141907",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-18262442463251820744.jpeg"
+  },
+  {
+   "serie": "x1",
+   "key": "GluehweinKaese",
+   "date": "2026-12-06T09:00:00+01:00",
+   "id": 453868829,
+   "uuid": "-1470517516401096662",
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-6309487004740602621.jpeg"
+  }
+ ]
+}

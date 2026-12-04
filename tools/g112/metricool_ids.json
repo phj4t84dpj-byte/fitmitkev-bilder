@@ -89,10 +89,12 @@
    "n": 10,
    "serie": "g112",
    "key": "Franzbroetchen",
-   "date": "2026-12-05T12:20:00+01:00",
-   "id": 453382354,
+   "date": "2026-12-05T18:45:00+01:00",
+   "id": 453868252,
    "uuid": "-1066643041297936411",
-   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-8811714549219245006.jpeg"
+   "metricool_bild": "https://static.metricool.com/planner/202612/7765790-file-8811714549219245006.jpeg",
+   "id_alt": 453382354,
+   "hinweis": "4.12., 11:15: von 12:20 auf 18:45 verschoben (Platz für den Lotus-Langos, Kev 11:14 „go“)"
   },
   {
    "n": 11,

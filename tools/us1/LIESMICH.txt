@@ -33,3 +33,5 @@ boards/US1-Samtkuchen-ohneBox.jpg, 150 kcal statt 450 pro Stück (12 Stücke, Sp
 Foto: raw/Samtkuchen_s2.jpg (im Datensatz us1/Samtkuchen_s2.jpg). Die Creme liegt auf dem Foto oben und am Rand, so steht es auch in Schritt 4.
 foodcut.py: TABLE_OFF für Samtkuchen (Tisch links neben der Tortenplatte, sonst stand dort eine gezackte Kante). render.py: ORDER für Samtkuchen.
 NUT['buttermilch'] wird in us1_data.py ergänzt (Kachel: Schale Milch). Kein Hinweis auf die USA auf dem Bild und im Text.
+
+Stand 4.12.2026, 11:15: Weißer Samtkuchen EINGEPLANT für Di 8.12., 13:00 (Kev 11:14 „go“), id 453868968 in metricool_ids.json.
