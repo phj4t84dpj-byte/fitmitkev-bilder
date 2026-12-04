@@ -190,7 +190,8 @@ def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None, g
     if check and proben:
         # Prüfbogen: erstes Stück, eines aus der Mitte, das mit der gelben Zahl (sonst vorletztes), letztes
         gelbes = [t for t, g in proben if g]
-        zeitpunkte = [proben[0][0], proben[len(proben) // 2][0], (gelbes[-1] if gelbes else proben[-2][0]), proben[-1][0]]
+        zeitpunkte = [proben[0][0], proben[len(proben) // 3][0], proben[2 * len(proben) // 3][0], (gelbes[-1] if gelbes else proben[-1][0])]
+        zeitpunkte = sorted(set(zeitpunkte))
         ims = []
         for n, t in enumerate(zeitpunkte):
             ff("-ss", f"{t:.2f}", "-i", aus, "-frames:v", "1", "-vf", "scale=540:-2", f"c{n}.jpg")
