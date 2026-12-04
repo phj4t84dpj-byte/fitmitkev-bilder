@@ -15,3 +15,10 @@ Die Tagesbauten übernehmen einen Beitrag von hier und rendern ihn nicht neu.
 Aufruf (PYTHONPATH wie bei us1, nur mit /home/claude/ws/x1 vorn):
   python3 prep.py <Key> && python3 enger.py <Key> && OHNE_BOX=1 python3 render.py <Key> && python3 plan.py
 Nach jedem Rendern das Protokoll auf „!!“ prüfen (Pfeil-Kollision, „TITEL ZU NAH“).
+
+2) Süßer Lotus-Langos ohne Fritteuse (Key LotusLangos), Vorschlag Sa 5.12.2026, 12:20 (Franzbrötchen aus Skyr-Teig rückt dafür auf 18:45, erst nach Kevs Go)
+   Kev 4.12.2026, 10:26: „Wegen Langos - lass dir verschiedene Varianten einfallen z.b Süßer Lotus Langos mit Lotus Creme“
+   Teig wie beim Langos vom 3.12., auf 250 g Mehl gerechnet; Creme aus Skyr und Karamellkeks-Creme. 395 kcal statt 750 pro Stück, 17 g Eiweiß. Kein Erythrit, deshalb keine Zucker-Zeile.
+   Foto: im Datensatz x1/LotusLangos_s1.jpg (weißer Teller, Kekse ohne Schrift). bild_pruefen: kleinster Abstand 64 → neu.
+   Stand 4.12.2026: gebaut, Kev gezeigt, NICHT eingeplant.
+   Weitere Varianten (Ideen): Zimt-Zucker-Langos mit Apfelmus, Kirsch-Vanille, Schoko-Banane, Bratapfel, Kokos (süß); Pizza-, Flammkuchen-, Döner-, Lachs-Langos (herzhaft).

@@ -4,5 +4,11 @@
  "hf_job": "6b126c259a452457e187001d",
  "gewaehlt": "GluehweinKaese_s2 (Auftrag 1)",
  "modell": "gpt_image_2_6, 4:5",
- "prompt": "steht in tools/g112/vorrat_gluehwein.py"
+ "prompt": "steht in tools/g112/vorrat_gluehwein.py",
+ "lotuslangos_4.12.": {
+  "0": "0af3b83a-52e3-4869-b1d1-57c27f0e9b7b",
+  "1": "8279078a-078b-4c49-926a-970662317f0a",
+  "hf_job": "6b128ab997152a0eced95e90",
+  "gewaehlt": "LotusLangos_s1 (Auftrag 0)"
+ }
 }

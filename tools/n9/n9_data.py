@@ -46,17 +46,17 @@ P('KH',0,1,'KHButterplaetzchen','Omas Butterplätzchen','Butterplätzchen',['Zum
  'Many golden German butter cookies in star, heart, fir tree and moon shapes with a shiny egg yolk glaze, some decorated with colorful sugar sprinkles, piled on a vintage plate and a few lying on the cloth in front, next to the plate two plain metal cookie cutters.'+PZ)
 
 # =============================== OMAS KOCHTOPF (Sa 5.12.) ===============================
-P('OK',0,0,'OKSenfeier','Omas Senfeier mit Salzkartoffeln','Senfeier',['Mit Salzkartoffeln!','Cremige Senfsoße!','Wie früher!'],
- ['8 Eier','800 g Kartoffeln','40 g Butter','40 g Mehl','400 ml Gemüsebrühe','200 ml Milch','3 EL mittelscharfer Senf','1 TL Zucker'],
+P('OK',0,0,'OKSenfeier','Omas Senfeier mit Pellkartoffeln','Senfeier',['Mit Pellkartoffeln!','Cremige Senfsoße!','Wie früher!'],
+ ['8 Eier','800 g kleine Kartoffeln','40 g Butter','40 g Mehl','400 ml Gemüsebrühe','200 ml Milch','3 EL mittelscharfer Senf','1 TL Zucker'],
  ['Salz, Pfeffer, 1 Spritzer Zitronensaft','Etwas gehackte Petersilie'],
  '4 Portionen','ca. 30 Minuten',
- 'Ein Essen wie früher: wachsweiche Eier in cremiger Senfsoße, dazu dampfende Salzkartoffeln. Günstig, schnell gekocht und bei Oma immer ein Lieblingsessen.',
- ['Kartoffeln schälen, in Stücke schneiden und in Salzwasser etwa 20 Minuten gar kochen. Die Eier 7–8 Minuten kochen, abschrecken und pellen.',
+ 'Ein Essen wie früher: wachsweiche Eier in cremiger Senfsoße, dazu dampfende Pellkartoffeln. Günstig, schnell gekocht und bei Oma immer ein Lieblingsessen.',
+ ['Die Kartoffeln gründlich waschen und mit Schale in Salzwasser etwa 20 Minuten gar kochen. Die Eier 7–8 Minuten kochen, abschrecken und pellen.',
   'Butter in einem Topf schmelzen, das Mehl einrühren und kurz anschwitzen. Nach und nach Brühe und Milch mit dem Schneebesen einrühren und 5 Minuten leise köcheln lassen.',
   'Senf und Zucker einrühren, mit Salz, Pfeffer und einem Spritzer Zitronensaft abschmecken. Die Soße danach nicht mehr kochen lassen, sonst wird der Senf bitter.',
-  'Die Eier halbieren, in der Soße erwärmen und mit den Salzkartoffeln servieren. Mit Petersilie bestreuen.'],
- 'Senfeier: mit Salzkartoffeln oder mit Kartoffelpüree?','#senfeier #eierinsenfsoße #hausmannskost #omasrezepte',
- 'A deep vintage plate with halved soft boiled eggs with bright orange yolks lying in a creamy pale yellow mustard sauce, next to them boiled peeled potatoes sprinkled with chopped parsley, a small bowl with more boiled potatoes behind.'+PZ)
+  'Die Eier halbieren, in der Soße erwärmen und mit den Kartoffeln servieren. Mit Petersilie bestreuen.'],
+ 'Senfeier: mit Pellkartoffeln, Salzkartoffeln oder Kartoffelpüree?','#senfeier #eierinsenfsoße #hausmannskost #omasrezepte',
+ 'A deep vintage plate with halved soft boiled eggs with bright orange yolks lying in a creamy pale yellow mustard sauce, next to them small boiled potatoes in their skins sprinkled with chopped parsley, a small bowl with more boiled potatoes behind.'+PZ)
 
 # =============================== HEISSLUFTHELD (Sa 5.12.) ===============================
 H(0,0,'HHNuggets','Hähnchen-Nuggets aus dem Airfryer','Mit Cornflakes-Kruste:',['HÄHNCHEN-NUGGETS','AUS DEM AIRFRYER'],

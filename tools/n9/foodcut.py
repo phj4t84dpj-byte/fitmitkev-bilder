@@ -18,7 +18,7 @@ def text_zone_mask(w,h):
     return m
 # Bei hellen Tischen nimmt GrabCut die Tischplatte mit: sie läge dann unverblasst über dem Beige-Verlauf und stünde links unten
 # als heller Kasten zwischen Kachelspalte und Badge. Für diese Motive wird die Tischfläche wieder aus dem Freisteller genommen.
-TABLE_OFF=set()
+TABLE_OFF={'HHNuggets'}   # heller Holztisch: GrabCut nahm den Tisch links vom Teller mit (Kasten mit senkrechter Kante bei x≈240)
 def table_mask(rgb,a):
     """0..1: tischfarbene Fläche, die mit dem Bereich links zwischen Kachelspalte und Badge zusammenhängt (nur x < 560 Board-px)."""
     h,w=a.shape; sx,sy=w/1080,h/1350

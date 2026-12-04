@@ -6,7 +6,7 @@ import x1_data as G
 import suesse
 D=os.path.dirname(os.path.abspath(__file__))
 URL="https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/boards/{}.jpg"
-VORSCHLAG={'GluehweinKaese':('So 6.12.','2026-12-06T09:00:00')}
+VORSCHLAG={'GluehweinKaese':('So 6.12.','2026-12-06T09:00:00'),'LotusLangos':('Sa 5.12.','2026-12-05T12:20:00')}
 def build(key):
     r=G.NEU[key]; k,p,c,f=G.macros4(r); lab=r['portion']
     zut="\n".join(f"• {z['menge']} {z['name']}" for z in r['zutaten'])

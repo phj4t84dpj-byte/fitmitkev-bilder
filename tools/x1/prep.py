@@ -8,6 +8,7 @@ D=os.path.dirname(os.path.abspath(__file__))
 import x1_data as _G; KEYS=list(_G.ALLE)
 T={k:dict(s=0.74,glatt=True) for k in KEYS}
 T['GluehweinKaese'].update(s=0.74,dx=22)   # etwas nach rechts: die Spekulatius liegen sonst direkt am Rahmen des Vorher-Nachher-Fotos
+T['LotusLangos'].update(s=0.70,dy=-50)   # Teller reicht fast über die ganze Bildbreite: kleiner, damit links Luft zum Vorher-Nachher-Foto bleibt
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
     im=cv2.imread(f'{D}/raw/{sel}.jpg'); t=T.get(key,{})
