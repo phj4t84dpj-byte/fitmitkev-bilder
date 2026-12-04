@@ -399,7 +399,7 @@
  },
  {
   "key": "Nussecken",
-  "date": "2026-12-06T19:00:00",
+  "date": "2026-12-11T19:00:00",
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -416,7 +416,7 @@
     }
    ],
    "publicationDate": {
-    "dateTime": "2026-12-06T19:00:00",
+    "dateTime": "2026-12-11T19:00:00",
     "timezone": "Europe/Berlin"
    },
    "shortener": false,
@@ -488,7 +488,7 @@
  },
  {
   "key": "LotusTiramisu",
-  "date": "2026-12-11T19:00:00",
+  "date": "2026-12-06T19:00:00",
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -505,7 +505,7 @@
     }
    ],
    "publicationDate": {
-    "dateTime": "2026-12-11T19:00:00",
+    "dateTime": "2026-12-06T19:00:00",
     "timezone": "Europe/Berlin"
    },
    "shortener": false,

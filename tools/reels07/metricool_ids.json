@@ -25,9 +25,10 @@
    "ig_uuid": "-2910004290076196536",
    "zeit": "2026-12-06T07:00",
    "hinweis": "Fr 4.12., 14:12 eingeplant, mit Untertiteln (Kev 13:59 „Sieht gut aus“, 14:06 „schon Sonntag morgens“)",
-   "short": 454110754,
+   "short": 454545081,
    "short_uuid": "248152723867388932",
-   "short_zeit": "2026-12-11T19:00"
+   "short_zeit": "2026-12-06T19:00",
+   "short_hinweis": "am 4.12., 19:25 von Fr 11.12. vorgezogen (alte id 454110754)"
   },
   "Kokosmakronen": {
    "fb": 454099401,

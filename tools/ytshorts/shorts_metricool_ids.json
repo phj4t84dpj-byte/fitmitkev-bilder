@@ -5,13 +5,14 @@
  "MarmorBowl 30.11. 19:00": 447815213,
  "CheeseburgerKuchen 4.12. 19:00": 447816822,
  "Quarkbaellchen 5.12. 19:00": 447817019,
- "Nussecken 6.12. 19:00": 447817271,
  "DoenerKartoffeln 7.12. 19:00": 447817650,
  "Mutzen 8.12. 19:00": 447932653,
  "SpekKaeseBowl 9.12. 19:00": 447932876,
  "ZimtschneckenBowl 10.12. 19:00": 447933177,
- "LotusTiramisu 11.12. 19:00": 454110754,
  "Kokosmakronen 12.12. 19:00": 454111021,
+ "LotusTiramisu 6.12. 19:00": 454545081,
+ "Nussecken 11.12. 19:00": 454544890,
  "regel": "Höchstens 1 KI-Short pro Tag, 19:00 (Kev 30.11., 16:20). Neue Rezept-Reels reihen sich hinten an.",
- "offen": "Die 07-Uhr-Reels der Woche 4.–7.12. (Kalter Hund mit Skyr, Zimtsterne aus Haferflocken, Omas Gewürzkuchen, Lebkuchen vom Blech) stehen noch nicht in der Reihe; YouTube-Titel und -Texte fehlen. Anhängen ab So 13.12."
+ "offen": "Die 07-Uhr-Reels der Woche 4.–7.12. (Kalter Hund mit Skyr, Zimtsterne aus Haferflocken, Omas Gewürzkuchen, Lebkuchen vom Blech) stehen noch nicht in der Reihe; YouTube-Titel und -Texte fehlen. Anhängen ab So 13.12.",
+ "tausch_0412": "Fr 4.12.2026, 19:25: Lotus-Tiramisu von Fr 11.12. auf So 6.12. vorgezogen, Nussecken von So 6.12. auf Fr 11.12. (Kev 19:21 „Ok super“ auf die Frage, ob das Lotus-Short nach vorn soll). uuids unverändert: Lotus 248152723867388932, Nussecken 2040523724504056307. Alte ids 454110754 und 447817271."
 }

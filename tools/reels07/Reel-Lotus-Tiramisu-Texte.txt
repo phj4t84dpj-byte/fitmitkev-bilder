@@ -1,4 +1,4 @@
-REEL – Lotus-Tiramisu aus der Form (mit Untertiteln), eingeplant Sonntag 6.12., 07:00 (Facebook und Instagram); YouTube-Short Freitag 11.12., 19:00
+REEL – Lotus-Tiramisu aus der Form (mit Untertiteln), eingeplant Sonntag 6.12., 07:00 (Facebook und Instagram); YouTube-Short Sonntag 6.12., 19:00
 
 Facebook (mit Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/folgen2/LotusTiramisu_untertitel_folgen.mp4
 Instagram (ohne Folgen-Ende): https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels07/LotusTiramisu_untertitel.mp4
