@@ -1,0 +1,19 @@
+G114 – Montag 7.12.2026, Hauptseite FitMitKev
+=============================================
+22 Beiträge wie am Samstag: 20 Rezepte (19 süß + 12:20 ein herzhafter Weihnachtsmarkt-Klassiker), Mehrwert 17:45, Buch-Rezept 20:15.
+
+In diesem Ordner gebaut (g114_posts.json, 21 Beiträge):
+- 10 Varianten der Treffer: Spekulatius-Käsekuchen ohne Boden, Schokokuchen ohne Mehl und Butter, Selterskuchen, Rocher-Kuchen, Kalter Hund mit Spekulatius,
+  Gewürzkuchen mit Zimtguss, Spritzkuchen ohne Fritteuse, Nougat-Spitzbuben, Schoko-Zimtsterne aus Haferflocken, Handbrot mit Champignons und Käse (12:20, herzhaft).
+- 4 komplett neue Rezepte: Rotkäppchenkuchen (Test 11:00), Buttermilchkuchen mit Kokos, Magenbrot, Puddingbrezeln.
+- 5 Wiederholer mit neuem Foto und neuem Schriftzug (zuletzt am oder vor dem 23.11.): Kokos-Wölkchen (g100), Nussecken (g94), Rumkugeln (g92),
+  Zupfkuchen (g102), Spritzgebäck (g93). Die Intros sind ohne die frühere Formulierung zur Süße neu gefasst.
+- Mehrwert MW15 Lebkuchen-Check (tools/mw/mw15_board.py, mehrwert/MW15-Lebkuchen*.{jpg,txt}; Quellen im Skript-Kopf).
+- Buch-Rezept Hackbraten mit Käsekern (wortgleich aus „Wohlfühlküche in leicht“, Werte fest: fix; herzhaft, weil das Buch nur herzhafte Rezepte hat).
+Schon vorher eingeplant und NICHT in g114_posts.json: 13:00 Apfel-Zimt-Kuchen nach Amish-Art (tools/us1).
+Noch offen für Montag: Reel 18:00 (im Plan: Kokosmakronen), mit Untertiteln (erster Tag des Untertitel-Tests).
+
+Ablauf und Werkzeuge wie in tools/g113/LIESMICH.txt (Arbeitsordner /home/claude/ws/g114).
+Kleiner gesetzt (s=0.70, dy=-25 in prep.py), damit links Luft zum Vorher-Nachher-Foto bleibt: Rocher-Kuchen, Kalter Hund, Handbrot, Puddingbrezeln, Gewürzkuchen.
+Schokokuchen: Das Foto zeigt Mandelblättchen auf dem Guss, deshalb stehen sie im Rezept (1 EL zum Bestreuen).
+Eingeplant wird erst nach Kevs Go; die Metricool-IDs kommen dann in metricool_ids.json.

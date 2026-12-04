@@ -1,0 +1,186 @@
+{
+ "keys": [
+  "SpekKaese",
+  "SchokoOhneMehl",
+  "Selterskuchen",
+  "RocherKuchen",
+  "KalterHundSpek",
+  "GewuerzZimtguss",
+  "Buttermilchkuchen",
+  "Rotkaeppchen",
+  "Spritzkuchen",
+  "Puddingbrezel",
+  "NougatSpitzbuben",
+  "Magenbrot",
+  "SchokoZimtsterne",
+  "HandbrotChampignon",
+  "HackbratenBuch",
+  "KokosWoelkchen",
+  "Nussecken",
+  "Rumkugeln",
+  "Zupfkuchen",
+  "Spritzgebaeck"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A tall round German baked cheesecake without crust on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, a smooth golden brown baked top generously sprinkled with coarse light brown speculoos cookie crumbs and decorated with four halves of thin flat rectangular speculoos cookies with a relief pattern, one tall slice cut out and lying on a small white plate in front showing a thick creamy pale beige filling with tiny brown spice specks all the way down, no crust, no base layer. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round dark brown chocolate almond cake about 5 cm tall on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, the top covered with a glossy dark chocolate glaze running slightly over the edge, one slice cut out and lying on a small white plate in front showing the moist dark brown crumb from the side, three small pieces of dark chocolate beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular fluffy pale golden yellow sponge sheet cake on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, cut into squares, covered with a thin white lemon icing glaze and a few colorful sugar sprinkles, one square piece on a small white plate in front clearly showing the tall fluffy pale yellow crumb from the side, half a lemon and a small plain glass of sparkling water beside the board. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular baking tray lined with baking paper with a chocolate hazelnut sheet cake seen from above at a 45 degree angle, the whole tray fully visible with empty table space left and right of it, a dark chocolate sponge base, a thick light brown nougat cream layer on top, sprinkled with chopped roasted hazelnuts and thin glossy dark chocolate stripes, cut into neat squares, two squares on a small white plate in front clearly showing the dark sponge and the thick light brown cream layer from the side, a few whole hazelnuts beside the plate, no wrapped pralines, no gold foil. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A loaf-shaped no-bake chocolate biscuit cake (German Kalter Hund) on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, several slices cut in front clearly showing many thin horizontal layers alternating thin light brown speculoos biscuits and dark chocolate cream from the side, one slice lying flat on a small white plate, three thin flat rectangular speculoos cookies with a relief pattern lying beside the board. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular dark brown spice sheet cake on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, covered with a white icing glaze and sprinkled with toasted golden flaked almonds, cut into squares, one square piece on a small white plate in front showing the moist dark brown crumb and the white glaze from the side, two cinnamon sticks beside the board. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular baking tray lined with baking paper with a German buttermilk sheet cake seen from above at a 45 degree angle, the whole tray fully visible with empty table space left and right of it, a golden brown toasted shredded coconut crust on top, cut into squares, two pieces on a small white plate in front clearly showing the fluffy pale yellow crumb and the golden coconut crust from the side, a small bowl of white shredded coconut beside the tray. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round cake on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, the top covered with a smooth glossy bright red jelly glaze, one slice cut out and lying on a small white plate in front clearly showing the layers from the side: a marbled light and dark sponge base with dark red sour cherries in it, a thick white quark cream layer and a thin glossy red jelly layer on top, a small bowl of dark red sour cherries beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Eight golden brown ring-shaped choux pastry crullers (German Spritzkuchen) with a clearly visible ridged star-nozzle pattern, the tops covered with a thin translucent white sugar glaze, on a white plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, one ring lying on the table in front torn open showing a light airy hollow inside, half a lemon beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Six golden brown soft sweet pretzel-shaped pastries (German Puddingbrezeln), the three openings of each pretzel filled with thick smooth yellow vanilla custard, brushed with a thin white sugar glaze, on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, one pretzel in front torn open showing the soft white crumb and the yellow custard. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A white plate with round German sandwich Christmas cookies seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, light golden shortbread sandwich cookies dusted with white powdered sugar, each with a small star-shaped cutout in the middle showing smooth brown hazelnut nougat cream, three cookies lying on the table in front, one of them broken in half showing the brown nougat filling, a few whole hazelnuts beside the plate, no jam. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 11,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A white plate piled high with small diamond-shaped pieces of soft dark brown gingerbread (German Magenbrot) completely coated in a thin glossy dark cocoa sugar glaze, seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, a few pieces lying on the table in front, one broken in half showing a soft dark brown crumb inside, two cinnamon sticks beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 12,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Homemade chocolate cinnamon star cookies: dark brown six-pointed star-shaped cookies, each covered with a smooth white icing glaze on top, arranged on a white plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, a few stars lying on the table in front, one of them broken in half showing a dark brown inside, a small heap of rolled oats and two cinnamon sticks beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 13,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Rustic oblong hand-sized stuffed bread rolls (German Handbrot from the Christmas market) on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, golden brown crust lightly dusted with flour, one bread torn open in front showing lots of melted stretchy golden cheese and browned sliced mushrooms inside, each bread topped with a small spoonful of white sour cream and chopped green chives, no ham. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 14,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A golden brown baked meatloaf on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, the top glazed with a thin reddish-brown tomato crust, three thick slices cut in front clearly showing a core of melted pale yellow cheese in the middle of each slice, the cheese slightly oozing out, plain and simple. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 15,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Many small round snow-white coconut cookies, each a soft slightly domed mound with a rough surface of fine white shredded coconut, lightly dusted with white powdered sugar, arranged on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, three cookies lying on the table in front, one of them broken in half showing the soft moist white crumb, a small bowl of white shredded coconut beside the board, no chocolate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 16,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Triangular German nut corner pastries (Nussecken) arranged on a white plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, each with a thin shortcrust base, a thin layer of apricot jam and a thick golden brown caramelized chopped hazelnut topping, two corners of each triangle dipped in glossy dark chocolate, one triangle lying on the table in front showing the layers from the side, a few whole hazelnuts beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 17,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Many small round homemade chocolate rum balls rolled in white desiccated coconut, arranged in a small pyramid on a white plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, three balls on the table in front, one of them cut in half showing a dark brown moist inside, a small bowl of desiccated coconut beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 18,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A whole round Russian Zupfkuchen cake on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, the top showing a pale yellow baked cheesecake surface with many irregular dark chocolate dough patches scattered over it and a dark chocolate rim, one slice cut out and lying on a small white plate in front showing the thick creamy white cheesecake filling on a dark chocolate base from the side. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 19,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "German piped butter cookies (Spritzgebäck) in S-shapes and short straight sticks with a clearly visible ridged star-nozzle pattern, pale golden, one end of each cookie dipped in glossy dark chocolate, lying in rows on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, three cookies on the table in front, a small white bowl of melted dark chocolate beside the board. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  }
+ ]
+}
