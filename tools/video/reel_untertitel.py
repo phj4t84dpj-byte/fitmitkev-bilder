@@ -14,7 +14,13 @@
 # auf der reinen Sprachaufnahme ("voice", ohne Musik) – Whisper-Zeiten waren zu ungenau.
 # Mit "voice" wird umgerechnet wie in reel_ton.py: Video-Zeit = 0,3 s + Stimm-Zeit / Tempo.
 # env JOBS = JSON [{"name":..., "video":url, "voice":url|null, "text":"Sprechertext mit Ziffern", "ziel":"ordner"}]
-# env FONT = URL einer TTF-Schrift. Ergebnis: <ziel>/<name>_untertitel.mp4
+# env FONT = URL einer TTF-Schrift. Ergebnis: <ziel>/<name>_untertitel.mp4 und <ziel>/<name>_untertitel_check.jpg (4 Standbilder).
+# Stil (env, je Job mit "groesse"/"hoehe"/"gelb" überschreibbar):
+#   GROESSE = Schriftgröße als Anteil der Videobreite (Standard 0.088 = groß wie beim Döner-Reel)
+#   HOEHE   = Mitte der Untertitel als Anteil der Videohöhe (Standard 0.60)
+#   GELB    = "zahlen" (Standard: jede Zahl gelb) oder "kalorien" (nur die Zahl direkt vor „Kalorien“/„kcal“)
+# Untertitel-Test ab Mo 7.12.2026 (claude/reel-learnings.md): GROESSE 0.068, HOEHE 0.75, GELB kalorien.
+# Unterkante unter 80 % der Höhe halten: darunter liegen bei Facebook und Instagram Name und Beitragstext.
 import os, re, json, subprocess, difflib, requests
 from PIL import Image, ImageDraw, ImageFont
 import imageio_ffmpeg
@@ -119,11 +125,13 @@ def ausrichten(text, pfad, dauer_video=None):
     return words
 
 
-def bild(woerter, pfad, W, font):
-    """Ein Stück als transparentes PNG (weiß mit schwarzem Rand, Zahlen gelb), bei Bedarf zweizeilig."""
+def bild(woerter, pfad, W, font, gelb=None):
+    """Ein Stück als transparentes PNG (weiß mit schwarzem Rand, gelbe Wörter laut gelb), bei Bedarf zweizeilig."""
+    if gelb is None:
+        gelb = [bool(re.search(r"\d", w)) for w in woerter]
     zeilen, cur = [], []
-    for w in woerter:
-        test = " ".join(cur + [w])
+    for w in zip(woerter, gelb):
+        test = " ".join([c[0] for c in cur] + [w[0]])
         if cur and font.getlength(test) * 1.04 > W * 0.9:
             zeilen.append(cur); cur = [w]
         else:
@@ -132,16 +140,27 @@ def bild(woerter, pfad, W, font):
     lh = int(font.size * 1.18)
     img = Image.new("RGBA", (W, lh * len(zeilen) + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     for zi, z in enumerate(zeilen):
-        breite = sum(font.getlength(w) for w in z) + font.getlength(" ") * 1.6 * (len(z) - 1); x = (W - breite) / 2; y = 20 + zi * lh
-        for w in z:
-            farbe = GELB if re.search(r"\d", w) else WEISS
+        breite = sum(font.getlength(w) for w, _ in z) + font.getlength(" ") * 1.6 * (len(z) - 1); x = (W - breite) / 2; y = 20 + zi * lh
+        for w, g in z:
+            farbe = GELB if g else WEISS
             d.text((x, y), w, font=font, fill=farbe, stroke_width=max(4, font.size // 9), stroke_fill=(0, 0, 0))
             x += font.getlength(w) + font.getlength(" ") * 1.6
     img.save(pfad)
     return img.size[1]
 
 
-def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None):
+def gelbe(toks, modus):
+    """Welche Wörter gelb werden: alle Zahlen oder nur die Zahl direkt vor „Kalorien“/„kcal“."""
+    out = []
+    for i, t in enumerate(toks):
+        zahl = bool(re.search(r"\d", t))
+        if modus == "kalorien":
+            zahl = zahl and i + 1 < len(toks) and norm(toks[i + 1]).startswith(("kalorien", "kcal"))
+        out.append(zahl)
+    return out
+
+
+def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None, groesse=0.088, hoehe_anteil=0.60, gelb="zahlen", check=None):
     info = subprocess.run([FF, "-i", video], capture_output=True, text=True).stderr
     h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info).groups(); dauer = int(h) * 3600 + int(m) * 60 + float(s)
     W, H = map(int, re.search(r", (\d{3,4})x(\d{3,4})", info).groups())
@@ -150,14 +169,16 @@ def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None):
     print("Wörter:", " ".join(f"{w['w']}@{w['s']:.2f}" for w in words), flush=True)
     toks, teile = stuecke(text)
     st, letzt = zeiten(toks, words, dauer)
-    font = ImageFont.truetype(fontpfad, int(W * 0.088))
-    eingaben, filt, vor = [], [], "[0:v]"
+    font = ImageFont.truetype(fontpfad, int(W * groesse)); farben = gelbe(toks, gelb)
+    print(f"Stil: Schrift {font.size} px, Mitte bei {hoehe_anteil:.0%}, gelb = {gelb}", flush=True)
+    eingaben, filt, vor, proben = [], [], "[0:v]", []
     for k, idx in enumerate(teile):
         a = st[idx[0]]
         b = st[teile[k + 1][0]] if k + 1 < len(teile) else min(dauer - 0.05, letzt + 0.6)
         b = max(b, a + 0.35)
-        hoehe = bild([toks[i] for i in idx], f"u{k}.png", W, font)
-        y = int(H * 0.60 - hoehe / 2)
+        hoehe = bild([toks[i] for i in idx], f"u{k}.png", W, font, [farben[i] for i in idx])
+        y = int(H * hoehe_anteil - hoehe / 2)
+        proben.append(((a + b) / 2, any(farben[i] for i in idx)))
         print(f"  {a:5.2f}–{b:5.2f}  {' '.join(toks[i] for i in idx)}", flush=True)
         eingaben += ["-i", f"u{k}.png"]
         nach = f"[v{k}]"
@@ -166,6 +187,19 @@ def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None):
     ff("-i", video, *eingaben, "-filter_complex", ";".join(filt), "-map", vor, "-map", "0:a",
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "copy",
        "-movflags", "+faststart", aus)
+    if check and proben:
+        # Prüfbogen: erstes Stück, eines aus der Mitte, das mit der gelben Zahl (sonst vorletztes), letztes
+        gelbes = [t for t, g in proben if g]
+        zeitpunkte = [proben[0][0], proben[len(proben) // 2][0], (gelbes[-1] if gelbes else proben[-2][0]), proben[-1][0]]
+        ims = []
+        for n, t in enumerate(zeitpunkte):
+            ff("-ss", f"{t:.2f}", "-i", aus, "-frames:v", "1", "-vf", "scale=540:-2", f"c{n}.jpg")
+            ims.append(Image.open(f"c{n}.jpg").convert("RGB"))
+        w, h = ims[0].size; bogen = Image.new("RGB", (w * len(ims) + 10 * (len(ims) - 1), h), "white")
+        for n, im in enumerate(ims):
+            bogen.paste(im, (n * (w + 10), 0))
+        ImageDraw.Draw(bogen).line([(0, int(h * 0.80)), (bogen.size[0], int(h * 0.80))], fill=(255, 0, 0), width=2)  # 80-%-Linie
+        bogen.save(check, quality=90)
 
 
 if __name__ == "__main__":
@@ -177,8 +211,13 @@ if __name__ == "__main__":
         stimme = None
         if j.get("voice"):
             lade(j["voice"], "s.audio"); stimme = "s.audio"
-        untertitel("v.mp4", j["text"], "out.mp4", stimme=stimme)
+        untertitel("v.mp4", j["text"], "out.mp4", stimme=stimme, check="check.jpg",
+                   groesse=float(j.get("groesse") or os.environ.get("GROESSE") or 0.088),
+                   hoehe_anteil=float(j.get("hoehe") or os.environ.get("HOEHE") or 0.60),
+                   gelb=j.get("gelb") or os.environ.get("GELB") or "zahlen")
         if os.environ.get("DRY"):
             continue
         api.upload_file(path_or_fileobj="out.mp4", path_in_repo=f"{j['ziel']}/{n}_untertitel.mp4", repo_id=REPO, repo_type="dataset")
+        if os.path.exists("check.jpg"):
+            api.upload_file(path_or_fileobj="check.jpg", path_in_repo=f"{j['ziel']}/{n}_untertitel_check.jpg", repo_id=REPO, repo_type="dataset")
         print("OK", n, flush=True)
