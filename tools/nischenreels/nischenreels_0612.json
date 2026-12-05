@@ -1,0 +1,34 @@
+[
+ {
+  "key": "KH_KalterHund",
+  "seite": "Kuchenherz",
+  "blog": "7766090",
+  "stimme": "Soraya 5c1d2f7f-cdb4-5b1d-bca9-156439e3275e (text2speech_v2, variant elevenlabs, voice_type preset)",
+  "titel": "Omas Kalter Hund in 15 Sekunden",
+  "zeit": "2026-12-06T18:45:00",
+  "video_job": "e77bcca8-8300-4fb6-b380-8b9e59fe1933",
+  "voice_job": "43e2bf60-982f-4da8-8151-247754921262 (21 Wörter = 13,36 s, Tempo 1,0)",
+  "musik": "Mutzen_musik.mp4",
+  "video_einstellung": "seedance_2_5, 9:16, 480p, 15 s, 45 Credits (Trend-Format: Anschneiden und Querschnitt, Schichten, glatt streichen, ganzer Kuchen als Schleife)",
+  "video_prompt": "Vertical 9:16 handheld smartphone food video filmed in a real home kitchen, bright natural daylight from a window, light wooden countertop, close-up shots, authentic unpolished look, realistic, appetizing. No people visible; kitchen tools enter from the edge of the frame, at most the tip of one hand at the very edge of the frame, short natural unpolished fingernails, no rings. 0-4s HOOK: a rectangular loaf-shaped no-bake chocolate biscuit cake (German Kalter Hund) stands on a wooden cutting board, smooth dark chocolate on the outside; a large kitchen knife comes in from the right edge and cuts a thick slice off the front end, the slice falls flat onto the board with the cut side up, the cut side clearly shows many thin horizontal layers of pale golden butter biscuits alternating with dark chocolate, shown close to the camera. 4-6s: top-down view of an empty metal loaf pan lined with baking paper; melted glossy dark chocolate cream is poured from a small saucepan that enters from the frame edge and covers the bottom of the pan. 6-9s: the same pan, on the chocolate lies a neat single layer of plain rectangular pale golden butter biscuits with a completely blank flat top; more melted chocolate is poured over the biscuits from the saucepan in a thick glossy ribbon until they are covered. 9-12s: a new neat layer of the same plain biscuits lies in the pan, the last melted chocolate is poured over it and spread mirror-smooth with a small offset spatula that comes in from the edge. 12-15s: the finished untouched loaf-shaped chocolate biscuit cake as in the first shot, whole and uncut on the wooden cutting board, the kitchen knife slowly approaches the front end and stops just above it, hold. In the last 3 seconds the cake fills the lower two thirds of the frame and the top third is plain softly blurred bright kitchen background. No text, no logos, no packaging, no brand names, no labels, no lettering or embossing on the biscuits, no decoration on top of the cake, no sprinkles, no powdered sugar, no fruit, no mint leaves, no drinking glasses, no faces.",
+  "sprecher": "So sieht Kindheit aus... Kalter Hund wie bei Oma. Schokolade schmelzen, Butterkekse einschichten... und über Nacht kalt stellen. Ganz ohne Backen.",
+  "text": "Omas Kalter Hund in 15 Sekunden 😍 Knackige Butterkekse und zarte Schokolade, Schicht für Schicht – wie früher auf jedem Kindergeburtstag.\n\nRezept im 1. Kommentar ⤵️\n\n#kalterhund #kekskuchen #ohnebacken #omasrezepte #kuchenherz",
+  "fc": "Omas Kalter Hund\n\nKnackige Butterkekse und zarte Schokolade, Schicht für Schicht in der Kastenform: Kalter Hund, auch Kalte Schnauze oder Kekskuchen genannt, stand früher auf jedem Kindergeburtstag. Ganz ohne Backen, nur Geduld braucht er: Über Nacht wird er im Kühlschrank schnittfest.\n\nZutaten (Kastenform 25 cm, ca. 15 Scheiben):\n• 300 g Zartbitterschokolade\n• 200 g Vollmilchschokolade\n• 250 ml Schlagsahne\n• 100 g Kokosfett\n• 1 Päckchen Vanillezucker\n• ca. 250 g Butterkekse\n\nSo geht's:\n1. Eine Kastenform (25 cm) mit Backpapier auslegen. Die Schokolade grob hacken.\n2. Sahne und Kokosfett in einem Topf erhitzen, bis das Fett geschmolzen ist. Vom Herd nehmen, Schokolade und Vanillezucker dazugeben und rühren, bis eine glatte Creme entsteht.\n3. Den Boden der Form dünn mit Schokocreme bedecken, eine Schicht Butterkekse darauflegen und wieder mit Creme bedecken. So weiterschichten, bis alles verbraucht ist. Die letzte Schicht ist Schokocreme, mit einem Spatel glatt streichen.\n4. Mindestens 6 Stunden, am besten über Nacht, kalt stellen. Am Backpapier aus der Form heben und mit einem scharfen Messer in Scheiben schneiden.\n\nZeit: ca. 25 Min. + Kühlzeit\n\nGuten Appetit! 😋\n\nKalter Hund, Kalte Schnauze oder Kekskuchen: Wie heißt er bei euch?",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0612/folgen2/KH_KalterHundh_folgen.mp4",
+  "voiceover": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0612/KH_KalterHund_voiceover.mp4",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0612/KH_KalterHund.mp4",
+  "pruefboegen": [
+   "nischenreels0612/KH_KalterHund_bogen15.jpg",
+   "nischenreels0612/folgen2/KH_KalterHundh_folgen_check.jpg"
+  ],
+  "hf_jobs": {
+   "bogen": "6b13bf5c5f905d980059901c",
+   "ton": "6b13bf60dccc34da9451bc4a",
+   "folgen_hoch": "6b13c14ddccc34da9451c352",
+   "folgen_normal (nicht benutzt, Karte lag am Messerrücken)": "6b13c0645f905d980059943d"
+  },
+  "kosten": "Video 45 Credits, laut Higgsfield vollständig aus dem „Seedance cashback“ bezahlt (Cashback danach 165); Stimme rund 1 Credit.",
+  "status": "gebaut Sa 5.12.2026, 08:33–08:52; Kev um 11 Uhr gezeigt, NICHT eingeplant (wartet auf Go)",
+  "hinweis": "Prüfbogen 5.12.: Einstieg ohne Hand (Messer schneidet eine Scheibe ab, Querschnitt mit vielen Keksschichten). Die Kekse in der Form sind länglich mit runden Ecken (wie flache Löffelbiskuits) statt rechteckiger Butterkekse; ohne Schrift, ohne Prägung. Bei etwa Sekunde 11 hält kurz eine Hand vom rechten Rand den Spatel (eine Hand, angeschnitten). Kev beim Zeigen genannt. Neu erzeugen nur auf seinen Wunsch."
+ }
+]
