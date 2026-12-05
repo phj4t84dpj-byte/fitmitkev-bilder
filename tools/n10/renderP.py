@@ -17,7 +17,7 @@ XMP='''<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="
 HEART='<svg viewBox="0 0 32 29" width="40" height="36"><path d="M16 28 C 6 20, 0 14, 0 8 C 0 3.5, 3.5 0, 8 0 C 11.5 0, 14.5 2, 16 5 C 17.5 2, 20.5 0, 24 0 C 28.5 0, 32 3.5, 32 8 C 32 14, 26 20, 16 28 Z" fill="#d32f2f"/></svg>'
 LINE=42   # Linienabstand des Blocks (px)
 # Foto: unten bündig, zentriert, verkleinert (s) und nach unten geschoben (dy, schneidet unten ab), damit das Gericht unter dem Zettel liegt
-GEO={}
+GEO={'KHStutenkerl':dict(dy=120)}   # Foto tiefer, damit kein Kopf unter dem Zettel verschwindet
 def geo(key):
     g=dict(s=0.92,dy=40,dx=0); g.update(GEO.get(key,{})); w=1080*g['s']; h=1350*g['s']
     return w,h,(1080-w)/2+g['dx'],1350-h+g['dy']

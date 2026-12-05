@@ -23,7 +23,7 @@ PH=(" The basket is the square pull-out drawer basket of a modern matte black ai
 
 # =============================== KUCHENHERZ (So 6.12.) ===============================
 P('KH',0,0,'KHStutenkerl','Omas Stutenkerle','Stutenkerle',['Zum Nikolaus!','Fluffiger Hefeteig!','Wie früher!'],
- ['500 g Mehl','1 Würfel frische Hefe (42 g)','250 ml lauwarme Milch','80 g Zucker','80 g weiche Butter','1 Ei','1 Prise Salz'],
+ ['500 g Mehl','1 Würfel Hefe (42 g)','250 ml lauwarme Milch','80 g Zucker','80 g weiche Butter','1 Ei','1 Prise Salz'],
  ['Zum Bestreichen: 1 Eigelb, 2 EL Milch','Zum Verzieren: Rosinen'],
  '6 Stück','ca. 45 Minuten + 1 Std. 15 Min. Gehzeit',
  'Am Nikolaustag gehört er auf den Teller: der Stutenkerl aus fluffigem, süßem Hefeteig, je nach Gegend auch Weckmann genannt. Mit Rosinenaugen und goldbraun gebacken, so wie früher vom Bäcker.',
@@ -47,11 +47,11 @@ P('KH',0,1,'KHSchwarzWeiss','Omas Schwarz-Weiß-Gebäck','Schwarz-Weiß-Gebäck'
 
 # =============================== OMAS KOCHTOPF (So 6.12.) ===============================
 P('OK',0,0,'OKSchmorbraten','Omas Rinderschmorbraten mit Rotkohl und Klößen','Schmorbraten',['Der Sonntagsbraten!','Butterzart geschmort!','Mit viel Soße!'],
- ['1,2 kg Rinderbraten (Schulter oder Keule)','2 Zwiebeln, 2 Karotten','150 g Knollensellerie','2 EL Tomatenmark','250 ml Rotwein','500 ml Rinderbrühe','2 Lorbeerblätter','2 EL Butterschmalz'],
+ ['1,2 kg Rinderbraten','2 Zwiebeln, 2 Karotten','150 g Knollensellerie','2 EL Tomatenmark','250 ml Rotwein','500 ml Rinderbrühe','2 Lorbeerblätter','2 EL Butterschmalz'],
  ['Salz, Pfeffer, 1 EL Speisestärke','Dazu: Rotkohl und Kartoffelklöße'],
  '6 Portionen','ca. 3 Stunden',
  'Sonntags roch es bei Oma schon morgens nach Braten: Rindfleisch, stundenlang geschmort, bis es von der Gabel fällt, dazu eine dunkle Soße, Rotkohl und Klöße. Ein Essen, für das sich die ganze Familie gern an den Tisch setzt.',
- ['Das Fleisch trocken tupfen, kräftig salzen und pfeffern. Butterschmalz in einem Bräter erhitzen, den Braten rundherum dunkel anbraten und herausnehmen.',
+ ['Das Fleisch (am besten aus Schulter oder Keule) trocken tupfen, kräftig salzen und pfeffern. Butterschmalz in einem Bräter erhitzen, den Braten rundherum dunkel anbraten und herausnehmen.',
   'Zwiebeln, Karotten und Sellerie grob würfeln und im Bratfett anrösten. Das Tomatenmark kurz mitrösten, mit Rotwein ablöschen und einkochen lassen.',
   'Brühe und Lorbeer dazugeben, das Fleisch wieder einlegen und zugedeckt bei 160 °C Ober-/Unterhitze im Ofen etwa 2,5 Stunden schmoren. Zwischendurch einmal wenden.',
   'Den Braten herausnehmen und warm halten. Die Soße durch ein Sieb gießen, aufkochen und mit der in etwas kaltem Wasser angerührten Stärke binden. Das Fleisch in Scheiben schneiden und mit Soße, Rotkohl und Klößen servieren.'],
@@ -60,12 +60,12 @@ P('OK',0,0,'OKSchmorbraten','Omas Rinderschmorbraten mit Rotkohl und Klößen','
 
 # =============================== HEISSLUFTHELD (So 6.12.) ===============================
 H(0,0,'HHToastHawaii','Toast Hawaii aus dem Airfryer','Wie früher bei Oma:',['TOAST HAWAII','AUS DEM AIRFRYER'],
- [Z('4 Scheiben','Toastbrot','toastbrot'),Z('4 Scheiben','Kochschinken','kochschinken'),Z('4 Scheiben','Ananas (Dose)','ananas'),Z('4 Scheiben','Käse (z. B. Gouda)','kaesescheiben'),Z('1 EL','Butter','butter')],['4 Cocktailkirschen','Etwas Paprikapulver zum Bestreuen'],
+ [Z('4 Scheiben','Toastbrot','toastbrot'),Z('4 Scheiben','Kochschinken','kochschinken'),Z('4 Scheiben','Käse (z. B. Gouda)','kaesescheiben'),Z('4 Scheiben','Ananas (Dose)','ananas'),Z('1 EL','Butter','butter')],['4 Cocktailkirschen','Etwas Paprikapulver zum Bestreuen'],
  '4 Stück (2 Portionen)','ca. 10 Minuten',
  'Der Klassiker aus Omas Küche, nur schneller: Toast Hawaii wird im Airfryer in fünf Minuten goldbraun, der Käse zieht Fäden und das Brot bleibt unten knusprig. Ganz ohne den Ofen vorzuheizen.',
  ['Die Toastscheiben dünn mit Butter bestreichen. Die Ananasscheiben gut abtropfen lassen und trocken tupfen.',
-  'Jede Scheibe Toast mit Schinken, einer Ananasscheibe und einer Scheibe Käse belegen.',
-  'Die Toasts nebeneinander in den Korb legen (je nach Größe in zwei Runden) und im Airfryer bei 180 °C 5–6 Minuten backen, bis der Käse geschmolzen und leicht gebräunt ist. Tipp: Hebt der Luftstrom den Käse an, mit einem Zahnstocher feststecken.',
+  'Jede Scheibe Toast mit Schinken, einer Scheibe Käse und obenauf einer Ananasscheibe belegen. So hält die Ananas den Käse fest und der Luftstrom weht ihn nicht weg.',
+  'Die Toasts nebeneinander in den Korb legen (je nach Größe in zwei Runden) und im Airfryer bei 180 °C 5–6 Minuten backen, bis der Käse geschmolzen ist und die Ananas leicht Farbe hat.',
   'Je eine Cocktailkirsche in die Mitte setzen, mit etwas Paprikapulver bestreuen und sofort servieren.'],
  'Toast Hawaii: mit Cocktailkirsche oder ohne?','#toasthawaii #airfryer #heißluftfritteuse #schnellerezepte',
  'A white plate with two Toast Hawaii in the foreground: each is a slice of toasted white bread topped with a slice of cooked ham, a pineapple ring and on top a slice of melted golden-brown bubbly cheese that covers the pineapple and runs over the edges, with one bright red cocktail cherry in the center on top of the cheese. Two more Toast Hawaii with melted cheese lie inside the pulled-out drawer basket. The food is large and close to the camera. Only one single air fryer in the picture, smaller in the background.'+PH)
