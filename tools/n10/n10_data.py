@@ -61,7 +61,7 @@ P('OK',0,0,'OKSchmorbraten','Omas Rinderschmorbraten mit Rotkohl und Klößen','
 # =============================== HEISSLUFTHELD (So 6.12.) ===============================
 H(0,0,'HHToastHawaii','Toast Hawaii aus dem Airfryer','Wie früher bei Oma:',['TOAST HAWAII','AUS DEM AIRFRYER'],
  [Z('4 Scheiben','Toastbrot','toastbrot'),Z('4 Scheiben','Kochschinken','kochschinken'),Z('4 Scheiben','Käse (z. B. Gouda)','kaesescheiben'),Z('4 Scheiben','Ananas (Dose)','ananas'),Z('1 EL','Butter','butter')],['4 Cocktailkirschen','Etwas Paprikapulver zum Bestreuen'],
- '4 Stück (2 Portionen)','ca. 10 Minuten',
+ '4 Stück für 2 Personen','ca. 10 Minuten',
  'Der Klassiker aus Omas Küche, nur schneller: Toast Hawaii wird im Airfryer in fünf Minuten goldbraun, der Käse zieht Fäden und das Brot bleibt unten knusprig. Ganz ohne den Ofen vorzuheizen.',
  ['Die Toastscheiben dünn mit Butter bestreichen. Die Ananasscheiben gut abtropfen lassen und trocken tupfen.',
   'Jede Scheibe Toast mit Schinken, einer Scheibe Käse und obenauf einer Ananasscheibe belegen. So hält die Ananas den Käse fest und der Luftstrom weht ihn nicht weg.',
