@@ -43,7 +43,7 @@ P('KH',0,1,'KHHaselnussmakronen','Omas Haselnussmakronen','Haselnussmakronen',['
   'Mit zwei Teelöffeln kleine Häufchen auf Bleche mit Backpapier (oder auf Backoblaten) setzen und je eine ganze Haselnuss in die Mitte drücken.',
   'Bei 150 °C Ober-/Unterhitze 20–25 Minuten backen. Die Makronen sollen innen noch weich sein und werden beim Auskühlen auf dem Blech fest.'],
  'Makronen: lieber mit Haselnuss oder mit Kokos?','#haselnussmakronen #makronen #plätzchen #weihnachtsbäckerei #omasrezepte',
- 'Many German hazelnut macaroons (Haselnussmakronen), small rustic light brown mounds each topped with one whole hazelnut, piled on a vintage plate, a few lying on the cloth in front.'+PZ)
+ 'Many rustic German Christmas hazelnut meringue cookies (Haselnussmakronen): small irregular craggy mounds of baked ground-hazelnut meringue with a matte, cracked light brown surface, each with one whole hazelnut pressed into the top and each sitting on a small round white wafer paper, piled on a vintage plate, a few lying on the cloth in front. They are single rough mounds, not French macarons: no sandwich cookies, no filling, no smooth shiny shells.'+PZ)
 
 # =============================== OMAS KOCHTOPF (Mo 7.12.) ===============================
 P('OK',0,0,'OKSpinatEi','Omas Rahmspinat mit Spiegelei und Salzkartoffeln','Spinat mit Ei',['Wie in der Kindheit!','In 25 Minuten fertig!','Nur wenige Zutaten!'],
@@ -56,7 +56,7 @@ P('OK',0,0,'OKSpinatEi','Omas Rahmspinat mit Spiegelei und Salzkartoffeln','Spin
   'Die Sahne einrühren, 3–4 Minuten cremig einkochen und kräftig mit Salz, Pfeffer und frisch geriebenem Muskat abschmecken.',
   'Die Eier in der restlichen Butter zu Spiegeleiern braten. Spinat, Kartoffeln und Spiegeleier zusammen anrichten.'],
  'Spinat mit Ei: geliebt oder als Kind gehasst?','#spinat #spiegelei #hausmannskost #kindheit #omasrezepte',
- 'A vintage plate with creamy green spinach, two fried eggs sunny side up with bright yellow yolks on top, and peeled boiled potatoes next to it.'+PZ)
+ 'A vintage plate with a large portion of smooth creamy pureed green creamed spinach (German Rahmspinat, saucy and finely chopped, no whole leaves), two fried eggs sunny side up with bright yellow yolks on top of the spinach, and three peeled pale yellow boiled potatoes without skin next to it.'+PZ)
 
 # =============================== HEISSLUFTHELD (Mo 7.12.) ===============================
 H(0,0,'HHGnocchi','Knusprige Gnocchi aus dem Airfryer','Außen kross, innen weich:',['KNUSPRIGE GNOCCHI','AUS DEM AIRFRYER'],
@@ -67,4 +67,4 @@ H(0,0,'HHGnocchi','Knusprige Gnocchi aus dem Airfryer','Außen kross, innen weic
   'In den Korb geben, er sollte nicht zu voll sein, und im Airfryer bei 200 °C 10–12 Minuten backen. Nach der Hälfte der Zeit einmal kräftig schütteln.',
   'Heiß mit dem frisch geriebenen Parmesan bestreuen und sofort servieren.'],
  'Gnocchi: lieber knusprig aus dem Airfryer oder klassisch aus dem Topf?','#gnocchi #airfryer #heißluftfritteuse #schnellerezepte',
- 'A white bowl filled with golden brown crispy roasted gnocchi sprinkled with finely grated parmesan and dried green herbs in the foreground, more crispy gnocchi lie inside the pulled-out drawer basket. The food is large and close to the camera. Only one single air fryer in the picture, smaller in the background.'+PH)
+ 'A white bowl filled with golden brown crispy roasted gnocchi sprinkled with finely grated parmesan and dried green herbs in the foreground, more crispy gnocchi lie inside the black non-stick drawer basket that is pulled out of the air fryer. The food is large and close to the camera. Exactly one air fryer is visible in the whole picture, there is no second appliance anywhere in the background.'+PH)
