@@ -34,24 +34,24 @@ P('KH',0,0,'KHQuarkstollen','Omas Quarkstollen','Quarkstollen',['Ohne Hefe!','Sa
  'Stollen: mit Rosinen oder lieber ohne?','#quarkstollen #stollen #advent #weihnachtsbäckerei #omasrezepte',
  'A German Christmas quark stollen loaf thickly dusted with white powdered sugar on a wooden board, two thick slices cut off and lying in front, showing the moist pale crumb with raisins and chopped almonds.'+PZ)
 P('KH',0,1,'KHHaselnussmakronen','Omas Haselnussmakronen','Haselnussmakronen',['Nur 3 Zutaten!','Außen knusprig!','Innen weich!'],
- ['3 Eiweiß','200 g Zucker','300 g gemahlene Haselnüsse','ca. 40 ganze Haselnüsse'],
- ['1 Prise Salz','ca. 40 Backoblaten (wer mag)'],
+ ['3 Eiweiß','200 g Zucker','300 g gem. Haselnüsse','ca. 40 ganze Haselnüsse'],
+ ['1 Prise Salz','ca. 40 Papierförmchen oder Backoblaten (wer mag)'],
  'ca. 40 Stück, 2 Backbleche','ca. 35 Minuten',
  'Eiweiß, Zucker, Haselnüsse: Mehr braucht es nicht für die Makronen, die auf keinem Plätzchenteller fehlen dürfen. Außen zart knusprig, innen weich und nussig, und in einer halben Stunde fertig.',
  ['Das Eiweiß mit einer Prise Salz steif schlagen. Den Zucker langsam einrieseln lassen und weiterschlagen, bis die Masse glänzt.',
   'Die gemahlenen Haselnüsse vorsichtig unterheben.',
-  'Mit zwei Teelöffeln kleine Häufchen auf Bleche mit Backpapier (oder auf Backoblaten) setzen und je eine ganze Haselnuss in die Mitte drücken.',
+  'Mit zwei Teelöffeln kleine Häufchen auf Bleche mit Backpapier setzen (wer mag: in kleine Papierförmchen oder auf Backoblaten) und je eine ganze Haselnuss in die Mitte drücken.',
   'Bei 150 °C Ober-/Unterhitze 20–25 Minuten backen. Die Makronen sollen innen noch weich sein und werden beim Auskühlen auf dem Blech fest.'],
  'Makronen: lieber mit Haselnuss oder mit Kokos?','#haselnussmakronen #makronen #plätzchen #weihnachtsbäckerei #omasrezepte',
  'Many rustic German Christmas hazelnut meringue cookies (Haselnussmakronen): small irregular craggy mounds of baked ground-hazelnut meringue with a matte, cracked light brown surface, each with one whole hazelnut pressed into the top and each sitting on a small round white wafer paper, piled on a vintage plate, a few lying on the cloth in front. They are single rough mounds, not French macarons: no sandwich cookies, no filling, no smooth shiny shells.'+PZ)
 
 # =============================== OMAS KOCHTOPF (Mo 7.12.) ===============================
-P('OK',0,0,'OKSpinatEi','Omas Rahmspinat mit Spiegelei und Salzkartoffeln','Spinat mit Ei',['Wie in der Kindheit!','In 25 Minuten fertig!','Nur wenige Zutaten!'],
- ['800 g Kartoffeln','600 g Blattspinat (TK)','1 Zwiebel, 1 Knoblauchzehe','150 ml Sahne','4 Eier','2 EL Butter','Muskat, Salz, Pfeffer'],
+P('OK',0,0,'OKSpinatEi','Omas Rahmspinat mit Spiegelei und Kartoffeln','Spinat mit Ei',['Wie in der Kindheit!','In 25 Minuten fertig!','Nur wenige Zutaten!'],
+ ['800 g kleine Kartoffeln','600 g Blattspinat (TK)','1 Zwiebel','1 Knoblauchzehe','150 ml Sahne','4 Eier','2 EL Butter','Muskat, Salz, Pfeffer'],
  [],
  '4 Portionen','ca. 25 Minuten',
  'Spinat, Spiegelei und Kartoffeln: Das Essen, das es früher mindestens einmal in der Woche gab und das bis heute alle am Tisch glücklich macht. Schnell, günstig und mit einem Klecks Sahne im Spinat so cremig wie bei Oma.',
- ['Die Kartoffeln (festkochend) schälen, in Stücke schneiden und in Salzwasser etwa 20 Minuten gar kochen.',
+ ['Die Kartoffeln gründlich waschen (wer mag, schält sie) und in Salzwasser etwa 20 Minuten gar kochen.',
   'Zwiebel und Knoblauch fein würfeln und in 1 EL Butter glasig dünsten. Den gefrorenen Spinat dazugeben und zugedeckt bei mittlerer Hitze auftauen lassen.',
   'Die Sahne einrühren, 3–4 Minuten cremig einkochen und kräftig mit Salz, Pfeffer und frisch geriebenem Muskat abschmecken.',
   'Die Eier in der restlichen Butter zu Spiegeleiern braten. Spinat, Kartoffeln und Spiegeleier zusammen anrichten.'],
@@ -60,7 +60,7 @@ P('OK',0,0,'OKSpinatEi','Omas Rahmspinat mit Spiegelei und Salzkartoffeln','Spin
 
 # =============================== HEISSLUFTHELD (Mo 7.12.) ===============================
 H(0,0,'HHGnocchi','Knusprige Gnocchi aus dem Airfryer','Außen kross, innen weich:',['KNUSPRIGE GNOCCHI','AUS DEM AIRFRYER'],
- [Z('500 g','Gnocchi (Kühlregal)','gnocchi'),Z('1 EL','Olivenöl','olivenoel'),Z('30 g','Parmesan','parmesan'),Z('1 Zehe','Knoblauch','knoblauch'),Z('1 TL','Italienische Kräuter','italienische_kraeuter')],['Salz und Pfeffer','Dazu: ein Dip nach Wahl'],
+ [Z('500 g','Gnocchi (Kühlregal)','gnocchi'),Z('1 EL','Olivenöl','olivenoel'),Z('30 g','Parmesan','parmesan'),Z('1 Zehe','Knoblauch','knoblauch'),Z('1 TL','Italienische Kräuter','italienische_kraeuter')],['Salz und Pfeffer','Frischer Thymian zum Garnieren (wer mag)','Dazu: ein Dip nach Wahl'],
  '2 Portionen','ca. 15 Minuten',
  'Gnocchi müssen nicht ins Wasser: Im Airfryer werden sie außen richtig kross und bleiben innen weich. Als Snack mit Dip, zum Salat oder einfach pur mit Parmesan, in einer Viertelstunde fertig.',
  ['Die Gnocchi direkt aus der Packung (nicht vorkochen) mit Olivenöl, dem gepressten Knoblauch, den Kräutern, Salz und Pfeffer mischen.',
