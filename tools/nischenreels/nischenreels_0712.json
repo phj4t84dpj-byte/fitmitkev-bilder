@@ -1,0 +1,26 @@
+[
+ {
+  "key": "KH_GebrannteMandeln",
+  "seite": "Kuchenherz",
+  "blog": "7766090",
+  "stimme": "Soraya 5c1d2f7f-cdb4-5b1d-bca9-156439e3275e (text2speech_v2, variant elevenlabs, voice_type preset)",
+  "titel": "Gebrannte Mandeln wie vom Weihnachtsmarkt in 15 Sekunden",
+  "zeit": "2026-12-07T07:00:00",
+  "video_job": "a0115401-41db-47dd-bf91-b294614c607d",
+  "voice_job": "34a80419-20f5-4255-91c6-ebc9ebe3d9dd (20 Wörter)",
+  "musik": "Mutzen_musik.mp4",
+  "video_einstellung": "seedance_2_5, 9:16, 480p, 15 s, 45 Credits (Trend-Format ohne Hände)",
+  "video_prompt": "Vertical 9:16 handheld smartphone food video filmed in a real home kitchen, bright natural daylight from a window, light wooden countertop, close-up shots, authentic unpolished look, realistic, appetizing. No people visible, no hands at all; only a wooden spoon and the handle of the pan enter from the edge of the frame. 0-4s HOOK: glossy caramelized cinnamon-sugar roasted almonds (German Gebrannte Mandeln) with a rough crunchy brown sugar crust tumble out of a tilted pan onto a sheet of baking paper on the countertop, very close to the camera, a little steam rises. 4-7s: top-down view of a wide stainless steel pan on a stove; white sugar, a little water and ground cinnamon bubble into a light brown foamy syrup. 7-10s: whole raw almonds with brown skin fall from a small bowl at the frame edge into the bubbling syrup, a wooden spoon coming in from the edge stirs them. 10-12s: the syrup has turned dry and sandy and coats the almonds with a pale crumbly sugar layer, the wooden spoon keeps stirring, then the sugar melts again and the almonds turn glossy and dark golden brown. 12-15s: the finished glossy roasted almonds lie spread on baking paper on the wooden countertop as a small heap in the lower half of the frame, slow push-in, hold. In the last 3 seconds the almonds fill only the lower half of the frame and the top third is plain softly blurred bright kitchen background. No text, no logos, no packaging, no printed paper cones, no brand names, no faces, no drinking glasses, no decoration.",
+  "sprecher": "Riechst du das... Gebrannte Mandeln wie vom Weihnachtsmarkt. Zucker, Wasser und Zimt aufkochen, Mandeln dazu... und rühren, bis sie glänzen.",
+  "text": "Gebrannte Mandeln wie vom Weihnachtsmarkt in 15 Sekunden 😍 Nur Mandeln, Zucker, Zimt und eine Pfanne, und die ganze Küche duftet nach Advent.\n\nRezept im 1. Kommentar ⤵️\n\n#gebranntemandeln #weihnachtsmarkt #advent #omasrezepte #kuchenherz",
+  "fc": "Gebrannte Mandeln wie vom Weihnachtsmarkt\n\nDer Duft, der einen über den ganzen Weihnachtsmarkt zieht, kommt jetzt aus der eigenen Küche. Für gebrannte Mandeln braucht es nur eine Pfanne, fünf Zutaten und zehn Minuten Rühren.\n\nZutaten (für ca. 4 Tüten):\n• 200 g Mandeln (ungeschält)\n• 150 g Zucker\n• 1 Päckchen Vanillezucker\n• 100 ml Wasser\n• 1 TL Zimt\n\nSo geht's:\n1. Zucker, Vanillezucker, Zimt und Wasser in einer beschichteten Pfanne aufkochen.\n2. Die Mandeln dazugeben und bei mittlerer bis starker Hitze unter ständigem Rühren kochen, bis das Wasser verdampft ist und der Zucker trocken und krümelig wird.\n3. Die Hitze etwas herunterstellen und weiterrühren, bis der Zucker wieder leicht schmilzt und die Mandeln glänzen.\n4. Sofort auf Backpapier verteilen, mit zwei Gabeln voneinander trennen und abkühlen lassen. Vorsicht, der Zucker ist sehr heiß.\n\nZeit: ca. 15 Minuten\n\nGuten Appetit! 😋\n\nGebrannte Mandeln oder Magenbrot: Was holst du dir auf dem Weihnachtsmarkt zuerst?",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0712/folgen/KH_GebrannteMandeln_folgen.mp4",
+  "voiceover": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0712/KH_GebrannteMandeln_voiceover.mp4",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0712/KH_GebrannteMandeln.mp4",
+  "pruefboegen": [
+   "nischenreels0712/KH_GebrannteMandeln_bogen15.jpg",
+   "nischenreels0712/folgen/KH_GebrannteMandeln_folgen_check.jpg"
+  ],
+  "status": "in Arbeit So 6.12.2026, 12:07; NICHT eingeplant (Kev sieht es vorher)"
+ }
+]

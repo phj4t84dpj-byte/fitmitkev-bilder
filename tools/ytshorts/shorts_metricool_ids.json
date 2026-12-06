@@ -13,7 +13,17 @@
  "LotusTiramisu 6.12. 19:00": 454545081,
  "Nussecken 11.12. 19:00": 454548487,
  "regel": "Höchstens 1 KI-Short pro Tag, 19:00 (Kev 30.11., 16:20). Neue Rezept-Reels reihen sich hinten an.",
- "offen": "Die 07-Uhr-Reels der Woche 4.–7.12. (Kalter Hund mit Skyr, Zimtsterne aus Haferflocken, Omas Gewürzkuchen, Lebkuchen vom Blech) stehen noch nicht in der Reihe; YouTube-Titel und -Texte fehlen. Anhängen ab So 13.12.",
+ "offen": "Stand 6.12.2026: Kalter Hund mit Skyr (So 13.12.) und Zimtsterne aus Haferflocken (Mo 14.12.) sind eingeplant. Noch anhängen, sobald sie auf Facebook gelaufen sind: Omas Gewürzkuchen (läuft Di 8.12. 18:00) und Lebkuchen vom Blech (60 s, läuft Mo 7.12. 07:00), dazu Butterplätzchen und die Reels ab Di 8.12.",
  "tausch_0412": "Fr 4.12.2026, 19:25: Lotus-Tiramisu von Fr 11.12. auf So 6.12. vorgezogen, Nussecken von So 6.12. auf Fr 11.12. (Kev 19:21 „Ok super“ auf die Frage, ob das Lotus-Short nach vorn soll). uuids unverändert: Lotus 248152723867388932, Nussecken 2040523724504056307. Alte ids 454110754 und 447817271.",
- "text_0412": "Fr 4.12.2026, 19:28: Nussecken-Short-Text angepasst (Kev 19:28 „Lieber oder“): „gesüßt wird ohne Zucker“ gestrichen, „80 g Erythrit oder 60 g Zucker“, Zucker-Zeile. Alte id 454544890."
+ "text_0412": "Fr 4.12.2026, 19:28: Nussecken-Short-Text angepasst (Kev 19:28 „Lieber oder“): „gesüßt wird ohne Zucker“ gestrichen, „80 g Erythrit oder 60 g Zucker“, Zucker-Zeile. Alte id 454544890.",
+ "KalterHund": {
+  "id": 456277488,
+  "uuid": "635452649145125492",
+  "date": "2026-12-13T19:00:00+01:00"
+ },
+ "Zimtsterne": {
+  "id": 456277603,
+  "uuid": "-1095202710043473290",
+  "date": "2026-12-14T19:00:00+01:00"
+ }
 }
