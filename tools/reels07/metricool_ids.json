@@ -48,6 +48,22 @@
    "ig_uuid": "-3679798373353895471",
    "zeit": "2026-12-08T07:00",
    "hinweis": "Mo 7.12., 17:27 eingeplant nach Kevs Go 17:25 („gebe dir mein go“), OHNE Untertitel"
+  },
+  "Zitronenkuchen": {
+   "fb": 458560930,
+   "fb_uuid": "-666580724338572016",
+   "ig": 458561093,
+   "ig_uuid": "-3908998139752723976",
+   "zeit": "2026-12-09T07:00",
+   "hinweis": "Mo 7.12., 23:53 eingeplant nach Kevs Go 23:52 („Ja go“), MIT Untertiteln"
+  },
+  "KaesekuchenOhneBoden": {
+   "fb": 458561248,
+   "fb_uuid": "8352260119854403169",
+   "ig": 458561398,
+   "ig_uuid": "-4136494178738421346",
+   "zeit": "2026-12-09T18:00",
+   "hinweis": "Mo 7.12., 23:53 eingeplant nach Kevs Go 23:52 („Ja go“), MIT Untertiteln"
   }
  }
 }
