@@ -1,5 +1,5 @@
 {
- "hinweis": "Runde 2 (Kev 28.11., 21:45). Link https://www.youtube.com/@fitmitkev. Eingeplant 21:49-21:50 die 12 Pins von So 29.11. (n 1-12, Bilder Commit ca815fe). n 13-24 (Mo 30.11.) am 29.11. um 8:31 eingeplant. Offen: n 25-178 (ab Di 1.12.) ab Mo 30.11. (12 am Tag, Zeiten und Reihenfolge in pins2.json). n 25-36 (Di 1.12.) am 30.11. um 8:24 eingeplant. Offen: n 37-178. 30.11. 16:24: n 19-36 auf isAiGenerated true umgestellt (Kev: korrekt kennzeichnen), neue IDs. AB JETZT jeden Pin mit isAiGenerated true anlegen. 2.12. 21:05: Mi 2.12. war vergessen (keine Pins) -> ab n 37 alles um 1 Tag verschoben (Datum in pins2.json + 1 Tag). n 37-48 am Do 3.12., n 49-60 am Fr 4.12. eingeplant (isAiGenerated true). Offen: n 61-178 = Sa 5.12. bis Mo 14.12. (pins2-Datum + 1 Tag). Payloads: Skript wie in Session (raw main pins/<file>). 3.12. 12:55: n 61-72 (Sa 5.12.) eingeplant. Offen: n 73-178 = So 6.12. bis Mo 14.12. 4.12. 10:41-10:42: n 73-84 (So 6.12.) eingeplant (Kev 4.12., 10:22: „Pinterest weiter aber ab heute“; Fr und Sa liefen schon). Offen: n 85-178 = Mo 7.12. bis Mo 14.12., ab jetzt in jedem Morgen-Check den nächsten Tag einplanen. 5.12. 08:36-08:38: n 85-96 (Mo 7.12.) eingeplant, alle PENDING (Helfer tools/einplanen/zeigpin.py <von> <bis>). Offen: n 97-178 = Di 8.12. bis Mo 14.12. 6.12. 11:58-11:59: n 97-108 (Di 8.12.) eingeplant, alle PENDING. Offen: n 109-178 = Mi 9.12. bis Mo 14.12.",
+ "hinweis": "Runde 2 (Kev 28.11., 21:45). Link https://www.youtube.com/@fitmitkev. Eingeplant 21:49-21:50 die 12 Pins von So 29.11. (n 1-12, Bilder Commit ca815fe). n 13-24 (Mo 30.11.) am 29.11. um 8:31 eingeplant. Offen: n 25-178 (ab Di 1.12.) ab Mo 30.11. (12 am Tag, Zeiten und Reihenfolge in pins2.json). n 25-36 (Di 1.12.) am 30.11. um 8:24 eingeplant. Offen: n 37-178. 30.11. 16:24: n 19-36 auf isAiGenerated true umgestellt (Kev: korrekt kennzeichnen), neue IDs. AB JETZT jeden Pin mit isAiGenerated true anlegen. 2.12. 21:05: Mi 2.12. war vergessen (keine Pins) -> ab n 37 alles um 1 Tag verschoben (Datum in pins2.json + 1 Tag). n 37-48 am Do 3.12., n 49-60 am Fr 4.12. eingeplant (isAiGenerated true). Offen: n 61-178 = Sa 5.12. bis Mo 14.12. (pins2-Datum + 1 Tag). Payloads: Skript wie in Session (raw main pins/<file>). 3.12. 12:55: n 61-72 (Sa 5.12.) eingeplant. Offen: n 73-178 = So 6.12. bis Mo 14.12. 4.12. 10:41-10:42: n 73-84 (So 6.12.) eingeplant (Kev 4.12., 10:22: „Pinterest weiter aber ab heute“; Fr und Sa liefen schon). Offen: n 85-178 = Mo 7.12. bis Mo 14.12., ab jetzt in jedem Morgen-Check den nächsten Tag einplanen. 5.12. 08:36-08:38: n 85-96 (Mo 7.12.) eingeplant, alle PENDING (Helfer tools/einplanen/zeigpin.py <von> <bis>). Offen: n 97-178 = Di 8.12. bis Mo 14.12. 6.12. 11:58-11:59: n 97-108 (Di 8.12.) eingeplant, alle PENDING. Offen: n 109-178 = Mi 9.12. bis Mo 14.12. n 109-120 (Mi 9.12.) am Mo 7.12. um 9:29-9:30 eingeplant. Offen: n 121-178.",
  "eingeplant": {
   "1": 445807721,
   "2": 445807955,
@@ -108,6 +108,18 @@
   "105": 456268825,
   "106": 456268858,
   "107": 456268905,
-  "108": 456268949
+  "108": 456268949,
+  "109": 457362482,
+  "110": 457362541,
+  "111": 457362605,
+  "112": 457362690,
+  "113": 457362767,
+  "114": 457362833,
+  "115": 457362932,
+  "116": 457363000,
+  "117": 457363113,
+  "118": 457363253,
+  "119": 457363402,
+  "120": 457363487
  }
 }
