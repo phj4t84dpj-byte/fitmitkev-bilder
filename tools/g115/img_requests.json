@@ -1,0 +1,87 @@
+{
+ "keys": [
+  "Gluehweinkuchen",
+  "ApfelQuarkbaellchen",
+  "ApfelOhneMehl",
+  "BratapfelKaese",
+  "RacletteBrot",
+  "Prasselkuchen",
+  "SchokoMousse",
+  "Milchreis",
+  "ButterplaetzchenBuch"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A dark chocolate loaf cake (German mulled wine cake) on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, the top covered with a thin white icing glaze drizzled in lines, several slices cut in front showing the moist dark brown crumb with small dark chocolate pieces, one slice on a small white plate in front, one star anise, a cinnamon stick and a slice of orange beside the board, no glasses, no mugs. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Many round golden brown baked quark balls (German Quarkbällchen) coated in cinnamon sugar, piled in a small heap on a white plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, one ball broken open on the table in front showing a fluffy pale yellow inside with small soft apple pieces, a small bowl of cinnamon sugar and half a red apple beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round golden almond apple cake about 4 cm tall on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, the top covered with thin apple slices arranged in a circle, dusted with cinnamon and sprinkled with golden flaked almonds, one slice cut out and lying on a small white plate in front showing the moist golden crumb from the side, one red apple beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A tall round German baked cheesecake without crust on a round white cake plate seen from above at a 45 degree angle, the whole cake fully visible with empty table space left and right of it, the golden top covered with soft cinnamon apple cubes, a few dark raisins and golden flaked almonds, one tall slice cut out and lying on a small white plate in front showing a thick creamy pale yellow filling all the way down with the apple layer on top, no crust, no base layer, one red apple and a cinnamon stick beside the plate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Two thick slices of dark wholegrain bread topped with ham and generously covered with bubbling melted golden raclette cheese running over the edges, topped with thin red onion rings, sliced gherkins and a little chopped chives, on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, one slice cut in half in front clearly showing the bread, ham and melted cheese from the side, two small gherkins beside the board. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular baking tray lined with baking paper with a German Prasselkuchen sheet cake seen from above at a 45 degree angle, the whole tray fully visible with empty table space left and right of it, a thin golden shortcrust base covered with big crunchy golden butter crumbles and white sugar icing drizzled in thin lines over the top, a little apricot jam visible between the crumbles, cut into rectangles, two pieces on a small white plate in front clearly showing the thin base, the thin apricot layer and the thick crumble layer from the side. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Two small round white ceramic bowls filled with thick airy dark chocolate mousse with a smooth swirled top and a few dark chocolate shavings, seen from above at a 45 degree angle, both bowls fully visible with empty table space left and right of them, a teaspoon has taken one scoop out of the front bowl showing the airy mousse, a few squares of dark chocolate beside the bowls, no glasses, no jars. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A wide white ceramic bowl of creamy German rice pudding (Milchreis) dusted with cinnamon sugar, topped with a spoonful of dark red sour cherries, seen from above at a 45 degree angle, the whole bowl fully visible with empty table space left and right of it, a spoon resting in the bowl showing the creamy rice, a small bowl of sour cherries and a cinnamon stick beside it, no glasses. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Many pale golden German butter cookies cut out as stars, hearts and small Christmas trees, brushed with a thin shiny white lemon glaze, lying on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, three cookies on the table in front, one star broken in half showing the tender pale crumb, a small cookie cutter star and half a lemon beside the board, no sprinkles, no chocolate. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  }
+ ]
+}

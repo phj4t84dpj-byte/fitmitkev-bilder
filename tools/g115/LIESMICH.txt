@@ -1,0 +1,7 @@
+G115 – Dienstag 8.12.2026, Hauptseite FitMitKev (Test-Tag mit 10 Rezepten)
+=========================================================================
+In diesem Ordner gebaut (g115_posts.json, 10 Beiträge): 8 Rezepte (Varianten der stärksten Familien, 2 Wiederholer mit neuem Foto,
+11:00 Test Prasselkuchen, 12:20 Raclette-Brot), Mehrwert MW16 Tausch-Tricks (tools/mw/mw16_board.py) und Buch-Rezept Butterplätzchen (wortgleich, fix).
+Schon eingeplant und NICHT in g115_posts.json: 13:00 Weißer Samtkuchen (USA-Test), 19:15 Zimtschnecken-Skyr-Kuchen (von So verschoben).
+Apfel-Quarkbällchen verworfen (liefen am 1.12. als Ersatz in G108), dafür Marmorkuchen vom Blech.
+Ablauf wie tools/g113/LIESMICH.txt (Arbeitsordner /home/claude/ws/g115). Eingeplant wird erst nach Kevs Go; IDs dann in metricool_ids.json.
