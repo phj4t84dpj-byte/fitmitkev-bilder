@@ -22,7 +22,7 @@ PH=(" The basket is the square pull-out drawer basket of a modern matte black ai
     "professional food photography, realistic, appetizing, no hands, no people, no text, no logos, the upper third of the image is plain warm beige background with a few bokeh lights.")
 
 # =============================== KUCHENHERZ (Di 8.12.) ===============================
-P('KH',0,0,'KHApfelstrudel','Omas Apfelstrudel','Apfelstrudel',['Hauchdünner Teig!','Viel Apfel!','Wie bei Oma!'],
+P('KH',0,0,'KHApfelstrudel','Omas Apfelstrudel','Apfelstrudel',['Hauchdünn!','Viel Apfel!','Wie bei Oma!'],
  ['1 Rolle Strudelteig','1 kg säuerliche Äpfel','60 g Zucker','50 g Rosinen','50 g gehackte Mandeln','40 g Semmelbrösel','60 g Butter','1 TL Zimt'],
  ['Saft von ½ Zitrone','Puderzucker zum Bestäuben','Dazu: Vanillesoße (wer mag)'],
  '1 Strudel, ca. 8 Stücke','ca. 1 Std.',
@@ -33,8 +33,8 @@ P('KH',0,0,'KHApfelstrudel','Omas Apfelstrudel','Apfelstrudel',['Hauchdünner Te
   'Mit der Naht nach unten auf ein Blech mit Backpapier legen, mit der restlichen Butter bestreichen und bei 200 °C Ober-/Unterhitze 35–40 Minuten goldbraun backen. Mit Puderzucker bestäuben.'],
  'Apfelstrudel: mit Vanillesoße oder mit Vanilleeis?','#apfelstrudel #strudel #apfel #backen #omasrezepte',
  'A golden brown flaky German apple strudel dusted with white powdered sugar on a wooden board, two thick slices cut off and lying in front on a small vintage plate, showing many thin crisp pastry layers around a juicy filling of soft apple slices, raisins and chopped almonds, a small jug of vanilla sauce beside the plate.'+PZ)
-P('KH',0,1,'KHSpekulatius','Omas Spekulatius','Spekulatius',['Mit echtem Gewürz!','Schön knusprig!','Wie früher!'],
- ['250 g Mehl','125 g Butter (kalt)','100 g brauner Zucker','1 Ei','2 TL Spekulatiusgewürz','50 g gem. Mandeln','½ TL Backpulver','1 Prise Salz'],
+P('KH',0,1,'KHSpekulatius','Omas Spekulatius','Spekulatius',['Echtes Gewürz!','Schön knusprig!','Wie früher!'],
+ ['250 g Mehl','125 g Butter (kalt)','100 g Rohrzucker','1 Ei','2 TL Spekulatiusgewürz','50 g gem. Mandeln','½ TL Backpulver','1 Prise Salz'],
  ['Gehobelte Mandeln (wer mag)','Mehl für die Formen'],
  'ca. 40 Stück, 2 Backbleche','ca. 30 Min. + 2 Std. Kühlzeit',
  'Spekulatius riecht nach Advent wie kaum ein anderes Plätzchen: dünn, knusprig und voller Gewürz. Ohne Model geht es auch: Teig dünn ausrollen und mit Ausstechern oder einem Messer in Rechtecke schneiden.',
@@ -59,7 +59,7 @@ P('OK',0,0,'OKSchupfnudeln','Omas Schupfnudeln mit Sauerkraut','Schupfnudeln',['
  'A large rustic cast iron pan full of golden brown pan-fried German potato noodles (Schupfnudeln, short finger-shaped dumplings) mixed with sauerkraut, crispy bacon cubes and onion strips, sprinkled with chopped parsley, a wooden spoon resting in the pan, a small plate with a portion in front.'+PZ)
 
 # =============================== HEISSLUFTHELD (Di 8.12.) ===============================
-H(0,0,'HHPizzabroetchen','Pizzabrötchen aus dem Airfryer','In 10 Minuten fertig:',['PIZZABRÖTCHEN','AUS DEM AIRFRYER'],
+H(0,0,'HHPizzabroetchen','Pizzabrötchen aus dem Airfryer','In 15 Minuten fertig:',['PIZZABRÖTCHEN','AUS DEM AIRFRYER'],
  [Z('4 Stück','Brötchen (vom Vortag)','broetchen_vom_vortag'),Z('150 ml','Tomatensoße','tomatensauce'),Z('100 g','Salami','salami'),Z('1 Stück','Paprika','paprika'),Z('100 g','Reibekäse','reibekaese'),Z('1 TL','Oregano','oregano')],['Salz und Pfeffer'],
  '8 Hälften','ca. 15 Minuten',
  'Pizzabrötchen sind die beste Resteverwertung für Brötchen vom Vortag: aufschneiden, belegen, ab in den Airfryer. In 10 Minuten sind sie knusprig, und jeder belegt seine Hälfte, wie er mag.',

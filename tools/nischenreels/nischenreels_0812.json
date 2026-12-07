@@ -1,0 +1,32 @@
+[
+ {
+  "key": "KH_BratapfelTiramisu",
+  "seite": "Kuchenherz",
+  "blog": "7766090",
+  "stimme": "Soraya 5c1d2f7f-cdb4-5b1d-bca9-156439e3275e (text2speech_v2, variant elevenlabs, voice_type preset)",
+  "titel": "Bratapfel-Tiramisu ohne Backen in 15 Sekunden",
+  "zeit": "2026-12-08T07:00:00",
+  "video_job": "ca6862fc-5bd6-452a-ba4d-85267cf0b550",
+  "voice_job": "9aa94b1f-5f75-4039-809a-164af9afdc94 (20 Wörter)",
+  "musik": "Mutzen_musik.mp4",
+  "video_einstellung": "seedance_2_5, 9:16, 480p, 15 s, 45 Credits aus Cashback (Trend-Format)",
+  "sprecher": "Riechst du den Zimt... Bratapfel-Tiramisu ohne Backen. Löffelbiskuits, Zimtäpfel und Creme in die Form schichten... über Nacht kalt stellen.",
+  "text": "Bratapfel-Tiramisu ohne Backen 🍎 Löffelbiskuits, Zimtäpfel und Vanillecreme schichten, über Nacht durchziehen lassen, und das Adventsdessert ist fertig.\n\nRezept im 1. Kommentar ⤵️\n\n#bratapfel #tiramisu #advent #weihnachtsdessert #kuchenherz",
+  "fc": "Bratapfel-Tiramisu ohne Backen\n\nAlles, was man am Bratapfel liebt, als Schichtdessert aus der Form: in Apfelsaft getränkte Löffelbiskuits, eine cremige Vanille-Mascarpone-Creme, Zimtäpfel und obendrauf Spekulatiusbrösel. Am Vorabend gemacht, am nächsten Tag einfach aus dem Kühlschrank holen.\n\nZutaten (für eine Form ca. 20 × 30 cm, 8–10 Portionen):\n• 4 Äpfel (z. B. Boskoop)\n• 2 EL Butter\n• 3 EL brauner Zucker\n• 1 TL Zimt\n• 250 ml Apfelsaft\n• 200 g Löffelbiskuits\n• 500 g Mascarpone\n• 250 g Magerquark\n• 200 ml Sahne\n• 80 g Zucker\n• 1 Päckchen Vanillezucker\n• 100 g Spekulatius\n• etwas Zimt zum Bestäuben\n\nSo geht's:\n1. Äpfel schälen, entkernen und klein würfeln. Butter in einer Pfanne schmelzen, die Äpfel mit braunem Zucker und Zimt darin 5–8 Minuten weich dünsten. 100 ml Apfelsaft dazugeben, kurz einköcheln lassen und abkühlen lassen.\n2. Mascarpone, Quark, Zucker und Vanillezucker glatt rühren. Die Sahne steif schlagen und unterheben.\n3. Die Löffelbiskuits dicht in die Form legen und mit dem restlichen Apfelsaft beträufeln.\n4. Die Hälfte der Creme darauf streichen, die Zimtäpfel verteilen und mit der restlichen Creme abschließen.\n5. Mindestens 4 Stunden, am besten über Nacht, kalt stellen. Vor dem Servieren den Spekulatius fein zerbröseln, darüberstreuen und mit etwas Zimt bestäuben.\n\nZeit: ca. 25 Minuten + Kühlzeit\n\nGuten Appetit! 😋\n\nKlassischer Bratapfel aus dem Ofen oder Bratapfel-Tiramisu: Was kommt bei dir an Weihnachten auf den Tisch?",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0812/folgen/KH_BratapfelTiramisu_folgen.mp4",
+  "voiceover": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0812/KH_BratapfelTiramisu_voiceover.mp4",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels0812/KH_BratapfelTiramisu.mp4",
+  "pruefboegen": [
+   "nischenreels0812/KH_BratapfelTiramisu_bogen15.jpg",
+   "nischenreels0812/folgen/KH_BratapfelTiramisu_folgen_check.jpg"
+  ],
+  "status": "in Arbeit – Kev zeigen, erst nach Go einplanen",
+  "hf_jobs": {
+   "bogen": "6b16c4722d75eb8a069af726",
+   "ton": "6b16c477c52f69592717792d",
+   "folgen": "6b16c50cc52f695927177bd3"
+  },
+  "kosten": "45 Credits (Cashback)",
+  "hinweis": "Hook (Sekunde 0-1): fertiges Tiramisu, ein Löffel sticht in die Brösel – keine Hand. Hände nur kurz: Sekunde ca. 5 (Kanne mit Apfelsaft) und ca. 10 (Teigschaber), ca. 12 (Zimtdose). Glasform (Auflaufform), kein Dessertglas. Im Video nur eine Lage Löffelbiskuits, deshalb im Rezept auch nur eine Lage."
+ }
+]
