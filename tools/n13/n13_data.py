@@ -47,7 +47,7 @@ P('KH',0,1,'KHPfeffernuesse','Omas Pfeffernüsse','Pfeffernüsse',['Schön weich
 
 # =============================== OMAS KOCHTOPF (Mi 9.12.) ===============================
 P('OK',0,0,'OKGratin','Omas Kartoffelgratin','Kartoffelgratin',['Schön cremig!','Goldbraun!','Wie bei Oma!'],
- ['1,2 kg Kartoffeln','200 ml Sahne','300 ml Milch','150 g Gouda (gerieben)','1 Knoblauchzehe','1 EL Butter','Salz, Pfeffer','Muskatnuss'],
+ ['1,2 kg Kartoffeln','200 ml Sahne','300 ml Milch','150 g Gouda','1 Knoblauchzehe','1 EL Butter','Salz, Pfeffer','Muskatnuss'],
  ['Etwas Schnittlauch zum Bestreuen'],
  '4 Portionen','ca. 1 Std. 15 Min.',
  'Omas Kartoffelgratin ist die perfekte Beilage zum Festtagsbraten und schmeckt auch ganz allein: dünne Kartoffelscheiben in einer cremigen Sahne-Milch-Soße, mit Knoblauch und Muskat gewürzt und mit goldbraunem Käse überbacken.',
