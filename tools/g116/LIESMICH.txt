@@ -1,0 +1,8 @@
+G116 – Mittwoch 9.12.2026, Hauptseite FitMitKev (Test-Tag mit 10 Rezepten, Plan aus der 50-Tage-Analyse)
+=======================================================================================================
+In diesem Ordner gebaut (g116_posts.json, 12 Beiträge): 10 Rezepte (06:50 Hefezopf, 08:20 Berliner, 09:40 Orangen-Wölkchen, 11:00 TEST Zuckerkuchen,
+11:40 Benjamin-Blümchen-Bowl, 12:20 Reibekuchen (herzhaft), 13:00 TEST Gewürzkuchen mit Käsekuchen-Schicht (USA-Trend), 14:20 Pingui-Bowl,
+15:40 Kalter Hund mit Nougat, 16:40 Bethmännchen), Mehrwert MW17 Heiligabend-Check (tools/mw/mw17_board.py, Quelle im Skript-Kopf)
+und Buch-Rezept Germknödel ohne Hefe (wortgleich aus „Festtagsküche in leicht“, fix).
+Schon eingeplant und NICHT in g116_posts.json: 07:00/18:00 Reels, 15:00 YouTube-Hinweis, 19:00 Short.
+Ablauf wie tools/g113/LIESMICH.txt (Arbeitsordner /home/claude/ws/g116). Eingeplant wird erst nach Kevs Go; IDs dann in metricool_ids.json.
