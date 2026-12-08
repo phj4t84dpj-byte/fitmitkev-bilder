@@ -12,7 +12,11 @@
   "fb": true,
   "musik": "Mutzen_musik.mp4",
   "video_einstellung": "seedance_2_5, 9:16, 720p, 15 s, generate_audio false",
-  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:47: „Diese Ideen bitte ebenfalls“). Termin nach Kevs Antwort."
+  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:47: „Diese Ideen bitte ebenfalls“). Termin nach Kevs Antwort.",
+  "date": "2026-12-10T07:00:00",
+  "media_fb": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1012/folgen/QuarkSchokokern_folgen.mp4",
+  "media_ig": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1012/QuarkSchokokern_voiceover.mp4",
+  "untertitel_an": false
  },
  {
   "key": "EinTeigDreiSorten",
@@ -27,7 +31,11 @@
   "fb": true,
   "musik": "Mutzen_musik.mp4",
   "video_einstellung": "seedance_2_5, 9:16, 720p, 15 s, generate_audio false",
-  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:47: „Diese Ideen bitte ebenfalls“). Termin nach Kevs Antwort."
+  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:47: „Diese Ideen bitte ebenfalls“). Termin nach Kevs Antwort.",
+  "date": "2026-12-10T18:00:00",
+  "media_fb": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1012/folgen/EinTeigDreiSorten_folgen.mp4",
+  "media_ig": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1012/EinTeigDreiSorten_voiceover.mp4",
+  "untertitel_an": false
  },
  {
   "key": "KaeseSterne",
@@ -42,6 +50,10 @@
   "fb": true,
   "musik": "Mutzen_musik.mp4",
   "video_einstellung": "seedance_2_5, 9:16, 720p, 15 s, generate_audio false",
-  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:47: „Diese Ideen bitte ebenfalls“). Termin nach Kevs Antwort."
+  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:47: „Diese Ideen bitte ebenfalls“). Termin nach Kevs Antwort.",
+  "date": "2026-12-11T07:00:00",
+  "media_fb": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1112/folgen/KaeseSterne_folgen.mp4",
+  "media_ig": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1112/KaeseSterne_untertitel.mp4",
+  "untertitel_an": true
  }
 ]
