@@ -35,7 +35,7 @@ P('KH',0,0,'KHEierschecke','Omas Eierschecke','Eierschecke',['Drei Schichten!','
  'A round German three-layer cake (Eierschecke) with a golden brown fluffy top, on a vintage cake plate, one large slice cut out and lying in front on a small vintage plate clearly showing the three layers from the side: a thin golden shortcrust base, a thick creamy white quark layer and a fluffy pale yellow custard layer with a golden brown top, a cake server beside the plate.'+PZ)
 P('KH',0,1,'KHPfeffernuesse','Omas Pfeffernüsse','Pfeffernüsse',['Schön weich!','Mit Zuckerguss!','Wie früher!'],
  ['250 g Mehl','125 g Honig','75 g Zucker','1 Ei','30 g Butter','2 TL Lebkuchengewürz','1 TL Backpulver','200 g Puderzucker'],
- ['1 Prise Salz','3–4 EL Zitronensaft oder Wasser für den Guss'],
+ ['1 Prise Salz','3–4 EL Zitronensaft oder Wasser für den Guss','Zimtstange und Sternanis zum Dekorieren (wer mag)'],
  'ca. 40 Stück, 2 Backbleche','ca. 40 Min. + 1 Std. Kühlzeit',
  'Pfeffernüsse gehören in jede Plätzchendose: weich, würzig und mit einer dicken weißen Zuckerglasur. Der Honig hält sie schön saftig, und in einer Blechdose werden sie nach ein paar Tagen sogar noch weicher.',
  ['Honig, Zucker und Butter in einem Topf erwärmen, bis alles geschmolzen ist, und lauwarm abkühlen lassen.',
@@ -46,7 +46,7 @@ P('KH',0,1,'KHPfeffernuesse','Omas Pfeffernüsse','Pfeffernüsse',['Schön weich
  'Many small round domed German spice cookies (Pfeffernüsse) completely coated with a thick shiny white sugar glaze, piled high on a vintage plate, a few lying on the linen cloth in front, one broken in half showing the soft dark brown spiced crumb inside, a cinnamon stick and two star anise beside the plate.'+PZ)
 
 # =============================== OMAS KOCHTOPF (Mi 9.12.) ===============================
-P('OK',0,0,'OKRouladen','Omas Rinderrouladen mit Rotkohl und Klößen','Rinderrouladen',['Mit Gurke & Speck!','Dunkle Soße!','Wie sonntags!'],
+P('OK',0,0,'OKRouladen','Omas Rinderrouladen mit Rotkohl und Klößen','Rinderrouladen',['Mit Gurke!','Dunkle Soße!','Wie sonntags!'],
  ['4 Rinderrouladen','4 TL Senf','8 Scheiben Bacon','2 Gewürzgurken','2 Zwiebeln','2 EL Tomatenmark','300 ml Rotwein','500 ml Rinderfond'],
  ['2 EL Öl, Salz, Pfeffer','1 EL Speisestärke','Dazu: Rotkohl und Kartoffelklöße'],
  '4 Portionen','ca. 2 Std.',
@@ -61,7 +61,7 @@ P('OK',0,0,'OKRouladen','Omas Rinderrouladen mit Rotkohl und Klößen','Rinderro
 # =============================== HEISSLUFTHELD (Mi 9.12.) ===============================
 H(0,0,'HHMozzaSticks','Mozzarella-Sticks aus dem Airfryer','Außen knusprig, innen flüssig:',['MOZZARELLA-STICKS','AUS DEM AIRFRYER'],
  [Z('250 g','Mozzarella (am Stück)','mozzarella_light'),Z('2 Stück','Eier','ei'),Z('50 g','Mehl','mehl'),Z('100 g','Semmelbrösel','semmelbroesel'),Z('1 TL','Italienische Kräuter','italienische_kraeuter'),Z('200 ml','Tomatensoße zum Dippen','tomatensauce')],['Salz und Pfeffer','1 EL Öl zum Besprühen'],
- 'ca. 16 Sticks','ca. 20 Minuten + 30 Min. Gefrierfach',
+ 'ca. 16 Sticks','ca. 50 Minuten',
  'Mozzarella-Sticks kennt jeder vom Imbiss, und aus dem Airfryer werden sie genauso knusprig, nur ohne Fettbad: außen goldbraun, innen zieht der Käse lange Fäden. Dazu eine warme Tomatensoße zum Dippen.',
  ['Den Mozzarella in 16 fingerdicke Sticks schneiden. Die Eier mit Salz und Pfeffer verquirlen, die Semmelbrösel mit den Kräutern mischen.',
   'Die Sticks erst in Mehl, dann im Ei und in den Bröseln wenden, noch einmal durch Ei und Brösel ziehen und 30 Minuten ins Gefrierfach legen. So läuft der Käse beim Backen nicht aus.',
