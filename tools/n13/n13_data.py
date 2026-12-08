@@ -46,17 +46,17 @@ P('KH',0,1,'KHPfeffernuesse','Omas Pfeffernüsse','Pfeffernüsse',['Schön weich
  'Many small round domed German spice cookies (Pfeffernüsse) completely coated with a thick shiny white sugar glaze, piled high on a vintage plate, a few lying on the linen cloth in front, one broken in half showing the soft dark brown spiced crumb inside, a cinnamon stick and two star anise beside the plate.'+PZ)
 
 # =============================== OMAS KOCHTOPF (Mi 9.12.) ===============================
-P('OK',0,0,'OKRouladen','Omas Rinderrouladen mit Rotkohl und Klößen','Rinderrouladen',['Mit Gurke!','Dunkle Soße!','Wie sonntags!'],
- ['4 Rinderrouladen','4 TL Senf','8 Scheiben Bacon','2 Gewürzgurken','2 Zwiebeln','2 EL Tomatenmark','300 ml Rotwein','500 ml Rinderfond'],
- ['2 EL Öl, Salz, Pfeffer','1 EL Speisestärke','Dazu: Rotkohl und Kartoffelklöße'],
- '4 Portionen','ca. 2 Std.',
- 'Rinderrouladen sind Omas Sonntagsessen: zartes Rindfleisch mit Senf, Speck, Gurke und Zwiebel gerollt und über zwei Stunden in einer dunklen Rotweinsoße geschmort. Dazu Rotkohl und Klöße, und die ganze Familie sitzt am Tisch.',
- ['Die Rouladen flach klopfen, salzen, pfeffern und dünn mit Senf bestreichen. Mit je 2 Scheiben Bacon, einem Viertel der in Streifen geschnittenen Gurken und etwas Zwiebel belegen, aufrollen und mit Rouladennadeln feststecken.',
-  'Das Öl in einem Bräter erhitzen und die Rouladen rundherum kräftig anbraten. Herausnehmen, die restliche Zwiebel und das Tomatenmark im Bräter anrösten.',
-  'Mit Rotwein ablöschen, den Fond angießen, die Rouladen wieder hineinlegen und zugedeckt bei kleiner Hitze 1,5–2 Stunden schmoren.',
-  'Die Rouladen herausnehmen, die Soße mit der in wenig Wasser angerührten Stärke binden und abschmecken. Mit Rotkohl und Klößen servieren.'],
- 'Rouladen: mit Klößen oder mit Salzkartoffeln?','#rouladen #rinderrouladen #sonntagsessen #hausmannskost #omasrezepte',
- 'A vintage white plate with two braised German beef roulades (Rinderrouladen) covered in dark glossy brown gravy, one roulade cut open in front showing the spiral of beef with bacon, gherkin and onion inside, beside it a portion of purple red cabbage and two round potato dumplings, a small gravy boat beside the plate.'+PZ)
+P('OK',0,0,'OKGratin','Omas Kartoffelgratin','Kartoffelgratin',['Schön cremig!','Goldbraun!','Wie bei Oma!'],
+ ['1,2 kg Kartoffeln','200 ml Sahne','300 ml Milch','150 g Gouda (gerieben)','1 Knoblauchzehe','1 EL Butter','Salz, Pfeffer','Muskatnuss'],
+ ['Etwas Schnittlauch zum Bestreuen'],
+ '4 Portionen','ca. 1 Std. 15 Min.',
+ 'Omas Kartoffelgratin ist die perfekte Beilage zum Festtagsbraten und schmeckt auch ganz allein: dünne Kartoffelscheiben in einer cremigen Sahne-Milch-Soße, mit Knoblauch und Muskat gewürzt und mit goldbraunem Käse überbacken.',
+ ['Die Kartoffeln schälen und in dünne Scheiben hobeln. Eine Auflaufform mit der halbierten Knoblauchzehe einreiben und mit Butter fetten.',
+  'Sahne und Milch mit dem gepressten restlichen Knoblauch verrühren und kräftig mit Salz, Pfeffer und Muskat würzen.',
+  'Die Kartoffelscheiben dachziegelartig in die Form schichten, die Sahne-Milch darüber gießen und mit dem Käse bestreuen.',
+  'Bei 180 °C Ober-/Unterhitze 55–60 Minuten backen, bis die Kartoffeln weich sind und der Käse goldbraun ist. Mit Schnittlauch bestreut servieren.'],
+ 'Kartoffelgratin: als Beilage oder als Hauptgericht?','#kartoffelgratin #gratin #hausmannskost #beilage #omasrezepte',
+ 'A rustic rectangular ceramic baking dish with a German potato gratin, thin overlapping potato slices in a creamy sauce under a bubbling golden brown cheese crust, sprinkled with a little chopped chives, a large serving spoon has lifted out one portion that lies on a small vintage plate in front showing the creamy layered potato slices from the side.'+PZ)
 
 # =============================== HEISSLUFTHELD (Mi 9.12.) ===============================
 H(0,0,'HHMozzaSticks','Mozzarella-Sticks aus dem Airfryer','Außen knusprig, innen flüssig:',['MOZZARELLA-STICKS','AUS DEM AIRFRYER'],
