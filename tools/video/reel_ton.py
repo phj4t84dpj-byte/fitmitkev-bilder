@@ -4,6 +4,9 @@
 # Reel vertonen: Video + deutsches Voiceover + Hintergrundmusik mischen (ohne Token an fremde Adressen).
 # env JOBS = JSON [{"name":..., "video":url, "voice":url|null, "musik":url, "ziel":"ordner"}]
 # "nur_voice": true lädt nur die Voiceover-Fassung hoch.
+# "asmr": true (Kuchenherz ab 8.12.2026, Kev 12:06: kein Voiceover, Fokus auf Geräusche der Zutaten, Musik leiser):
+#   nimmt den Originalton des Videos (Seedance mit generate_audio true) als Hauptspur und legt die Musik leise darunter
+#   ("musik_pegel", Standard 0.10). Ergebnis <ziel>/<name>_asmr.mp4. "voice" wird dann ignoriert.
 # Ergebnis je Video: <ziel>/<name>_voiceover.mp4 (Stimme + leise Musik) und <ziel>/<name>_musik.mp4 (nur Musik).
 import os, json, re, subprocess, requests
 from huggingface_hub import HfApi
@@ -22,6 +25,21 @@ for j in json.loads(os.environ["JOBS"]):
     fade = f"afade=t=in:d=0.5,afade=t=out:st={dv-1.2:.2f}:d=1.2"
     ff("-i", "v.mp4", "-i", "m.audio", "-filter_complex", f"[1:a]atrim=0:{dv:.2f},volume=0.9,{fade}[a]", "-map", "0:v", "-map", "[a]",
        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "musik.mp4")
+    if j.get("asmr"):
+        AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
+        r = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr
+        if "Audio:" not in r: print("FEHLER: Video ohne Ton (Seedance mit generate_audio true erzeugen)", n); raise SystemExit(1)
+        pegel = float(j.get("musik_pegel", 0.10))
+        # Geräusche: leicht verdichtet und angehoben, damit Knuspern, Gießen und Schneiden klar hörbar sind
+        ff("-i", "v.mp4", "-vn", "-af", f"{AF},highpass=f=60,acompressor=threshold=-24dB:ratio=2.5:attack=5:release=80,volume=1.4,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "geraeusch.wav")
+        ff("-i", "m.audio", "-vn", "-af", f"{AF},atrim=0:{dv:.2f},asetpts=N/SR/TB,volume={pegel},{fade},apad,atrim=0:{dv:.2f}", "-ar", "44100", "-ac", "2", "musik.wav")
+        ff("-i", "geraeusch.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
+        ff("-i", "v.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "asmr.mp4")
+        for a, b in [(0.5, dv / 2), (dv / 2, dv - 1)]:
+            r = subprocess.run([FF, "-ss", str(a), "-t", str(b - a), "-i", "geraeusch.wav", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+            print(n, f"Geräusche {a:.1f}-{b:.1f}s", [l.split("] ")[-1] for l in r.splitlines() if "mean_volume" in l], flush=True)
+        api.upload_file(path_or_fileobj="asmr.mp4", path_in_repo=f"{j['ziel']}/{n}_asmr.mp4", repo_id=REPO, repo_type="dataset")
+        print("OK", n, flush=True); continue
     if not j.get("nur_voice"):
         api.upload_file(path_or_fileobj="musik.mp4", path_in_repo=f"{j['ziel']}/{n}_musik.mp4", repo_id=REPO, repo_type="dataset")
     if j.get("voice"):
