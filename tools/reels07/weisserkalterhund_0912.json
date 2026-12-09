@@ -9,10 +9,12 @@
   "sprecher": "Weißer Kalter Hund mit Beeren. Butterkekse, eine Creme aus Skyr und weißer Schokolade und Himbeeren schichten. Über Nacht kalt stellen. Nur 135 Kalorien pro Scheibe.",
   "untertitel": "Weißer Kalter Hund mit Beeren. Butterkekse, eine Creme aus Skyr und weißer Schokolade und Himbeeren schichten. Über Nacht kalt stellen. Nur 135 Kalorien pro Scheibe.",
   "video_job": "7fb2afd3-73d7-4b93-a774-d28bfd0ee7f8",
-  "voice_job": "e5153fb9-820a-4bf4-b96b-56360692473f",
+  "voice_job": "7d8de481-69e2-429b-8ba9-bdaaaf8ad6d4",
   "fb": true,
   "video_einstellung": "seedance_2_5, 9:16, 720p, 15 s, generate_audio false",
   "musik": "Mutzen_musik.mp4",
-  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:24: „Bitte diese Ideen für morgen erstellen und planen“, Idee Reel-Remix Kalter Hund „Weiße Schokolade & Beeren“). Mi = MIT Untertiteln."
+  "hinweis": "Zusatz-Reel auf Kevs Wunsch (Di 8.12., 23:24: „Bitte diese Ideen für morgen erstellen und planen“, Idee Reel-Remix Kalter Hund „Weiße Schokolade & Beeren“). Mi = MIT Untertiteln.",
+  "voice_job_alt": "e5153fb9-820a-4bf4-b96b-56360692473f",
+  "stimme": "elevenlabs_v4, stability 0.75, similarity 0.85 (seit 9.12., Kev: Stimme konstant halten)"
  }
 ]
