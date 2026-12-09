@@ -6,16 +6,24 @@ Danach wird der Freisteller neu berechnet (Text-Maske liegt dann in den richtige
 import cv2, numpy as np, json, os, sys
 D=os.path.dirname(os.path.abspath(__file__))
 import g118_data as _G; KEYS=list(_G.ALLE)
-T={k:dict(s=0.74,glatt=True) for k in KEYS}
+T={}   # je Motiv nur bei Bedarf: T['Key']=dict(s=…, dx=…, dy=…, decken=True …); sonst Regel „gross“
 # je Motiv nach dem ersten Kontaktbogen: T['Key'].update(s=…, dx=…, dy=…, mirror=True)
-GROSS={'MilchschnitteBowl':(553,830),'PuddingStreusel':(477,800),'SchokoKnusper':(525,820),'Schokomakronen':(460,795)}
+# Regel (Kev 9.12., 09:34 „ok 2 finde ich auch gut“): Essen 1,45-fach (s=1.08 statt 0.74), Mitte des Gerichts auf Board (690, 975),
+# Foto deckt immer das ganze Board (decken). Mitte automatisch aus der Kanten-Dichte des Rohbilds (wie enger.py) oder von Hand in MITTE.
+GS=float(os.environ.get('GS','1.08')); ZIEL=(690,975); MITTE={}
+def mitte(sel):
+    im=cv2.imread(f'{D}/raw/{sel}.jpg'); g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).astype(np.float32)
+    mag=cv2.GaussianBlur(cv2.magnitude(cv2.Sobel(g,cv2.CV_32F,1,0,ksize=3),cv2.Sobel(g,cv2.CV_32F,0,1,ksize=3)),(0,0),9)
+    h,w=g.shape; mag[:int(h*0.33)]=0                      # oberes Drittel = Wand/Lichter
+    v=mag>np.percentile(mag[int(h*0.33):],70); ys,xs=np.nonzero(v)
+    return float(np.median(xs)), float(np.median(ys))
 _f=1024/1080
-for _k,(_cx,_cy) in GROSS.items():
-    _s=float(os.environ.get('GS','1.05')); _tx,_ty=int(os.environ.get('TX','690')),int(os.environ.get('TY','975'))
-    T[_k]=dict(s=_s,glatt=True,decken=True,dx=round(_tx-(1024*(1-_s)+_s*_cx)/_f),dy=round(_ty-(1280*(1-_s)+_s*_cy)/_f))
+def gross(key,sel):
+    cx,cy=MITTE.get(key) or mitte(sel)
+    return dict(s=GS,glatt=True,decken=True,dx=round(ZIEL[0]-(1024*(1-GS)+GS*cx)/_f),dy=round(ZIEL[1]-(1280*(1-GS)+GS*cy)/_f))
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
-    im=cv2.imread(f'{D}/raw/{sel}.jpg'); t=T.get(key,{})
+    t=T.get(key) or gross(key,sel); im=cv2.imread(f'{D}/raw/{sel}.jpg')
     if t.get('mirror'): im=np.ascontiguousarray(im[:,::-1])
     if t.get('ct'):                      # n: die obersten n Zeilen des Rohbilds durch Zeile n ersetzen (dunkler Gegenstand am oberen Bildrand, der sonst als Streifen hinter den Titel verlängert würde)
         im=im.copy(); im[:t['ct']]=im[t['ct']:t['ct']+1]
