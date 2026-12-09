@@ -11,8 +11,8 @@ T={k:dict(s=0.74,glatt=True) for k in KEYS}
 GROSS={'MilchschnitteBowl':(553,830),'PuddingStreusel':(477,800),'SchokoKnusper':(525,820),'Schokomakronen':(460,795)}
 _f=1024/1080
 for _k,(_cx,_cy) in GROSS.items():
-    _s=float(os.environ.get('GS','1.48')); _tx,_ty=690,975
-    T[_k]=dict(s=_s,glatt=True,dx=round(_tx-(1024*(1-_s)+_s*_cx)/_f),dy=round(_ty-(1280*(1-_s)+_s*_cy)/_f))
+    _s=float(os.environ.get('GS','1.05')); _tx,_ty=int(os.environ.get('TX','690')),int(os.environ.get('TY','975'))
+    T[_k]=dict(s=_s,glatt=True,decken=True,dx=round(_tx-(1024*(1-_s)+_s*_cx)/_f),dy=round(_ty-(1280*(1-_s)+_s*_cy)/_f))
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
     im=cv2.imread(f'{D}/raw/{sel}.jpg'); t=T.get(key,{})
@@ -42,6 +42,8 @@ def prep(key):
     rw,rh=round(w*s),round(h*s)
     rs=im if s==1.0 else cv2.resize(im,(rw,rh),interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_LANCZOS4)
     x0=w-rw+round(t.get('dx',0)*f); y0=h-rh+round(t.get('dy',0)*f)
+    if t.get('decken'):                  # Foto muss das ganze Board decken (sonst verschwommene Ränder): Verschiebung begrenzen
+        x0=min(0,max(w-rw,x0)); y0=min(0,max(h-rh,y0))
     xi=np.arange(w)-x0; yi=np.arange(h)-y0
     if t.get('pad','rep')=='ref':        # seitlich spiegeln statt die Randspalte zu wiederholen: Lichter bleiben rund, Formen/Tischkanten laufen weiter (keine Streifen)
         xr=np.where(xi<0,-xi-1,xi); xr=np.where(xr>=rw,2*rw-xr-1,xr); xr=np.clip(xr,0,rw-1)
