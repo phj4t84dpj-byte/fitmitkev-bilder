@@ -68,12 +68,22 @@
  },
  "WeisserKalterHund_FB": 460410885,
  "WeisserKalterHund_IG": 460409064,
- "EinTeigDreiSorten_FB": 460406772,
- "EinTeigDreiSorten_IG": 460406925,
- "KaeseSterne_FB": 460410975,
- "KaeseSterne_IG": 460409333,
- "QuarkSchokokern_FB": 460406522,
- "QuarkSchokokern_IG": 460406662,
- "SpekZimtstern_FB": 460451454,
- "SpekZimtstern_IG": 460451545
+ "EinTeigDreiSorten_FB": 461536754,
+ "EinTeigDreiSorten_IG": 461536997,
+ "KaeseSterne_FB": 461537141,
+ "KaeseSterne_IG": 461537243,
+ "QuarkSchokokern_FB": 461536438,
+ "QuarkSchokokern_IG": 461536577,
+ "SpekZimtstern_FB": 461537459,
+ "SpekZimtstern_IG": 461537605,
+ "schutz_0912_alte_ids": {
+  "EinTeigDreiSorten_FB": 460406772,
+  "EinTeigDreiSorten_IG": 460406925,
+  "KaeseSterne_FB": 460410975,
+  "KaeseSterne_IG": 460409333,
+  "QuarkSchokokern_FB": 460406522,
+  "QuarkSchokokern_IG": 460406662,
+  "SpekZimtstern_FB": 460451454,
+  "SpekZimtstern_IG": 460451545
+ }
 }

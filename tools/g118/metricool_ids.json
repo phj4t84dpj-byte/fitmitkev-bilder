@@ -3,61 +3,83 @@
  "hinweis": "eingeplant ab 09.12.2026 09:02",
  "posts": {
   "MilchschnitteBowl": {
-   "id": 460448883,
+   "id": 461533776,
    "uuid": "2390838863302378862",
-   "zeit": "2026-12-10T06:10"
+   "zeit": "2026-12-10T06:10",
+   "alt_id": 460448883,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "DoenerKartoffeln": {
-   "id": 460449006,
+   "id": 461533870,
    "uuid": "-5191064436937306381",
-   "zeit": "2026-12-10T08:20"
+   "zeit": "2026-12-10T08:20",
+   "alt_id": 460449006,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "PuddingStreusel": {
-   "id": 460464769,
+   "id": 461533959,
    "uuid": "6093382332092072088",
    "zeit": "2026-12-10T09:40",
-   "bild": "gross"
+   "bild": "gross",
+   "alt_id": 460464769,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "Schokomakronen": {
-   "id": 460464895,
+   "id": 461534063,
    "uuid": "-9119971036021243159",
    "zeit": "2026-12-10T11:00",
-   "bild": "gross"
+   "bild": "gross",
+   "alt_id": 460464895,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "SpekKaeseBowl": {
-   "id": 460449544,
+   "id": 461534280,
    "uuid": "6161024577636222980",
-   "zeit": "2026-12-10T11:40"
+   "zeit": "2026-12-10T11:40",
+   "alt_id": 460449544,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "LaugenBrezeln": {
-   "id": 460449650,
+   "id": 461534422,
    "uuid": "-5081268238950379908",
-   "zeit": "2026-12-10T12:20"
+   "zeit": "2026-12-10T12:20",
+   "alt_id": 460449650,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "SchokoKnusper": {
-   "id": 460449746,
+   "id": 461534571,
    "uuid": "-954504146303040369",
-   "zeit": "2026-12-10T13:00"
+   "zeit": "2026-12-10T13:00",
+   "alt_id": 460449746,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "MarmorBowl": {
-   "id": 460449846,
+   "id": 461534715,
    "uuid": "-8743575410538364739",
-   "zeit": "2026-12-10T14:20"
+   "zeit": "2026-12-10T14:20",
+   "alt_id": 460449846,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "Flammkuchen": {
-   "id": 460450021,
+   "id": 461535895,
    "uuid": "-1469895945430807421",
-   "zeit": "2026-12-10T15:40"
+   "zeit": "2026-12-10T15:40",
+   "alt_id": 460450021,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "Baumkuchen": {
-   "id": 460450149,
+   "id": 461536065,
    "uuid": "-2418256800169573098",
-   "zeit": "2026-12-10T16:40"
+   "zeit": "2026-12-10T16:40",
+   "alt_id": 460450149,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   },
   "PaprikaBuch": {
-   "id": 460450265,
+   "id": 461536170,
    "uuid": "-1468799085975024894",
-   "zeit": "2026-12-10T20:15"
+   "zeit": "2026-12-10T20:15",
+   "alt_id": 460450265,
+   "hinweis": "Mi 9.12., 22:39: Schutz gegen Rezept-Apps (0→O, Namens- und Speicherzeile) nachgetragen"
   }
  }
 }
