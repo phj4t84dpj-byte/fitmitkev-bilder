@@ -1,1 +1,2 @@
 Test „Essen doppelt so groß“ (Kev 9.12., 09:14): prep_gross.py setzt s=1.05 statt 0.74 (≈ doppelte Fläche, 1,4-fache Breite) und verschiebt die Bildmitte des Gerichts auf Board (690, 975). env GS=1.48 = doppelte Breite (getestet: schneidet Teller und Anschnitt ab, verworfen). Boards: boards/G118-<Key>-gross.jpg.
+Kev 9.12., 09:19 („ok gefällt mir“): Do 10.12. laufen PuddingStreusel (09:40, id 460464769) und Schokomakronen (11:00, id 460464895) mit dem großen Bild; MilchschnitteBowl und SchokoKnusper bleiben normal (Vergleich). Auswertung Fr 11.12. (FBPO12).
