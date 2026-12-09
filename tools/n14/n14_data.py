@@ -35,12 +35,12 @@ P('KH',0,0,'KHBratapfelkuchen','Omas Bratapfelkuchen','Bratapfelkuchen',['Wie Br
  'Bratapfelkuchen: lauwarm oder kalt mit Sahne?','#bratapfelkuchen #apfelkuchen #kuchen #backen #omasrezepte',
  'A round golden German apple cake (Bratapfelkuchen) on a vintage cake plate, six small whole baked apples sunk into a golden brown sponge cake, the apples soft and golden with a little marzipan and raisin filling visible on top, the whole cake lightly dusted with powdered sugar, one large slice cut out and lying in front on a small vintage plate showing a half baked apple with raisins inside the moist golden sponge, a cake server beside the plate.'+PZ)
 P('KH',0,1,'KHElisen','Omas Elisenlebkuchen','Elisenlebkuchen',['Schön saftig!','Mit Schokolade!','Wie aus Nürnberg!'],
- ['200 g gemahlene Haselnüsse','100 g gemahlene Mandeln','3 Eier','180 g brauner Zucker','50 g Zitronat und Orangeat','2 TL Lebkuchengewürz','20 Back-Oblaten (7 cm)','150 g Zartbitterschokolade'],
- ['1 Prise Salz','Abrieb von ½ Bio-Zitrone','Mandelhälften zum Verzieren (wer mag)'],
+ ['200 g Haselnüsse','100 g Mandeln','3 Eier','180 g Rohrzucker','50 g Orangeat','2 TL Lebkuchengewürz','20 Oblaten (7 cm)','150 g Zartbitterschoko'],
+ ['Haselnüsse und Mandeln jeweils gemahlen','1 Prise Salz','Abrieb von ½ Bio-Zitrone','Mandelhälften zum Verzieren (wer mag)'],
  'ca. 20 Stück, 2 Backbleche','ca. 45 Min. + Trockenzeit',
  'Elisenlebkuchen sind die feinsten Lebkuchen: fast nur Nüsse und Mandeln, kaum Mehl, auf knusprigen Oblaten gebacken und mit Schokolade überzogen. Innen bleiben sie herrlich saftig, und in einer Blechdose halten sie bis Weihnachten.',
- ['Eier mit Zucker und einer Prise Salz 5 Minuten schaumig schlagen. Zitronat und Orangeat sehr fein hacken.',
-  'Haselnüsse, Mandeln, Lebkuchengewürz, Zitronenabrieb, Zitronat und Orangeat unter die Eiermasse rühren. 30 Minuten quellen lassen.',
+ ['Eier mit Zucker und einer Prise Salz 5 Minuten schaumig schlagen. Das Orangeat sehr fein hacken.',
+  'Haselnüsse, Mandeln, Lebkuchengewürz, Zitronenabrieb und Orangeat unter die Eiermasse rühren. 30 Minuten quellen lassen.',
   'Die Oblaten auf Bleche mit Backpapier legen und die Masse mit einem nassen Löffel gewölbt darauf streichen, einen schmalen Rand frei lassen.',
   'Bei 150 °C Ober-/Unterhitze 20–25 Minuten backen, sie sollen innen noch weich sein. Abkühlen lassen, mit geschmolzener Schokolade bestreichen und nach Belieben mit Mandeln verzieren.'],
  'Elisenlebkuchen: mit Schokolade oder mit Zuckerguss?','#elisenlebkuchen #lebkuchen #weihnachtsbäckerei #advent #omasrezepte',
@@ -48,14 +48,14 @@ P('KH',0,1,'KHElisen','Omas Elisenlebkuchen','Elisenlebkuchen',['Schön saftig!'
 
 # =============================== OMAS KOCHTOPF (Do 10.12.) ===============================
 P('OK',0,0,'OKBohneneintopf','Omas grüner Bohneneintopf','Bohneneintopf',['Schön deftig!','Wärmt von innen!','Wie bei Oma!'],
- ['500 g grüne Bohnen','600 g Kartoffeln','4 Mettenden','1 Zwiebel','1,2 l Gemüsebrühe','1 EL Butter','2 Zweige Bohnenkraut','Salz und Pfeffer'],
+ ['500 g grüne Bohnen','600 g Kartoffeln','4 Mettenden','1 Zwiebel','1,2 l Gemüsebrühe','1 EL Butter','1 TL Bohnenkraut','Salz und Pfeffer'],
  ['1 EL Mehl zum Binden (wer mag)','Etwas Petersilie zum Bestreuen'],
  '4 Portionen','ca. 50 Minuten',
  'Omas grüner Bohneneintopf ist echtes Wohlfühlessen für kalte Tage: grüne Bohnen, Kartoffeln und Mettenden in einer kräftigen Brühe, gewürzt mit Bohnenkraut. Ein Topf, kaum Arbeit, und am nächsten Tag schmeckt er sogar noch besser.',
  ['Die Zwiebel würfeln und in einem großen Topf in der Butter glasig andünsten. Die Kartoffeln schälen und in Würfel schneiden, die Bohnen putzen und in Stücke brechen.',
-  'Kartoffeln und Bohnen in den Topf geben, mit der Brühe aufgießen, das Bohnenkraut dazulegen und alles zugedeckt 20 Minuten köcheln lassen.',
+  'Kartoffeln und Bohnen in den Topf geben, mit der Brühe aufgießen, das Bohnenkraut dazugeben und alles zugedeckt 20 Minuten köcheln lassen.',
   'Die Mettenden in Scheiben schneiden, dazugeben und weitere 10 Minuten ziehen lassen. Wer den Eintopf sämiger mag, rührt das Mehl mit etwas Wasser glatt und lässt es kurz mitkochen.',
-  'Das Bohnenkraut herausnehmen, mit Salz und Pfeffer abschmecken und mit Petersilie bestreut servieren.'],
+  'Mit Salz und Pfeffer abschmecken und mit Petersilie bestreut servieren.'],
  'Bohneneintopf: mit Mettenden oder mit Rindfleisch?','#bohneneintopf #eintopf #hausmannskost #wintergericht #omasrezepte',
  'A big rustic enamel pot filled with a hearty German green bean stew with chunks of potato, cut green beans and slices of smoked sausage in a golden broth, a ladle in the pot, one full rustic bowl of the stew standing in front with a slice of sausage and green beans clearly visible, a little chopped parsley on top.'+PZ)
 

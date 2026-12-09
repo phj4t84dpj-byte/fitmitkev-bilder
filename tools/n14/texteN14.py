@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-# N14 – Texte und Plan für die drei Nischenseiten Mi 9.12.2026. Aufruf: python3 texteN14.py <commit>
+# N14 – Texte und Plan für die drei Nischenseiten Mi 10.12.2026. Aufruf: python3 texteN14.py <commit>
 import json, os, sys
 import n14_data as N
 D=os.path.dirname(os.path.abspath(__file__)); os.makedirs(f"{D}/out",exist_ok=True)
 C=sys.argv[1] if len(sys.argv)>1 else 'main'
 URL="https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/"+C+"/boards/N14-{}.jpg"
 EMO=['😍','🤤','😋','🥰','🤗']
-WT=["Mittwoch"]
+WT=["Donnerstag"]
 posts=[]
 for r in sorted(N.R,key=lambda r:(r['tag'],r['seite'],r['slot'])):
     s=N.SEITEN[r['seite']]
@@ -18,7 +18,7 @@ for r in sorted(N.R,key=lambda r:(r['tag'],r['seite'],r['slot'])):
     assert all(w not in (text+fc).lower() for w in ('kcal','abnehm','fitmitkev')),r['key']
     posts.append(dict(seite=r['seite'],blog=s['blog'],key=r['key'],date=f"{N.TAGE[r['tag']]}T{N.ZEITEN[r['slot']]}:00",text=text,fc=fc,media=URL.format(r['key']),alt=r['name']))
 json.dump(posts,open(f"{D}/out/n14_posts.json","w"),ensure_ascii=False,indent=1)
-with open(f"{D}/out/Texte-Nischenseiten-Mittwoch.txt","w") as fh:
+with open(f"{D}/out/Texte-Nischenseiten-Donnerstag.txt","w") as fh:
     for p in posts:
-        fh.write(f"===== {WT[0]} 9.12. · {N.SEITEN[p['seite']]['name']} · {p['date'][11:16]} · {p['alt']}\n\nTITEL:\n{p['text']}\n\n1. KOMMENTAR:\n{p['fc']}\n\n\n")
+        fh.write(f"===== {WT[0]} 10.12. · {N.SEITEN[p['seite']]['name']} · {p['date'][11:16]} · {p['alt']}\n\nTITEL:\n{p['text']}\n\n1. KOMMENTAR:\n{p['fc']}\n\n\n")
 for p in posts: print(p['date'][5:16],p['seite'],p['text'].split(chr(10))[0])

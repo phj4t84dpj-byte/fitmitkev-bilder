@@ -1,0 +1,23 @@
+[
+ {
+  "key": "KH_Schneewittchen",
+  "seite": "Kuchenherz",
+  "blog": "7766090",
+  "stimme": "keine (ASMR, Kev 8.12. 12:06)",
+  "titel": "Kirsch-Vanille-Kuchen mit Schokodecke in 15 Sekunden",
+  "zeit": "2026-12-10T07:00:00",
+  "video_job": "1370638c-dd1c-4d22-85a4-c531b3f9facc (seedance_2_5, 480p, 15 s, generate_audio true; aus Cashback bezahlt)",
+  "musik": "Mutzen_musik.mp4 (leise, asmr)",
+  "text": "Kirsch-Vanille-Kuchen mit Schokodecke 😍 Lockerer Boden, Sauerkirschen, dicke Vanillecreme und eine Schokodecke, die beim Anschneiden knackt.\n\nRezept im 1. Kommentar ⤵️\n\n#kirschkuchen #blechkuchen #kuchen #backen #kuchenherz",
+  "fc": "Kirsch-Vanille-Kuchen mit Schokodecke vom Blech\n\nUnten ein lockerer Rührteig, darauf saftige Sauerkirschen, dann eine dicke Vanillecreme und obendrauf eine glänzende Schokodecke, die beim Anschneiden knackt. Am besten über Nacht kalt stellen, dann lässt er sich sauber schneiden.\n\nZutaten (für ein Blech ca. 25 × 30 cm, 16 Stücke):\n• 150 g weiche Butter\n• 150 g Zucker (dazu 60 g für die Creme)\n• 3 Eier\n• 250 g Mehl\n• 1 Päckchen Backpulver\n• 100 ml Milch (dazu 600 ml für die Creme)\n• 1 Glas Sauerkirschen (350 g abgetropft)\n• 2 Päckchen Vanillepudding-Pulver\n• 200 g Schmand\n• 200 g Zartbitterschokolade\n• 1 EL Kokosöl\n\nSo geht's:\n1. Butter und 150 g Zucker cremig rühren, die Eier einzeln unterrühren. Mehl und Backpulver mischen und abwechselnd mit 100 ml Milch unterrühren. Den Teig in eine gefettete Form streichen und bei 175 °C Ober-/Unterhitze 25 Minuten backen. Auskühlen lassen.\n2. Die Kirschen gut abtropfen lassen und auf dem Boden verteilen.\n3. Puddingpulver mit 60 g Zucker und etwas Milch glatt rühren, die restliche Milch aufkochen, das Pulver einrühren und 1 Minute köcheln lassen. 10 Minuten abkühlen lassen, den Schmand unterrühren und die Creme über die Kirschen gießen.\n4. Die Schokolade mit dem Kokosöl schmelzen, auf die Creme gießen und die Form leicht schwenken, bis sie glatt verläuft. Mindestens 4 Stunden, am besten über Nacht, kalt stellen und mit einem warmen Messer schneiden.\n\nZeit: ca. 1 Stunde + Kühlzeit\n\nGuten Appetit! 😋\n\nKirschkuchen: lieber mit Vanillecreme oder mit Streuseln?",
+  "fb_video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels1012/folgen/KH_Schneewittchen_folgen.mp4",
+  "asmr": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels1012/KH_Schneewittchen_asmr.mp4",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels1012/KH_Schneewittchen.mp4",
+  "pruefboegen": [
+   "nischenreels1012/KH_Schneewittchen_bogen15.jpg",
+   "nischenreels1012/folgen/KH_Schneewittchen_folgen_check.jpg"
+  ],
+  "hinweis": "Erstes ASMR-Reel ohne Stimme. Keine Hand im ganzen Video. Prompt sollte Schneewittchen (Marmorboden) werden; Seedance machte einen hellen Boden und im Anschnitt fehlt die Cremeschicht → als Kirsch-Vanille-Kuchen benannt.",
+  "status": "gebaut, wartet auf Kevs Go"
+ }
+]
