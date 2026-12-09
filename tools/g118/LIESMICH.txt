@@ -1,0 +1,6 @@
+G118 – Donnerstag 10.12.2026, Hauptseite FitMitKev (10 Rezepte + Buch-Rezept 20:15)
+======================================================================
+In diesem Ordner gebaut (g118_posts.json, 11 Beiträge). Plan siehe Kopf von g118_data.py und Posting-Plan-Do.txt.
+Erster Tagesbau nach den Meta-Regeln (9.12.): Frage im Beitragstext vor „Rezept im 1. Kommentar“, 4–5 Hashtags, kein Bildbeitrag 06:20–07:40 und 17:20–18:40;
+und nach den Einnahmen-Regeln: 3 Bowls „nur für dich“, 3 herzhafte (plus Buch-Rezept herzhaft).
+Ablauf wie tools/g113/LIESMICH.txt (Arbeitsordner /home/claude/ws/g118). Eingeplant wird erst nach Kevs Go; IDs dann in metricool_ids.json.

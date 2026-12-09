@@ -120,7 +120,7 @@ MENGE={'MilchschnitteBowl':'1 Bowl, Glasform 15 × 10 cm','DoenerKartoffeln':'4 
        'MarmorBowl':'1 Bowl, Glasform 15 × 10 cm','Flammkuchen':'2 Flammkuchen','Baumkuchen':'18 Scheiben, Kastenform 25 cm','PaprikaBuch':'4 Portionen'}
 EMO={'MilchschnitteBowl':'🥛','DoenerKartoffeln':'😋','PuddingStreusel':'🥰','Schokomakronen':'🍫','SpekKaeseBowl':'😍','LaugenBrezeln':'🥨',
      'SchokoKnusper':'🤤','MarmorBowl':'🥰','Flammkuchen':'😋','Baumkuchen':'🎄','PaprikaBuch':'🫑'}
-ORDER={}
+ORDER={'MilchschnitteBowl':[0,1,2,3,4,6,5],'Flammkuchen':[1,2,3,4,6,0,5],'SchokoKnusper':[0,1,2,3,5,6,7,4],'PaprikaBuch':[0,1,2,3,4,5,7,6],'Baumkuchen':[0,1,3,4,5,7,6,2]}
 TILES='/home/claude/fitmitkev-bilder/tools/tiles_orig'
 
 if __name__=='__main__':
