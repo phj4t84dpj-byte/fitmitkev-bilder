@@ -1,5 +1,5 @@
 # /// script
-# dependencies = ["speechbrain==1.0.3", "torch==2.5.1", "torchaudio==2.5.1", "requests", "imageio-ffmpeg", "huggingface_hub>=0.30", "soundfile", "numpy<2.2"]
+# dependencies = ["speechbrain==1.0.3", "torch==2.5.1", "torchaudio==2.5.1", "requests", "imageio-ffmpeg", "huggingface_hub==0.25.2", "soundfile", "numpy<2.2"]
 # ///
 # Wie nah ist eine Stimme an Kevs freigegebener Probe? (Kev 9.12.2026, 07:49: „mein VoiceOver verändert sich etwas von reel zu reel
 # und wird immer fremder“). Sprecher-Fingerabdruck (ECAPA, speechbrain/spkrec-ecapa-voxceleb), Kosinus-Ähnlichkeit zur Referenz.
