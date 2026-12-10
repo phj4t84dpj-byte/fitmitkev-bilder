@@ -1,0 +1,3 @@
+G119 – Freitag 11.12.2026, Hauptseite FitMitKev (10 Rezepte + Buch-Rezept 20:15)
+Erster Tagesbau mit Schutz gegen Rezept-Apps (tools/einplanen/schutz.py: 0 -> O, Namens- und Speicherzeile) und Essen groß (prep.py = prep_gross mit SK/ZK je Motiv).
+Ablauf wie tools/g113/LIESMICH.txt (Arbeitsordner /home/claude/ws/g119). Eingeplant wird erst nach Kevs Go; IDs dann in metricool_ids.json.
