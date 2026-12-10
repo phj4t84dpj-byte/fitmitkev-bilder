@@ -64,6 +64,14 @@
    "ig_uuid": "-4136494178738421346",
    "zeit": "2026-12-09T18:00",
    "hinweis": "Mo 7.12., 23:53 eingeplant nach Kevs Go 23:52 („Ja go“), MIT Untertiteln"
+  },
+  "PinguiBowl": {
+   "fb": 462170752,
+   "fb_uuid": "-5864968353183740368",
+   "ig": 462170902,
+   "ig_uuid": "3872160331545332104",
+   "zeit": "2026-12-11T14:00",
+   "hinweis": "Do 10.12., 11:26 eingeplant nach Kevs Go 11:23 („ja alles“), MIT Untertiteln, Schutz aktiv"
   }
  },
  "WeisserKalterHund_FB": 460410885,
@@ -74,8 +82,8 @@
  "KaeseSterne_IG": 461537243,
  "QuarkSchokokern_FB": 461536438,
  "QuarkSchokokern_IG": 461536577,
- "SpekZimtstern_FB": 461537459,
- "SpekZimtstern_IG": 461537605,
+ "SpekZimtstern_FB": 462135052,
+ "SpekZimtstern_IG": 462135213,
  "schutz_0912_alte_ids": {
   "EinTeigDreiSorten_FB": 460406772,
   "EinTeigDreiSorten_IG": 460406925,
@@ -85,5 +93,9 @@
   "QuarkSchokokern_IG": 460406662,
   "SpekZimtstern_FB": 460451454,
   "SpekZimtstern_IG": 460451545
+ },
+ "raster_1012": {
+  "SpekZimtstern": "18:00 -> 19:00 (Kev 10:54), alte IDs FB 461537459 / IG 461537605",
+  "PinguiBowl": "neu Fr 11.12. 14:00"
  }
 }

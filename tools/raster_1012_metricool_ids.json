@@ -1,0 +1,31 @@
+{
+ "hinweis": "Do 10.12., 11:2x: Stunden-Raster (Kev 10:54/10:57)",
+ "MW18": {
+  "id": 462134912,
+  "alt": 461537717,
+  "zeit": "17:15 -> 17:00 (Fr 11.12.)"
+ },
+ "SpekZimtstern_FB": {
+  "id": 462135052,
+  "alt": 461537459,
+  "zeit": "18:00 -> 19:00"
+ },
+ "SpekZimtstern_IG": {
+  "id": 462135213,
+  "alt": 461537605,
+  "zeit": "18:00 -> 19:00"
+ },
+ "YT_Hinweis_Langos_1112": {
+  "id": 462136291,
+  "zeit": "15:00",
+  "hinweis": "kurz Entwurf, auf Kevs Korrektur 10:57 wieder aktiv"
+ },
+ "YT_Hinweis_Kloesse_1212": {
+  "id": 462136367,
+  "hinweis": "wieder aktiv"
+ },
+ "YT_Hinweis_Frosta_1312": {
+  "id": 462136423,
+  "hinweis": "wieder aktiv"
+ }
+}
