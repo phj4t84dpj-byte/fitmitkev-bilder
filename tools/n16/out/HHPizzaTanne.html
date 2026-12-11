@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url('/tmp/claude-0/-home-claude/62a14d94-6bfc-5e5c-b2da-15988fbe030e/scratchpad/fonts/gf/ofl/anton/Anton-Regular.ttf')}
+@font-face{font-family:K;src:url('/tmp/claude-0/-home-claude/62a14d94-6bfc-5e5c-b2da-15988fbe030e/scratchpad/fonts/gf/ofl/kaushanscript/KaushanScript-Regular.ttf')}
+@font-face{font-family:P;src:url('/tmp/claude-0/-home-claude/62a14d94-6bfc-5e5c-b2da-15988fbe030e/scratchpad/fonts/gf/ofl/poppins/Poppins-Bold.ttf');font-weight:700}
+@font-face{font-family:P;src:url('/tmp/claude-0/-home-claude/62a14d94-6bfc-5e5c-b2da-15988fbe030e/scratchpad/fonts/gf/ofl/poppins/Poppins-SemiBold.ttf');font-weight:600}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:P;background:#b69d82}
+.hero{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover}
+.fadeT{position:absolute;left:0;top:0;width:1080px;height:820px;background:linear-gradient(to bottom,rgba(181,157,132,.82) 0%,rgba(181,157,132,.62) 38%,rgba(181,157,132,.25) 70%,rgba(181,157,132,0) 100%)}
+.fadeL{position:absolute;left:0;top:0;width:520px;height:1100px;background:linear-gradient(to right,rgba(181,157,132,.85) 0%,rgba(181,157,132,.7) 55%,rgba(181,157,132,0) 100%)}
+.fadeB{position:absolute;left:0;top:850px;width:420px;height:500px;background:linear-gradient(to right,rgba(181,157,132,.55) 0%,rgba(181,157,132,0) 100%)}
+.col{position:absolute;left:40px;top:38px;width:380px;height:690px;display:flex;flex-direction:column;justify-content:space-evenly}
+.row{display:flex;align-items:center;gap:14px}
+.tb{width:100px;flex:none;display:flex;justify-content:center;align-items:center}
+.tx{flex:1;min-width:0}
+.amt{font-size:29px;font-weight:700;color:#12213f;line-height:1.0}
+.nm{font-size:21px;font-weight:600;color:#12213f;line-height:1.12;margin-top:3px}
+.title{position:absolute;left:400px;top:22px;width:650px;text-align:center}
+.hookw{display:inline-block;position:relative;transform:rotate(-4deg);margin-bottom:8px}
+.hook{font-family:K;font-size:60px;color:#fff;line-height:1.15;position:relative;z-index:2;white-space:nowrap}
+.hookb{position:absolute;left:0;top:0;font-family:K;font-size:60px;line-height:1.15;color:#12213f;-webkit-text-stroke:9px #12213f;text-shadow:3px 4px 0 #12213f;z-index:1;white-space:nowrap}
+.tw{position:relative;display:block;margin-top:6px}
+.tw div{font-family:A;font-size:122px;line-height:1.08;letter-spacing:1px;white-space:nowrap;width:100%}
+.t-fi{position:relative;color:#fff;z-index:3}
+.t-ol{position:absolute;left:0;top:0;color:#163b7d;-webkit-text-stroke:11px #163b7d;z-index:2}
+.t-sh{position:absolute;left:6px;top:7px;color:#0d1d42;-webkit-text-stroke:11px #0d1d42;z-index:1}
+.sub{font-size:34px;font-weight:700;color:#12213f;margin-top:14px;line-height:1.1;text-shadow:0 0 8px rgba(255,255,255,.95),0 0 18px rgba(255,255,255,.8),0 0 30px rgba(255,255,255,.5)}
+.kc{font-size:37px;font-weight:700;color:#c4521a;margin-top:2px;line-height:1.15;text-shadow:0 0 8px rgba(255,255,255,.95),0 0 18px rgba(255,255,255,.8),0 0 30px rgba(255,255,255,.5)}
+.kc s{color:#c1202b;opacity:.72;margin-right:8px;font-size:31px}
+.kc .amp{color:#12213f}
+.arrow{position:absolute;left:296px;top:588px}
+.badge{position:absolute;left:100px;top:890px;background:#c61f27;color:#fff;font-family:A;font-size:50px;padding:2px 28px 4px;border-radius:14px;letter-spacing:1px;line-height:1.1}
+.photo{position:absolute;left:43px;top:968px;width:280px;height:288px;border-radius:20px;border:6px solid #fff;object-fit:cover;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.ig{position:absolute;left:118px;top:1258px;font-family:K;font-size:36px;color:#12213f}
+.logo{position:absolute;left:30px;top:1196px;width:128px;height:128px;border-radius:50%;border:5px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.pg{position:absolute;left:172px;top:1222px;transform:rotate(-3deg)}
+.pg div{font-family:K;font-size:70px;line-height:1.1;white-space:nowrap}
+.pgf{position:relative;color:#fff;z-index:2}
+.pgb{position:absolute;left:0;top:0;color:#12213f;-webkit-text-stroke:10px #12213f;text-shadow:3px 5px 0 #12213f;z-index:1}
+.rib{position:absolute;left:452px;top:470px;width:608px;background:rgba(255,249,240,.90);border-radius:24px;padding:62px 22px 18px 20px;box-shadow:0 8px 24px rgba(40,25,10,.22);border:3px solid rgba(255,255,255,.95)}
+.ribh{position:absolute;left:22px;top:6px;transform:rotate(-3deg)}
+.ribh div{font-family:K;font-size:42px;line-height:1.1;white-space:nowrap}
+.ribh .f{position:absolute;left:0;top:0;color:#fff;z-index:2}
+.ribh .b{position:absolute;left:0;top:0;color:#12213f;-webkit-text-stroke:8px #12213f;text-shadow:3px 4px 0 #12213f;z-index:1}
+.ribh .v{visibility:hidden}
+.st{display:flex;gap:12px;align-items:flex-start;margin-top:9px}
+.st:first-of-type{margin-top:0}
+.no{flex:none;width:36px;height:36px;border-radius:50%;background:#c1202b;color:#fff;font-family:A;font-size:24px;line-height:36px;text-align:center;margin-top:1px}
+.tx2{font-size:21px;font-weight:600;color:#12213f;line-height:1.24}
+</style></head><body>
+<img class="hero" src="/home/claude/fitmitkev-bilder/tools/n16/hero/HHPizzaTanne.jpg" style=""><div class="fadeT"></div><div class="fadeL"></div><div class="fadeB"></div><img class="hero" src="/home/claude/fitmitkev-bilder/tools/n16/hero_cut_m/HHPizzaTanne.png" style="">
+<div class="col"><div class="row"><div class="tb"><img src="/home/claude/ws/tilex/tiles_orig/blaetterteig.png" style="width:113px;height:108px"></div><div class="tx"><div class="amt">2 Rollen</div><div class="nm">Blätterteig</div></div></div><div class="row"><div class="tb"><img src="/home/claude/ws/tilex/tiles_orig/tomatensauce.png" style="width:113px;height:121px"></div><div class="tx"><div class="amt">4 EL</div><div class="nm">Tomatensoße</div></div></div><div class="row"><div class="tb"><img src="/home/claude/ws/tilex/tiles_orig/mozzarella_light.png" style="width:101px;height:100px"></div><div class="tx"><div class="amt">100 g</div><div class="nm">Mozzarella (gerieben)</div></div></div><div class="row"><div class="tb"><img src="/home/claude/ws/tilex/tiles_orig/salami.png" style="width:115px;height:101px"></div><div class="tx"><div class="amt">60 g</div><div class="nm">Salami</div></div></div><div class="row"><div class="tb"><img src="/home/claude/ws/tilex/tiles_orig/oregano.png" style="width:113px;height:120px"></div><div class="tx"><div class="amt">1 TL</div><div class="nm">Oregano</div></div></div><div class="row"><div class="tb"><img src="/home/claude/ws/tilex/tiles_orig/eigelb.png" style="width:107px;height:107px"></div><div class="tx"><div class="amt">1 Stück</div><div class="nm">Eigelb</div></div></div></div>
+<div class="title"><div class="hookw"><div class="hookb">Fürs Weihnachtsbuffet:</div><div class="hook">Fürs Weihnachtsbuffet:</div></div>
+<div class="tw"><div class="t-sh">MINI-PIZZA-<br>TANNENBÄUME</div><div class="t-ol">MINI-PIZZA-<br>TANNENBÄUME</div><div class="t-fi">MINI-PIZZA-<br>TANNENBÄUME</div></div>
+<div class="sub">12 Stück</div>
+<div class="kc">ca. 25 Minuten</div></div>
+<svg class="arrow" width="140" height="100" viewBox="0 0 140 100"><path d="M6 14 C 50 2, 100 20, 118 78" stroke="#12213f" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M96 70 L120 84 L124 56" stroke="#12213f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<img class="logo" src="/tmp/claude-0/-home-claude/62a14d94-6bfc-5e5c-b2da-15988fbe030e/scratchpad/logos/HH.png"><div class="pg"><div class="pgb">Heißluftheld</div><div class="pgf">Heißluftheld</div></div>
+</body></html>

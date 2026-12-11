@@ -24,8 +24,8 @@ PH=(" The basket is the square pull-out drawer basket of a modern matte black ai
 
 # =============================== KUCHENHERZ (Sa 12.12.) ===============================
 P('KH',0,0,'KHApfelSchmand','Omas Apfel-Schmand-Kuchen vom Blech','Apfel-Schmand-Kuchen',['Schön cremig!','Mit Äpfeln!','Wie bei Oma!'],
- ['250 g Mehl','125 g Butter','200 g Zucker','1 Ei','1 kg Äpfel','400 g Schmand','2 Pck. Puddingpulver','500 ml Milch'],
- ['1 TL Backpulver','1 TL Zimt','Puderzucker zum Bestäuben'],
+ ['250 g Mehl','125 g Butter','200 g Zucker','1 Ei','1 kg Äpfel','400 g Schmand','2 Pck. Pudding','500 ml Milch'],
+ ['Pudding: Vanillepuddingpulver','1 TL Backpulver','1 TL Zimt','Puderzucker zum Bestäuben'],
  '1 Backblech (ca. 30 × 40 cm), 20 Stücke','ca. 1 Stunde 15 Minuten + Abkühlzeit',
  'Omas Apfel-Schmand-Kuchen vom Blech: unten ein mürber Boden, darauf saftige Apfelstücke mit Zimt und obendrauf eine dicke, cremige Schmand-Pudding-Schicht. Am besten über Nacht durchziehen lassen, dann lässt er sich schön sauber schneiden.',
  ['Mehl, Backpulver, Butter, 100 g Zucker und das Ei zu einem Mürbeteig verkneten und auf ein gefettetes Backblech drücken.',
@@ -48,13 +48,13 @@ P('KH',0,1,'KHHaferPlaetzchen','Omas Haferflocken-Plätzchen','Haferflocken-Plä
 
 # =============================== OMAS KOCHTOPF (Sa 12.12.) ===============================
 P('OK',0,0,'OKHackbaellchen','Omas Hackbällchen in Tomatensoße','Hackbällchen',['Kinder lieben es!','In Tomatensoße!','Wie bei Oma!'],
- ['500 g Hackfleisch','1 Ei','1 Brötchen vom Vortag','1 Zwiebel','800 g passierte Tomaten','400 g Spaghetti','1 Zehe Knoblauch','Salz, Pfeffer, Oregano'],
- ['2 EL Öl','Geriebener Parmesan und Petersilie zum Servieren'],
+ ['500 g Hackfleisch','1 Ei','1 altes Brötchen','1 Zwiebel','800 ml Passata','400 g Spaghetti','1 Zehe Knoblauch','Salz und Pfeffer'],
+ ['1 TL Oregano','2 EL Öl','Geriebener Parmesan und Petersilie zum Servieren'],
  '4 Portionen','ca. 40 Minuten',
  'Omas Hackbällchen in Tomatensoße: kleine saftige Fleischbällchen, erst angebraten und dann in einer dicken Tomatensoße gar gezogen, dazu Spaghetti und ordentlich Parmesan. Das Essen, bei dem früher alle Teller leer waren.',
  ['Das Brötchen einweichen und gut ausdrücken. Die Zwiebel fein würfeln. Hackfleisch, Ei, Brötchen, die Hälfte der Zwiebel, Salz und Pfeffer verkneten und etwa 20 kleine Bällchen formen.',
   'Die Bällchen im Öl in einer großen Pfanne rundherum braun anbraten und herausnehmen.',
-  'Restliche Zwiebel und Knoblauch im Bratfett andünsten, die passierten Tomaten dazugeben, mit Salz, Pfeffer und Oregano würzen, die Bällchen hineinlegen und zugedeckt 15 Minuten köcheln lassen.',
+  'Restliche Zwiebel und Knoblauch im Bratfett andünsten, die Passata (passierte Tomaten) dazugeben, mit Salz, Pfeffer und Oregano würzen, die Bällchen hineinlegen und zugedeckt 15 Minuten köcheln lassen.',
   'In der Zeit die Spaghetti bissfest kochen. Mit den Hackbällchen und der Soße anrichten und mit Parmesan und Petersilie bestreuen.'],
  'Hackbällchen: mit Spaghetti oder mit Kartoffelpüree?','#hackbällchen #tomatensoße #hausmannskost #spaghetti #omasrezepte',
  'Round brown meatballs simmering in a thick red tomato sauce in a black cast iron pan, a plate in front with spaghetti, several meatballs and tomato sauce sprinkled with grated parmesan and chopped parsley.'+PZ)
