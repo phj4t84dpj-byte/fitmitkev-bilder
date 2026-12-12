@@ -8,6 +8,8 @@
 #   nimmt den Originalton des Videos (Seedance mit generate_audio true) als Hauptspur und legt die Musik leise darunter
 #   ("musik_pegel", Standard 0.10). Ergebnis <ziel>/<name>_asmr.mp4. "voice" wird dann ignoriert.
 # Ergebnis je Video: <ziel>/<name>_voiceover.mp4 (Stimme + leise Musik) und <ziel>/<name>_musik.mp4 (nur Musik).
+# "musik_pegel" gilt seit 12.12.2026 auch unter der Stimme (Standard 0.22). Kev 12.12., 12:56 zum Kartoffel-Ei-Auflauf-Reel:
+#   „können wir die Musik bitte etwas leiser machen das stört“ → neue Hauptseiten-Reels mit "musik_pegel": 0.10.
 import os, json, re, subprocess, requests
 from huggingface_hub import HfApi
 import imageio_ffmpeg
@@ -50,7 +52,8 @@ for j in json.loads(os.environ["JOBS"]):
         # Mikrofon-Ploppen und Knackser entfernen (wie tools/video/stimme_putzen.py)
         PUTZEN = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
         ff("-i", "s.audio", "-af", f"{AF},{PUTZEN},atempo={tempo:.3f},adelay=300:all=1,volume=1.6,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "stimme.wav")
-        ff("-i", "m.audio", "-vn", "-af", f"{AF},atrim=0:{dv:.2f},asetpts=N/SR/TB,volume=0.22,{fade},apad,atrim=0:{dv:.2f}", "-ar", "44100", "-ac", "2", "musik.wav")
+        pegel = float(j.get("musik_pegel", 0.22)); print(n, "Musik-Pegel", pegel, flush=True)
+        ff("-i", "m.audio", "-vn", "-af", f"{AF},atrim=0:{dv:.2f},asetpts=N/SR/TB,volume={pegel},{fade},apad,atrim=0:{dv:.2f}", "-ar", "44100", "-ac", "2", "musik.wav")
         # Stufe 2: mischen und an das Video hängen
         ff("-i", "stimme.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
         ff("-i", "v.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "voice.mp4")
@@ -60,6 +63,7 @@ for j in json.loads(os.environ["JOBS"]):
             r = subprocess.run([FF, "-ss", str(a), "-t", str(b - a), "-i", "voice.mp4", "-vn", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
             mv = [l.split("] ")[-1] for l in r.splitlines() if "mean_volume" in l]
             print(n, f"{a}-{b:.1f}s", mv, flush=True)
-            if not mv or float(mv[0].split()[1]) < -40: print("FEHLER: kein Ton", n); raise SystemExit(1)
+            grenze = -40 if pegel >= 0.2 else -60   # leisere Musik: Abschnitte ohne Stimme dürfen leiser sein, echte Stille (Fehler vom 27.11.) liegt unter -80 dB
+            if not mv or float(mv[0].split()[1]) < grenze: print("FEHLER: kein Ton", n); raise SystemExit(1)
         api.upload_file(path_or_fileobj="voice.mp4", path_in_repo=f"{j['ziel']}/{n}_voiceover.mp4", repo_id=REPO, repo_type="dataset")
     print("OK", n, flush=True)
