@@ -12,11 +12,27 @@ def get(mod,key):
     sp=importlib.util.spec_from_file_location(mod+'r',f); m=importlib.util.module_from_spec(sp); sys.path.insert(0,os.path.dirname(f)); sp.loader.exec_module(m)
     src=m.R if hasattr(m,'R') else list(m.ALLE.values())
     r=dict([x for x in src if x['key']==key][0]); r['zutaten']=[dict(z) for z in r['zutaten']]; return r
+VP_AUFLAUF=("Vertical 9:16 handheld smartphone food video filmed in a real home kitchen, bright natural daylight from a window, light wooden countertop, close-up shots, fresh vibrant colors, realistic, appetizing, authentic unpolished look, smooth slow camera moves. "
+ "No people visible; kitchen tools enter from the edge of the frame, at most the tip of one hand at the very edge of the frame, short natural unpolished fingernails, no rings. "
+ "0-4s HOOK: a round springform pan lined with baking paper holds a freshly baked golden-brown potato and egg casserole, the top covered with melted golden cheese, pieces of red and green bell pepper, spinach leaves and halved cherry tomatoes, steam rising; a metal cake server enters from the right edge of the frame and lifts out one pre-cut wedge, the cut side shows a base of pressed potatoes, a set yellow egg layer with vegetables and long strings of melted cheese, close-up at 45 degrees. "
+ "4-6s: low 45-degree close-up of the same round pan lined with baking paper, filled with boiled peeled potatoes; the flat bottom of a sturdy drinking glass comes down from the top edge of the frame and presses the potatoes flat into an even base, only the lower half of the glass is visible, the hand stays outside the frame. "
+ "6-9s: top-down view, the flat potato base is now covered with diced red and green bell pepper, thin red onion rings, fresh spinach leaves and halved cherry tomatoes; beaten yellow egg is poured over the vegetables in a thin stream from a small glass jug at the top edge of the frame, the hand stays outside the frame. "
+ "9-11s: top-down view, crumbled white feta cheese and grated yellow cheese rain down onto the egg and vegetables from above the top edge of the frame. "
+ "11-15s: the finished golden-brown casserole in the springform pan on the wooden countertop, cheese bubbling, steam rising, slow push-in; the pan fills only the lower half of the frame, the top third of the frame is plain softly blurred kitchen background. "
+ "No text, no logos, no packaging, no brand names, no labels, no meat, no bacon, no sausage, no sauce, no ketchup, no extra toppings.")
+# Ergebnis 12.12.: Hook, Guss, Käse und Schlussbild ohne Hand. Trotz „the hand stays outside the frame“ hielt in der Glas-Szene eine Hand das Glas (Daumen und zwei Finger am oberen Rand)
+# und beim Käse kamen Fingerspitzen am oberen Rand ins Bild → beides mit dem Ausschnitt-Zoom in umschnitt.py entfernt (keine Credits). Nächstes Mal: Glas-Szene gleich enger schreiben
+# („extreme close-up, only the bottom third of the glass and the potatoes are in frame“).
 R=[dict(key='KartoffelEiAuflaufReel',date='2026-12-14T14:00:00',mod='t1',rk='KartoffelEiAuflauf',titel='Kartoffel-Ei-Auflauf',menge='3 Portionen, Springform 24 cm',
         fakt=True,hook='Gekochte Kartoffeln machen satter als Nudeln oder Reis 🥔',frage='Team Kartoffel oder Team Nudeln?',
         quelle='Zum Fakt: In einer Sättigungs-Studie (Holt u. a., 1995) lagen gekochte Kartoffeln bei gleicher Kalorienmenge auf Platz 1 von 38 Lebensmitteln, weit vor Nudeln und Reis.',
         tags='#kartoffelauflauf #kartoffeln #auflauf #rezept #fitmitkev',igtags='#kartoffelauflauf #kartoffeln #auflauf #eiweißreich #rezeptideen #fitmitkev',
-        video_job='540bdc0a-1935-43d8-bbc9-5120eb962363',voice_job=None,untertitel=True,
+        video_job='540bdc0a-1935-43d8-bbc9-5120eb962363',voice_job='007392e9-5669-4307-b0cc-2cde14c0cd5f',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung 1 von 3 (0,893 / 0,892 / 0,872), 12,83 s, Tempo 1,0',
+        video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
+        schnitt='umschnitt.py (Commit 9b1e7b1): Glas-Szene 3,88–6,04 s Ausschnitt [0.12,0.24,0.88,1.0] (Hand am Glas oben weg), Käse-Szene 8,71–11,42 s Ausschnitt [0.035,0.07,0.965,1.0] (Fingerspitzen am oberen Rand weg)',
+        medien=dict(roh='reels1412/KartoffelEiAuflauf.mp4',schnitt='reels1412/KartoffelEiAuflauf2.mp4',ig='reels1412/KartoffelEiAuflauf2_untertitel.mp4',fb='reels1412/folgen/KartoffelEiAuflauf2_folgen.mp4'),
+        video_prompt=VP_AUFLAUF,
         sprecher='Na, Hunger? Gekochte Kartoffeln machen satter als Nudeln oder Reis. Flach drücken, Gemüse und Ei drauf, Käse drüber und ab in den Ofen. Eine Portion hat rund 390 Kalorien. Bleib satt.')]
 W='/home/claude/ws/reels1412'
 out=[]
