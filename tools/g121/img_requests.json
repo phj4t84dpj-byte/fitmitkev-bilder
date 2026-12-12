@@ -1,0 +1,114 @@
+{
+ "keys": [
+  "ToffifeeBowl",
+  "PizzaHawaii",
+  "Gewuerzkuchen",
+  "BrownieBowl",
+  "MandarinenSchmand",
+  "CheeseburgerAuflauf",
+  "Mutzen",
+  "MaulwurfBowl",
+  "GedeckterApfel",
+  "GefuellteChampignons",
+  "AnanasGestuerzt",
+  "KaesespaetzleBuch"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A small rectangular white ceramic baking dish seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, filled with one moist baked golden hazelnut cake, the top covered with a glossy smooth layer of dark brown caramel, five whole hazelnuts pressed into the caramel each with a small dot of dark chocolate on top, a spoon has taken one scoop out of the front corner showing the moist golden crumb and the caramel layer from the side, a few whole hazelnuts and a small bowl of soft dates beside the dish, no cream, no glasses, no jars, no packaging, no logos. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round homemade thin crust pizza Hawaii on a light wooden pizza board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, golden crispy edge, red tomato sauce, melted golden cheese, pink ham pieces and yellow pineapple chunks, sprinkled with dried oregano, one slice cut and pulled out slightly with stretchy melted cheese, a small bowl of pineapple chunks beside the board, no second pizza, no basil leaves, no olives. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular German spice sheet cake (Gewürzkuchen) on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, cut into neat squares, moist dark brown spiced sponge covered with a thin glossy dark chocolate glaze, two squares lying on a small white plate in front clearly showing the moist dark brown crumb from the side, two cinnamon sticks and a star anise beside the board, no nuts on top, no sprinkles, no icing sugar, no cream. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A small rectangular white ceramic baking dish seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, filled with one baked fudgy chocolate brownie with a shiny crackly top and melted dark chocolate chunks, a spoon has taken one scoop out of the front corner showing the very moist fudgy dark chocolate inside from the side, a few squares of dark chocolate beside the dish, no cream, no ice cream, no nuts, no glasses, no jars, no packaging, no logos. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular German mandarin sour cream sheet cake (Mandarinen-Schmand-Kuchen) on a light wooden board seen from above at a 45 degree angle, the whole board fully visible with empty table space left and right of it, cut into neat squares, a golden sponge base, a thick smooth pale yellow baked sour cream custard layer with many glossy orange mandarin segments visible on top, two squares lying on a small white plate in front clearly showing the golden base, the mandarin segments and the creamy custard layer from the side, a small bowl of mandarin segments beside the board, no cream, no glaze, no sprinkles. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular white baking dish seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, filled with a baked cheeseburger pasta casserole: short pasta in a red minced beef tomato sauce under a golden melted cheese crust, topped with sliced pickles and thin drizzles of a light burger sauce, a large spoon has taken one portion out of the front corner showing the pasta and minced beef sauce from the side, a small bowl of sliced pickles beside the dish, no burger buns, no fries, no lettuce. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "Many small golden brown German Mutzen pastries (puffy irregular pillows) dusted with white powdered sugar piled on a round white plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, one in front broken open showing the fluffy pale yellow crumb inside, a small bowl of powdered sugar and two cinnamon sticks beside the plate, no paper bag, no chocolate, no jam, no doughnut holes with filling. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A small rectangular white ceramic baking dish seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, filled with a moist dark chocolate sponge base, a layer of banana slices and a high dome of white cream on top completely covered with dark chocolate sponge crumbs like a molehill, a spoon has taken one scoop out of the front corner showing the dark sponge, the banana slices and the white cream from the side, one banana and a few squares of dark chocolate beside the dish, no glasses, no jars, no packaging, no logos. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round German covered apple pie (gedeckter Apfelkuchen) on a white cake plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, a high golden shortcrust rim and a golden dough lid on top brushed with a thin white lemon glaze, one slice cut out and lying on a small white plate in front clearly showing a thick layer of soft cinnamon apple slices between the golden bottom crust and the golden lid from the side, two red apples and a cinnamon stick beside the plate, no lattice top, no crumble, no cream, no powdered sugar. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round white dinner plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, with about twelve large baked white mushroom caps filled with a creamy white cream cheese filling with small pink ham cubes and green chives, topped with golden brown melted cheese, one mushroom in front cut in half showing the creamy filling inside the mushroom cap, a small bowl of chopped chives and a garlic bulb beside the plate, no sauce pool, no bread, no bacon. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A round pineapple upside-down cake on a white cake plate seen from above at a 45 degree angle, the whole plate fully visible with empty table space left and right of it, the top covered with glossy golden caramelized pineapple rings each with one dark red cherry in the center, golden caramel glaze running slightly down the sides, one slice cut out and lying on a small white plate in front clearly showing the pineapple ring on top and the moist golden yellow sponge from the side, a small bowl of pineapple chunks beside the plate, no cream, no powdered sugar, no nuts. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  },
+  {
+   "index": 11,
+   "params": {
+    "model": "gpt_image_2_6",
+    "aspect_ratio": "4:5",
+    "prompt": "A rectangular white baking dish seen from above at a 45 degree angle, the whole dish fully visible with empty table space left and right of it, filled with baked German cheese spaetzle (Käsespätzle) with a golden bubbling melted cheese crust, topped with a generous pile of crispy golden roasted onion rings and fresh green chives, a large spoon has lifted one portion out of the front corner showing the creamy cheesy spaetzle with long stretchy cheese strings, a small bowl of chives beside the dish, no bacon, no meat, no salad. Homemade, standing on a light wooden table, behind it a plain warm beige wall with soft golden bokeh fairy lights out of focus, cozy warm Christmas mood, natural soft warm light, shallow depth of field, professional food photography, realistic, appetizing, slightly imperfect like homemade, already served, no hands, no people, no text, no packaging, no logos, no fir branches, nothing else on the table, the upper third of the image is plain warm beige background with a few bokeh lights."
+   }
+  }
+ ]
+}
