@@ -15,9 +15,10 @@
 #   der auf volle Größe vergrößert wird. Damit lassen sich Finger am Bildrand wegschneiden, ohne die Einstellung zu verlieren
 #   (Beispiel Kartoffel-Ei-Auflauf: Hand am Glas oben → ["S1","S2",null,[0.12,0.24,0.88,1.0]]).
 #   env DRY=1: nichts hochladen, "video" darf eine lokale Datei sein (zum Testen).
-#   Seit 12.12.2026 (4. Reel am Tag, günstige 480p-Videos): Job-Feld "groesse": [720, 1280] rechnet das fertige Video auf diese
-#   Größe hoch (Lanczos, füllt das Format, ein Überstand von wenigen Pixeln wird mittig abgeschnitten), damit Folgen-Karte und
-#   Untertitel danach so scharf sind wie bei 720p-Videos. "schaerfen": 0.4 schärft dabei leicht nach (0 = aus, Standard 0.4).
+#   Seit 12.12.2026 (4. Reel am Tag, günstige 480p-Videos): Job-Feld "groesse": [720, 1280] rechnet jedes Teilstück direkt auf
+#   diese Größe hoch (Lanczos, nur einmal skaliert, auch mit Ausschnitt; füllt das Format, ein Überstand von wenigen Pixeln wird
+#   mittig abgeschnitten), damit Folgen-Karte und Untertitel danach so scharf sind wie bei 720p-Videos.
+#   "schaerfen": 0.4 schärft das Ergebnis leicht nach (0 = aus, Standard 0.4; ohne "groesse" wird nie geschärft).
 #   Einfach nur hochrechnen ohne Umschnitt: "teile": [[0, "E", null]].
 # Ergebnis: ZIEL (stumm, H.264) + <Name>_bogen15.jpg (1 Standbild pro Sekunde) + <Name>_hook.jpg (6 Bilder aus den ersten 3 s).
 import os, json, re, subprocess, requests, glob
@@ -78,7 +79,9 @@ for j in json.loads(os.environ["JOBS"]):
     wert = {"F": cuts[0], "L": cuts[-1], "E": dauer}
     wert.update({f"S{n + 1}": c for n, c in enumerate(cuts)}); W, H = groesse("v.mp4")
     z = lambda x: wert[x] if isinstance(x, str) else float(x)
-    filt, namen, gesamt = [], [], 0.0
+    filt, namen, gesamt = [], [], 0.0; gr = j.get("groesse"); scharf = float(j.get("schaerfen", 0.4)) if gr else 0.0
+    if gr:
+        gw, gh = int(gr[0]) // 2 * 2, int(gr[1]) // 2 * 2
     for i, teil in enumerate(j["teile"]):
         a, b, neu = teil[:3]; box = teil[3] if len(teil) > 3 else None
         a, b = z(a), z(b); lang = b - a; ziel_lang = lang if neu is None else z(neu); f = ziel_lang / lang
@@ -88,18 +91,20 @@ for j in json.loads(os.environ["JOBS"]):
             if abs((x1 - x0) - (y1 - y0)) > 0.01:
                 print("Ausschnitt muss das Seitenverhältnis behalten:", box); raise SystemExit(1)
             cw, ch = int(W * (x1 - x0)) // 2 * 2, int(H * (y1 - y0)) // 2 * 2
-            kette += f",crop={cw}:{ch}:{int(W * x0)}:{int(H * y0)},scale={W}:{H}:flags=lanczos"
+            kette += f",crop={cw}:{ch}:{int(W * x0)}:{int(H * y0)}"
         if abs(f - 1) > 0.01 and GLATT:
             kette += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        if gr:      # gleich auf die Zielgröße rechnen (nur einmal skalieren, auch bei einem Ausschnitt)
+            kette += f",scale={gw}:{gh}:force_original_aspect_ratio=increase:flags=lanczos,crop={gw}:{gh}"
+        elif box:
+            kette += f",scale={W}:{H}:flags=lanczos"
         kette += f",fps={fps:g},setsar=1[v{i}]"
         filt.append(kette); namen.append(f"[v{i}]"); gesamt += ziel_lang
         print(f"  Teil {i}: {a:.2f}–{b:.2f} s → {ziel_lang:.2f} s (Faktor {f:.2f})" + (f", Ausschnitt {box}" if box else ""), flush=True)
-    gr = j.get("groesse")
-    filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0" + ("[vc]" if gr else "[v]"))
+    filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0" + ("[vc]" if scharf > 0 else "[v]"))
+    if scharf > 0:
+        filt.append(f"[vc]unsharp=5:5:{scharf:.2f}:5:5:0.0,setsar=1[v]")
     if gr:
-        gw, gh = int(gr[0]) // 2 * 2, int(gr[1]) // 2 * 2; scharf = float(j.get("schaerfen", 0.4))
-        filt.append(f"[vc]scale={gw}:{gh}:force_original_aspect_ratio=increase:flags=lanczos,crop={gw}:{gh}"
-                    + (f",unsharp=5:5:{scharf:.2f}:5:5:0.0" if scharf > 0 else "") + ",setsar=1[v]")
         print(f"  Größe {W}x{H} → {gw}x{gh}" + (f", nachgeschärft {scharf:.2f}" if scharf > 0 else ""), flush=True)
     ff("-i", "v.mp4", "-filter_complex", ";".join(filt), "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "slow", "-crf", "17",
        "-pix_fmt", "yuv420p", "-movflags", "+faststart", "out.mp4")
