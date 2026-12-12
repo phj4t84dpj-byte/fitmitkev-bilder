@@ -30,8 +30,9 @@ R=[dict(key='KartoffelEiAuflaufReel',date='2026-12-14T14:00:00',mod='t1',rk='Kar
         video_job='540bdc0a-1935-43d8-bbc9-5120eb962363',voice_job='04e0759c-9228-4713-8e86-1bb82d2ca753',untertitel=True,
         stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung 3 von 3 (0,895 / 0,908 / 0,916), 11,15 s, Tempo 1,0 (erste Fassung mit Na-Hunger/Bleib-satt: 007392e9, 0,893, verworfen)',
         video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
+        musik='Mutzen_musik.mp4, musik_pegel 0.10 statt 0.22 (Kev 12.12., 12:56: „können wir die Musik bitte etwas leiser machen das stört“)',
         schnitt='umschnitt.py (Commit 9b1e7b1), teile [[0,S1,null],[4.6,5.7,null,[0.12,0.24,0.88,1.0]],[S2,S3,null],[S3,S4,null,[0.035,0.07,0.965,1.0]],[S4,E,4.7]]: Glas-Szene auf 1,1 s gekürzt und herangezoomt (Hand am Glas weg; kürzer, weil der Sprechertext ohne „Na, Hunger?“ 1,1 s früher dran ist), Käse-Szene leicht herangezoomt (Fingerspitzen weg), Schlussbild von 3,62 auf 4,7 s gedehnt',
-        medien=dict(roh='reels1412/KartoffelEiAuflauf.mp4',schnitt='reels1412/KartoffelEiAuflauf3.mp4',ig='reels1412/KartoffelEiAuflauf3_untertitel.mp4',fb='reels1412/folgen/KartoffelEiAuflauf3_folgen.mp4'),
+        medien=dict(roh='reels1412/KartoffelEiAuflauf.mp4',schnitt='reels1412/KartoffelEiAuflauf3.mp4',ig='reels1412/KartoffelEiAuflauf4_untertitel.mp4',fb='reels1412/folgen/KartoffelEiAuflauf4_folgen.mp4'),
         video_prompt=VP_AUFLAUF,
         # Kev 12.12., 12:47 zur ersten Fassung (mit „Na, Hunger?“ vorn und „Bleib satt.“ hinten): „bitte ohne na hunger und bleib satt“ → Sprechertext ohne beides.
         sprecher='Gekochte Kartoffeln machen satter als Nudeln oder Reis. Flach drücken, Gemüse und Ei drauf, Käse drüber und ab in den Ofen. Eine Portion hat rund 390 Kalorien.')]
