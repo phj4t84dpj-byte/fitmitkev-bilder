@@ -23,7 +23,7 @@ VP_OMELETT=("Vertical 9:16 handheld smartphone food video filmed in a real home 
  "10.5-15s: the finished golden folded omelette on a white plate on the wooden countertop, melted cheddar oozing out at the edge, steam rising, slow push-in; the plate fills only the lower half of the frame, the top third of the frame is plain softly blurred kitchen background. "
  "No text, no logos, no packaging, no brand names, no labels, no meat, no bacon, no ham, no sausage, no sauce, no ketchup, no bread, no side salad, no extra toppings.")
 R=[dict(key='KartoffelEiOmelettReel',date='2026-12-16T14:00:00',mod='t1',rk='KartoffelEiOmelett',titel='Kartoffel-Ei-Omelett',menge='1 Portion, Pfanne 24 cm',
-        fakt=True,hook='Kartoffel und Ei ergänzen sich beim Eiweiß besser als fast jede andere Kombination 🍳',frage='Team Omelett oder Team Rührei?',
+        fakt=True,yt_titel='Kartoffel-Ei-Omelett – 33 g Eiweiß für rund 2 Euro #shorts',yt_tags='#omelett #kartoffeln #eiweißreich',hook='Kartoffel und Ei ergänzen sich beim Eiweiß besser als fast jede andere Kombination 🍳',frage='Team Omelett oder Team Rührei?',
         quelle='Zum Fakt: Ei und Kartoffeln zusammen erreichen in den Tabellen zur biologischen Wertigkeit den höchsten Wert (136, Hühnerei allein 100). Quelle: Gesundheitsportal gesundheit.gv.at.',
         tags='#omelett #kartoffeln #eiweißreich #rezept #fitmitkev',igtags='#omelett #kartoffeln #eiweißreich #schnellerezepte #rezeptideen #fitmitkev',
         video_job='2dc163e5-c155-4d11-a424-5a6f15f90290',voice_job='f103b6f4-e573-4f03-8d9b-ff8c387aade2',untertitel=True,
@@ -55,7 +55,11 @@ for x in R:
         # Kev 12.12., 13:07 („ja lass das bleib satt weg“): bei den Test-Reels auch im 1. Kommentar und im Instagram-Text kein „Bleib satt! 💪“.
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\n{x['quelle']}\n\n{x['frage']}")
         ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern}\n\n{x['quelle']}\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
-        for w in ('bleib satt','na, hunger'): assert w not in (x['sprecher']+fc+ig).lower(),(x['key'],w)
+        yt=(f"{x['hook']} {vgl}\n\n{kern}\n\n{x['quelle']}\n\n{x['frage']}\n\n"
+            f"👉 Mehr Rezepte zum Abnehmen ohne Verzicht: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {x['yt_tags']}")
+        assert len(x['yt_titel'])<=100 and x['yt_titel'].endswith('#shorts'), x['yt_titel']
+        x=dict(x,yt=yt)
+        for w in ('bleib satt','na, hunger'): assert w not in (x['sprecher']+fc+ig+yt).lower(),(x['key'],w)
     else:
         vgl=f"{k} kcal {lab} statt {r['vs']}."
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{x['frage']}")

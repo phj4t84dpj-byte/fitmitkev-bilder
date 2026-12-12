@@ -24,7 +24,7 @@ VP_AUFLAUF=("Vertical 9:16 handheld smartphone food video filmed in a real home 
 # und beim Käse kamen Fingerspitzen am oberen Rand ins Bild → beides mit dem Ausschnitt-Zoom in umschnitt.py entfernt (keine Credits). Nächstes Mal: Glas-Szene gleich enger schreiben
 # („extreme close-up, only the bottom third of the glass and the potatoes are in frame“).
 R=[dict(key='KartoffelEiAuflaufReel',date='2026-12-14T14:00:00',mod='t1',rk='KartoffelEiAuflauf',titel='Kartoffel-Ei-Auflauf',menge='3 Portionen, Springform 24 cm',
-        fakt=True,hook='Gekochte Kartoffeln machen satter als Nudeln oder Reis 🥔',frage='Team Kartoffel oder Team Nudeln?',
+        fakt=True,yt_titel='Kartoffel-Ei-Auflauf: Kartoffeln machen satter als Nudeln #shorts',yt_tags='#kartoffelauflauf #kartoffeln #eiweißreich',hook='Gekochte Kartoffeln machen satter als Nudeln oder Reis 🥔',frage='Team Kartoffel oder Team Nudeln?',
         quelle='Zum Fakt: In einer Sättigungs-Studie (Holt u. a., 1995) lagen gekochte Kartoffeln bei gleicher Kalorienmenge auf Platz 1 von 38 Lebensmitteln, weit vor Nudeln und Reis.',
         tags='#kartoffelauflauf #kartoffeln #auflauf #rezept #fitmitkev',igtags='#kartoffelauflauf #kartoffeln #auflauf #eiweißreich #rezeptideen #fitmitkev',
         video_job='540bdc0a-1935-43d8-bbc9-5120eb962363',voice_job='04e0759c-9228-4713-8e86-1bb82d2ca753',untertitel=True,
@@ -55,7 +55,11 @@ for x in R:
         # Kev 12.12., 13:07 („ja lass das bleib satt weg“): bei den Test-Reels auch im 1. Kommentar und im Instagram-Text kein „Bleib satt! 💪“.
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\n{x['quelle']}\n\n{x['frage']}")
         ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern}\n\n{x['quelle']}\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
-        for w in ('bleib satt','na, hunger'): assert w not in (x['sprecher']+fc+ig).lower(),(x['key'],w)
+        yt=(f"{x['hook']} {vgl}\n\n{kern}\n\n{x['quelle']}\n\n{x['frage']}\n\n"
+            f"👉 Mehr Rezepte zum Abnehmen ohne Verzicht: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {x['yt_tags']}")
+        assert len(x['yt_titel'])<=100 and x['yt_titel'].endswith('#shorts'), x['yt_titel']
+        x=dict(x,yt=yt)
+        for w in ('bleib satt','na, hunger'): assert w not in (x['sprecher']+fc+ig+yt).lower(),(x['key'],w)
     else:
         vgl=f"{k} kcal {lab} statt {r['vs']}."
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{x['frage']}")
