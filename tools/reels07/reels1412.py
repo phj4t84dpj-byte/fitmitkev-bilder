@@ -52,8 +52,10 @@ for x in R:
     if x.get('fakt'):
         assert k<=500, (x['key'],k)
         vgl=f"{x['titel']} mit {k} kcal und {p} g Eiweiß {lab}."
-        fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\n{x['quelle']}\n\nBleib satt! 💪\n\n{x['frage']}")
-        ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern}\n\n{x['quelle']}\n\nBleib satt! 💪\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
+        # Kev 12.12., 13:07 („ja lass das bleib satt weg“): bei den Test-Reels auch im 1. Kommentar und im Instagram-Text kein „Bleib satt! 💪“.
+        fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\n{x['quelle']}\n\n{x['frage']}")
+        ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern}\n\n{x['quelle']}\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
+        for w in ('bleib satt','na, hunger'): assert w not in (x['sprecher']+fc+ig).lower(),(x['key'],w)
     else:
         vgl=f"{k} kcal {lab} statt {r['vs']}."
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{x['frage']}")
