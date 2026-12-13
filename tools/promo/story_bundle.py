@@ -55,7 +55,7 @@ body{{width:1080px;height:1920px;background:{CREME};font-family:P;font-weight:60
 .unter{{position:absolute;left:0;top:1388px;width:1080px;text-align:center;font-size:33px;font-weight:700;color:{NACHT}}}
 .unter em{{font-style:normal;color:{BORD}}}
 '''
-def seite(inhalt): return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{inhalt}<div class="fuss">FITMITKEV<small>Rezeptfotos mit KI erstellt · Kalorien berechnet</small></div></body></html>'
+def seite(inhalt): return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{inhalt}</body></html>'
 def linkfeld(top,text): return f'<div class="link" style="top:{top}px"><div class="z">{text}{PFEIL}</div><div class="feld"></div></div>'
 def kopf(hook,tit): return f'<div class="head"><div class="hook">{hook}</div><div class="tit">{tit}</div></div>'
 S1=seite(kopf('Noch kein Geschenk?','MEINE 3<br>KOCHBÜCHER')+f'''
