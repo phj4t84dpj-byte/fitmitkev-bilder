@@ -58,7 +58,7 @@ body{{width:1080px;height:1920px;background:{CREME};font-family:P;font-weight:60
 def seite(inhalt): return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{inhalt}<div class="fuss">FITMITKEV<small>Rezeptfotos mit KI erstellt · Kalorien berechnet</small></div></body></html>'
 def linkfeld(top,text): return f'<div class="link" style="top:{top}px"><div class="z">{text}{PFEIL}</div><div class="feld"></div></div>'
 def kopf(hook,tit): return f'<div class="head"><div class="hook">{hook}</div><div class="tit">{tit}</div></div>'
-S1=seite(kopf('Noch kein Geschenk?','MEINE 3<br>REZEPTBÜCHER')+f'''
+S1=seite(kopf('Noch kein Geschenk?','MEINE 3<br>KOCHBÜCHER')+f'''
 <img class="cov" style="left:84px;top:700px;width:300px;transform:rotate(-6deg)" src="file://{V}/cover-weihnachten.jpg">
 <img class="cov" style="left:696px;top:700px;width:300px;transform:rotate(6deg)" src="file://{V}/cover-wohlfuehlkueche.jpg">
 <img class="cov" style="left:345px;top:640px;width:390px;z-index:2" src="file://{V}/festtag-cover-gross.jpg">
@@ -70,7 +70,7 @@ S2=seite(kopf('Na, Hunger?','109 REZEPTE,<br>ALLE IN LEICHT')+'<div class="grid"
     f'<div class="f"><img src="file://{V}/{k}.jpg"><div><b>{n}</b><em>{c}</em>'+(f'<s>statt {v}</s>' if v else '<s>pro Person</s>')+'</div></div>' for k,n,c,v in FOOD)+'</div>'
     +linkfeld(1452,'Alle Rezepte ansehen'))
 PUNKTE=['Jedes Rezept auf einer eigenen Seite','Kalorien & Eiweiß pro Portion','Kein Rezept doppelt in den 3 Büchern']
-S3=seite(kopf('Meine Rezeptbücher:','EIN BLICK<br>INS BUCH')+f'''
+S3=seite(kopf('Meine Kochbücher:','EIN BLICK<br>INS BUCH')+f'''
 <img class="s l" src="file://{V}/seite-lasagne.jpg"><img class="s r" src="file://{V}/seite-skyr-kuchen.jpg"><img class="s m" src="file://{EX}/seite-putenbraten-16.jpg">
 <div class="pk">'''+''.join(f'<div class="p"><span>{HAKEN}</span>{t}</div>' for t in PUNKTE)+'</div>'+linkfeld(1476,'Gratis Leseprobe ansehen'))
 S4=seite(kopf('Zum Fest:','ALLE 3 BÜCHER<br>IM BUNDLE')+f'''
