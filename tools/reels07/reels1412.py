@@ -36,6 +36,20 @@ R=[dict(key='KartoffelEiAuflaufReel',date='2026-12-14T14:00:00',mod='t1',rk='Kar
         video_prompt=VP_AUFLAUF,
         # Kev 12.12., 12:47 zur ersten Fassung (mit „Na, Hunger?“ vorn und „Bleib satt.“ hinten): „bitte ohne na hunger und bleib satt“ → Sprechertext ohne beides.
         sprecher='Gekochte Kartoffeln machen satter als Nudeln oder Reis. Flach drücken, Gemüse und Ei drauf, Käse drüber und ab in den Ofen. Eine Portion hat rund 390 Kalorien.')]
+R+=[dict(key='ButterkuchenReel',date='2026-12-14T07:00:00',mod='g104',rk='Butterkuchen',titel='Butterkuchen vom Blech in leicht',menge='20 Stücke, Backblech 30 × 40 cm',
+        hook='Butterkuchen wie vom Bäcker, nur ohne Hefe 😍',frage='Butterkuchen: mit Mandeln oder ganz klassisch nur mit Zucker?',
+        tags='#butterkuchen #blechkuchen #bäcker #backen #fitmitkev',igtags='#butterkuchen #blechkuchen #backen #kalorienarm #rezeptideen #fitmitkev',
+        video_job='fe289b91-2036-4447-b0a2-b5463fb6750b',voice_job='d6835785-72b7-4090-9474-3549553f36c3',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung 3 von 3 (0,885 / 0,899 / 0,906)',video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
+        musik='Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1412/Butterkuchen.mp4',ig='reels1412/Butterkuchen_untertitel.mp4',fb='reels1412/folgen/Butterkuchen_untertitel_folgen.mp4'),
+        sprecher='Butterkuchen wie vom Bäcker, nur ohne Hefe. Skyr-Teig aufs Blech, Butterflöckchen in die Mulden, Mandeln und etwas Zucker drüber. Ein Stück hat nur 140 Kalorien.'),
+   dict(key='FrankfurterKranzReel',date='2026-12-14T19:00:00',mod='g106',rk='FrankfurterKranz',titel='Frankfurter Kranz in leicht',menge='16 Stücke, Kranzform 24 cm',
+        hook='Frankfurter Kranz wie bei Oma am Sonntag 🍒',frage='Frankfurter Kranz: Lieblingstorte oder zu mächtig?',
+        tags='#frankfurterkranz #torte #wiebeioma #backen #fitmitkev',igtags='#frankfurterkranz #torte #wiebeioma #kalorienarm #rezeptideen #fitmitkev',
+        video_job='4457afd5-d16a-4f93-a92c-f29700bda467',voice_job='7767ed77-3ab4-479e-9d17-8dae73e64eff',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung 2 von 3 (0,894 / 0,904 / 0,898)',video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
+        musik='Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1412/FrankfurterKranz.mp4',ig='reels1412/FrankfurterKranz_untertitel.mp4',fb='reels1412/folgen/FrankfurterKranz_untertitel_folgen.mp4'),
+        sprecher='Frankfurter Kranz wie bei Oma am Sonntag. Kirschkonfitüre und Vanillecreme zwischen die Böden, rundherum geröstete Haselnüsse statt Krokant. Ein Stück hat nur 160 Kalorien.')]
 W='/home/claude/ws/reels1412'
 out=[]
 for x in R:
