@@ -1,0 +1,21 @@
+{
+ "hinweis": "Runde 3 (Bild-Pins n aus pins3.json) und Reel-Pins (v aus reelpins.json), eingeplant ab 14.12. 14:25; t\u00e4glich den n\u00e4chsten Tag einplanen (12 Bild + 2 Video)",
+ "pins3": {
+  "1": 467692102,
+  "2": 467692342,
+  "3": 467692373,
+  "4": 467692398,
+  "5": 467692433,
+  "6": 467692508,
+  "7": 467692680,
+  "8": 467692812,
+  "9": 467692934,
+  "10": 467693065,
+  "11": 467693205,
+  "12": 467693327
+ },
+ "reelpins": {
+  "1": 467691472,
+  "2": 467691908
+ }
+}
