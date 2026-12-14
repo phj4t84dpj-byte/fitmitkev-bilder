@@ -32,7 +32,7 @@ R=[dict(key='KiwiReel',date='2026-12-15T14:00:00',mod='t2',rk='KiwiHaehnchen',ti
         tags='#kirschstreusel #bowl #nurfürdich #backen #fitmitkev',igtags='#kirschstreusel #bowl #nurfürdich #kalorienarm #rezeptideen #fitmitkev',
         video_job='c8b97695-219f-49b7-b005-d91fa326e2cd',voice_job='a184463f-ec1f-458a-9d4f-c7f8944421c3',untertitel=True,
         stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung a von 3 (0,912)',video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
-        musik='Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1512/KirschStreuselBowl.mp4',ig='reels1512/KirschStreuselBowl_untertitel.mp4',fb='reels1512/folgen/KirschStreuselBowl_untertitel_folgen.mp4'),
+        musik='Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1512/KirschStreuselBowl2.mp4',ig='reels1512/KirschStreuselBowl2_untertitel.mp4',fb='reels1512/folgen/KirschStreuselBowl2_untertitel_folgen.mp4'),
         sprecher='Kirschstreuselkuchen nur für dich, warm aus dem Ofen. Haferflocken-Skyr-Boden, Sauerkirschen in Puddingcreme, knusprige Streusel obendrauf. Die ganze Bowl hat nur 470 Kalorien.')]
 W='/home/claude/ws/reels1512'
 out=[]
