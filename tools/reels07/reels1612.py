@@ -3,7 +3,7 @@
 # 14:00 = TEST „Fakt-Einstieg“ Nr. 2 nach @ernahrungskueche (Kev 12.12., 13:17: „das video ist super kannst du ein weiteres aus der liste erstellen ?“).
 #   Regeln aus Reel 1 (claude/reel-learnings.md, oberster Abschnitt): Fakt als erster Satz, kein „Na, Hunger?“, kein „Bleib satt“ (auch nicht im Kommentar),
 #   Musik leiser (reel_ton.py mit "musik_pegel": 0.10), Untertitel, keine Hände, Frage „Team … oder Team …?“, Quelle zum Fakt im 1. Kommentar.
-# Die Reels 07:00 und 19:00 kommen beim Tagesbau in dieselbe Liste R (ohne fakt, wie in reels1312.py).
+# 07:00 Fanta-Kuchen (g105, lief zuletzt 28.11.) und 19:00 Eierschecke (g91/g107, zuletzt 30.11.), gebaut beim Morgen-Check Di 15.12.
 import importlib.util, sys, os, json, re
 sys.path.insert(0,'/home/claude/fitmitkev-bilder/tools/einplanen'); import schutz
 from g112_data import macros4
@@ -35,6 +35,21 @@ R=[dict(key='KartoffelEiOmelettReel',date='2026-12-16T14:00:00',mod='t1',rk='Kar
         video_prompt=VP_OMELETT,
         # Erste Fassung endete mit „485 Kalorien, 33 Gramm Eiweiß, rund zwei Euro.“: 14,68 s, lief bis ans Videoende (Tempo 1,03) → gekürzt auf den Aufbau von Reel 1 (Fakt, Schritte, Kalorien).
         sprecher='Kartoffel und Ei ergänzen sich beim Eiweiß besser als fast jede andere Kombination. Kartoffelscheiben braten, Ei drüber, Cheddar und Tomaten drauf, zusammenklappen. Das Omelett hat 485 Kalorien.')]
+
+R+=[dict(key='FantaReel',date='2026-12-16T07:00:00',mod='g105',rk='FantaKuchen',titel='Fanta-Kuchen vom Blech in leicht',menge='20 Stücke, Blech 30 × 40 cm',
+        hook='Fanta-Kuchen vom Kindergeburtstag, aber leicht 🍊',frage='Fanta-Kuchen: kennst du ihn noch vom Kindergeburtstag?',
+        tags='#fantakuchen #blechkuchen #mandarinen #backen #fitmitkev',igtags='#fantakuchen #blechkuchen #backen #kalorienarm #rezeptideen #fitmitkev',
+        video_job='c9611554-56bc-4b88-b7bf-91343528726a',voice_job='b01c365e-c0a0-49ea-a419-aac50bad17aa',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung a von 3 (0,919 / 0,917 / 0,891)',video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
+        musik='Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1612/Fanta.mp4',ig='reels1612/Fanta_untertitel.mp4',fb='reels1612/folgen/Fanta_untertitel_folgen.mp4'),
+        sprecher='Fanta-Kuchen vom Kindergeburtstag, aber leicht. Lockerer Boden mit Orangenlimo Zero, dicke Skyr-Creme und Mandarinen obendrauf. Ein Stück hat nur 125 Kalorien.'),
+   dict(key='EierscheckeReel',date='2026-12-16T19:00:00',mod='g91',rk='Eierschecke',titel='Eierschecke in leicht',menge='12 Stücke, Springform 26 cm',
+        hook='Eierschecke wie aus Sachsen, mit allen drei Schichten 😍',frage='Eierschecke: kennst du sie noch von Omas Kaffeetafel?',
+        tags='#eierschecke #käsekuchen #omasrezepte #backen #fitmitkev',igtags='#eierschecke #käsekuchen #backen #kalorienarm #rezeptideen #fitmitkev',
+        video_job='57ecf52d-410d-4280-919e-0eb565c3791f',voice_job='cc934f4f-9453-4b08-8973-c767b0e5f8ad',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung b von 3 (0,899 / 0,903 / 0,890)',video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits)',
+        musik='Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1612/Eierschecke.mp4',ig='reels1612/Eierschecke_untertitel.mp4',fb='reels1612/folgen/Eierschecke_untertitel_folgen.mp4'),
+        sprecher='Eierschecke wie aus Sachsen, mit allen drei Schichten. Dünner Mürbeteigboden, Skyr-Schicht mit Rosinen und die goldene Pudding-Schecke obendrauf. Ein Stück hat nur 200 Kalorien.')]
 W='/home/claude/ws/reels1612'
 out=[]
 for x in R:
