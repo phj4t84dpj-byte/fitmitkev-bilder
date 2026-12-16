@@ -1,0 +1,72 @@
+VIDEO-PROMPT: Schmalzkuchen ohne Fritteuse (Rezept-Reel, 15 Sekunden, Hochformat)
+Stand: Mi 16.12.2026
+
+EINSTELLUNGEN IM PROGRAMM
+- Format: Hochformat 9:16
+- Länge: 15 Sekunden (oder die längste Dauer, die das Programm anbietet)
+- Auflösung: 720p oder 1080p
+- Ton: aus oder nur Geräusche. Keine Musik, keine Stimme (deine Stimme kommt danach drauf)
+- Gibt es ein Feld "Negative Prompt": den Text aus Abschnitt 3 dort einfügen
+
+1) PROMPT (so einfügen; Englisch, weil Video-Programme das am besten verstehen)
+------------------------------------------------------------
+Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden countertop, close-ups, shallow depth of field, warm softly blurred fairy lights in the background. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. No text, letters, logos, labels, packaging or watermark.
+
+Shot 1 (0-5 s): Close-up at a 45-degree angle of a white ceramic plate piled high with small golden-brown, puffed, diamond-shaped pastry pillows (German Schmalzkuchen, each about 3 cm, baked, matte golden crust). Fine powdered sugar snows down slowly from above the top edge of the frame and settles thickly on the pastries. One pillow at the front lies torn open and shows its fluffy white crumb. The camera pushes in slowly.
+
+Shot 2 (5-6.5 s): Top-down extreme close-up into a white ceramic mixing bowl with creamy white quark and one raw egg with a bright yolk. White flour rains into the bowl from above the top edge of the frame. Nothing else in frame.
+
+Shot 3 (6.5-8.5 s): Top-down close-up of smooth pale dough rolled out 1 cm thick on a lightly floured wooden board. A straight metal dough scraper whose handle leaves the frame at the top edge presses down and cuts the dough into small diamonds; a neat diamond grid appears. The hand stays outside the frame.
+
+Shot 4 (8.5-10 s): Close-up at tray level inside a warm, lit oven: rows of pale dough diamonds on baking paper puff up and turn golden brown in time-lapse.
+
+Shot 5 (10-15 s): The white plate on the wooden table again. Golden pastry pillows tumble onto the plate from above the top edge of the frame and form a heap, then thick powdered sugar snows over them while the camera pushes in very slowly. The plate fills only the lower half of the frame; the top third is plain, softly blurred warm background. Hold this shot for the full 5 seconds.
+
+Only these foods appear: flour, quark, egg, dough, the baked pastries and powdered sugar. No deep fryer, no oil, no chocolate, no jam, no cinnamon, no sauce, no drinks, no glass jars, no cutlery. Same plate, table and light in every shot. Realistic motion, no morphing. Audio: only quiet natural kitchen sounds, no music, no voice.
+------------------------------------------------------------
+
+2) KURZFASSUNG (nur nehmen, wenn das Programm den langen Text abschneidet; unter 1.000 Zeichen)
+------------------------------------------------------------
+Vertical 9:16 photorealistic food video, 15 s, handheld smartphone look, home kitchen, daylight, light wooden table, warm bokeh lights. No people, no hands, no text or logos. 1) 0-5 s: white plate piled with small golden puffed diamond-shaped baked pastry pillows (German Schmalzkuchen); powdered sugar snows down from above; slow push-in. 2) 5-6.5 s: top-down into a white bowl with quark and an egg; flour rains in from above. 3) 6.5-8.5 s: top-down, a metal dough scraper from the top edge cuts rolled-out dough into small diamonds, hand outside the frame. 4) 8.5-10 s: in the oven the dough diamonds puff up and turn golden (time-lapse). 5) 10-15 s: pastries tumble onto the white plate from above, thick powdered sugar snows over them, slow push-in, plate in the lower half of the frame, calm blurred background on top. No fryer, no chocolate, no jam, no sauce. Only quiet kitchen sounds, no music, no voice.
+------------------------------------------------------------
+
+3) NEGATIVE PROMPT (nur wenn es das Feld gibt)
+------------------------------------------------------------
+hands, fingers, people, face, text, letters, subtitles, logo, label, packaging, watermark, deep fryer, frying oil, chocolate, jam, cinnamon, sauce, dip, drinks, glass jar, cutlery, cartoon, CGI look, morphing
+------------------------------------------------------------
+
+4) EINZELNE SZENEN (nur nehmen, wenn das Programm pro Clip nur eine Einstellung kann; die fünf Clips schneide ich dir danach zusammen)
+Szene 1 (5 Sekunden, Einstieg)
+------------------------------------------------------------
+Vertical 9:16 photorealistic food video, handheld smartphone look, real home kitchen, bright natural daylight, light wooden countertop, warm softly blurred fairy lights in the background. No people, no hands or fingers, no text, no logos, no packaging. Only quiet natural kitchen sounds, no music, no voice. One continuous shot: close-up at a 45-degree angle of a white ceramic plate piled high with small golden-brown, puffed, diamond-shaped baked pastry pillows (German Schmalzkuchen, each about 3 cm). Fine powdered sugar snows down slowly from above the top edge of the frame and settles thickly on the pastries. One pillow at the front lies torn open and shows its fluffy white crumb. The camera pushes in slowly.
+------------------------------------------------------------
+Szene 2 (3 Sekunden)
+------------------------------------------------------------
+Vertical 9:16 photorealistic food video, handheld smartphone look, real home kitchen, bright natural daylight, light wooden countertop, warm softly blurred fairy lights in the background. No people, no hands or fingers, no text, no logos, no packaging. Only quiet natural kitchen sounds, no music, no voice. One continuous shot: top-down extreme close-up into a white ceramic mixing bowl with creamy white quark and one raw egg with a bright yolk. White flour rains into the bowl from above the top edge of the frame. Nothing else in frame.
+------------------------------------------------------------
+Szene 3 (3 Sekunden)
+------------------------------------------------------------
+Vertical 9:16 photorealistic food video, handheld smartphone look, real home kitchen, bright natural daylight, light wooden countertop, warm softly blurred fairy lights in the background. No people, no hands or fingers, no text, no logos, no packaging. Only quiet natural kitchen sounds, no music, no voice. One continuous shot: top-down close-up of smooth pale dough rolled out 1 cm thick on a lightly floured wooden board. A straight metal dough scraper whose handle leaves the frame at the top edge presses down and cuts the dough into small diamonds; a neat diamond grid appears. The hand stays outside the frame.
+------------------------------------------------------------
+Szene 4 (3 Sekunden)
+------------------------------------------------------------
+Vertical 9:16 photorealistic food video, handheld smartphone look, real home kitchen, bright natural daylight, light wooden countertop, warm softly blurred fairy lights in the background. No people, no hands or fingers, no text, no logos, no packaging. Only quiet natural kitchen sounds, no music, no voice. One continuous shot: close-up at tray level inside a warm, lit oven. Rows of pale dough diamonds on baking paper puff up and turn golden brown in time-lapse.
+------------------------------------------------------------
+Szene 5 (5 Sekunden, Schlussbild)
+------------------------------------------------------------
+Vertical 9:16 photorealistic food video, handheld smartphone look, real home kitchen, bright natural daylight, light wooden countertop, warm softly blurred fairy lights in the background. No people, no hands or fingers, no text, no logos, no packaging. Only quiet natural kitchen sounds, no music, no voice. One continuous shot: a white ceramic plate on a light wooden table. Small golden-brown, puffed, diamond-shaped baked pastry pillows tumble onto the plate from above the top edge of the frame and form a heap, then thick powdered sugar snows over them while the camera pushes in very slowly. The plate fills only the lower half of the frame; the top third is plain, softly blurred warm background.
+------------------------------------------------------------
+
+5) WAS IM VIDEO PASSIERT (auf Deutsch)
+- 0 bis 5 Sekunden: Ein Teller voller fertiger Schmalzkuchen, Puderzucker rieselt von oben, die Kamera fährt langsam heran. Vorn liegt ein aufgebrochenes Stück, man sieht das fluffige Innere.
+- 5 bis 6,5 Sekunden: Blick von oben in die Schüssel mit Quark und Ei, Mehl rieselt hinein.
+- 6,5 bis 8,5 Sekunden: Der Teig ist ausgerollt, eine Teigkarte schneidet kleine Rauten. Die Hand bleibt außerhalb des Bildes.
+- 8,5 bis 10 Sekunden: Im Ofen gehen die Rauten auf und werden goldbraun (Zeitraffer).
+- 10 bis 15 Sekunden: Die Schmalzkuchen fallen auf den Teller, dicker Puder rieselt darüber, die Kamera fährt langsam heran. Der Teller bleibt in der unteren Bildhälfte, damit oben Platz für die Folgen-Karte ist.
+- Im ganzen Video: keine Hände, keine Menschen, keine Schrift, keine Logos, keine Verpackung, keine Fritteuse, nichts, was nicht im Rezept steht.
+
+6) SPRECHERTEXT FÜR DEINE STIMME (29 Wörter, kommt nach dem Video drauf)
+Schmalzkuchen wie vom Weihnachtsmarkt, nur aus dem Ofen statt aus dem Fett. Quark-Teig verrühren, ausrollen, kleine Rauten schneiden und goldbraun backen. Dick bestäuben. Ein Stück hat nur 30 Kalorien.
+
+7) REZEPT DAZU
+Schmalzkuchen ohne Fritteuse vom So 6.12. (30 kcal pro Stück statt 50, ca. 40 Stück). Das Rezept darf ab So 20.12. wieder laufen.
