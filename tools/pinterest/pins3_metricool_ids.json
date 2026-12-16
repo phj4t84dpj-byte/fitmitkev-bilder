@@ -1,5 +1,5 @@
 {
- "hinweis": "Runde 3 (Bild-Pins n aus pins3.json) und Reel-Pins (v aus reelpins.json), eingeplant ab 14.12. 14:25; täglich den nächsten Tag einplanen (12 Bild + 2 Video)",
+ "hinweis": "Runde 3 (Bild-Pins n aus pins3.json) und Reel-Pins (v aus reelpins.json), eingeplant ab 14.12. 14:25; täglich den nächsten Tag einplanen (12 Bild + 2 Video) | Fr 18.12. (n37–48, v7–8) eingeplant Mi 16.12. 10:37. Nächster Tag: n49 ff., v9 ff.",
  "pins3": {
   "1": 467692102,
   "2": 467692342,
@@ -36,7 +36,19 @@
   "33": 469090686,
   "34": 469090757,
   "35": 469090863,
-  "36": 469090964
+  "36": 469090964,
+  "37": 470833052,
+  "38": 470833121,
+  "39": 470833231,
+  "40": 470833357,
+  "41": 470833460,
+  "42": 470833572,
+  "43": 470833643,
+  "44": 470833800,
+  "45": 470833899,
+  "46": 470833974,
+  "47": 470834063,
+  "48": 470834155
  },
  "reelpins": {
   "1": 467691472,
@@ -44,6 +56,8 @@
   "3": 469059502,
   "4": 469059553,
   "5": 469091067,
-  "6": 469091172
+  "6": 469091172,
+  "7": 470834277,
+  "8": 470834355
  }
 }
