@@ -1,0 +1,163 @@
+VIDEO-PROMPT YOUTUBE: Quarkbällchen ohne Fritteuse (3 Minuten, Querformat 16:9)
+Stand: Mi 16.12.2026
+
+EINSTELLUNGEN IM PROGRAMM
+- Format: Querformat 16:9
+- Länge: 3 Minuten. Erzeugt das Programm nur kurze Clips: 18 Szenen zu je 10 Sekunden (Abschnitt 3)
+- Auflösung: die höchste, die das Programm anbietet (4K, sonst 1080p); 60 Bilder pro Sekunde, wenn wählbar
+- Ton: aus oder nur Geräusche. Keine Musik, keine Stimme (das Voiceover sprichst du selbst)
+- Gibt es ein Feld "Negative Prompt": den Text aus Abschnitt 2 einfügen
+- Tipp für einen einheitlichen Look: Hat das Programm "Referenzbild" oder "Startbild", nimm ein Standbild aus der ersten gelungenen Szene für alle weiteren Szenen
+
+1) GESAMT-PROMPT (für Programme, die ein ganzes Video aus einem Text bauen; Englisch)
+------------------------------------------------------------
+Create a 3-minute (180 seconds) horizontal 16:9 recipe video for YouTube: 18 shots of 10 seconds each, photorealistic, calm pacing, no fast cuts.
+
+LOOK (identical in every shot): bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, a metal baking tray lined with white baking paper. Camera: locked-off top-down shots and 45-degree close-ups with slow push-ins, shallow depth of field. No people and no hands or fingers in any shot: ingredients fall in from above the top edge of the frame, tools enter from the edge of the frame and their handles leave the frame. No text, letters, logos, labels, packaging or watermark. No music, no voice; only quiet natural kitchen sounds.
+
+THE FOOD: German Quarkbaellchen from the oven: 12 golden-brown, slightly irregular round dough balls, about 4 cm, baked (not fried), coated in cinnamon sugar, fluffy white crumb inside.
+
+SHOTS:
+1. (0:00) 45-degree close-up: a white plate piled high with the finished cinnamon-sugar-coated balls, steam rising, slow push-in.
+2. (0:10) Macro close-up: one ball lies torn open in front of the pile and shows its fluffy white crumb; cinnamon sugar trickles down from above the top edge of the frame.
+3. (0:20) Top-down: the six ingredients neatly arranged in white ceramic bowls on the countertop: white quark, one whole egg, white flour, fine white sweetener crystals, a little baking powder, brown ground cinnamon. Slow push-in.
+4. (0:30) Top-down into a large white ceramic mixing bowl: creamy white quark drops in from above the top edge of the frame, then a cracked raw egg with a bright yolk falls in.
+5. (0:40) Top-down into the same mixing bowl with quark and egg: white flour rains in from above, then fine white sweetener crystals and a little baking powder.
+6. (0:50) Top-down into the same mixing bowl: a wooden spoon whose handle leaves the frame at the bottom edge stirs the ingredients until a soft, smooth, slightly sticky dough forms. The hand stays outside the frame.
+7. (1:00) 45-degree close-up of the finished soft dough in the white mixing bowl; the wooden spoon lifts a portion and the dough stretches slightly.
+8. (1:10) Top-down on the baking tray lined with white baking paper: a tablespoon whose handle leaves the frame at the bottom edge sets a round mound of dough next to five mounds that are already there. The hand stays outside the frame.
+9. (1:20) Top-down: the full baking tray with 12 evenly spaced round mounds of raw pale dough in a 3 x 4 grid; slow push-in.
+10. (1:30) Close-up at tray level inside a warm, lit oven: the round dough mounds puff up and turn golden brown in time-lapse.
+11. (1:40) Top-down: the baking tray with 12 golden-brown baked balls back on the wooden countertop, steam rising.
+12. (1:50) Top-down into a wide white ceramic bowl: brown ground cinnamon and fine white sweetener rain in from above and form a light-brown mix.
+13. (2:00) Top-down into the same wide bowl with cinnamon sugar: warm golden baked balls drop in from above one after another and roll through the cinnamon sugar until they are coated.
+14. (2:10) 45-degree close-up: the coated balls piled on the white plate, a last sprinkle of cinnamon sugar falls from above, steam rises.
+15. (2:20) Close-up: a kitchen knife whose handle leaves the frame at the right edge cuts one ball in half; the two halves fall apart and show the fluffy white crumb. The hand stays outside the frame.
+16. (2:30) Top-down: a second white plate with six plain golden baked balls without cinnamon; powdered sugar snows over them from above the top edge of the frame.
+17. (2:40) Wide 45-degree beauty shot: both plates on the wooden table in soft daylight, slow sideways camera move.
+18. (2:50) Calm final shot for the YouTube end screen: the plate with the cinnamon balls sits in the left third of the frame, the right two thirds are plain softly blurred background; almost no movement, hold for 10 seconds.
+
+Only these foods appear: quark, egg, flour, sweetener crystals, baking powder, cinnamon, powdered sugar, the dough and the baked balls. No deep fryer, no oil, no butter, no chocolate, no jam, no sauce, no drinks, no glass bowls, no jars. Realistic motion, no morphing, consistent look from shot to shot.
+------------------------------------------------------------
+
+2) NEGATIVE PROMPT (nur wenn es das Feld gibt)
+------------------------------------------------------------
+hands, fingers, people, face, text, letters, subtitles, logo, label, packaging, watermark, deep fryer, frying oil, butter, chocolate, jam, sauce, drinks, glass bowl, glass jar, cartoon, CGI look, morphing, fast cuts
+------------------------------------------------------------
+
+3) DIE 18 SZENEN EINZELN (für Programme, die nur kurze Clips erzeugen: jede Szene einzeln einfügen, je 10 Sekunden)
+Szene 1 (ab 0:00) – Einstieg: Teller voller fertiger Quarkbällchen in Zimt und Zucker, es dampft, die Kamera fährt heran.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. 45-degree close-up: a white plate piled high with the finished cinnamon-sugar-coated balls, steam rising, slow push-in.
+------------------------------------------------------------
+Szene 2 (ab 0:10) – Ganz nah: ein aufgebrochenes Bällchen, innen fluffig; Zimt und Zucker rieseln.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Macro close-up: one ball lies torn open in front of the pile and shows its fluffy white crumb; cinnamon sugar trickles down from above the top edge of the frame.
+------------------------------------------------------------
+Szene 3 (ab 0:20) – Alle sechs Zutaten von oben, jede in einer weißen Schale.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down: the six ingredients neatly arranged in white ceramic bowls on the countertop: white quark, one whole egg, white flour, fine white sweetener crystals, a little baking powder, brown ground cinnamon. Slow push-in.
+------------------------------------------------------------
+Szene 4 (ab 0:30) – Blick in die Schüssel: Quark fällt hinein, dann das Ei.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down into a large white ceramic mixing bowl: creamy white quark drops in from above the top edge of the frame, then a cracked raw egg with a bright yolk falls in.
+------------------------------------------------------------
+Szene 5 (ab 0:40) – Mehl rieselt dazu, dann Erythrit (oder Zucker) und Backpulver.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down into the same mixing bowl with quark and egg: white flour rains in from above, then fine white sweetener crystals and a little baking powder.
+------------------------------------------------------------
+Szene 6 (ab 0:50) – Ein Holzlöffel rührt alles zu einem weichen Teig. Keine Hand im Bild.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down into the same mixing bowl: a wooden spoon whose handle leaves the frame at the bottom edge stirs the ingredients until a soft, smooth, slightly sticky dough forms. The hand stays outside the frame.
+------------------------------------------------------------
+Szene 7 (ab 1:00) – Nah am fertigen Teig: weich und leicht klebrig, so soll er sein.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. 45-degree close-up of the finished soft dough in the white mixing bowl; the wooden spoon lifts a portion and the dough stretches slightly.
+------------------------------------------------------------
+Szene 8 (ab 1:10) – Ein Löffel setzt Teig-Häufchen auf das Backpapier.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down on the baking tray lined with white baking paper: a tablespoon whose handle leaves the frame at the bottom edge sets a round mound of dough next to five mounds that are already there. The hand stays outside the frame.
+------------------------------------------------------------
+Szene 9 (ab 1:20) – Das volle Blech mit 12 Bällchen von oben.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down: the full baking tray with 12 evenly spaced round mounds of raw pale dough in a 3 x 4 grid; slow push-in.
+------------------------------------------------------------
+Szene 10 (ab 1:30) – Im Ofen: die Bällchen gehen auf und werden goldbraun (Zeitraffer).
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Close-up at tray level inside a warm, lit oven: the round dough mounds puff up and turn golden brown in time-lapse.
+------------------------------------------------------------
+Szene 11 (ab 1:40) – Das Blech mit den goldbraunen Bällchen steht wieder auf der Arbeitsplatte, es dampft.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Top-down: the baking tray with 12 golden-brown baked balls back on the wooden countertop, steam rising.
+------------------------------------------------------------
+Szene 12 (ab 1:50) – Zimt und gemahlenes Erythrit (oder Puderzucker) rieseln in eine weite Schale.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. Top-down into a wide white ceramic bowl: brown ground cinnamon and fine white sweetener rain in from above and form a light-brown mix.
+------------------------------------------------------------
+Szene 13 (ab 2:00) – Die warmen Bällchen fallen hinein und wälzen sich im Zimt-Zucker.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Top-down into the same wide bowl with cinnamon sugar: warm golden baked balls drop in from above one after another and roll through the cinnamon sugar until they are coated.
+------------------------------------------------------------
+Szene 14 (ab 2:10) – Fertig auf dem Teller, letzter Zimt-Zucker rieselt.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. 45-degree close-up: the coated balls piled on the white plate, a last sprinkle of cinnamon sugar falls from above, steam rises.
+------------------------------------------------------------
+Szene 15 (ab 2:20) – Ein Messer schneidet ein Bällchen auf, man sieht das fluffige Innere.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Close-up: a kitchen knife whose handle leaves the frame at the right edge cuts one ball in half; the two halves fall apart and show the fluffy white crumb. The hand stays outside the frame.
+------------------------------------------------------------
+Szene 16 (ab 2:30) – Variante: sechs Bällchen ohne Zimt, Puder rieselt darüber.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Top-down: a second white plate with six plain golden baked balls without cinnamon; powdered sugar snows over them from above the top edge of the frame.
+------------------------------------------------------------
+Szene 17 (ab 2:40) – Beide Teller auf dem Tisch, ruhige Kamerafahrt.
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Wide 45-degree beauty shot: both plates on the wooden table in soft daylight, slow sideways camera move.
+------------------------------------------------------------
+Szene 18 (ab 2:50) – Ruhiges Schlussbild: Teller links, rechts freie Fläche für die YouTube-Endkarte (Abo-Knopf, nächstes Video).
+------------------------------------------------------------
+Horizontal 16:9 photorealistic food video, 10 seconds, one continuous shot. Bright cozy home kitchen, light oak wooden countertop, soft natural daylight from a window on the left, softly blurred kitchen background, white ceramic bowls and plates, shallow depth of field. No people, no hands or fingers, no text, no logos, no packaging, no glass bowls. No music, no voice; only quiet natural kitchen sounds. The food: German Quarkbaellchen from the oven, golden-brown slightly irregular round dough balls about 4 cm, baked not fried, fluffy white crumb inside. Calm final shot for the YouTube end screen: the plate with the cinnamon balls sits in the left third of the frame, the right two thirds are plain softly blurred background; almost no movement, hold for 10 seconds.
+------------------------------------------------------------
+
+4) ABLAUF AUF DEUTSCH: was man sieht und was als Text eingeblendet werden kann (auch als Leitfaden für dein Voiceover)
+0:00  Szene 1: Einstieg: Teller voller fertiger Quarkbällchen in Zimt und Zucker, es dampft, die Kamera fährt heran.
+       Einblendung: Quarkbällchen ohne Fritteuse · 65 kcal pro Stück
+0:10  Szene 2: Ganz nah: ein aufgebrochenes Bällchen, innen fluffig; Zimt und Zucker rieseln.
+       Einblendung: 65 statt 150 kcal · 5 g Eiweiß
+0:20  Szene 3: Alle sechs Zutaten von oben, jede in einer weißen Schale.
+       Einblendung: 6 Zutaten · 1 Schüssel · 25 Minuten · 12 Stück
+0:30  Szene 4: Blick in die Schüssel: Quark fällt hinein, dann das Ei.
+       Einblendung: 250 g Magerquark · 1 Ei
+0:40  Szene 5: Mehl rieselt dazu, dann Erythrit (oder Zucker) und Backpulver.
+       Einblendung: 150 g Dinkelmehl · 40 g Erythrit oder 30 g Zucker · 2 TL Backpulver
+0:50  Szene 6: Ein Holzlöffel rührt alles zu einem weichen Teig. Keine Hand im Bild.
+       Einblendung: Zu einem weichen Teig verrühren
+1:00  Szene 7: Nah am fertigen Teig: weich und leicht klebrig, so soll er sein.
+       Einblendung: Der Teig bleibt weich und leicht klebrig
+1:10  Szene 8: Ein Löffel setzt Teig-Häufchen auf das Backpapier.
+       Einblendung: Mit zwei Löffeln 12 Bällchen formen
+1:20  Szene 9: Das volle Blech mit 12 Bällchen von oben.
+       Einblendung: 12 Stück aufs Blech
+1:30  Szene 10: Im Ofen: die Bällchen gehen auf und werden goldbraun (Zeitraffer).
+       Einblendung: 180 °C Ober-/Unterhitze · 15–18 Minuten
+1:40  Szene 11: Das Blech mit den goldbraunen Bällchen steht wieder auf der Arbeitsplatte, es dampft.
+       Einblendung: Airfryer: 170 °C · 12 Minuten
+1:50  Szene 12: Zimt und gemahlenes Erythrit (oder Puderzucker) rieseln in eine weite Schale.
+       Einblendung: 1 TL Zimt · 20 g gemahlenes Erythrit oder 15 g Puderzucker
+2:00  Szene 13: Die warmen Bällchen fallen hinein und wälzen sich im Zimt-Zucker.
+       Einblendung: Noch warm wälzen
+2:10  Szene 14: Fertig auf dem Teller, letzter Zimt-Zucker rieselt.
+       Einblendung: Fertig
+2:20  Szene 15: Ein Messer schneidet ein Bällchen auf, man sieht das fluffige Innere.
+       Einblendung: Außen Zimt, innen fluffig
+2:30  Szene 16: Variante: sechs Bällchen ohne Zimt, Puder rieselt darüber.
+       Einblendung: Oder nur mit Puder bestäuben
+2:40  Szene 17: Beide Teller auf dem Tisch, ruhige Kamerafahrt.
+       Einblendung: Pro Stück: 65 kcal · 5 g Eiweiß · 10 g Kohlenhydrate · 1 g Fett
+2:50  Szene 18: Ruhiges Schlussbild: Teller links, rechts freie Fläche für die YouTube-Endkarte (Abo-Knopf, nächstes Video).
+       Einblendung: (frei für die Endkarte)
+
+5) REZEPT DAZU (wie im Beitrag vom Sa 12.12.)
+Quarkbällchen ohne Fritteuse, 12 Stück: 250 g Magerquark · 1 Ei · 150 g Dinkelmehl · 60 g Erythrit oder 45 g Zucker (40 g bzw. 30 g in den Teig, der Rest gemahlen zum Wälzen) · 2 TL Backpulver · 1 TL Zimt.
+180 °C Ober-/Unterhitze, 15–18 Minuten (Airfryer: 170 °C, 12 Minuten). Noch warm in Zimt und gemahlenem Erythrit wälzen (mit Zucker: Puderzucker).
+Pro Stück: ca. 65 kcal · 5 g Eiweiß · 10 g Kohlenhydrate · 1 g Fett (mit Zucker ca. 80 kcal). Von der Kirmes: rund 150 kcal pro Stück.
