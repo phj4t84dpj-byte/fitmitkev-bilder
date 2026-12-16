@@ -14,6 +14,7 @@ def get(mod,key):
 R=[dict(key='SchmalzkuchenReel',date='2026-12-20T19:00:00',mod='g113',rk='Schmalzkuchen',titel='Schmalzkuchen ohne Fritteuse',menge='ca. 40 Stück',
         hook='Schmalzkuchen wie vom Weihnachtsmarkt, nur aus dem Ofen 😍',frage='Schmalzkuchen oder Mutzen: Was holst du dir auf dem Weihnachtsmarkt?',
         tags='#schmalzkuchen #weihnachtsmarkt #ohnefritteuse #backen #fitmitkev',igtags='#schmalzkuchen #weihnachtsmarkt #ohnefritteuse #kalorienarm #fitmitkev',
+        yt_titel='Schmalzkuchen ohne Fritteuse – nur 30 kcal pro Stück #shorts',yt_tags='#schmalzkuchen #weihnachtsmarkt #ohnefritteuse',
         video_job='351b3d8f-089c-456a-92f2-23c186151fa0',voice_job='a7472936-4b04-4dad-8900-478dc3f40e58',untertitel=True,
         # Muse zeigt im Schlussbild erst die fallenden Schmalzkuchen (10,2–12,3 s) und bestäubt ab 12,55 s. Deshalb steht der Kalorien-Satz VOR „Dick bestäuben.“
         # (Text ans Bild angepasst, Bild in Originalgeschwindigkeit). Erste Reihenfolge („Dick bestäuben. Ein Stück hat nur 30 Kalorien.“, Stimme e892a993, 0,912) verworfen:
@@ -50,6 +51,12 @@ for x in R:
         vgl=f"{k} kcal {lab} statt {r['vs']}."
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{x['frage']}")
         ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern}\n\nBleib satt! 💪\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
+        if x.get('yt_titel'):   # YouTube-Short: ohne Zeichenschutz (Regel: nicht in YouTube-Texten), Aufbau wie tools/ytshorts/zimtsterne_short.json
+            yt=(f"{x['hook']} {vgl}\n\n{kern}\n\nBleib satt! 💪\n\n{x['frage']}\n\n"
+                f"👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {x['yt_tags']}")
+            assert len(x['yt_titel'])<=100 and x['yt_titel'].endswith('#shorts'), x['yt_titel']
+            for w in ('abnehm','ohne zucker','zuckerfrei','zugesetzter zucker','xylit','esn','kommentiere','usa'): assert w not in (yt+x['yt_titel']).lower(),(x['key'],w)
+            x=dict(x,yt=yt)
     text=schutz.beitrag(f"{x['hook']} {vgl}\n\n{x['frage']}\n\nRezept im 1. Kommentar ⤵️\n\n{x['tags']}")
     low=(text+fc+ig).lower()
     for w in ('abnehm','ohne zucker','zuckerfrei','zugesetzter zucker','xylit','esn','kommentiere'): assert w not in low,(x['key'],w)
@@ -57,5 +64,5 @@ for x in R:
     out.append(dict(x,kcal=k,text=text,fc=fc,ig=ig))
 json.dump(out,open(f'{W}/reels_2012.json','w'),ensure_ascii=False,indent=1)
 with open(f'{W}/Reels-Sonntag-Texte.txt','w') as fh:
-    for o in out: fh.write(f"===== {o['date'][5:10]} {o['date'][11:16]} · Reel {o['titel']} ({'mit' if o['untertitel'] else 'ohne'} Untertitel{', TEST Fakt-Einstieg' if o.get('fakt') else ''})\n\nSPRECHER:\n{o['sprecher']}\n\nFACEBOOK BEITRAG:\n{o['text']}\n\nFACEBOOK 1. KOMMENTAR:\n{o['fc']}\n\nINSTAGRAM:\n{o['ig']}\n\n\n")
+    for o in out: fh.write(f"===== {o['date'][5:10]} {o['date'][11:16]} · Reel {o['titel']} ({'mit' if o['untertitel'] else 'ohne'} Untertitel{', TEST Fakt-Einstieg' if o.get('fakt') else ''})\n\nSPRECHER:\n{o['sprecher']}\n\nFACEBOOK BEITRAG:\n{o['text']}\n\nFACEBOOK 1. KOMMENTAR:\n{o['fc']}\n\nINSTAGRAM:\n{o['ig']}\n\n"+(f"YOUTUBE SHORT (Titel: {o['yt_titel']}):\n{o['yt']}\n\n" if o.get('yt') else '')+"\n")
 print(open(f'{W}/Reels-Sonntag-Texte.txt').read()[:4500])
