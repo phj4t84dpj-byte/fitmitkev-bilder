@@ -33,7 +33,19 @@ R=[dict(key='SchmalzkuchenReel',date='2026-12-20T19:00:00',mod='g113',rk='Schmal
         stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung a von 3 (0,895 / 0,875 / 0,880), 11,55 s, Tempo 1,0',
         video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits); umschnitt Fassung 3 (Bild folgt dem Sprecher auf etwa 0,5 s genau): Einstieg 0,5–4,96 s auf 3,8 s gestrafft, Keks-Szene 4,96–7,67 s entfernt (Schriftzug auf den Keksen), Creme-Szene 7,67–8,5 s oben beschnitten [0.05,0.10,0.95,1.0] (Fingerspitzen) und auf 1,2 s gedehnt, Himbeeren 8,54–10,08 s und Creme 10,42–11,79 s im Originaltempo, Brösel 11,83–13,33 s auf 1,8 s, danach noch einmal die herausgehobene Portion (3,4–4,96 s) zum Satz mit der Kalorienzahl, Schlussbild 13,42 s bis Ende auf 3,69 s gedehnt',
         musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels2012/SpekTiramisu.mp4',schnitt='reels2012/SpekTiramisu3.mp4',ig='reels2012/SpekTiramisu3_untertitel.mp4',fb='reels2012/SpekTiramisu3_untertitel_folgen.mp4'),
-        sprecher='Himbeer-Spekulatius-Tiramisu ohne Backen. Creme auf die Spekulatius streichen, Himbeeren darauf, wieder Creme, wieder Himbeeren, Brösel drüber. Eine Portion hat nur 200 Kalorien.')]
+        sprecher='Himbeer-Spekulatius-Tiramisu ohne Backen. Creme auf die Spekulatius streichen, Himbeeren darauf, wieder Creme, wieder Himbeeren, Brösel drüber. Eine Portion hat nur 200 Kalorien.'),
+   # So 20.12. 07:00 – Glühkirsch-Käsekuchen (vidIQ-Recherche 17.12.; Kev 16:53: Entwürfe auf Fr/Sa/So → letzter freier Reel-Platz am Wochenende). Bild läuft Sa 19.12. 12:35.
+   # Muse: erst das Video, dann der Sprechertext. Rohvideo ohne Mängel (keine Hand, keine Schrift, alle sechs Einstellungen in der verlangten Reihenfolge, fast auf die Sekunde).
+   # Umschnitt nur am Ende, damit das Stück zum Satz mit der Kalorienzahl im Bild ist. Untertitel-Text: „Glühkirsch- – Käsekuchen – ohne Backen. …“ (langer Name in zwei Stücken).
+   dict(key='GluehkirschReel',date='2026-12-20T07:00:00',mod='r6',rk='GluehkirschKaesekuchen',titel='Glühkirsch-Käsekuchen ohne Backen',menge='12 Stücke, Springform 24 cm',
+        hook='Glühkirsch-Käsekuchen mit Spekulatiusboden, ganz ohne Backen 🍒',frage='Mit Kirschen oder mit Mandarinen: Welcher Käsekuchen kommt bei dir an Weihnachten auf den Tisch?',
+        tags='#käsekuchen #glühkirschen #weihnachtskuchen #ohnebacken #fitmitkev',igtags='#käsekuchen #glühkirschen #weihnachtskuchen #kalorienarm #fitmitkev',
+        yt_titel='Glühkirsch-Käsekuchen ohne Backen – nur 205 kcal pro Stück #shorts',yt_tags='#käsekuchen #glühkirschen #ohnebacken',
+        video_job='eee83858-7b99-459d-9d59-7b694252df73',voice_job='e2e88fb4-13da-46ba-a2c0-f3f3923392c2',untertitel=True,ig_ohne_intro=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung b von 3 (0,889 / 0,892 / 0,895), 12,83 s, Tempo 1,0 (die kürzeste der drei gleich ähnlichen)',
+        video_einstellung='muse_video_2_0 (Meta), 9:16, 720p, 15 s (15 Credits); umschnitt: bis zum Ende der Topf-Szene unverändert, Kellen-Szene nach rund 1,25 s geschnitten (bei 10,95 s), danach noch einmal das herausgehobene Stück aus dem Einstieg (1,5 s bis zum ersten Schnitt) zum Satz mit der Kalorienzahl, Schlussbild von 2,5 auf 3,2 s gedehnt; Teile [[0,"S4",null],["S4",10.95,null],[1.5,"S1",null],["S5","E",3.2]]',
+        musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels2012/GluehkirschMuse.mp4',schnitt='reels2012/GluehkirschMuseB.mp4',ig='reels2012/GluehkirschMuseB_untertitel.mp4',fb='reels2012/GluehkirschMuseB_untertitel_folgen.mp4'),
+        sprecher='Glühkirsch-Käsekuchen ohne Backen. Spekulatius-Brösel andrücken, Quark-Creme daraufgießen, kalt stellen. Kirschen mit Zimt und Orange aufkochen und darauf verteilen. Ein Stück hat nur 205 Kalorien.')]
 W='/home/claude/ws/reels2012'
 out=[]
 for x in R:
@@ -62,7 +74,9 @@ for x in R:
     else:
         vgl=f"{k} kcal {lab} statt {r['vs']}."
         fc=schutz.kommentar(f"{x['titel']}\n\n{kern}\n\nSchmeckt nach Sünde, zählt wie Salat 😉\nBleib satt! 💪\n\n{x['frage']}")
-        ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern}\n\nBleib satt! 💪\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
+        # Instagram nimmt höchstens 2.200 Zeichen. Bei langen Rezepten (ig_ohne_intro=True) fällt dort der Einleitungsabsatz weg; die erste Zeile mit dem Kalorien-Vergleich bleibt.
+        kern_ig=("\n"+kern.split('\n\n',1)[1]) if x.get('ig_ohne_intro') else kern
+        ig=schutz.beitrag(f"{x['hook']} {vgl}\n")+schutz.kommentar(f"\n{kern_ig}\n\nBleib satt! 💪\n\n{x['frage']}")[0:]+f"\n\n{x['igtags']}"
         if x.get('yt_titel'):   # YouTube-Short: ohne Zeichenschutz (Regel: nicht in YouTube-Texten), Aufbau wie tools/ytshorts/zimtsterne_short.json
             yt=(f"{x['hook']} {vgl}\n\n{kern}\n\nBleib satt! 💪\n\n{x['frage']}\n\n"
                 f"👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {x['yt_tags']}")
@@ -73,6 +87,7 @@ for x in R:
     low=(text+fc+ig).lower()
     for w in ('abnehm','ohne zucker','zuckerfrei','zugesetzter zucker','xylit','esn','kommentiere'): assert w not in low,(x['key'],w)
     assert '0' not in re.sub(r'https?://\S+|#\w+','',text+fc), x['key']
+    assert len(ig)<=2200, (x['key'],'Instagram-Text zu lang',len(ig))
     out.append(dict(x,kcal=k,text=text,fc=fc,ig=ig))
 json.dump(out,open(f'{W}/reels_2012.json','w'),ensure_ascii=False,indent=1)
 with open(f'{W}/Reels-Sonntag-Texte.txt','w') as fh:
