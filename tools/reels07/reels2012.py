@@ -21,7 +21,19 @@ R=[dict(key='SchmalzkuchenReel',date='2026-12-20T19:00:00',mod='g113',rk='Schmal
         # der Satz kam 2,5 s vor dem Bild. Dateien reels2012/SchmalzkuchenMuse_voiceover/_untertitel.* und SchmalzkuchenMuse2b_* nicht verwenden.
         stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung c von 3 (0,901 / 0,903 / 0,903), 12,67 s, Tempo 1,0 (b gleich ähnlich, aber 0,26 s länger)',video_einstellung='muse_video_2_0 (Meta), 9:16, 720p, 15 s, mit Originalton (15 Credits); umschnitt: Schneide-Szene S3–S4 (6,92–8,75 s) oben beschnitten [0.06,0.12,0.94,1.0] wegen Fingerspitzen am oberen Rand',
         musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='musetest/Schmalzkuchen_muse.mp4',schnitt='reels2012/SchmalzkuchenMuse.mp4',ig='reels2012/SchmalzkuchenMuse2c_untertitel.mp4',fb='reels2012/SchmalzkuchenMuse2c_untertitel_folgen.mp4'),
-        sprecher='Schmalzkuchen wie vom Weihnachtsmarkt, nur aus dem Ofen statt aus dem Fett. Quark-Teig verrühren, ausrollen, kleine Rauten schneiden und goldbraun backen. Ein Stück hat nur 30 Kalorien. Dick bestäuben.')]
+        sprecher='Schmalzkuchen wie vom Weihnachtsmarkt, nur aus dem Ofen statt aus dem Fett. Quark-Teig verrühren, ausrollen, kleine Rauten schneiden und goldbraun backen. Ein Stück hat nur 30 Kalorien. Dick bestäuben.'),
+   # So 20.12. 14:00 – Idee aus der vidIQ-Recherche vom 17.12. (Kev im Dialog 15:06: bauen). Rezept tools/r6/r6_data.py, Schichtung nach dem Video (zwei Lagen Spekulatius).
+   # Seedance zeigte die Kekse beim Einlegen mit einem Marken-Schriftzug → diese Szene ist herausgeschnitten (Regel: keine Logos). Untertitel-Text mit Gedankenstrichen,
+   # damit der lange Name in drei Stücken erscheint: „Himbeer- – Spekulatius- – Tiramisu – ohne Backen. …“
+   dict(key='SpekTiramisuReel',date='2026-12-20T14:00:00',mod='r6',rk='SpekTiramisuHimbeer',titel='Himbeer-Spekulatius-Tiramisu ohne Backen',menge='12 Portionen, Auflaufform 20 × 30 cm',
+        hook='Himbeer-Spekulatius-Tiramisu ohne Backen, am Vortag fertig 🎄',frage='Tiramisu an Weihnachten: klassisch mit Kaffee oder fruchtig mit Himbeeren?',
+        tags='#spekulatiustiramisu #tiramisu #weihnachtsdessert #ohnebacken #fitmitkev',igtags='#spekulatiustiramisu #tiramisu #weihnachtsdessert #kalorienarm #fitmitkev',
+        yt_titel='Himbeer-Spekulatius-Tiramisu ohne Backen – nur 200 kcal pro Portion #shorts',yt_tags='#tiramisu #spekulatius #weihnachtsdessert',
+        video_job='0a972682-4557-4d1a-aa06-55b4bbd120d4',voice_job='565a2eb5-ce14-4dfe-b22f-3055813ff97d',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung a von 3 (0,895 / 0,875 / 0,880), 11,55 s, Tempo 1,0',
+        video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits); umschnitt Fassung 3 (Bild folgt dem Sprecher auf etwa 0,5 s genau): Einstieg 0,5–4,96 s auf 3,8 s gestrafft, Keks-Szene 4,96–7,67 s entfernt (Schriftzug auf den Keksen), Creme-Szene 7,67–8,5 s oben beschnitten [0.05,0.10,0.95,1.0] (Fingerspitzen) und auf 1,2 s gedehnt, Himbeeren 8,54–10,08 s und Creme 10,42–11,79 s im Originaltempo, Brösel 11,83–13,33 s auf 1,8 s, danach noch einmal die herausgehobene Portion (3,4–4,96 s) zum Satz mit der Kalorienzahl, Schlussbild 13,42 s bis Ende auf 3,69 s gedehnt',
+        musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels2012/SpekTiramisu.mp4',schnitt='reels2012/SpekTiramisu3.mp4',ig='reels2012/SpekTiramisu3_untertitel.mp4',fb='reels2012/SpekTiramisu3_untertitel_folgen.mp4'),
+        sprecher='Himbeer-Spekulatius-Tiramisu ohne Backen. Creme auf die Spekulatius streichen, Himbeeren darauf, wieder Creme, wieder Himbeeren, Brösel drüber. Eine Portion hat nur 200 Kalorien.')]
 W='/home/claude/ws/reels2012'
 out=[]
 for x in R:
