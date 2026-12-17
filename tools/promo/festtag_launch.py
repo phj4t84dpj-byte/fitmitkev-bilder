@@ -56,6 +56,20 @@ SPEC = {
    mid='Alle 3 im Bundle für 24,99 €<br><span>109 Rezepte, du sparst 4,98 €.</span>',
    msg='Sofort als PDF aufs Handy.<br><span>Link im 1. Kommentar 👇</span>',
    css=ROWS_CSS.replace('width:108px;height:108px;overflow:hidden', 'width:130px;height:174px;overflow:hidden').replace('width:108px;height:108px;object-fit', 'width:130px;height:174px;object-fit') + '.rw{padding:8px 0}.r2{font-size:26px}'),
+ # F6 (Kev 17.12.2026, 22:21: „ja ist in Ordnung“): Geschenk in letzter Minute, So 20.12. (4. Advent). Erst zeigen, dann einplanen.
+ 'F6': dict(out='Buch-So-Geschenk', hook='Noch kein Geschenk?', title=['GESCHENK IN', 'LETZTER MINUTE'], size=92,
+   secs=[dict(lab='MEINE 3 REZEPTBÜCHER – ALS PDF SOFORT DA', col=BORDEAUX, type='prod', d=[
+      (V + 'cover-weihnachten.jpg', 'Weihnachtsbäckerei', '36 süße Rezepte'),
+      (V + 'cover-wohlfuehlkueche.jpg', 'Wohlfühlküche', '36 herzhafte Gerichte'),
+      (V + 'festtag-cover-festtagskueche.jpg', 'Festtagsküche', '37 Festtags-Rezepte')]),
+     dict(lab='SO WIRD EIN GESCHENK DARAUS', col=NACHT, type='rows', d=[
+      ('👇', 'Link im 1. Kommentar öffnen', 'ein Buch oder alle drei auswählen', ''),
+      ('📩', 'Bezahlen – die PDF ist sofort da', 'ohne Versand, ohne Warten', ''),
+      ('🎁', 'Ausdrucken oder weiterschicken', 'fertig ist das Geschenk', '')])],
+   mid='Alle 3 im Bundle für 24,99 €<br><span>109 Rezepte · einzeln je 9,99 €</span>',
+   msg='Heute kaufen, heute verschenken.<br><span>Link im 1. Kommentar 👇</span>',
+   css='.lab{height:54px;font-size:32px}.card{padding:12px 20px}.pc img{height:210px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.25)}.p1{font-size:29px;margin-top:8px}.p2{font-size:22px}'
+       '.ri{width:66px;height:66px;font-size:38px;border-radius:14px}.rw{padding:7px 0;gap:16px}.r1{font-size:29px}.r2{font-size:22px}.rv{display:none}.mid{font-size:28px}'),
 }
 
 TF = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts'))
