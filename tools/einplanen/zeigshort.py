@@ -10,7 +10,7 @@ info = {"autoPublish": True, "descendants": [], "draft": False, "firstCommentTex
         "providers": [{"network": "youtube"}], "publicationDate": {"dateTime": datum, "timezone": "Europe/Berlin"}, "shortener": False,
         "smartLinkData": {"ids": []}, "text": d['yt'],
         "youtubeData": {"title": d['yt_titel'], "type": "short", "privacy": "public", "madeForKids": False, "isAiGeneratedContent": True,
-                        "category": "HOWTO_STYLE", "tags": ["rezept", "abnehmen", "kalorienarm"] + tags}}
+                        "category": "HOWTO_STYLE", "tags": ["rezept", "kalorienarm"] + tags}}   # ohne „abnehmen“ (Kevs Regel; seit den Shorts vom 17.12. so eingeplant)
 P = '/home/claude/fitmitkev-bilder/tools/ytshorts/shorts_posts.json'
 L = [x for x in json.load(open(P)) if x['key'] != d['key']]
 L.append({"key": d['key'], "date": datum, "info": info}); json.dump(L, open(P, 'w'), ensure_ascii=False, indent=1)
