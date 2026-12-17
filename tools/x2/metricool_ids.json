@@ -1,0 +1,21 @@
+{
+ "blog": "7765790",
+ "hinweis": "Kev 17.12. 16:53 im Dialog: „plan sie bitte Freitag samstag und sonntag ein, das sind die besten Tage“. Eingeplant Do 17.12. 16:59. Fr 10:30 ist ein zusätzlicher 21. Beitrag (Freitag war schon voll), Sa 12:35 und So 09:05 sind feste Rasterplätze: beim Bau von Samstag und Sonntag frei lassen und diese drei Rezepte nicht wiederholen.",
+ "posts": {
+  "SpekTiramisuHimbeer": {
+   "id": 473081807,
+   "uuid": "553339544302208774",
+   "zeit": "2026-12-18T10:30"
+  },
+  "GluehkirschKaesekuchen": {
+   "id": 473082093,
+   "uuid": "1101143442248386982",
+   "zeit": "2026-12-19T12:35"
+  },
+  "KokosmakronenBlech": {
+   "id": 473082350,
+   "uuid": "-7252364465420484504",
+   "zeit": "2026-12-20T09:05"
+  }
+ }
+}
