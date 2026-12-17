@@ -4,13 +4,22 @@
  "SchmalzkuchenReel_YT_So2012": 472347627,
  "SpekTiramisuReel_FB": 473083235,
  "SpekTiramisuReel_IG": 473083509,
+ "GluehkirschReel_FB": 473397327,
+ "GluehkirschReel_IG": 473397541,
+ "SpekTiramisuReel_YT_Di2212": 473398010,
+ "GluehkirschReel_YT_Mi2312": 473398363,
  "uuid": {
   "SchmalzkuchenReel_FB": "4586038626457373846",
   "SchmalzkuchenReel_IG": "-3098428707605033933",
   "SchmalzkuchenReel_YT_So2012": "5563236076142413355",
   "SpekTiramisuReel_FB": "-1167952223949078053",
-  "SpekTiramisuReel_IG": "-3119235589890946713"
+  "SpekTiramisuReel_IG": "-3119235589890946713",
+  "GluehkirschReel_FB": "2765787902198499863",
+  "GluehkirschReel_IG": "-5638161643532367300",
+  "SpekTiramisuReel_YT_Di2212": "-4664803575447337732",
+  "GluehkirschReel_YT_Mi2312": "-4931197204228846439"
  },
  "hinweis": "So 20.12.2026 19:00, eingeplant Do 17.12. 07:45–07:46 nach Kevs „Ja“ (07:43). Erstes Reel mit Muse Video 2.0. FB = reels2012/SchmalzkuchenMuse2c_untertitel_folgen.mp4, IG und Short = reels2012/SchmalzkuchenMuse2c_untertitel.mp4",
- "hinweis_tiramisu": "So 20.12.2026 14:00, eingeplant Do 17.12. 17:00 nach Kevs Dialog-Antwort 16:53 („plan sie bitte Freitag samstag und sonntag ein“). FB = reels2012/SpekTiramisu3_untertitel_folgen.mp4, IG = reels2012/SpekTiramisu3_untertitel.mp4. Short noch NICHT eingeplant (Fr 16:00, Sa 19:00, So 19:00, Mo 19:00 belegt) – Kev gefragt."
+ "hinweis_tiramisu": "So 20.12.2026 14:00, eingeplant Do 17.12. 17:00 nach Kevs Dialog-Antwort 16:53 („plan sie bitte Freitag samstag und sonntag ein“). FB = reels2012/SpekTiramisu3_untertitel_folgen.mp4, IG = reels2012/SpekTiramisu3_untertitel.mp4. Short: Di 22.12.2026 19:00 (eingeplant Do 17.12. 20:35 nach Kevs „ja“ von 20:32), Video = reels2012/SpekTiramisu3_untertitel.mp4.",
+ "hinweis_gluehkirsch": "So 20.12.2026 07:00, eingeplant Do 17.12. 20:34 nach Kevs „ja“ (20:32) auf die Frage nach dem Go. Muse Video 2.0. FB = reels2012/GluehkirschMuseB_untertitel_folgen.mp4, IG und Short = reels2012/GluehkirschMuseB_untertitel.mp4. Short: Mi 23.12.2026 19:00."
 }
