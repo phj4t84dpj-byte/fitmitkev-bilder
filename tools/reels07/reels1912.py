@@ -21,15 +21,25 @@ R=[dict(key='MandarinStreuselReel',date='2026-12-19T07:00:00',mod='g112',rk='Man
         stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung b von 3 (0,877 / 0,895 / 0,888)',video_einstellung='muse_video_2_0 (Meta), 9:16, 720p, 15 s, mit Originalton (15 Credits); kein Umschnitt nötig (keine Hand, keine Schrift im 60er-Bogen)',
         musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1912/MandarinStreusel.mp4',ig='reels1912/MandarinStreusel2_untertitel.mp4',fb='reels1912/MandarinStreusel2_untertitel_folgen.mp4'),
         sprecher='Mandarinen-Streuselkuchen wie bei Oma. Pudding auf den Teig streichen, Mandarinen drauf, Streusel drüber und goldbraun backen. Ein Stück hat nur 125 Kalorien.'),
-   dict(key='FladenbrotReel',date='2026-12-19T14:00:00',mod='g111',rk='KFFladen',titel='Fladenbrot aus nur 2 Zutaten',menge='2 Wraps',
-        hook='Fladenbrot aus nur 2 Zutaten, ganz ohne Mehl 😍',frage='Fladenbrot aus körnigem Frischkäse: Hast du das schon ausprobiert?',
-        tags='#körnigerfrischkäse #hüttenkäse #wrap #ohnemehl #fitmitkev',igtags='#körnigerfrischkäse #wrap #ohnemehl #proteinreich #fitmitkev',
-        yt_titel='Fladenbrot aus nur 2 Zutaten – 33 g Eiweiß pro Wrap #shorts',yt_tags='#fladenbrot #ohnemehl #proteinreich',
-        video_job='532416dc-61b7-4418-b4ae-46f060d44e9e',voice_job='803ac1e5-d048-4d3a-a698-7f375326e191',untertitel=True,
-        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung c von 3 (0,869 / 0,882 / 0,890)',
+   # Kev 17.12., 09:37 (wörtlich): „Sieht aus wie ein herzhafter pancake, ist ok würd ich aber in herzhafter ofen pancake umbenennen“
+   # → bis dahin „Fladenbrot aus nur 2 Zutaten“ (Schlüssel FladenbrotReel). Bild unverändert (reels1912/Fladenbrot2.mp4), Stimme, Untertitel und Texte neu.
+   # Rezepttext ans Video angepasst: 2 runde Pancakes aufs Blech gegossen (statt 1 Rechteck, halbiert), Stabmixer, am Ende halbiert.
+   dict(key='OfenPancakeReel',date='2026-12-19T14:00:00',mod='g111',rk='KFFladen',titel='Herzhafter Ofen-Pancake aus nur 2 Zutaten',menge='2 Pancakes',
+        hook='Herzhafter Ofen-Pancake aus nur 2 Zutaten, ganz ohne Mehl 😍',frage='Pancake: lieber herzhaft oder süß?',
+        tags='#ofenpancake #pancake #körnigerfrischkäse #ohnemehl #fitmitkev',igtags='#ofenpancake #körnigerfrischkäse #ohnemehl #proteinreich #fitmitkev',
+        yt_titel='Herzhafter Ofen-Pancake aus nur 2 Zutaten – 33 g Eiweiß #shorts',yt_tags='#pancake #ohnemehl #proteinreich',
+        r_portion='pro Pancake',
+        r_intro='Der herzhafte Pancake aus dem Ofen: nur körniger Frischkäse und Eier, glatt püriert und aufs Blech gegossen. Kein Mehl, kein Wenden in der Pfanne. Gefüllt mit Putenschinken, Salat und Gurke und eingerollt: {k} kcal und {p} g Eiweiß pro Pancake statt 550 für den Wrap vom Bäcker!',
+        r_schritte=['Den Ofen auf 200 °C Ober-/Unterhitze vorheizen. Körnigen Frischkäse, Eier, Kräuter, Salz und Paprikapulver mit dem Stabmixer oder im Mixer ganz glatt pürieren.',
+                    'Die Masse als 2 runde Pancakes (je ca. 20 cm) auf ein Backblech mit Backpapier gießen und 30–35 Minuten backen, bis die Oberfläche goldbraun und fest ist. Kurz abkühlen lassen.',
+                    'Jeden Pancake mit Frischkäse bestreichen, mit Putenschinken, Salat und Gurkenscheiben belegen, einrollen und halbieren.'],
+        video_job='532416dc-61b7-4418-b4ae-46f060d44e9e',voice_job='41bcf072-cbcc-4396-b6fe-8541c3ce2f0e',untertitel=True,
+        stimme='elevenlabs_v4, stability 0.75, similarity 0.85; Fassung c von 3 (0,869 / 0,863 / 0,875); Stimme 12,67 s, Ende im Video bei 12,7 s',
         video_einstellung='seedance_2_5, 9:16, 720p, 15 s, generate_audio false (105 Credits); umschnitt: herausgenommen 2,0–3,0 s (fallende Hälfte mit roten Stücken), 7,9–9,25 s (Hand am Teigschaber), 12,7–13,58 s (gesprenkelte Wurst statt Putenschinken); Mixer-Szene 5,5–6,5 s beschnitten [0,0.1,0.9,1.0] (Finger am rechten Rand); übrige Szenen bis 1,33-fach gedehnt',
-        musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1912/Fladenbrot.mp4',schnitt='reels1912/Fladenbrot2.mp4',ig='reels1912/Fladenbrot2_untertitel.mp4',fb='reels1912/Fladenbrot2_untertitel_folgen.mp4'),
-        sprecher='Dieses Fladenbrot braucht kein Mehl, nur körnigen Frischkäse und Eier. Glatt mixen, aufs Blech streichen und backen. Ein Wrap hat nur 290 Kalorien. Füllen, einrollen, fertig.'),
+        musik='fmkreels/Mutzen_musik.mp4, musik_pegel 0.10',medien=dict(roh='reels1912/Fladenbrot.mp4',schnitt='reels1912/Fladenbrot2.mp4',ig='reels1912/OfenPancake_untertitel.mp4',fb='reels1912/OfenPancake_untertitel_folgen.mp4'),
+        # Untertitel-Text mit Gedankenstrich nach „Ofen-Pancake“ (nur für den Schnitt der Stücke: „Herzhafter | Ofen-Pancake | ohne Mehl,“), Stimme = reels1912/OfenPancake_c_voiceover.mp4.
+        # Nicht verwenden: reels1912/OfenPancake_a_*, OfenPancake_b_*, OfenPancake_c_untertitel* (Stücke „Ofen-Pancake ohne | Mehl,“), Fladenbrot2_untertitel* (alter Name).
+        sprecher='Herzhafter Ofen-Pancake ohne Mehl, nur körniger Frischkäse und Eier. Mixen, aufs Blech gießen, backen. Ein Pancake hat nur 290 Kalorien. Füllen, rollen, fertig.'),
    dict(key='BiscoffBowlReel',date='2026-12-19T19:00:00',mod='g108',rk='BiscoffBowl',titel='Lotus-Biscoff-Bowl nur für dich',menge='1 Bowl, Auflaufform 15 × 10 cm',
         hook='Lotus-Biscoff-Bowl nur für dich, warm aus dem Ofen 🤤',frage='Karamellkekse: zum Kaffee oder pur?',
         tags='#lotus #biscoff #bowl #dessert #fitmitkev',igtags='#lotus #biscoff #bowl #kalorienarm #fitmitkev',
@@ -43,6 +53,8 @@ W='/home/claude/ws/reels1912'
 out=[]
 for x in R:
     r=get(x['mod'],x['rk']); A={r['key']:r}; suesse.wahl(A); r=A[r['key']]
+    for feld in ('portion','intro','schritte'):   # Rezepttext je Reel ans Video anpassen (r_portion, r_intro, r_schritte)
+        if x.get('r_'+feld): r[feld]=x['r_'+feld]
     r['intro']=r['intro'].replace(' und ohne Zucker','')
     r['schritte']=[t.replace('gefettete Glasform','gefettete kleine Auflaufform') for t in r['schritte']]
     k,p,c,f=macros4(r); lab=r['portion']
