@@ -60,6 +60,9 @@ def tafel(text, stil, n):
     elif stil == "zitat": f = ImageFont.truetype("Poppins-SemiBold.ttf", 60); sp = 1; farbe = (255, 255, 255, 255)
     else: f = ImageFont.truetype("Poppins-SemiBold.ttf", 58); sp = 1; farbe = (255, 255, 255, 255)
     if stil == "klein": text = " ".join(text.upper())
+    d0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    while max(d0.textlength(z, font=f) for z in text.split("\n")) > W * 0.86 and f.size > 30:
+        f = ImageFont.truetype("Poppins-SemiBold.ttf", f.size - 2)   # lange Zeilen verkleinern, damit 7 % Rand bleiben
     zeilen = text.split("\n"); lh = int(f.size * 1.32)
     im = Image.new("RGBA", (W, lh * len(zeilen) + 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     for k, z in enumerate(zeilen):
