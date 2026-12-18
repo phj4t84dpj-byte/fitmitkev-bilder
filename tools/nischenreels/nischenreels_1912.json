@@ -1,0 +1,17 @@
+[
+ {
+  "key": "KH_Erdnussberge",
+  "seite": "Kuchenherz",
+  "blog": "7766090",
+  "stimme": "keine (ASMR, Kev 8.12. 12:06)",
+  "titel": "Omas Erdnussberge aus 2 Zutaten in 15 Sekunden",
+  "zeit": "2026-12-19T07:00:00",
+  "video_job": "1cc317b4-4db4-4539-95ff-12c6e9b4dc18 (muse_video_2_0, 9:16, 15 s, Originalton von Muse, 15 Credits)",
+  "schnitt": "tools/video/rand_schnitt.py: Rühr-Einstellung (um Sekunde 6.75) auf [0.04, 0.08, 0.96, 1.0] beschnitten, weil am oberen Rand kurz eine Fingerspitze zu sehen war; Ton unverändert",
+  "ton": "reel_ton.py mit asmr true: Originalton von Muse als Hauptspur, Musik fmkreels/Mutzen_musik.mp4 mit 0.10",
+  "media": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels1912/KH_Erdnussberge2_asmr_folgen.mp4",
+  "text": "Omas Erdnussberge 😍 Nur 2 Zutaten: geröstete Erdnüsse in zarter Schokolade, ganz ohne Backen.\n\nRezept im 1. Kommentar ⤵️\n\n#erdnussberge #ohnebacken #weihnachtsbäckerei #pralinen #kuchenherz",
+  "fc": "Omas Erdnussberge\n\nOmas Erdnussberge: geröstete, gesalzene Erdnüsse, umhüllt von zarter Vollmilchschokolade. Sie werden nicht gebacken, nur gerührt und in kleinen Häufchen fest. Mit nur 2 Zutaten in 15 Minuten gemacht, und das Salz der Erdnüsse macht sie besonders gut.\n\nZutaten (ca. 25 Stück):\n• 200 g Vollmilchschokolade\n• 200 g Erdnüsse (geröstet und gesalzen)\n\nSo geht's:\n1. Die Schokolade grob hacken und über dem warmen Wasserbad schmelzen.\n2. Die Erdnüsse dazugeben und unterrühren, bis alle mit Schokolade überzogen sind.\n3. Mit zwei Teelöffeln kleine Häufchen auf Backpapier setzen.\n4. An einem kühlen Ort 1–2 Stunden fest werden lassen und in einer Dose kühl aufbewahren.\n\nZeit: ca. 15 Minuten + Kühlzeit\n\nGuten Appetit! 😋\n\nErdnussberge: mit gesalzenen oder mit ungesalzenen Erdnüssen?",
+  "status": "gebaut Fr 18.12., wartet auf Kevs Go"
+ }
+]
