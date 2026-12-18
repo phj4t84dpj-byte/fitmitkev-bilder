@@ -3,10 +3,10 @@
 # ///
 # Eine einzelne Einstellung eines Videos am Rand beschneiden (z. B. Fingerspitze am oberen Bildrand) – der ORIGINALTON BLEIBT.
 # Gedacht für die Kuchenherz-Reels mit Originalton (ASMR): tools/video/umschnitt.py liefert ein stummes Video und passt dort nicht.
-# env SRC  = Pfad des Videos im Datensatz kevrsztorm/fitmitkev-bilder (z. B. "nischenreels1912/KH_Erdnussberge.mp4")
+# env QUELLE = Pfad des Videos im Datensatz kevrsztorm/fitmitkev-bilder (z. B. "nischenreels1912/KH_Erdnussberge.mp4")
 # env ZIEL = Zielpfad im Datensatz
-# env T    = eine Sekunde, die in der betroffenen Einstellung liegt (die Schnitte davor und danach werden gesucht)
-# env BOX  = JSON [x0, y0, x1, y1] in Anteilen von Breite/Höhe, gleiches Seitenverhältnis (z. B. [0.04, 0.08, 0.96, 1.0])
+# env ZEIT = eine Sekunde, die in der betroffenen Einstellung liegt (die Schnitte davor und danach werden gesucht)
+# env AUSSCHNITT = JSON [x0, y0, x1, y1] in Anteilen von Breite/Höhe, gleiches Seitenverhältnis (z. B. [0.04, 0.08, 0.96, 1.0])
 # env SCHWELLE (Schnitt-Erkennung, Standard 0.30)
 # Ergebnis: ZIEL (H.264, Ton unverändert kopiert) + <Name>_bogen24.jpg (24 Standbilder rund um die Einstellung).
 import os, re, json, subprocess, requests
@@ -15,7 +15,7 @@ from huggingface_hub import HfApi
 import imageio_ffmpeg
 
 FF = imageio_ffmpeg.get_ffmpeg_exe(); api = HfApi(token=os.environ["HF_TOKEN"]); REPO = "kevrsztorm/fitmitkev-bilder"
-SRC = os.environ["SRC"]; ZIEL = os.environ["ZIEL"]; T = float(os.environ["T"]); X0, Y0, X1, Y1 = json.loads(os.environ["BOX"])
+SRC = os.environ["QUELLE"]; ZIEL = os.environ["ZIEL"]; T = float(os.environ["ZEIT"]); X0, Y0, X1, Y1 = json.loads(os.environ["AUSSCHNITT"])
 SCHWELLE = float(os.environ.get("SCHWELLE", "0.30"))
 open("v.mp4", "wb").write(requests.get(f"https://huggingface.co/datasets/{REPO}/resolve/main/{SRC}", timeout=300).content)
 e = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr
