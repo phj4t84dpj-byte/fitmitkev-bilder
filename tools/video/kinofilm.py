@@ -6,8 +6,9 @@
 # unter dem Originalton der Szenen. Ausgabe 1080 x 1920 (9:16).
 # env CLIPS   = JSON-Liste der Szenen im Datensatz kevrsztorm/fitmitkev-bilder (z. B. ["gesundheit2027/szene1.mp4", ...])
 # env MUSIK   = Link (oder Pfad im Datensatz) der Musik
-# env TEXTE   = JSON-Liste [[start, ende, "Text", "stil"], ...]; stil: "klein" (Jahreszahl/Alter), "zitat", "satz"
-# env PLAKAT  = JSON {"rect": [x0, y0, x1, y1] (Anteile des Bildes), "start": s, "ende": s, "zeilen": [["2027", 1.0], ["DEIN NEUSTART", 0.42]]}
+# env TEXTE   = JSON-Liste [[start, ende, "Text", "stil", (Höhe 0–1, optional)], ...]; stil: "klein" (Jahreszahl/Alter), "zitat", "satz"
+# env PLAKAT  = JSON {"rect": [x0, y0, x1, y1] (Anteile des Bildes), "start": s, "ende": s, "zeilen": [["2027", 1.0, "#12213f"], ["DEIN NEUSTART", 0.42, "#c1202b"]], "leuchten": false}
+#             (helle Leuchtwand: dunkle Schrift ohne Leuchten; dunkle Wand: weiße Schrift mit "leuchten": true)
 # env TON_PEGEL (Originalton, Standard 0.45) · MUSIK_PEGEL (Standard 0.9) · ABBLENDE (Sekunden, Standard 0.35)
 # env ZIEL    = Zielpfad im Datensatz (z. B. "gesundheit2027/Gesundheit2027.mp4"); dazu <Name>_bogen.jpg und <Name>_texte.jpg
 import os, re, json, subprocess, requests
@@ -70,19 +71,25 @@ def tafel(text, stil, n):
 def plakat(p):
     x0, y0, x1, y1 = p["rect"]; bw, bh = int((x1 - x0) * W), int((y1 - y0) * H)
     im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    gesamt = sum(s for _, s in p["zeilen"]); basis = bh * 0.70 / gesamt; y = bh * 0.15
-    for txt, s in p["zeilen"]:
+    gesamt = sum(z[1] for z in p["zeilen"]); basis = bh * 0.72 / gesamt; y = bh * 0.12
+    for z in p["zeilen"]:
+        txt, s = z[0], z[1]; farbe = z[2] if len(z) > 2 else "#ffffff"
         gr = int(basis * s * 0.86); f = ImageFont.truetype("Anton-Regular.ttf", gr)
         while d.textlength(txt, font=f) > bw * 0.86 and gr > 10: gr -= 2; f = ImageFont.truetype("Anton-Regular.ttf", gr)
-        tw = d.textlength(txt, font=f); d.text(((bw - tw) / 2, y), txt, font=f, fill=(255, 255, 255, 255)); y += basis * s
-    glow = im.split()[3].filter(ImageFilter.GaussianBlur(max(4, bh // 40)))
-    g = Image.new("RGBA", im.size, (0, 0, 0, 0)); g.paste(Image.new("RGBA", im.size, (255, 214, 150, 230)), (0, 0), glow)
-    g.alpha_composite(im); g.save("plakat.png"); return int(x0 * W), int(y0 * H)
+        tw = d.textlength(txt, font=f); d.text(((bw - tw) / 2, y), txt, font=f, fill=farbe); y += basis * s
+    if p.get("leuchten", True):
+        glow = im.split()[3].filter(ImageFilter.GaussianBlur(max(4, bh // 40)))
+        g = Image.new("RGBA", im.size, (0, 0, 0, 0)); g.paste(Image.new("RGBA", im.size, (255, 214, 150, 230)), (0, 0), glow)
+        g.alpha_composite(im); im = g
+    else:
+        im = im.filter(ImageFilter.GaussianBlur(0.8))   # wie auf einem echten Bildschirm, nicht gestochen scharf
+    im.save("plakat.png"); return int(x0 * W), int(y0 * H)
 
 eing = ["-i", "kette.mp4"]; fc = []; last = "0:v"; n_in = 1
-for n, (a, b, text, stil) in enumerate(TEXTE):
+for n, eintrag in enumerate(TEXTE):
+    a, b, text, stil = eintrag[:4]
     sw, sh = tafel(text, stil, n)
-    ybase = {"klein": 0.70, "zitat": 0.755, "satz": 0.755}[stil]
+    ybase = eintrag[4] if len(eintrag) > 4 else {"klein": 0.70, "zitat": 0.755, "satz": 0.755}[stil]
     eing += ["-loop", "1", "-t", f"{GES:.2f}", "-i", f"t{n}.png"]
     fd = min(0.6, (b - a) / 3)
     fc.append(f"[{n_in}:v]format=rgba,fade=t=in:st={a}:d={fd}:alpha=1,fade=t=out:st={b - fd:.2f}:d={fd}:alpha=1[o{n}]")
@@ -116,7 +123,7 @@ def bogen(zeiten, datei, spalten=8):
     for i, im in enumerate(ims): S.paste(im, ((i % spalten) * 270, (i // spalten) * 480))
     S.save(datei, quality=88)
 bogen([d2 * i / 40 for i in range(40)], "bogen.jpg")
-zt = [(a + b) / 2 for a, b, _, _ in TEXTE] + ([PLAKAT["start"] + 1.5, d2 - 1.2] if PLAKAT else [])
+zt = [(e[0] + e[1]) / 2 for e in TEXTE] + ([PLAKAT["start"] + 1.5, d2 - 1.2] if PLAKAT else [])
 bogen(zt, "texte.jpg", spalten=min(6, len(zt)))
 api.upload_file(path_or_fileobj="out.mp4", path_in_repo=ZIEL, repo_id=REPO, repo_type="dataset")
 api.upload_file(path_or_fileobj="bogen.jpg", path_in_repo=ZIEL[:-4] + "_bogen.jpg", repo_id=REPO, repo_type="dataset")
