@@ -1,0 +1,101 @@
+{
+ "blog": "7765790",
+ "hinweis": "Kev 18.12. im Dialog (Antwort 13:33): Go, alle 19 einplanen. Eingeplant 13:35–13:39, aus Metricool zurückgelesen und Text und 1. Kommentar gegen die Quelldaten verglichen (alle PENDING). 12:35 bleibt der schon eingeplante Glühkirsch-Käsekuchen (473082093).",
+ "posts": {
+  "HimbeerBowl": {
+   "id": 474406964,
+   "uuid": "-9033618146188639538",
+   "zeit": "2026-12-19T06:00"
+  },
+  "LaugenStangen": {
+   "id": 474407155,
+   "uuid": "695846682827509630",
+   "zeit": "2026-12-19T07:40"
+  },
+  "MohnkuchenBlech": {
+   "id": 474407400,
+   "uuid": "8741985572929292344",
+   "zeit": "2026-12-19T08:25"
+  },
+  "PinguiKokosBowl": {
+   "id": 474407615,
+   "uuid": "3569161440136219999",
+   "zeit": "2026-12-19T09:05"
+  },
+  "Zimtsterne": {
+   "id": 474407800,
+   "uuid": "-7843176944153637648",
+   "zeit": "2026-12-19T09:50"
+  },
+  "FuerstPueckler": {
+   "id": 474408019,
+   "uuid": "-1196328406406902214",
+   "zeit": "2026-12-19T11:10"
+  },
+  "JaegerAuflauf": {
+   "id": 474408853,
+   "uuid": "6724754066247795393",
+   "zeit": "2026-12-19T11:55"
+  },
+  "BrowniePudding": {
+   "id": 474409125,
+   "uuid": "5367504037673780269",
+   "zeit": "2026-12-19T13:20"
+  },
+  "SchwarzwaelderSkyr": {
+   "id": 474409366,
+   "uuid": "-6308148928553202860",
+   "zeit": "2026-12-19T14:45"
+  },
+  "HackNudeln": {
+   "id": 474409560,
+   "uuid": "418826512387820633",
+   "zeit": "2026-12-19T15:25"
+  },
+  "Schulkuchen": {
+   "id": 474409746,
+   "uuid": "-815677653426745564",
+   "zeit": "2026-12-19T16:10"
+  },
+  "MandarinBowl": {
+   "id": 474409903,
+   "uuid": "-8501095871917964257",
+   "zeit": "2026-12-19T17:35"
+  },
+  "PartyPizzabroetchen": {
+   "id": 474410398,
+   "uuid": "6418205512748649265",
+   "zeit": "2026-12-19T18:15"
+  },
+  "HaehnchenNudelauflaufBuch": {
+   "id": 474410574,
+   "uuid": "-2055364817762825630",
+   "zeit": "2026-12-19T19:45"
+  },
+  "Spiegeleikuchen": {
+   "id": 474410794,
+   "uuid": "-507789922106979522",
+   "zeit": "2026-12-19T20:30"
+  },
+  "Stollenkonfekt": {
+   "id": 474411006,
+   "uuid": "2283594962597463969",
+   "zeit": "2026-12-19T21:15"
+  },
+  "SchokoWoelkchen": {
+   "id": 474411232,
+   "uuid": "-374023676021096103",
+   "zeit": "2026-12-19T22:00"
+  },
+  "Schneefloeckchen": {
+   "id": 474411483,
+   "uuid": "-5069316419768990235",
+   "zeit": "2026-12-19T22:45"
+  },
+  "MW26": {
+   "id": 474411914,
+   "uuid": "1977012179734709297",
+   "zeit": "2026-12-19T16:50"
+  }
+ }
+}
