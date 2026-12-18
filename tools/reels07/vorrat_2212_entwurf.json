@@ -1,0 +1,36 @@
+[
+ {
+  "key": "VorratBroetchenReel",
+  "vorschlag": "2026-12-22T14:00:00",
+  "status": "ENTWURF vom Fr 18.12. – vor dem Bau claude/reel-learnings.md frisch lesen und Text daran prüfen",
+  "titel": "Quark-Brötchen ohne Hefe",
+  "menge": "6 Stück",
+  "kcal": 185,
+  "eiweiss": 11,
+  "rechnung": "250 g Magerquark 175 + 250 g Dinkelmehl 850 + 1 Ei 90 = 1115 kcal, 67,5 g Eiweiß; durch 6 = 185 kcal, 11 g Eiweiß (Tabelle g112_data)",
+  "hook": "Die Läden sind zu? Diese Brötchen backst du aus dem Vorrat 😍",
+  "sprecher": "Über die Feiertage sind die Läden zu. Diese Brötchen backst du aus dem Vorrat: Quark, Mehl, Ei und Backpulver verkneten, formen, backen. 185 Kalorien pro Stück.",
+  "zutaten": [
+   "250 g Magerquark",
+   "250 g Dinkelmehl",
+   "1 Stück Ei",
+   "1 Pck. Backpulver",
+   "1 TL Salz"
+  ],
+  "schritte": [
+   "Den Ofen auf 200 °C Ober-/Unterhitze vorheizen und ein Blech mit Backpapier auslegen.",
+   "Magerquark, Ei und Salz verrühren. Mehl und Backpulver mischen, dazugeben und zügig zu einem glatten Teig verkneten.",
+   "Mit bemehlten Händen 6 Brötchen formen, auf das Blech setzen und kreuzweise einschneiden.",
+   "20–25 Minuten goldbraun backen und kurz abkühlen lassen."
+  ],
+  "frage": "Brötchen an den Feiertagen: selbst gebacken oder vom Vortag aufgebacken?",
+  "bildfolge": [
+   "fertige goldbraune Quark-Brötchen im Brotkorb auf einem festlich gedeckten Frühstückstisch, eines aufgebrochen mit lockerer Krume (0–3 s)",
+   "Quark, Mehl, Ei und Backpulver in einer Schüssel, ein Holzlöffel verrührt alles (wenig Hände)",
+   "sechs Teiglinge auf dem Blech, kreuzweise eingeschnitten",
+   "Brötchen im Ofen, werden goldbraun",
+   "Schluss: aufgeschnittenes Brötchen mit Dampf"
+  ],
+  "hinweis": "Kein „statt“-Vergleich (ein Bäckerbrötchen hat weniger kcal, ist aber kleiner): mit Eiweiß und „aus dem Vorrat“ werben. Dasselbe Rezept steht als Mini-Rezept im Bild MW27 (Mo 21.12. 16:50); kein eigenes Rezeptbild desselben Rezepts innerhalb von 14 Tagen."
+ }
+]
