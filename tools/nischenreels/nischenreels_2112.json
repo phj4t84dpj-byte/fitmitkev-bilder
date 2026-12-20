@@ -1,0 +1,17 @@
+[
+ {
+  "key": "KH_SpekKaesekuchen",
+  "seite": "Kuchenherz",
+  "blog": "7766090",
+  "stimme": "keine (ASMR, Kev 8.12. 12:06)",
+  "titel": "Omas Spekulatius-Käsekuchen in 15 Sekunden",
+  "zeit": "2026-12-21T07:00:00",
+  "video_job": "7e299afd-96d8-448d-b651-f5541526cfb6 (muse_video_2_0, 9:16, 15 s, Originalton von Muse, 15 Credits)",
+  "schnitt": "tools/video/rand_schnitt.py: Brösel-Einstellung (10,29–12,5 s) auf [0.06, 0.12, 0.94, 1.0] beschnitten, weil oben eine Hand beim Streuen zu sehen war; Ton unverändert",
+  "ton": "reel_ton.py mit asmr true: Originalton von Muse als Hauptspur, Musik fmkreels/Mutzen_musik.mp4 mit 0.10",
+  "media": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/nischenreels2112/KH_SpekKaesekuchen2_asmr_folgen.mp4",
+  "text": "Omas Spekulatius-Käsekuchen 😍 Knuspriger Spekulatius-Boden, cremige Füllung und Brösel obendrauf.\n\nRezept im 1. Kommentar ⤵️\n\n#käsekuchen #spekulatius #weihnachtsbäckerei #backen #kuchenherz",
+  "fc": "Omas Spekulatius-Käsekuchen vom Blech\n\nOmas Spekulatius-Käsekuchen: unten ein knuspriger Boden aus Spekulatius und Butter, darauf eine cremige Quark-Schmand-Füllung und obendrauf grobe Spekulatius-Brösel. Er schmeckt nach Weihnachten und lässt sich gut am Vortag backen.\n\nZutaten (eckige Form 20 × 30 cm, 12 Stücke):\n• 300 g Spekulatius (250 g Boden, 50 g Brösel)\n• 100 g Butter\n• 750 g Magerquark\n• 200 g Schmand\n• 3 Eier\n• 150 g Zucker\n• 1 Pck. Vanillepudding-Pulver\n• 1 Pck. Vanillezucker\n\nSo geht's:\n1. Den Ofen auf 175 °C Ober-/Unterhitze vorheizen und die Form mit Backpapier auslegen. 250 g Spekulatius fein zerbröseln, mit der geschmolzenen Butter mischen und als Boden andrücken.\n2. Quark, Schmand, Eier, Zucker, Vanillezucker und Puddingpulver glatt rühren und auf den Boden gießen.\n3. 50–55 Minuten backen und im ausgeschalteten Ofen bei leicht geöffneter Tür 15 Minuten ruhen lassen.\n4. Die restlichen Spekulatius grob zerbröseln, auf den abgekühlten Kuchen streuen und mindestens 3 Stunden kalt stellen.\n\nZeit: ca. 1 Stunde 20 Minuten + 3 Stunden Kühlzeit\n\nGuten Appetit! 😋\n\nSpekulatius-Käsekuchen: mit Brösel-Decke oder lieber pur?",
+  "status": "gebaut So 20.12. (Morgen-Check), wartet auf Kevs Go"
+ }
+]

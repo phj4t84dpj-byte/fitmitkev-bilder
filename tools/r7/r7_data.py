@@ -3,6 +3,7 @@
 #   QuarkauflaufKirsch  Omas Quarkauflauf mit Kirschen (Reel 07:00)
 #   LinsenBolognese     Spaghetti Bolognese, halb Hack, halb rote Linsen – „Wusstest du“-Reel (14:00), zweites Reel im neuen Format
 #   BirneHeleneBlech    Birne-Helene-Kuchen vom Blech (Reel 19:00)
+#   QuarkBroetchen      Quark-Brötchen ohne Hefe (Vorrats-Reel Di 22.12. 14:00, Entwurf tools/reels07/vorrat_2212_entwurf.json; Mini-Rezept auch in MW27)
 # Regeln: nichts im Glas, Süße-Zeile über suesse.wahl, kein „ohne Zucker“, Vergleichswert über den eigenen Kalorien, Hauptgericht ≤ 500 kcal.
 import sys, os, glob
 for _d in sorted(glob.glob('/home/claude/fitmitkev-bilder/tools/g*')):
@@ -46,6 +47,17 @@ R=[
             'Den Teig auf ein Blech (30 × 40 cm) mit Backpapier streichen. Den Pudding glatt rühren, in Klecksen daraufsetzen und die Birnenhälften mit der runden Seite nach oben hineinlegen.',
             '25–30 Minuten backen und auskühlen lassen. Die Schokolade schmelzen und in dünnen Streifen über den Kuchen ziehen.'],
   frage='Birne Helene: als Kuchen oder als Dessert mit Eis?', tags='#birnehelene #blechkuchen #schokokuchen #backen #fitmitkev'),
+ dict(key='QuarkBroetchen', suess=False, hook='Aus dem Vorrat:', titel=['QUARK-BRÖTCHEN','OHNE HEFE'], portion='pro Stück', anzahl=6, vs=300,
+  name='Quark-Brötchen ohne Hefe', menge='6 Stück', emo='🥖',
+  zutaten=[Z('250 g','Magerquark','magerquark','quark',250), Z('250 g','Dinkelmehl','dinkelmehl','dinkelmehl',250), Z('1 Stück','Ei','ei','ei',st=1),
+           Z('1 Päckchen','Backpulver','backpulver','backpulver',0), Z('1 TL','Salz','salz','salz',0)],
+  ex=[], exnut=[],
+  intro='Über die Feiertage sind die Läden zu? Diese Brötchen backst du aus dem, was im Vorrat ist: Quark, Mehl, Ei und Backpulver, ganz ohne Hefe und ohne Gehzeit. In 30 Minuten liegen sie warm auf dem Frühstückstisch: {k} kcal und {p} g Eiweiß pro Brötchen.',
+  schritte=['Den Ofen auf 200 °C Ober-/Unterhitze vorheizen und ein Blech mit Backpapier auslegen.',
+            'Magerquark, Ei und Salz verrühren. Mehl und Backpulver mischen, dazugeben und zügig zu einem glatten Teig verkneten.',
+            'Mit bemehlten Händen 6 Brötchen formen, auf das Blech setzen und kreuzweise einschneiden.',
+            '20–25 Minuten goldbraun backen und kurz abkühlen lassen.'],
+  frage='Brötchen an den Feiertagen: selbst gebacken oder vom Vortag aufgebacken?', tags='#brötchen #ohnehefe #frühstück #vorrat #fitmitkev'),
 ]
 ALLE={r['key']:r for r in R}
 if __name__=='__main__':
