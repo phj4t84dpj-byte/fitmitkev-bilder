@@ -28,6 +28,21 @@ import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 GELB, WEISS = (255, 212, 0), (255, 255, 255)
 
+# KI-Kennzeichnung (Kev 21.12.2026, „A klingt gut“): IPTC DigitalSourceType als XMP-Box ans fertige Video hängen, wie in den Rezeptbildern.
+# Gleicher Code wie tools/video/ki_markieren.py (Skripte laufen einzeln als HF-Job, daher hier kopiert).
+import struct as _struct
+_XMP_UUID = bytes.fromhex("BE7ACFCB97A942E89C71999491E3AFAC")
+_XMP = ('<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">'
+        '<rdf:Description rdf:about="" xmlns:Iptc4xmpExt="http://iptc.org/std/Iptc4xmpExt/2008-02-29/" xmlns:dc="http://purl.org/dc/elements/1.1/">'
+        '<Iptc4xmpExt:DigitalSourceType>http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia</Iptc4xmpExt:DigitalSourceType>'
+        '<dc:creator><rdf:Seq><rdf:li>Fitmitkev</rdf:li></rdf:Seq></dc:creator>'
+        '<dc:description><rdf:Alt><rdf:li xml:lang="x-default">Video mit KI erstellt</rdf:li></rdf:Alt></dc:description>'
+        '</rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="w"?>').encode("utf-8")
+def ki_markieren(p):
+    b = open(p, "rb").read()
+    if _XMP_UUID in b and b"trainedAlgorithmicMedia" in b: return False
+    open(p, "ab").write(_struct.pack(">I", 8 + 16 + len(_XMP)) + b"uuid" + _XMP_UUID + _XMP); return True
+
 
 def lade(u, p):
     open(p, "wb").write(requests.get(u, timeout=300).content)
@@ -218,6 +233,7 @@ if __name__ == "__main__":
                    gelb=j.get("gelb") or os.environ.get("GELB") or "zahlen")
         if os.environ.get("DRY"):
             continue
+        ki_markieren("out.mp4")
         api.upload_file(path_or_fileobj="out.mp4", path_in_repo=f"{j['ziel']}/{n}_untertitel.mp4", repo_id=REPO, repo_type="dataset")
         if os.path.exists("check.jpg"):
             api.upload_file(path_or_fileobj="check.jpg", path_in_repo=f"{j['ziel']}/{n}_untertitel_check.jpg", repo_id=REPO, repo_type="dataset")
