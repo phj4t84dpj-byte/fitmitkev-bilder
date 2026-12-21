@@ -1,202 +1,402 @@
 [
- {
-  "id": "T001",
-  "rezept": "KaiserschmarrnBowl",
-  "test": "Hook",
-  "variante": "A Ergebnis-Hook (Gabeln zerzupfen), Stimme+Untertitel",
-  "video": "reels2212/KaiserschmarrnBowl_untertitel.mp4",
-  "zeit": "2026-12-21T16:30:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/KaiserschmarrnBowl_untertitel.mp4"
-   ],
-   "mediaAltText": [
-    "Kaiserschmarrn-Bowl aus dem Ofen"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-21T16:30:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
+  {
+    "id": "T001",
+    "rezept": "KaiserschmarrnBowl",
+    "test": "Hook",
+    "variante": "A Ergebnis-Hook (Gabeln zerzupfen), Stimme+Untertitel",
+    "video": "reels2212/KaiserschmarrnBowl_untertitel.mp4",
+    "zeit": "2026-12-21T16:30:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/KaiserschmarrnBowl_untertitel.mp4"
+      ],
+      "mediaAltText": [
+        "Kaiserschmarrn-Bowl aus dem Ofen"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T16:30:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": 478552520,
+    "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
   },
-  "metricool_id": 478552520,
-  "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
- },
- {
-  "id": "T002",
-  "rezept": "KaiserschmarrnBowl",
-  "test": "Hook",
-  "variante": "B Ofen-Hook (2,5 s Ofenscheibe), Stimme+Untertitel",
-  "video": "reels2212/KaiserschmarrnOfen_untertitel.mp4",
-  "zeit": "2026-12-21T16:45:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/KaiserschmarrnOfen_untertitel.mp4"
-   ],
-   "mediaAltText": [
-    "Kaiserschmarrn-Bowl aus dem Ofen"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-21T16:45:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
+  {
+    "id": "T002",
+    "rezept": "KaiserschmarrnBowl",
+    "test": "Hook",
+    "variante": "B Ofen-Hook (2,5 s Ofenscheibe), Stimme+Untertitel",
+    "video": "reels2212/KaiserschmarrnOfen_untertitel.mp4",
+    "zeit": "2026-12-21T16:45:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/KaiserschmarrnOfen_untertitel.mp4"
+      ],
+      "mediaAltText": [
+        "Kaiserschmarrn-Bowl aus dem Ofen"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T16:45:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": 478558648,
+    "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
   },
-  "metricool_id": 478558648,
-  "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
- },
- {
-  "id": "T003",
-  "rezept": "KaiserschmarrnBowl",
-  "test": "Ton",
-  "variante": "C Ergebnis-Hook, nur Original-Geräusche + leise Musik (ASMR), ohne Untertitel",
-  "video": "testreels2112/KaiserschmarrnBowl_asmr.mp4",
-  "zeit": "2026-12-21T17:00:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/KaiserschmarrnBowl_asmr.mp4"
-   ],
-   "mediaAltText": [
-    "Kaiserschmarrn-Bowl aus dem Ofen"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-21T17:00:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
+  {
+    "id": "T003",
+    "rezept": "KaiserschmarrnBowl",
+    "test": "Ton",
+    "variante": "C Ergebnis-Hook, nur Original-Geräusche + leise Musik (ASMR), ohne Untertitel",
+    "video": "testreels2112/KaiserschmarrnBowl_asmr.mp4",
+    "zeit": "2026-12-21T17:00:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/KaiserschmarrnBowl_asmr.mp4"
+      ],
+      "mediaAltText": [
+        "Kaiserschmarrn-Bowl aus dem Ofen"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T17:00:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": 478559216,
+    "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
   },
-  "metricool_id": 478559216,
-  "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
- },
- {
-  "id": "T004",
-  "rezept": "Germknoedel",
-  "test": "Ton",
-  "variante": "A Stimme+Untertitel",
-  "video": "reels2212/Germknoedel_untertitel.mp4",
-  "zeit": "2026-12-21T20:30:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/Germknoedel_untertitel.mp4"
-   ],
-   "mediaAltText": [
-    "Germknödel mit Vanillesoße"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-21T20:30:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Germknödel wie auf der Skihütte, mit Pflaumenmus, Mohn und warmer Vanillesoße 😍 425 kcal pro Knödel mit Soße statt 75O.\n\nRezept von Fitmitkev 💪\nDer Germknödel von der Skihütte für zu Hause: ein fluffiger Hefeknödel mit Pflaumenmus im Kern, obendrauf Mohn, ein Stückchen Butter und Puderzucker, dazu warme Vanillesoße. Mit Erythrit statt Zucker und Milch-Vanillesoße statt Sahne: 425 kcal pro Knödel mit Soße statt 75O auf der Hütte!\n\nZutaten (4 Knödel):\n• 3OO g Dinkelmehl\n• ½ Würfel Frische Hefe (21 g)\n• 52O ml Milch (1,5 %)\n• 1 Stück Ei\n• 5O g Erythrit oder 35 g Zucker\n• 6O g Pflaumenmus\n• 2O g Gemahlener Mohn\n• ½ Päckchen Vanillepudding-Pulver\n• 1O g Butter (geschmolzen)\n• Puder-Erythrit zum Bestäuben, 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 12O ml Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Ei, 2O g Erythrit und Salz 5 Minuten zu einem glatten Teig kneten und zugedeckt 45 Minuten gehen lassen.\n2. Den Teig in 4 Portionen teilen, flach drücken, je 1 gehäuften Esslöffel Pflaumenmus in die Mitte geben, gut verschließen und mit der Naht nach unten 15 Minuten gehen lassen.\n3. Die Knödel in einem Dämpfeinsatz über kochendem Wasser zugedeckt 18–2O Minuten dämpfen, dabei den Deckel nicht öffnen.\n4. Für die Vanillesoße 4OO ml Milch mit Puddingpulver und 3O g Erythrit unter Rühren aufkochen. Die Knödel mit Soße anrichten, mit Butter beträufeln und mit Mohn und Puder-Erythrit bestreuen.\n\nNährwerte pro Knödel mit Soße: ca. 425 kcal | 16 g Eiweiß | 69 g Kohlenhydrate | 9 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 46O kcal und 78 g Kohlenhydrate pro Knödel mit Soße.\n\nBleib satt! 💪\n\nGermknödel: mit Vanillesoße oder nur mit Butter und Mohn?\n\n#germknödel #vanillesoße #hüttenzauber #kalorienarm #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
+  {
+    "id": "T004",
+    "rezept": "Germknoedel",
+    "test": "Ton",
+    "variante": "A Stimme+Untertitel",
+    "video": "reels2212/Germknoedel_untertitel.mp4",
+    "zeit": "2026-12-21T20:30:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/Germknoedel_untertitel.mp4"
+      ],
+      "mediaAltText": [
+        "Germknödel mit Vanillesoße"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T20:30:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Germknödel wie auf der Skihütte, mit Pflaumenmus, Mohn und warmer Vanillesoße 😍 425 kcal pro Knödel mit Soße statt 75O.\n\nRezept von Fitmitkev 💪\nDer Germknödel von der Skihütte für zu Hause: ein fluffiger Hefeknödel mit Pflaumenmus im Kern, obendrauf Mohn, ein Stückchen Butter und Puderzucker, dazu warme Vanillesoße. Mit Erythrit statt Zucker und Milch-Vanillesoße statt Sahne: 425 kcal pro Knödel mit Soße statt 75O auf der Hütte!\n\nZutaten (4 Knödel):\n• 3OO g Dinkelmehl\n• ½ Würfel Frische Hefe (21 g)\n• 52O ml Milch (1,5 %)\n• 1 Stück Ei\n• 5O g Erythrit oder 35 g Zucker\n• 6O g Pflaumenmus\n• 2O g Gemahlener Mohn\n• ½ Päckchen Vanillepudding-Pulver\n• 1O g Butter (geschmolzen)\n• Puder-Erythrit zum Bestäuben, 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 12O ml Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Ei, 2O g Erythrit und Salz 5 Minuten zu einem glatten Teig kneten und zugedeckt 45 Minuten gehen lassen.\n2. Den Teig in 4 Portionen teilen, flach drücken, je 1 gehäuften Esslöffel Pflaumenmus in die Mitte geben, gut verschließen und mit der Naht nach unten 15 Minuten gehen lassen.\n3. Die Knödel in einem Dämpfeinsatz über kochendem Wasser zugedeckt 18–2O Minuten dämpfen, dabei den Deckel nicht öffnen.\n4. Für die Vanillesoße 4OO ml Milch mit Puddingpulver und 3O g Erythrit unter Rühren aufkochen. Die Knödel mit Soße anrichten, mit Butter beträufeln und mit Mohn und Puder-Erythrit bestreuen.\n\nNährwerte pro Knödel mit Soße: ca. 425 kcal | 16 g Eiweiß | 69 g Kohlenhydrate | 9 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 46O kcal und 78 g Kohlenhydrate pro Knödel mit Soße.\n\nBleib satt! 💪\n\nGermknödel: mit Vanillesoße oder nur mit Butter und Mohn?\n\n#germknödel #vanillesoße #hüttenzauber #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": 478559623,
+    "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
   },
-  "metricool_id": 478559623,
-  "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
- },
- {
-  "id": "T005",
-  "rezept": "Germknoedel",
-  "test": "Ton",
-  "variante": "B nur Original-Geräusche + leise Musik (ASMR), ohne Untertitel",
-  "video": "testreels2112/Germknoedel_asmr.mp4",
-  "zeit": "2026-12-21T20:45:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/Germknoedel_asmr.mp4"
-   ],
-   "mediaAltText": [
-    "Germknödel mit Vanillesoße"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-21T20:45:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Germknödel wie auf der Skihütte, mit Pflaumenmus, Mohn und warmer Vanillesoße 😍 425 kcal pro Knödel mit Soße statt 75O.\n\nRezept von Fitmitkev 💪\nDer Germknödel von der Skihütte für zu Hause: ein fluffiger Hefeknödel mit Pflaumenmus im Kern, obendrauf Mohn, ein Stückchen Butter und Puderzucker, dazu warme Vanillesoße. Mit Erythrit statt Zucker und Milch-Vanillesoße statt Sahne: 425 kcal pro Knödel mit Soße statt 75O auf der Hütte!\n\nZutaten (4 Knödel):\n• 3OO g Dinkelmehl\n• ½ Würfel Frische Hefe (21 g)\n• 52O ml Milch (1,5 %)\n• 1 Stück Ei\n• 5O g Erythrit oder 35 g Zucker\n• 6O g Pflaumenmus\n• 2O g Gemahlener Mohn\n• ½ Päckchen Vanillepudding-Pulver\n• 1O g Butter (geschmolzen)\n• Puder-Erythrit zum Bestäuben, 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 12O ml Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Ei, 2O g Erythrit und Salz 5 Minuten zu einem glatten Teig kneten und zugedeckt 45 Minuten gehen lassen.\n2. Den Teig in 4 Portionen teilen, flach drücken, je 1 gehäuften Esslöffel Pflaumenmus in die Mitte geben, gut verschließen und mit der Naht nach unten 15 Minuten gehen lassen.\n3. Die Knödel in einem Dämpfeinsatz über kochendem Wasser zugedeckt 18–2O Minuten dämpfen, dabei den Deckel nicht öffnen.\n4. Für die Vanillesoße 4OO ml Milch mit Puddingpulver und 3O g Erythrit unter Rühren aufkochen. Die Knödel mit Soße anrichten, mit Butter beträufeln und mit Mohn und Puder-Erythrit bestreuen.\n\nNährwerte pro Knödel mit Soße: ca. 425 kcal | 16 g Eiweiß | 69 g Kohlenhydrate | 9 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 46O kcal und 78 g Kohlenhydrate pro Knödel mit Soße.\n\nBleib satt! 💪\n\nGermknödel: mit Vanillesoße oder nur mit Butter und Mohn?\n\n#germknödel #vanillesoße #hüttenzauber #kalorienarm #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
+  {
+    "id": "T005",
+    "rezept": "Germknoedel",
+    "test": "Ton",
+    "variante": "B nur Original-Geräusche + leise Musik (ASMR), ohne Untertitel",
+    "video": "testreels2112/Germknoedel_asmr.mp4",
+    "zeit": "2026-12-21T20:45:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/Germknoedel_asmr.mp4"
+      ],
+      "mediaAltText": [
+        "Germknödel mit Vanillesoße"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T20:45:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Germknödel wie auf der Skihütte, mit Pflaumenmus, Mohn und warmer Vanillesoße 😍 425 kcal pro Knödel mit Soße statt 75O.\n\nRezept von Fitmitkev 💪\nDer Germknödel von der Skihütte für zu Hause: ein fluffiger Hefeknödel mit Pflaumenmus im Kern, obendrauf Mohn, ein Stückchen Butter und Puderzucker, dazu warme Vanillesoße. Mit Erythrit statt Zucker und Milch-Vanillesoße statt Sahne: 425 kcal pro Knödel mit Soße statt 75O auf der Hütte!\n\nZutaten (4 Knödel):\n• 3OO g Dinkelmehl\n• ½ Würfel Frische Hefe (21 g)\n• 52O ml Milch (1,5 %)\n• 1 Stück Ei\n• 5O g Erythrit oder 35 g Zucker\n• 6O g Pflaumenmus\n• 2O g Gemahlener Mohn\n• ½ Päckchen Vanillepudding-Pulver\n• 1O g Butter (geschmolzen)\n• Puder-Erythrit zum Bestäuben, 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 12O ml Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Ei, 2O g Erythrit und Salz 5 Minuten zu einem glatten Teig kneten und zugedeckt 45 Minuten gehen lassen.\n2. Den Teig in 4 Portionen teilen, flach drücken, je 1 gehäuften Esslöffel Pflaumenmus in die Mitte geben, gut verschließen und mit der Naht nach unten 15 Minuten gehen lassen.\n3. Die Knödel in einem Dämpfeinsatz über kochendem Wasser zugedeckt 18–2O Minuten dämpfen, dabei den Deckel nicht öffnen.\n4. Für die Vanillesoße 4OO ml Milch mit Puddingpulver und 3O g Erythrit unter Rühren aufkochen. Die Knödel mit Soße anrichten, mit Butter beträufeln und mit Mohn und Puder-Erythrit bestreuen.\n\nNährwerte pro Knödel mit Soße: ca. 425 kcal | 16 g Eiweiß | 69 g Kohlenhydrate | 9 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 46O kcal und 78 g Kohlenhydrate pro Knödel mit Soße.\n\nBleib satt! 💪\n\nGermknödel: mit Vanillesoße oder nur mit Butter und Mohn?\n\n#germknödel #vanillesoße #hüttenzauber #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": 478560016,
+    "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
   },
-  "metricool_id": 478560016,
-  "status": "PENDING (TRIAL_REEL, shareTrialAutomatically false)"
- }
+  {
+    "id": "T006",
+    "rezept": "KaiserschmarrnBowl",
+    "test": "Text-Hook-Art",
+    "variante": "Ofen-Hook + Stimme + Text-Hook Problem gelöst: „Kaiserschmarrn aus dem OFEN | ganz ohne Fett aus der Pfanne“ (Vergleich T002 ohne Text)",
+    "video": "testreels2112/T006_KaiserOfen_Problem_hook.mp4",
+    "zeit": "2026-12-21T21:15:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/T006_KaiserOfen_Problem_hook.mp4"
+      ],
+      "mediaAltText": [
+        "Kaiserschmarrn-Bowl aus dem Ofen"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T21:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": null,
+    "status": "gebaut, wartet auf Go"
+  },
+  {
+    "id": "T007",
+    "rezept": "KaiserschmarrnBowl",
+    "test": "Text-Hook-Art",
+    "variante": "Ergebnis-Hook + Stimme + Text-Hook Zahl: „460 KCAL | die ganze Bowl“ (Vergleich T001 ohne Text)",
+    "video": "testreels2112/T007_KaiserBowl_Zahl_hook.mp4",
+    "zeit": "2026-12-21T21:45:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/T007_KaiserBowl_Zahl_hook.mp4"
+      ],
+      "mediaAltText": [
+        "Kaiserschmarrn-Bowl aus dem Ofen"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T21:45:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": null,
+    "status": "gebaut, wartet auf Go"
+  },
+  {
+    "id": "T008",
+    "rezept": "Germknoedel",
+    "test": "Text-Hook-Art",
+    "variante": "Stimme + Text-Hook Nostalgie: „Germknödel | wie auf der Skihütte“ (Vergleich T004 ohne Text, T009 Zahl)",
+    "video": "testreels2112/T008_Germknoedel_Nostalgie_hook.mp4",
+    "zeit": "2026-12-21T22:15:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/T008_Germknoedel_Nostalgie_hook.mp4"
+      ],
+      "mediaAltText": [
+        "Germknödel mit Vanillesoße"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T22:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Germknödel wie auf der Skihütte, mit Pflaumenmus, Mohn und warmer Vanillesoße 😍 425 kcal pro Knödel mit Soße statt 75O.\n\nRezept von Fitmitkev 💪\nDer Germknödel von der Skihütte für zu Hause: ein fluffiger Hefeknödel mit Pflaumenmus im Kern, obendrauf Mohn, ein Stückchen Butter und Puderzucker, dazu warme Vanillesoße. Mit Erythrit statt Zucker und Milch-Vanillesoße statt Sahne: 425 kcal pro Knödel mit Soße statt 75O auf der Hütte!\n\nZutaten (4 Knödel):\n• 3OO g Dinkelmehl\n• ½ Würfel Frische Hefe (21 g)\n• 52O ml Milch (1,5 %)\n• 1 Stück Ei\n• 5O g Erythrit oder 35 g Zucker\n• 6O g Pflaumenmus\n• 2O g Gemahlener Mohn\n• ½ Päckchen Vanillepudding-Pulver\n• 1O g Butter (geschmolzen)\n• Puder-Erythrit zum Bestäuben, 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 12O ml Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Ei, 2O g Erythrit und Salz 5 Minuten zu einem glatten Teig kneten und zugedeckt 45 Minuten gehen lassen.\n2. Den Teig in 4 Portionen teilen, flach drücken, je 1 gehäuften Esslöffel Pflaumenmus in die Mitte geben, gut verschließen und mit der Naht nach unten 15 Minuten gehen lassen.\n3. Die Knödel in einem Dämpfeinsatz über kochendem Wasser zugedeckt 18–2O Minuten dämpfen, dabei den Deckel nicht öffnen.\n4. Für die Vanillesoße 4OO ml Milch mit Puddingpulver und 3O g Erythrit unter Rühren aufkochen. Die Knödel mit Soße anrichten, mit Butter beträufeln und mit Mohn und Puder-Erythrit bestreuen.\n\nNährwerte pro Knödel mit Soße: ca. 425 kcal | 16 g Eiweiß | 69 g Kohlenhydrate | 9 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 46O kcal und 78 g Kohlenhydrate pro Knödel mit Soße.\n\nBleib satt! 💪\n\nGermknödel: mit Vanillesoße oder nur mit Butter und Mohn?\n\n#germknödel #vanillesoße #hüttenzauber #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": null,
+    "status": "gebaut, wartet auf Go"
+  },
+  {
+    "id": "T009",
+    "rezept": "Germknoedel",
+    "test": "Text-Hook-Art",
+    "variante": "Stimme + Text-Hook Zahl: „425 KCAL | mit Vanillesoße“ (Vergleich T004, T008)",
+    "video": "testreels2112/T009_Germknoedel_Zahl_hook.mp4",
+    "zeit": "2026-12-21T22:45:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/T009_Germknoedel_Zahl_hook.mp4"
+      ],
+      "mediaAltText": [
+        "Germknödel mit Vanillesoße"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T22:45:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Germknödel wie auf der Skihütte, mit Pflaumenmus, Mohn und warmer Vanillesoße 😍 425 kcal pro Knödel mit Soße statt 75O.\n\nRezept von Fitmitkev 💪\nDer Germknödel von der Skihütte für zu Hause: ein fluffiger Hefeknödel mit Pflaumenmus im Kern, obendrauf Mohn, ein Stückchen Butter und Puderzucker, dazu warme Vanillesoße. Mit Erythrit statt Zucker und Milch-Vanillesoße statt Sahne: 425 kcal pro Knödel mit Soße statt 75O auf der Hütte!\n\nZutaten (4 Knödel):\n• 3OO g Dinkelmehl\n• ½ Würfel Frische Hefe (21 g)\n• 52O ml Milch (1,5 %)\n• 1 Stück Ei\n• 5O g Erythrit oder 35 g Zucker\n• 6O g Pflaumenmus\n• 2O g Gemahlener Mohn\n• ½ Päckchen Vanillepudding-Pulver\n• 1O g Butter (geschmolzen)\n• Puder-Erythrit zum Bestäuben, 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 12O ml Milch lauwarm erwärmen und die Hefe darin auflösen. Mit Mehl, Ei, 2O g Erythrit und Salz 5 Minuten zu einem glatten Teig kneten und zugedeckt 45 Minuten gehen lassen.\n2. Den Teig in 4 Portionen teilen, flach drücken, je 1 gehäuften Esslöffel Pflaumenmus in die Mitte geben, gut verschließen und mit der Naht nach unten 15 Minuten gehen lassen.\n3. Die Knödel in einem Dämpfeinsatz über kochendem Wasser zugedeckt 18–2O Minuten dämpfen, dabei den Deckel nicht öffnen.\n4. Für die Vanillesoße 4OO ml Milch mit Puddingpulver und 3O g Erythrit unter Rühren aufkochen. Die Knödel mit Soße anrichten, mit Butter beträufeln und mit Mohn und Puder-Erythrit bestreuen.\n\nNährwerte pro Knödel mit Soße: ca. 425 kcal | 16 g Eiweiß | 69 g Kohlenhydrate | 9 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 46O kcal und 78 g Kohlenhydrate pro Knödel mit Soße.\n\nBleib satt! 💪\n\nGermknödel: mit Vanillesoße oder nur mit Butter und Mohn?\n\n#germknödel #vanillesoße #hüttenzauber #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": null,
+    "status": "gebaut, wartet auf Go"
+  },
+  {
+    "id": "T010",
+    "rezept": "KaiserschmarrnBowl",
+    "test": "Text-Hook bei ASMR",
+    "variante": "ASMR ohne Stimme + Text-Hook Neugier: „Wieso macht nicht jeder | Kaiserschmarrn so?“ (Vergleich T003 ohne Text)",
+    "video": "testreels2112/T010_KaiserASMR_Neugier_hook.mp4",
+    "zeit": "2026-12-21T23:15:00",
+    "info": {
+      "autoPublish": true,
+      "draft": false,
+      "hasNotReadNotes": false,
+      "firstCommentText": "",
+      "media": [
+        "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2112/T010_KaiserASMR_Neugier_hook.mp4"
+      ],
+      "mediaAltText": [
+        "Kaiserschmarrn-Bowl aus dem Ofen"
+      ],
+      "providers": [
+        {
+          "network": "instagram"
+        }
+      ],
+      "publicationDate": {
+        "dateTime": "2026-12-21T23:15:00",
+        "timezone": "Europe/Berlin"
+      },
+      "shortener": false,
+      "smartLinkData": {
+        "ids": []
+      },
+      "text": "Kaiserschmarrn wie auf der Hütte, nur aus dem Ofen und nur für dich 😍 46O kcal die ganze Bowl statt 75O.\n\nRezept von Fitmitkev 💪\nKaiserschmarrn wie auf der Hütte, aber aus dem Ofen und nur für dich: fluffiger Teig mit Rosinen, nach dem Backen in Stücke gezupft, mit Puder-Erythrit bestäubt und einem Klecks Pflaumenmus. Kein Fett aus der Pfanne: 46O kcal und 32 g Eiweiß die ganze Bowl statt 75O für eine Portion Kaiserschmarrn!\n\nZutaten (1 Portion, kleine Auflaufform 15 × 1O cm):\n• 2 Stück Eier\n• 3O g Dinkelmehl\n• 1OO g Skyr\n• 5O ml Milch (1,5 %)\n• 1O g Erythrit oder 5 g Zucker\n• 1O g Rosinen\n• 4O g Pflaumenmus\n• 5 g Puder-Erythrit oder Puderzucker\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 2OO °C Ober-/Unterhitze vorheizen. Die Eier trennen, das Eiweiß steif schlagen.\n2. Eigelb, Mehl, Skyr, Milch und Erythrit glatt rühren, den Eischnee unterheben, in eine kleine gefettete Auflaufform (15 × 1O cm) füllen und die Rosinen darüberstreuen.\n3. 15 Minuten goldbraun backen, mit zwei Gabeln in Stücke zupfen, mit Puder-Erythrit bestäuben und mit dem Pflaumenmus servieren.\n\nNährwerte die ganze Bowl: ca. 46O kcal | 32 g Eiweiß | 51 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g) und statt Puder-Erythrit die gleiche Menge Puderzucker: ca. 5OO kcal und 61 g Kohlenhydrate die ganze Bowl.\n\nBleib satt! 💪\n\nKaiserschmarrn: mit Pflaumenmus oder mit Apfelmus?\n\n#kaiserschmarrn #bowl #nurfürdich #kalorienarm #fitmitkev",
+      "instagramData": {
+        "type": "TRIAL_REEL",
+        "isAiGenerated": true
+      }
+    },
+    "metricool_id": null,
+    "status": "gebaut, wartet auf Go"
+  }
 ]
