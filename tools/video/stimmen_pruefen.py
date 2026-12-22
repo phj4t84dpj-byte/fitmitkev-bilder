@@ -1,6 +1,13 @@
 # /// script
 # dependencies = ["speechbrain==1.0.3", "torch==2.5.1", "torchaudio==2.5.1", "requests", "imageio-ffmpeg", "huggingface_hub==0.25.2",
 #                 "soundfile", "numpy<2.2", "num2words", "pillow", "faster-whisper==1.1.1"]
+# [[tool.uv.index]]
+# name = "pytorch-cpu"
+# url = "https://download.pytorch.org/whl/cpu"
+# explicit = true
+# [tool.uv.sources]
+# torch = { index = "pytorch-cpu" }
+# torchaudio = { index = "pytorch-cpu" }
 # ///
 # Mehrere Stimm-Fassungen je Sprechertext auf einmal prüfen (Probe-Reels ab 22.12.2026, fünf Texte × 3 Fassungen am Tag):
 #   1. Ähnlichkeit zu Kevs freigegebener Probe (wie stimme_vergleich.py, ECAPA; mindestens 0.85)
@@ -9,9 +16,10 @@
 # env JOBS = JSON [{"name": "...", "text": "Sprechertext", "links": ["url a", "url b", "url c"]}]   (Links nur über env, nie ins Repo)
 # env REF = Referenz (Standard: Datensatz stimme/Probe-A-ohne-Ploppen.mp3).
 # Ausgabe je Fassung: Ähnlichkeit, Länge, Wortzeiten, erkannter Text; am Ende je Text die Wahl (höchste Ähnlichkeit, bei <0.01 Abstand die kürzere).
-import os, json, subprocess, re, requests, torch, torchaudio, imageio_ffmpeg
+import os, sys, json, subprocess, re, requests, torch, torchaudio, imageio_ffmpeg
 RAW = os.environ.get("RAW", "https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/tools/video/reel_untertitel.py")
 open("reel_untertitel.py", "wb").write(requests.get(RAW, timeout=60).content)
+sys.path.insert(0, os.getcwd())
 from reel_untertitel import ausrichten, norm
 from speechbrain.inference.speaker import EncoderClassifier
 from faster_whisper import WhisperModel

@@ -1,0 +1,164 @@
+# /// script
+# dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow", "numpy", "num2words",
+#                 "torch==2.5.1", "torchaudio==2.5.1"]
+# [[tool.uv.index]]
+# name = "pytorch-cpu"
+# url = "https://download.pytorch.org/whl/cpu"
+# explicit = true
+# [tool.uv.sources]
+# torch = { index = "pytorch-cpu" }
+# torchaudio = { index = "pytorch-cpu" }
+# ///
+# Probe-Reels (Kev 21.12.2026: „5x4 ist super“): aus EINEM Rohvideo vier Fassungen A–D schneiden, ohne neue Credits.
+#   A fertiges Gericht zuerst, Stimme + Untertitel · B Ofen/Hitze zuerst, Stimme + Untertitel
+#   C Nahaufnahme/Gießen zuerst, nur Originalgeräusche (ASMR, ohne Text) · D Zubereitung zuerst, Text-Hook + Stimme + Untertitel
+# Die Schnitte folgen der Stimme: jedes Teilstück endet kurz vor dem Wort, bei dem die nächste Szene anfangen soll.
+# env JOBS = JSON [{
+#   "name": "Zimtschnecken", "roh": url, "voice": url, "text": "Sprechertext", "ziel": "testreels2212",
+#   "fassungen": {"A": {"teile": [{"q":[0.05,3.4], "bis":7}, …, {"q":[12.1,15], "bis":"ende"}]},
+#                 "C": {"asmr": true, "teile": [{"q":[12.1,15.0]}, …]},
+#                 "D": {"hook": "Zeile 1|Zeile 2", "teile": […]}}}]
+#   q    = Ausschnitt im Rohvideo in Sekunden
+#   bis  = Nummer des Worts (ab 0), bei dem die nächste Szene beginnt; "ende" = Stimme zu Ende + NACH Sekunden; oder "d": feste Dauer
+#   crop = [x0,y0,x1,y1] in Anteilen (gleiches Seitenverhältnis), schneidet Finger oder Schrift am Rand weg
+#   halt = "anfang" (Standard: vom Anfang des Ausschnitts an), "ende" (die letzten Sekunden) oder "ganz" (alles zeigen, notfalls schneller, höchstens 1,6-fach)
+#   Ist der Ausschnitt zu kurz, wird er gedehnt (Zwischenbilder); über 1,4-fach gibt es eine Warnung.
+# env RAW = Basis der Repo-Dateien (mit Commit), MUSIK = Musik-Datei, VOR = Schnitt so viele s vor dem Wort (0.10), NACH = Nachlauf (1.5)
+# env NUR = z. B. "A,D" (nur diese Fassungen), DRY = 1 (nichts hochladen, "roh"/"voice" dürfen lokale Dateien sein, "worte" ersetzt die Ausrichtung)
+# Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
+import os, re, json, subprocess, requests, sys, time
+from PIL import Image, ImageDraw, ImageFont
+import imageio_ffmpeg
+FF = imageio_ffmpeg.get_ffmpeg_exe(); DRY = bool(os.environ.get("DRY"))
+RAW = os.environ.get("RAW", "https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main")
+MUSIK = os.environ.get("MUSIK", "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/fmkreels/Mutzen_musik.mp4")
+VOR = float(os.environ.get("VOR", "0.10")); NACH = float(os.environ.get("NACH", "1.5")); PEGEL = float(os.environ.get("MUSIK_PEGEL", "0.10"))
+def lade(u, p):
+    if os.path.exists(u): open(p, "wb").write(open(u, "rb").read()); return
+    for _ in range(4):
+        r = requests.get(u, timeout=300)
+        if r.ok: open(p, "wb").write(r.content); return
+        time.sleep(5)
+    r.raise_for_status()
+for mod in ("tools/video/reel_untertitel.py", "tools/video/text_hook.py"):
+    if not os.path.exists(os.path.basename(mod)): lade(f"{RAW}/{mod}", os.path.basename(mod))
+if not os.path.exists("font.ttf"): lade(f"{RAW}/tools/fonts/Poppins-Bold.ttf", "font.ttf")
+sys.path.insert(0, os.getcwd())
+from reel_untertitel import ausrichten, untertitel, ki_markieren, norm
+from text_hook import hook
+AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
+PUTZEN = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
+def ff(*a):
+    r = subprocess.run([FF, "-y", "-loglevel", "error", *a], capture_output=True, text=True)
+    if r.returncode: print(r.stderr[-3000:]); raise SystemExit(1)
+def info(p):
+    e = subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
+    h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups()
+    v = re.search(r"Video:.*?, (\d{2,5})x(\d{2,5})[ ,\[]", e); f = re.search(r"([\d.]+) fps", e)
+    return int(h) * 3600 + int(m) * 60 + float(s), (int(v.group(1)), int(v.group(2))) if v else None, float(f.group(1)) if f else None, "Audio:" in e
+def laut(p, a, b):
+    r = subprocess.run([FF, "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", p, "-vn", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+    m = re.search(r"mean_volume: (-?[\d.]+)", r); return float(m.group(1)) if m else -99.0
+def plan(teile, worte, stimm_ende):
+    """Aus Wort-Ankern feste Dauern machen → [(a, b, dauer, crop)]"""
+    t, out = 0.0, []
+    for n, p in enumerate(teile):
+        a, b = map(float, p["q"]); L = b - a
+        if p.get("d") is not None: ende = t + float(p["d"])
+        elif p.get("bis") == "ende": ende = stimm_ende + NACH
+        elif p.get("bis") is not None: ende = worte[int(p["bis"])]["s"] - VOR
+        else: ende = t + L
+        D = ende - t
+        if D < 0.35: print(f"  FEHLER Teil {n}: nur {D:.2f} s"); raise SystemExit(1)
+        halt = p.get("halt", "anfang")
+        if D < L:
+            if halt == "ganz":
+                if L / D > 1.6: a, b = a, a + D * 1.6
+            elif halt == "ende": a = b - D
+            else: b = a + D
+        f = D / (b - a)
+        if f > 1.4: print(f"  WARNUNG Teil {n}: {f:.2f}-fach gedehnt")
+        print(f"  Teil {n}: {a:5.2f}–{b:5.2f} → {t:5.2f}–{ende:5.2f} ({D:.2f} s, Tempo {1 / f:.2f})" + (f" Ausschnitt {p['crop']}" if p.get("crop") else ""), flush=True)
+        out.append((a, b, D, p.get("crop"))); t = ende
+    return out, t
+def bildschnitt(teile, W, H, fps, aus):
+    filt, namen = [], []
+    for i, (a, b, D, box) in enumerate(teile):
+        f = D / (b - a); k = f"[0:v]trim=start={a:.3f}:end={b:.3f},setpts=(PTS-STARTPTS)*{f:.5f}"
+        if box:
+            x0, y0, x1, y1 = box
+            if abs((x1 - x0) - (y1 - y0)) > 0.011: print("Ausschnitt muss das Seitenverhältnis behalten:", box); raise SystemExit(1)
+            cw, ch = int(W * (x1 - x0)) // 2 * 2, int(H * (y1 - y0)) // 2 * 2
+            k += f",crop={cw}:{ch}:{int(W * x0)}:{int(H * y0)},scale={W}:{H}:flags=lanczos"
+        if f > 1.02: k += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        n = round(D * fps); k += f",fps={fps:g},tpad=stop_mode=clone:stop_duration=0.5,trim=end_frame={n},setpts=N/({fps:g}*TB),setsar=1,format=yuv420p[v{i}]"
+        filt.append(k); namen.append(f"[v{i}]")
+    filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0[v]")
+    ff("-i", "roh.mp4", "-filter_complex", ";".join(filt), "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "13", "-pix_fmt", "yuv420p", aus)
+def musik(dv):
+    fade = f"afade=t=in:d=0.5,afade=t=out:st={dv - 1.2:.2f}:d=1.2"
+    ff("-i", "m.audio", "-vn", "-af", f"{AF},atrim=0:{dv:.2f},asetpts=N/SR/TB,volume={PEGEL},{fade},apad,atrim=0:{dv:.2f}", "-ar", "44100", "-ac", "2", "musik.wav")
+def ton_stimme(dv, aus):
+    ff("-i", "s.wav", "-af", f"{AF},adelay=300:all=1,volume=1.6,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "stimme.wav"); musik(dv)
+    ff("-i", "stimme.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.97[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
+    ff("-i", "schnitt.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", aus)
+def ton_asmr(teile, dv, aus):
+    filt, namen = [], []
+    for i, (a, b, D, _) in enumerate(teile):
+        tempo = (b - a) / D
+        filt.append(f"[0:a]{AF},atrim=start={a:.3f}:end={b:.3f},asetpts=N/SR/TB,atempo={tempo:.4f},apad,atrim=0:{D:.3f},afade=t=in:d=0.04,afade=t=out:st={D - 0.06:.3f}:d=0.06[a{i}]"); namen.append(f"[a{i}]")
+    filt.append("".join(namen) + f"concat=n={len(namen)}:v=0:a=1,highpass=f=60,acompressor=threshold=-24dB:ratio=2.5:attack=5:release=80,volume=1.4,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB[a]")
+    ff("-i", "roh.mp4", "-filter_complex", ";".join(filt), "-map", "[a]", "-ar", "44100", "-ac", "2", "geraeusch.wav"); musik(dv)
+    ff("-i", "geraeusch.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
+    ff("-i", "schnitt.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", aus)
+def bilder(video, zeiten, breite):
+    ims = []
+    for n, t in enumerate(zeiten):
+        ff("-ss", f"{t:.2f}", "-i", video, "-frames:v", "1", "-vf", f"scale={breite}:-2", f"b{n}.jpg"); ims.append(Image.open(f"b{n}.jpg").convert("RGB"))
+    return ims
+ART = {"A": "Fertiges Gericht zuerst · Stimme + Untertitel", "B": "Hitze zuerst · Stimme + Untertitel", "C": "Nahaufnahme zuerst · nur Geräusche, ohne Text", "D": "Zubereitung zuerst · Text-Hook + Stimme"}
+def bogen(zeilen, datei, titel, breite, schrift):
+    f = ImageFont.truetype("font.ttf", schrift); kopf = int(schrift * 1.9); w, h = zeilen[0][1][0].size; sp = max(len(z[1]) for z in zeilen)
+    im = Image.new("RGB", (sp * w + (sp - 1) * 6, kopf + len(zeilen) * (h + kopf)), "white"); d = ImageDraw.Draw(im)
+    d.text((8, int(schrift * 0.3)), titel, font=f, fill=(0, 0, 0)); y = kopf
+    for text, ims in zeilen:
+        d.rectangle([0, y, im.size[0], y + kopf], fill=(30, 30, 30)); d.text((8, y + int(schrift * 0.3)), text, font=f, fill=(255, 212, 0)); y += kopf
+        for i, b in enumerate(ims): im.paste(b, (i * (w + 6), y))
+        y += h
+    im.save(datei, quality=88)
+if __name__ == "__main__":
+    api = None
+    if not DRY:
+        from huggingface_hub import HfApi
+        api = HfApi(token=os.environ["HF_TOKEN"])
+    def hoch(p, ziel):
+        if api: api.upload_file(path_or_fileobj=p, path_in_repo=ziel, repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset")
+    lade(MUSIK, "m.audio"); nur = [x for x in os.environ.get("NUR", "").split(",") if x]
+    for j in json.loads(os.environ["JOBS"]):
+        n = j["name"]; lade(j["roh"], "roh.mp4"); dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
+        lade(j["voice"], "s.audio"); ff("-i", "s.audio", "-af", f"{AF},{PUTZEN}", "-ar", "44100", "-ac", "2", "s.wav")
+        w = j.get("worte") or ausrichten(j["text"], "s.wav"); worte = [{"w": x["w"], "s": 0.3 + x["s"], "e": 0.3 + x["e"]} for x in w]; ende = worte[-1]["e"]
+        print("Wörter:", " ".join(f"{i}:{x['w']}@{x['s']:.2f}" for i, x in enumerate(worte)), f"| Stimme endet {ende:.2f}", flush=True)
+        if ende > 13.0: print("  WARNUNG: Stimme endet nach 13,0 s")
+        kev, pruef = [], []
+        for fa, spez in j["fassungen"].items():
+            if nur and fa not in nur: continue
+            print(f"--- {n} {fa}", flush=True); teile, dv = plan(spez["teile"], worte, ende); dv = round(dv * fps) / fps
+            bildschnitt(teile, W, H, fps, "schnitt.mp4"); d2 = info("schnitt.mp4")[0]; dv = min(dv, d2); aus = f"{n}_{fa}.mp4"
+            if spez.get("asmr"):
+                if not ton: print("FEHLER: Rohvideo ohne Ton"); raise SystemExit(1)
+                ton_asmr(teile, dv, aus); ki_markieren(aus)
+            else:
+                ton_stimme(dv, "ton.mp4"); untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien")
+                if spez.get("hook"): hook("ut.mp4", spez["hook"], aus, "font.ttf", float(spez.get("hook_dauer", 2.8)), spez.get("hook_gelb"))
+                else: os.replace("ut.mp4", aus); ki_markieren(aus)
+            d3, gr, f3, t3 = info(aus); stufen = [laut(aus, a, min(a + 3, d3 - 0.3)) for a in range(0, int(d3 - 1), 3)]
+            print(f"  FERTIG {aus}: {d3:.2f} s, {gr}, {f3} fps, {os.path.getsize(aus) / 1e6:.1f} MB, Lautstärke je 3 s {stufen}", flush=True)
+            if min(stufen) < -60 or not t3: print("FEHLER: Stille im Video"); raise SystemExit(1)
+            hoch(aus, f"{j['ziel']}/{aus}")
+            z = [0.15, 1.0] + [1.0 + (d3 - 1.6) * i / 5 for i in range(1, 6)]; kev.append((f"{fa} · {spez.get('art') or ART.get(fa, '')} · {d3:.0f} s".replace(".", ","), bilder(aus, z, 270)))
+            pruef.append((f"{fa}  {d3:.2f} s", bilder(aus, [min(d3 - 0.06, 0.05 + 0.5 * i) for i in range(int(d3 / 0.5) + 1)], 150)))
+        bogen(kev, "bogen.jpg", j.get("titel") or n, 270, 26); hoch("bogen.jpg", f"{j['ziel']}/{n}_bogen.jpg")
+        bogen(pruef, "pruef.jpg", n, 150, 16); hoch("pruef.jpg", f"{j['ziel']}/{n}_pruef.jpg")
+        if DRY: os.replace("bogen.jpg", f"{n}_bogen.jpg"); os.replace("pruef.jpg", f"{n}_pruef.jpg")
+        print("OK", n, flush=True)
