@@ -16,7 +16,7 @@
 # env JOBS = JSON [{"name": "...", "text": "Sprechertext", "links": ["url a", "url b", "url c"]}]   (Links nur über env, nie ins Repo)
 # env REF = Referenz (Standard: Datensatz stimme/Probe-A-ohne-Ploppen.mp3).
 # Ausgabe je Fassung: Ähnlichkeit, Länge, Wortzeiten, erkannter Text; am Ende je Text die Wahl (höchste Ähnlichkeit, bei <0.01 Abstand die kürzere).
-import os, sys, json, subprocess, re, requests, torch, torchaudio, imageio_ffmpeg
+import os, sys, json, subprocess, re, requests, numpy as np, torch, torchaudio, imageio_ffmpeg
 RAW = os.environ.get("RAW", "https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/tools/video/reel_untertitel.py")
 open("reel_untertitel.py", "wb").write(requests.get(RAW, timeout=60).content)
 sys.path.insert(0, os.getcwd())
@@ -43,7 +43,8 @@ for j in json.loads(os.environ["JOBS"]):
         ff("-i", "s.mp3", "-af", PUTZEN, "-ar", "44100", "-ac", "2", "s.wav")
         d = torchaudio.info("s.wav"); dauer = d.num_frames / d.sample_rate
         w = ausrichten(j["text"], "s.wav")
-        seg, _ = wm.transcribe("s.wav", language="de", beam_size=5); txt = " ".join(s.text.strip() for s in seg)
+        roh = subprocess.run([FF, "-loglevel", "error", "-i", "s.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+        seg, _ = wm.transcribe(np.frombuffer(roh, dtype=np.float32).copy(), language="de", beam_size=5)   # Feld statt Datei: neues „av“ passt nicht zu faster-whisper 1.1; txt = " ".join(s.text.strip() for s in seg)
         soll = [norm(t) for t in j["text"].split()]; ist = [norm(t) for t in txt.split()]
         fehlt = [t for t in soll if t and t not in ist]
         erg.append((a, dauer, w[-1]["e"], b))
