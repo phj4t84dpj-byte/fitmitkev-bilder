@@ -53,9 +53,11 @@ R['KlossWaffeln']=dict(key='KlossWaffeln',titel='Kloß-Waffeln mit Kräuterquark
             'Je 2 Waffeln mit Kräuterquark und Rotkohl anrichten und sofort essen.'],
   hook='Wusstest du, dass übrige Klöße im Waffeleisen richtig knusprig werden? 🤯',frage='Was machst du mit übrigen Klößen?',igtags='#resteessen #klöße #waffeln #weihnachtsessen #fitmitkev',
   sprecher='Wusstest du, dass übrige Klöße im Waffeleisen richtig knusprig werden? Kloß rein, Deckel zu, acht Minuten warten. Dazu Kräuterquark und Rotkohl. Ein Teller hat nur {k} Kalorien.')
+# Kev 22.12., 08:03: lange Zeiten („in 40 Minuten fertig“) nicht hervorheben, in solchen Fällen lieber die wenigen Kalorien.
 z=get('g89','Zimtschnecken'); z.update(titel='Zimtschnecken ohne Hefe',menge='12 Stück',
-  hook='Zimtschnecken ohne Hefe, in 40 Minuten fertig 😍',frage='Zimtschnecken: mit Guss oder ohne?',igtags='#zimtschnecken #ohnehefe #weihnachtsfrühstück #backen #fitmitkev',
-  sprecher='Zimtschnecken ohne Hefe, in vierzig Minuten fertig. Teig ausrollen, Butter und Zimt drauf, aufrollen und schneiden. Goldbraun backen, Guss drüber. Eine Schnecke hat nur {k} Kalorien.')
+  intro='Zimtschnecken ohne Hefe: Skyr-Teig ausrollen, Zimt-Butter darauf, aufrollen, schneiden, backen, Frischkäse-Guss drüber. Eine Schnecke hat nur {k} kcal und {p} g Eiweiß statt 350 kcal wie die Zimtschnecke vom Bäcker!',
+  hook='Zimtschnecken ohne Hefe 😍 Nur',frage='Zimtschnecken: mit Guss oder ohne?',igtags='#zimtschnecken #ohnehefe #weihnachtsfrühstück #backen #fitmitkev',
+  sprecher='Zimtschnecken ohne Hefe, nur {k} Kalorien. Teig ausrollen, Butter und Zimt drauf, aufrollen und schneiden. Goldbraun backen, Guss drüber. Eine vom Bäcker hat rund 350.')
 R['Zimtschnecken']=z
 out={}
 for key,r in R.items():

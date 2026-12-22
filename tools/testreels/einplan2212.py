@@ -12,6 +12,7 @@ import plan2212
 T = json.load(open(HIER + "/tr2212_texte.json"))
 ALT = {"KaesespaetzlePfaennchen": "Käsespätzle im Raclette-Pfännchen mit Röstzwiebeln", "SchokoKuechlein": "Schokoküchlein mit flüssigem Kern und Himbeeren",
        "Bratapfel": "Bratapfel mit Rosinen, Mandeln und warmer Vanillesoße", "KlossWaffeln": "Waffeln aus Kartoffelklößen mit Kräuterquark und Rotkohl", "Zimtschnecken": "Zimtschnecken ohne Hefe mit Frischkäse-Guss"}
+DATEI = {"Zimtschnecken": "ZimtschneckenNeu"}   # Kev 22.12., 08:03: neue Stimme und neuer Text mit Kalorien statt „in 40 Minuten fertig“
 def zeiten_plan(start):
     """Höchstens 20 Probe-Reels in 24 Stunden (berichtete, nicht offizielle Instagram-Grenze). Gestern liefen T001–T010 um 16:30, 16:45, 17:00
     und 20:30–23:15. Deshalb heute: 10 Stück bis 16:20, 3 bis 19:30, danach 7 jeweils kurz nachdem ein gestriges aus dem 24-Stunden-Fenster fällt."""
@@ -27,8 +28,8 @@ def bau(start):
             if abs(d) < 12: t = o + D.timedelta(minutes=12 if d >= 0 else -12)
         sp = plan2212.P[n][f]
         out.append(dict(id=f"T{11 + i:03d}", rezept=n, test="4 Fassungen: erste Szene, Ton, Text-Hook", variante=f"{f} {plan2212.ART[n][f]}, {plan2212.TON[f]}" + (f" „{sp['hook'].replace('|', ' / ')}“" if sp.get("hook") else ""),
-          video=f"testreels2212/{n}_{f}.mp4", zeit=t.isoformat(),
-          info=dict(autoPublish=True, draft=False, hasNotReadNotes=False, firstCommentText="", media=[HF + f"{n}_{f}.mp4"], mediaAltText=[ALT[n]], providers=[{"network": "instagram"}],
+          video=f"testreels2212/{DATEI.get(n, n)}_{f}.mp4", zeit=t.isoformat(),
+          info=dict(autoPublish=True, draft=False, hasNotReadNotes=False, firstCommentText="", media=[HF + f"{DATEI.get(n, n)}_{f}.mp4"], mediaAltText=[ALT[n]], providers=[{"network": "instagram"}],
             publicationDate=dict(dateTime=t.isoformat(), timezone="Europe/Berlin"), shortener=False, smartLinkData=dict(ids=[]), text=T[n]["ig"], instagramData=dict(type="TRIAL_REEL", isAiGenerated=True)),
           metricool_id=None, status="wartet auf Go"))
     return out
