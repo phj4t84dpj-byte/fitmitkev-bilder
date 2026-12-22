@@ -1,0 +1,26 @@
+# YouTube Shorts aus Probe-Reels: Text aus dem Instagram-Text (ohne Zeichenschutz), Video = Fassung ohne Folgen-Karte
+# Aufruf: python3 shorts_testreels.py  ->  shorts_testreels.json + Textdatei zum Zeigen (env TXT)
+import json,os,re
+B=os.path.dirname(os.path.abspath(__file__)); HF='https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/'
+# (Rezept, Textdatei, Video, Termin, Titel, Hashtags)
+PLAN=[
+ ('KlossWaffeln','tr2212_texte.json','testreels2212/KlossWaffeln_D.mp4','2026-12-25T19:00:00','Klöße übrig? Ab ins Waffeleisen! Nur {k} kcal pro Teller','#klöße #resteessen #waffeln'),
+ ('Zimtschnecken','tr2212_texte.json','testreels2212/ZimtschneckenNeu_A.mp4','2026-12-26T19:00:00','Zimtschnecken ohne Hefe – nur {k} kcal pro Stück','#zimtschnecken #ohnehefe #backen'),
+]
+null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
+out=[]; txt=[]
+for key,quelle,video,termin,titel,tags in PLAN:
+    r=json.load(open(f'{B}/../testreels/{quelle}',encoding='utf-8'))[key]; t=null(r['ig']); k=str(r['kcal'])
+    t=re.sub(r'\n\n#.*\Z','',t,flags=re.S)
+    for weg in ('Rezept von Fitmitkev 💪\n','📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\n','Bleib satt! 💪\n\n'): assert weg in t,weg; t=t.replace(weg,'')
+    text=f"{t}\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {tags}"; T=titel.format(k=k)+' #shorts'
+    low=(text+T).lower()
+    for w in ('abnehm','ohne zucker','zuckerfrei','esn','kommentier','usa','konditor'): assert w not in low,(key,w)
+    assert len(T)<=100 and not re.search(r'\dO',text) and k in text
+    info=dict(autoPublish=True,descendants=[],draft=False,firstCommentText='',hasNotReadNotes=False,media=[HF+video],mediaAltText=[],providers=[dict(network='youtube')],
+      publicationDate=dict(dateTime=termin,timezone='Europe/Berlin'),shortener=False,smartLinkData=dict(ids=[]),text=text,
+      youtubeData=dict(title=T,type='short',privacy='public',madeForKids=False,isAiGeneratedContent=True,category='HOWTO_STYLE',tags=['rezept','kalorienarm']+[x.lstrip('#') for x in tags.split()]))
+    out.append(dict(key=key,date=termin,metricool_id=None,info=info)); txt.append(f"===== {termin[8:10]}.{termin[5:7]}. um {termin[11:16]} · YouTube Short · {r['titel']}\n\nTITEL:\n{T}\n\nBESCHREIBUNG:\n{text}\n")
+json.dump(out,open(f'{B}/shorts_testreels.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+if os.environ.get('TXT'): open(os.environ['TXT'],'w',encoding='utf-8').write('\n\n'.join(txt))
+print('\n\n'.join(txt))
