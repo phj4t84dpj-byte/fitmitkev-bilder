@@ -27,7 +27,7 @@ NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
 #   Käsekuchen 0 Ein ganzer Käsekuchen nur für dich. 6 Quark, Ei und Puddingpulver verrühren, 11 Blaubeeren rein 13 und goldbraun backen. 16 Der ganze Kuchen hat nur 21 340 Kalorien 23 und 38 Gramm Eiweiß.
 LANG = {
  "BerlinerOfen": [s(0.05, 2.45, 8), s(3.0, 4.9, 10, G, KB), s(5.05, 7.2, 13, G), s(1.3, 2.45, 15, G, NAH), s(7.6, 9.4, 18, G), s(9.7, 12.1, 21, G), s(12.3, 14.95, "ende", G)],
- "KaesePuffs": [s(0.05, 2.45, 4), s(9.6, 11.4, 8), s(2.6, 4.9, 15, G), s(5.1, 7.3, 18, G), s(7.7, 9.4, 20, G), s(11.6, 14.95, "ende", G)],
+ "KaesePuffs": [s(0.05, 2.45, 4), s(9.6, 11.4, 8), s(2.6, 4.9, 13, G), s(5.1, 7.3, 18, G), s(7.7, 9.4, 20, G), s(11.6, 14.95, "ende", G)],
  "Zupfbrot": [s(0.05, 3.35, 6), s(3.6, 5.35, 10, G), s(5.6, 7.7, 12, G), s(8.3, 9.85, 14, G), s(2.2, 3.35, 16, G, NAH), s(12.95, 14.95, 21, G, ZT), s(10.0, 11.85, d=1.75), s(13.1, 14.95, "ende", G)],
  "Gluecksschweinchen": [s(5.3, 8.15, 6, G), s(2.6, 4.9, 8, G), s(5.3, 6.95, 12, G, NAH), s(7.1, 8.15, 15, G, NAH), s(0.05, 1.2, 20), s(10.55, 12.4, 25, G), s(13.05, 14.95, "ende", G)],
  "KaesekuchenFuerDich": [s(0.05, 2.45, 6), s(2.6, 4.9, 9, G, QS), s(5.5, 7.4, 11, G), s(7.7, 9.3, 13, G, BL), s(1.3, 2.45, 16, G, NAH), s(9.6, 11.65, d=2.2), s(11.8, 14.95, "ende", G)]}
