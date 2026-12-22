@@ -1,4 +1,4 @@
-# Facebook-Fassung der Folgen-Karte: ab 1,65 s (der letzte Untertitel ist spätestens 0,6 s nach der Stimme weg, also bei 13,6 s von 15 s) steht zusätzlich „Rezept im 1. Kommentar“
+# Facebook-Fassung der Folgen-Karte: ab 1,35 s (direkt nach dem Tipp auf „Folgen“; folgen_einbauen.py lässt das Schlussbild 0,8 s länger stehen, dann ist der letzte Untertitel schon weg) steht zusätzlich „Rezept im 1. Kommentar“
 # an der Stelle der Untertitel (Mitte 75 %), gleicher Stil (Poppins Bold, 0.068, weiß mit schwarzem Rand, Betonung gelb).
 # Liest folgen/Fitmitkev[_hoch]_folgen.mov (Profilbild steckt schon darin) und schreibt folgen/FitmitkevFB[_hoch]_folgen.mov.
 # Im Einbau-Job (folgen_einbauen.py) dann seite "FitmitkevFB" bzw. "FitmitkevFB_hoch". Nur für Facebook (auf Instagram steht das Rezept in der Beschreibung).
@@ -11,7 +11,7 @@ def zeile(W, H, teile=(("Rezept im ", WEISS), ("1. Kommentar", GELB)), groesse=0
     b = sum(d.textlength(t, font=f) for t, _ in teile); x = (W - b) / 2; y = H * hoehe
     for t, c in teile: d.text((x, y), t, font=f, fill=c, anchor="lm", stroke_width=max(4, f.size // 9), stroke_fill=(0, 0, 0)); x += d.textlength(t, font=f)
     return im
-def baue(quelle, ziel, start=1.65, fps=30):
+def baue(quelle, ziel, start=1.35, fps=30):
     tmp = ziel + "_tmp"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", quelle, "-pix_fmt", "rgba", os.path.join(tmp, "f%03d.png")], check=True)
     n = sorted(os.listdir(tmp)); W, H = Image.open(os.path.join(tmp, n[0])).size; z = zeile(W, H)

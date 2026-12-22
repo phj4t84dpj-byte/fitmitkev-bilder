@@ -6,6 +6,8 @@
 # env JOBS = JSON [{"name":..., "video":url, "seite":"Fitmitkev|Kuchenherz|Heissluftheld|OmasKochtopf", "ziel":"ordner"}]
 # env ENDE = Basis-URL des Ordners folgen/ (raw GitHub mit Commit).
 # Kev 2.12.: Klick-Ton (folgen/klick.wav) genau beim Tipp auf „Folgen“ (1,25 s nach Kartenstart). env KLICK=0 schaltet ihn ab.
+# Seite „FitmitkevFB“/„FitmitkevFB_hoch“ (Kev 22.12.2026, 12:05 „Go“): am Ende steht zusätzlich „Rezept im 1. Kommentar“ (tools/video/folgen_rezeptzeile.py).
+# Damit der letzte Untertitel vorher weg ist, bleibt das Schlussbild 0,8 s länger stehen (leichter Zoom, Ton blendet aus); je Job mit "halten": Sekunden änderbar, 0 = aus.
 # Ergebnis: <ziel>/<name>_folgen.mp4 und <ziel>/<name>_folgen_check.jpg (3 Standbilder aus den letzten 3 s).
 import os, json, re, subprocess, requests
 from huggingface_hub import HfApi
@@ -40,9 +42,24 @@ geladen = {}
 KLICK = os.environ.get("KLICK", "1") != "0"; TAP = 1.25
 if KLICK: lade(f"{ENDE}/klick.wav", "klick.wav")
 def hat_ton(p): return "Audio:" in subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
+def bilder_je_s(p):
+    e = subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr; return float(re.search(r"([\d.]+) fps", e).group(1))
+def halten(p, sek):
+    """Schlussbild um sek Sekunden verlängern: letztes Bild mit leichtem Zoom, Ton blendet in der letzten halben Sekunde aus."""
+    d, w, h = info(p); f = bilder_je_s(p); N = max(1, round(sek * f))
+    ff("-sseof", "-0.12", "-i", p, "-update", "1", "-q:v", "1", "letztes.png")
+    ff("-loop", "1", "-i", "letztes.png", "-vf", f"scale={w * 4}:{h * 4}:flags=lanczos,zoompan=z='1+0.025*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={w}x{h}:fps={f:g},format=yuv420p",
+       "-frames:v", str(N), "-c:v", "libx264", "-crf", "14", "stand.mp4")
+    fk = f"[0:v]fps={f:g},format=yuv420p,setsar=1[a0];[1:v]setsar=1[b0];[a0][b0]concat=n=2:v=1:a=0[v]"
+    if hat_ton(p):
+        ff("-i", p, "-i", "stand.mp4", "-filter_complex", fk + f";[0:a]afade=t=out:st={d - 0.5:.3f}:d=0.5,apad=pad_dur={sek:.3f}[a]", "-map", "[v]", "-map", "[a]",
+           "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "aac", "-b:a", "192k", "-t", f"{d + N / f:.3f}", "v2.mp4")
+    else: ff("-i", p, "-i", "stand.mp4", "-filter_complex", fk, "-map", "[v]", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "v2.mp4")
+    os.replace("v2.mp4", p)
 for j in json.loads(os.environ["JOBS"]):
     n = j["name"]; lade(j["video"], "v.mp4")
-    s = j["seite"]
+    s = j["seite"]; fb = s.startswith("FitmitkevFB"); hs = float(j.get("halten", 0.8 if fb else 0))
+    if hs > 0: halten("v.mp4", hs)
     if s not in geladen: lade(f"{ENDE}/{s}_folgen.mov", f"{s}.mov"); geladen[s] = 1
     dv, w, h = info("v.mp4"); start = max(0.0, dv - LANG); print(n, dv, w, h, "Start", round(start, 2), flush=True)
     fc = (f"[1:v]scale={w}:{h}:flags=lanczos,format=rgba,setpts=PTS-STARTPTS+{start:.3f}/TB[o];"
@@ -62,11 +79,12 @@ for j in json.loads(os.environ["JOBS"]):
     if abs(d2 - dv) > 0.15: print("FEHLER Länge", dv, d2); raise SystemExit(1)
     from PIL import Image
     ims = []
-    for i, a in enumerate([dv - 2.6, dv - 1.6, dv - 0.3]):
+    zeiten = [dv - 2.6, dv - 1.75, dv - 1.6, dv - 1.2, dv - 0.2] if fb else [dv - 2.6, dv - 1.6, dv - 0.3]
+    for i, a in enumerate(zeiten):
         ff("-ss", f"{a:.2f}", "-i", "out.mp4", "-frames:v", "1", "-q:v", "3", f"c{i}.jpg"); ims.append(Image.open(f"c{i}.jpg").convert("RGB"))
-    sw, sh = ims[0].size; bogen = Image.new("RGB", (sw * 3, sh))
+    sw, sh = ims[0].size; bogen = Image.new("RGB", (sw * len(ims), sh))
     for i, im in enumerate(ims): bogen.paste(im, (i * sw, 0))
-    bogen.thumbnail((1440, 1440)); bogen.save("check.jpg", quality=85)
+    bogen.thumbnail((2000 if fb else 1440, 1440)); bogen.save("check.jpg", quality=85)
     ki_markieren("out.mp4")
     api.upload_file(path_or_fileobj="out.mp4", path_in_repo=f"{j['ziel']}/{n}_folgen.mp4", repo_id=REPO, repo_type="dataset")
     api.upload_file(path_or_fileobj="check.jpg", path_in_repo=f"{j['ziel']}/{n}_folgen_check.jpg", repo_id=REPO, repo_type="dataset")
