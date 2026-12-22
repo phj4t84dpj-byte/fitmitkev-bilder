@@ -53,7 +53,7 @@ P = {
   "D": {"hook": "Klöße übrig?|Ab ins Waffeleisen!", "teile": [s(3.54, 6.28, 7, crop=KT), s(9.4, 11.12, 10), s(6.32, 7.6, crop=KD, d=1.34), s(7.6, 8.74, 17, crop=KD)] + kloss_mitte[3:] + [s(1.0, 3.45, "ende", G)]}},
  "Zimtschnecken": {
   # 3 nur 140 Kalorien · 6 Teig ausrollen · 8 Butter und Zimt drauf · 12 aufrollen und schneiden · 15 Goldbraun backen · 17 Guss drüber · 19 Eine vom Bäcker hat rund 350
-  "A": {"teile": [s(0.4, 3.45, 6, G), s(3.55, 5.95, 12, G), s(6.5, 8.45, 15, G), s(10.2, 11.95, 17, G), s(12.1, 14.95, d=2.9), s(1.7, 3.45, "ende", G)]},
+  "A": {"teile": [s(1.3, 3.3, 3, G), s(13.0, 14.95, 6, G), s(3.55, 5.95, 12, G), s(6.5, 8.45, 15, G), s(10.2, 11.95, 17, G), s(12.05, 13.0, 19, G), s(0.05, 3.45, "ende", G)]},
   "B": {"teile": [s(10.0, 11.95, 3, G), s(1.5, 3.45, 6, G), s(3.55, 5.95, 12, G), s(6.5, 8.45, 15, G), s(10.8, 11.95, 17, G, NAH), s(12.1, 14.95, d=2.9), s(0.7, 2.5, "ende", G)]},
   "C": {"asmr": True, "teile": [s(12.1, 14.9), s(3.6, 5.95), s(6.4, 8.45), s(8.6, 9.9), s(10.0, 11.95), s(0.5, 3.45)]},
   "D": {"hook": "Für die Freundin, die sagt,|sie kann nicht backen", "teile": [s(6.05, 8.45, d=2.5), s(8.6, 9.9, 6), s(3.55, 5.95, 12, G), s(6.9, 8.45, 15, G, NAH), s(10.2, 11.95, 17, G), s(12.1, 14.95, d=2.9), s(1.7, 3.45, "ende", G)]}}}
