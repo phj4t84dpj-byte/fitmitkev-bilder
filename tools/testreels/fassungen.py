@@ -19,6 +19,7 @@
 #   "fassungen": {"A": {"teile": [{"q":[0.05,3.4], "bis":7}, …, {"q":[12.1,15], "bis":"ende"}]},
 #                 "C": {"asmr": true, "teile": [{"q":[12.1,15.0]}, …]},
 #                 "D": {"hook": "Zeile 1|Zeile 2", "teile": […]}}}]
+#   roh  = Link oder Liste von Links (ab 24.12.2026: zwei Rohvideos je Gericht; Zeiten im zweiten Video + 15,0)
 #   q    = Ausschnitt im Rohvideo in Sekunden
 #   bis  = Nummer des Worts (ab 0), bei dem die nächste Szene beginnt; "ende" = Stimme zu Ende + NACH Sekunden; oder "d": feste Dauer
 #   crop = [x0,y0,x1,y1] in Anteilen (gleiches Seitenverhältnis), schneidet Finger oder Schrift am Rand weg
@@ -143,7 +144,15 @@ if __name__ == "__main__":
         lade(f"{RAW}/{os.environ['PLAN']}", "plan.json"); st = json.loads(os.environ["STIMMEN"]); JOBS = [dict(j, voice=st[j["name"]]) for j in json.load(open("plan.json")) if j["name"] in st]
     else: JOBS = json.loads(os.environ["JOBS"])
     for j in JOBS:
-        n = j["name"]; lade(j["roh"], "roh.mp4"); dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
+        n = j["name"]
+        if isinstance(j["roh"], list):   # seit 24.12.2026: mehrere Rohvideos je Gericht → hintereinander zu EINEM Rohvideo (jedes auf 15,0 s gekürzt; das zweite beginnt also bei 15,0)
+            for i, u in enumerate(j["roh"]): lade(u, f"r{i}.mp4")
+            f0 = info("r0.mp4")[2]; k = len(j["roh"]); LG = float(j.get("roh_laenge", 15.0)); N = round(LG * f0)
+            fk = ";".join(f"[{i}:v]fps={f0:g},tpad=stop_mode=clone:stop_duration=1,trim=end_frame={N},setpts=N/({f0:g}*TB),setsar=1,format=yuv420p[v{i}];[{i}:a]{AF},apad,atrim=0:{N / f0:.5f},asetpts=N/SR/TB[a{i}]" for i in range(k))
+            ff(*[x for i in range(k) for x in ("-i", f"r{i}.mp4")], "-filter_complex", fk + ";" + "".join(f"[v{i}][a{i}]" for i in range(k)) + f"concat=n={k}:v=1:a=1[v][a]",
+               "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "9", "-c:a", "aac", "-b:a", "256k", "roh.mp4")
+        else: lade(j["roh"], "roh.mp4")
+        dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
         lade(j["voice"], "s.audio"); ff("-i", "s.audio", "-af", f"{AF},{PUTZEN}", "-ar", "44100", "-ac", "2", "s.wav")
         w = j.get("worte") or ausrichten(j["text"], "s.wav"); worte = [{"w": x["w"], "s": 0.3 + x["s"], "e": 0.3 + x["e"]} for x in w]; ende = worte[-1]["e"]
         print("Wörter:", " ".join(f"{i}:{x['w']}@{x['s']:.2f}" for i, x in enumerate(worte)), f"| Stimme endet {ende:.2f}", flush=True)
