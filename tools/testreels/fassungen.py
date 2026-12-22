@@ -109,7 +109,10 @@ def ton_asmr(teile, dv, aus):
         tempo = (b - a) / D
         filt.append(f"[0:a]{AF},atrim=start={a:.3f}:end={b:.3f},asetpts=N/SR/TB,atempo={tempo:.4f},apad,atrim=0:{D:.3f},afade=t=in:d=0.04,afade=t=out:st={D - 0.06:.3f}:d=0.06[a{i}]"); namen.append(f"[a{i}]")
     filt.append("".join(namen) + f"concat=n={len(namen)}:v=0:a=1,highpass=f=60,acompressor=threshold=-24dB:ratio=2.5:attack=5:release=80,volume=1.4,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB[a]")
-    ff("-i", "roh.mp4", "-filter_complex", ";".join(filt), "-map", "[a]", "-ar", "44100", "-ac", "2", "geraeusch.wav"); musik(dv)
+    ff("-i", "roh.mp4", "-filter_complex", ";".join(filt), "-map", "[a]", "-ar", "44100", "-ac", "2", "g0.wav"); musik(dv)
+    # Geräusche auf etwa die Lautstärke der Stimm-Fassungen heben (Ziel -25 dB im Mittel, höchstens +14 dB), sonst hört man am Handy fast nichts
+    m = laut("g0.wav", 0, dv); plus = max(0.0, min(14.0, -25.0 - m)); print(f"  Geräusche im Mittel {m:.1f} dB, angehoben um {plus:.1f} dB", flush=True)
+    ff("-i", "g0.wav", "-af", f"volume={plus:.1f}dB,alimiter=limit=0.9:level=false", "-ar", "44100", "-ac", "2", "geraeusch.wav")
     ff("-i", "geraeusch.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
     ff("-i", "schnitt.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", aus)
 def bilder(video, zeiten, breite):
@@ -162,6 +165,7 @@ if __name__ == "__main__":
             hoch(aus, f"{j['ziel']}/{aus}")
             z = [0.15, 1.0] + [1.0 + (d3 - 1.6) * i / 5 for i in range(1, 6)]; kev.append((f"{fa} · {spez.get('art') or ART.get(fa, '')} · {d3:.0f} s".replace(".", ","), bilder(aus, z, 270)))
             pruef.append((f"{fa}  {d3:.2f} s", bilder(aus, [min(d3 - 0.06, 0.05 + 0.5 * i) for i in range(int(d3 / 0.5) + 1)], 150)))
+        if nur: print("OK", n, "(nur", ",".join(nur) + ", Bögen unverändert)", flush=True); continue
         bogen(kev, "bogen.jpg", j.get("titel") or n, 270, 26); hoch("bogen.jpg", f"{j['ziel']}/{n}_bogen.jpg")
         bogen(pruef, "pruef.jpg", n, 150, 16); hoch("pruef.jpg", f"{j['ziel']}/{n}_pruef.jpg")
         if DRY: os.replace("bogen.jpg", f"{n}_bogen.jpg"); os.replace("pruef.jpg", f"{n}_pruef.jpg")
