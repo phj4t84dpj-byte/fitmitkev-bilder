@@ -44,7 +44,9 @@ for j in json.loads(os.environ["JOBS"]):
         d = torchaudio.info("s.wav"); dauer = d.num_frames / d.sample_rate
         w = ausrichten(j["text"], "s.wav")
         roh = subprocess.run([FF, "-loglevel", "error", "-i", "s.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
-        seg, _ = wm.transcribe(np.frombuffer(roh, dtype=np.float32).copy(), language="de", beam_size=5)   # Feld statt Datei: neues „av“ passt nicht zu faster-whisper 1.1; txt = " ".join(s.text.strip() for s in seg)
+        # Feld statt Datei: die neue „av“-Version passt nicht zu faster-whisper 1.1
+        seg, _ = wm.transcribe(np.frombuffer(roh, dtype=np.float32).copy(), language="de", beam_size=5)
+        txt = " ".join(x.text.strip() for x in seg)
         soll = [norm(t) for t in j["text"].split()]; ist = [norm(t) for t in txt.split()]
         fehlt = [t for t in soll if t and t not in ist]
         erg.append((a, dauer, w[-1]["e"], b))
