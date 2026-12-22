@@ -12,6 +12,7 @@
 # Probe-Reels (Kev 21.12.2026: „5x4 ist super“): aus EINEM Rohvideo vier Fassungen A–D schneiden, ohne neue Credits.
 #   A fertiges Gericht zuerst, Stimme + Untertitel · B Ofen/Hitze zuerst, Stimme + Untertitel
 #   C Nahaufnahme/Gießen zuerst, nur Originalgeräusche (ASMR, ohne Text) · D Zubereitung zuerst, Text-Hook + Stimme + Untertitel
+#   (Bedeutung am 22.12.; welche Fassung was testet, steht je Tag in plan<Datum>.py unter ART/TON. Mit "asmr" geht seit 23.12. auch "hook".)
 # Die Schnitte folgen der Stimme: jedes Teilstück endet kurz vor dem Wort, bei dem die nächste Szene anfangen soll.
 # env JOBS = JSON [{
 #   "name": "Zimtschnecken", "roh": url, "voice": url, "text": "Sprechertext", "ziel": "testreels2212",
@@ -154,10 +155,12 @@ if __name__ == "__main__":
             bildschnitt(teile, W, H, fps, "schnitt.mp4"); d2 = info("schnitt.mp4")[0]; dv = min(dv, d2); aus = f"{n}_{fa}.mp4"
             if spez.get("asmr"):
                 if not ton: print("FEHLER: Rohvideo ohne Ton"); raise SystemExit(1)
-                ton_asmr(teile, dv, aus); ki_markieren(aus)
+                ton_asmr(teile, dv, "asmr.mp4")   # ab 23.12.: auch ohne Stimme mit Text-Hook (Kurzfassung)
+                if spez.get("hook"): hook("asmr.mp4", spez["hook"], aus, "font.ttf", min(dv, float(spez.get("hook_dauer", 2.8))), spez.get("hook_gelb"))
+                else: os.replace("asmr.mp4", aus); ki_markieren(aus)
             else:
                 ton_stimme(dv, "ton.mp4"); untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien")
-                if spez.get("hook"): hook("ut.mp4", spez["hook"], aus, "font.ttf", float(spez.get("hook_dauer", 2.8)), spez.get("hook_gelb"))
+                if spez.get("hook"): hook("ut.mp4", spez["hook"], aus, "font.ttf", min(dv, float(spez.get("hook_dauer", 2.8))), spez.get("hook_gelb"))
                 else: os.replace("ut.mp4", aus); ki_markieren(aus)
             d3, gr, f3, t3 = info(aus); stufen = [laut(aus, a, min(a + 3, d3 - 0.3)) for a in range(0, int(d3 - 1), 3)]
             print(f"  FERTIG {aus}: {d3:.2f} s, {gr}, {f3} fps, {os.path.getsize(aus) / 1e6:.1f} MB, Lautstärke je 3 s {stufen}", flush=True)
