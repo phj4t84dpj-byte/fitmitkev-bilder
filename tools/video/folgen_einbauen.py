@@ -39,6 +39,24 @@ def ff(*a):
     r = subprocess.run([FF, "-y", "-loglevel", "error", *a], capture_output=True, text=True)
     if r.returncode: print(r.stderr); raise SystemExit(1)
 geladen = {}
+def schatten(p, mov, t, wv, hv):
+    """Heller Hintergrund hinter der weißen Zeile „Folge mir für mehr Rezepte“ (seit 22.12.2026): weicher dunkler Schein, nur so stark wie nötig. Liefert band.png oder None."""
+    from PIL import Image
+    import math
+    ff("-ss", "2.0", "-i", mov, "-frames:v", "1", "-pix_fmt", "rgba", "karte.png"); ff("-ss", f"{t:.2f}", "-i", p, "-frames:v", "1", "hell.png")
+    a = Image.open("karte.png").convert("RGBA").resize((wv, hv)).getchannel("A"); zeilen = [y for y in range(hv) if (a.crop((0, y, wv, y + 1)).getextrema()[1]) > 128]
+    if not zeilen: return None
+    y0 = zeilen[0]; y1 = y0
+    for y in zeilen[1:]:
+        if y - y1 > 3: break
+        y1 = y
+    if y1 - y0 > hv * 0.05: return None          # Fassung „_hoch“: keine freie Zeile über der Karte, der Text steht in der Karte
+    g = Image.open("hell.png").convert("L").crop((round(wv * 0.22), y0, round(wv * 0.78), y1 + 1)); hell = sum(i * n for i, n in enumerate(g.histogram())) / (g.width * g.height)
+    k = max(0.0, min(1.0, (hell - 120) / 90)) * 0.46; print("   Hintergrund hinter der Folgen-Zeile:", round(hell), "→ Schein", round(k, 2), flush=True)
+    if k < 0.08: return None
+    yc, sy, sx = (y0 + y1) / 2, hv * 0.024, wv * 0.31; m = Image.new("L", (wv // 4, hv // 4))
+    m.putdata([round(255 * k * math.exp(-(((y * 4 - yc) / sy) ** 2) / 2 - (((x * 4 - wv / 2) / sx) ** 4) / 2)) for y in range(hv // 4) for x in range(wv // 4)])
+    b = Image.new("RGBA", (wv, hv), (0, 0, 0, 0)); b.putalpha(m.resize((wv, hv), Image.BICUBIC)); b.save("band.png"); return "band.png"
 KLICK = os.environ.get("KLICK", "1") != "0"; TAP = 1.25
 if KLICK: lade(f"{ENDE}/klick.wav", "klick.wav")
 def hat_ton(p): return "Audio:" in subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
@@ -62,18 +80,23 @@ for j in json.loads(os.environ["JOBS"]):
     if hs > 0: halten("v.mp4", hs)
     if s not in geladen: lade(f"{ENDE}/{s}_folgen.mov", f"{s}.mov"); geladen[s] = 1
     dv, w, h = info("v.mp4"); start = max(0.0, dv - LANG); print(n, dv, w, h, "Start", round(start, 2), flush=True)
-    fc = (f"[1:v]scale={w}:{h}:flags=lanczos,format=rgba,setpts=PTS-STARTPTS+{start:.3f}/TB[o];"
-          f"[0:v][o]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]")
+    band = schatten("v.mp4", f"{s}.mov", start + 1.4, w, h) if j.get("schein", True) else None
+    vorn = "[0:v]"; extra = []
+    fc = f"[1:v]scale={w}:{h}:flags=lanczos,format=rgba,setpts=PTS-STARTPTS+{start:.3f}/TB[o];"
+    if band:
+        extra = ["-loop", "1", "-t", f"{dv:.3f}", "-i", band]; nb = 3 if KLICK else 2
+        fc += f"[{nb}:v]format=rgba,fade=t=in:st={start:.3f}:d=0.35:alpha=1[b];[0:v][b]overlay=0:0:eof_action=pass:format=auto:enable='gte(t,{start:.3f})'[v0];"; vorn = "[v0]"
+    fc += f"{vorn}[o]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]"
     if KLICK:
         ms = int((start + TAP) * 1000)
         if hat_ton("v.mp4"):
             fc += f";[2:a]volume=0.9,adelay={ms}|{ms}[k];[0:a][k]amix=inputs=2:duration=first:normalize=0[a]"
         else:
             fc += f";[2:a]volume=0.9,adelay={ms}|{ms},apad[a]"
-        ff("-i", "v.mp4", "-i", f"{s}.mov", "-i", "klick.wav", "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
+        ff("-i", "v.mp4", "-i", f"{s}.mov", "-i", "klick.wav", *extra, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
            "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
     else:
-        ff("-i", "v.mp4", "-i", f"{s}.mov", "-filter_complex", fc, "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
+        ff("-i", "v.mp4", "-i", f"{s}.mov", *extra, "-filter_complex", fc, "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
            "-crf", "18", "-c:a", "copy", "-t", f"{dv:.3f}", "-movflags", "+faststart", "out.mp4")
     d2, _, _ = info("out.mp4")
     if abs(d2 - dv) > 0.15: print("FEHLER Länge", dv, d2); raise SystemExit(1)
