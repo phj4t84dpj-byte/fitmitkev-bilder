@@ -4,6 +4,7 @@
 # Höchstens 20 Probe-Reels in 24 Stunden (berichtete, nicht offizielle Instagram-Grenze): jedes neue kommt erst, wenn ein gestriges aus dem Fenster fällt.
 # Reihum Video 1–5, dann von vorn. Die Fassungen laufen SPIEGELVERKEHRT zum 22.12. (A auf den Plätzen von D, B auf denen von C …), weil beide Tage dasselbe testen:
 #   zusammengerechnet lief jede Fassung dann gleich oft früh und spät.
+# Kev Di 22.12., 20:36 („Untertitel und stimme + direkt aus dem Ofen bzw diese zeitraffer funktioniert wahrscheinlich am besten“): Fassung C (nur Geräusche) ist durch E ersetzt (Ofen oder Zeitraffer zuerst, Stimme, Frage oben).
 # Die öffentlichen Reel-Zeiten 07:00, 14:00 und 19:00 bleiben mindestens 12 Minuten frei.
 import json, os, datetime as D
 HIER = os.path.dirname(os.path.abspath(__file__)); TAG = "2026-12-24"
@@ -19,8 +20,9 @@ def bau():
     for i, z in enumerate(ZEITEN):
         t = D.datetime.fromisoformat(f"{TAG}T{z}"); block, pos = divmod(i, 5); n = V[pos]; x = 3 - (block + pos) % 4; f = F[x]
         for h in (7, 14, 19): assert abs((t - t.replace(hour=h, minute=0)).total_seconds()) >= 720, z
-        hook = plan2412.HOOK[n][0].replace("|", " / ") if f == "D" else ""
-        out.append(dict(id=f"T{51 + i:03d}", rezept=n, test="wie 22.12.: Gericht / Hitze / Nahaufnahme / Zubereitung zuerst, zwei Rohvideos je Gericht", variante=f"{f} {plan2412.ERST[n][x].replace(' zuerst', '')} zuerst, {plan2412.TON[f]}" + (f" „{hook}“" if hook else ""),
+        hook = plan2412.HOOK[n][0].replace("|", " / ") if f == "D" else ""; erst, ton = plan2412.ERST[n][x].replace(" zuerst", ""), plan2412.TON[f]
+        if f == "C": f, erst, ton, hook = "E", plan2412.E_ERST[n], "Frage oben + Stimme", plan2412.E_HOOK[n].replace("|", " / ")
+        out.append(dict(id=f"T{51 + i:03d}", rezept=n, test="A fertiges Gericht / B Hitze / D Zubereitung + Text / E Ofen oder Zeitraffer + Frage, zwei Rohvideos je Gericht", variante=f"{f} {erst} zuerst, {ton}" + (f" „{hook}“" if hook else ""),
           video=f"testreels2412/{n}_{f}.mp4", zeit=t.isoformat(),
           info=dict(autoPublish=True, draft=False, hasNotReadNotes=False, firstCommentText="", media=[HF + f"{n}_{f}.mp4"], mediaAltText=[ALT[n]], providers=[{"network": "instagram"}],
             publicationDate=dict(dateTime=t.isoformat(), timezone="Europe/Berlin"), shortener=False, smartLinkData=dict(ids=[]), text=T[n]["ig"], instagramData=dict(type="TRIAL_REEL", isAiGenerated=True)),
