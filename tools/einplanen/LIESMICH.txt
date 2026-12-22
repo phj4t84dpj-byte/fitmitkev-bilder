@@ -21,7 +21,7 @@ Seit Di 22.12.2026, 12:05 (Kev: „Go“) – gilt ab dem Bau für Do 24.12.:
                        17:35 18:15 19:45(Buch bis 30.12.) 20:30 21:15 22:00. Der Platz 22:45 entfällt.
                        Bowls, Imbiss und andere herzhafte Gerichte nur bis 18:15, abends normale Kuchen.
   Ab So 27.12.:        Reel 16:50 statt 14:00 (Facebook und Instagram), Mehrwert-Bild dafür 14:00. Läuft um 17:00 ein Reaktions-Video von Kev,
-                       bleibt das Reel an dem Tag bei 14:00 und der Mehrwert bei 16:10 bzw. einem freien Platz.
+                       bleibt das Reel an dem Tag bei 14:00 und der Mehrwert läuft 13:20 statt des USA-Tests.
   tausch.py            Zeile „Tauschen“ unter den Zutaten im 1. Kommentar: fc = tausch.einsetzen(fc) VOR schutz.kommentar(fc)
   frage_test.py        24.12.2026 bis 6.1.2027 die Hälfte der Rezeptbilder ohne Frage im Beitragstext:
                        frage_test.anwenden(posts, TAG); frage_test.pruefen(posts, TAG) NACH schutz.beitrag/kommentar
