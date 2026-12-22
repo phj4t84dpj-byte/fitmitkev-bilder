@@ -15,3 +15,15 @@ auf einmal, damit nach einer Unterbrechung klar ist, was schon drin ist (vor dem
 
 Vor dem Anlegen je Platz prüfen, dass er leer ist: getScheduledPosts mit einem Fenster von wenigen Minuten (sonst kommen Dutzende
 Beiträge mit vollem Text zurück). Jede Antwort von createScheduledPost nennt id, uuid, Termin und Status PENDING.
+
+Seit Di 22.12.2026, 12:05 (Kev: „Go“) – gilt ab dem Bau für Do 24.12.:
+  Raster Bilder (20):  06:00 07:40 08:25 09:05 09:50 10:30 11:10(Test) 11:55 12:35 13:20(USA-Test) 14:45 15:25 16:10 16:50(Mehrwert)
+                       17:35 18:15 19:45(Buch bis 30.12.) 20:30 21:15 22:00. Der Platz 22:45 entfällt.
+                       Bowls, Imbiss und andere herzhafte Gerichte nur bis 18:15, abends normale Kuchen.
+  Ab So 27.12.:        Reel 16:50 statt 14:00 (Facebook und Instagram), Mehrwert-Bild dafür 14:00. Läuft um 17:00 ein Reaktions-Video von Kev,
+                       bleibt das Reel an dem Tag bei 14:00 und der Mehrwert bei 16:10 bzw. einem freien Platz.
+  tausch.py            Zeile „Tauschen“ unter den Zutaten im 1. Kommentar: fc = tausch.einsetzen(fc) VOR schutz.kommentar(fc)
+  frage_test.py        24.12.2026 bis 6.1.2027 die Hälfte der Rezeptbilder ohne Frage im Beitragstext:
+                       frage_test.anwenden(posts, TAG); frage_test.pruefen(posts, TAG) NACH schutz.beitrag/kommentar
+  Reels für Facebook:  folgen_einbauen.py mit seite "FitmitkevFB" bzw. "FitmitkevFB_hoch" (Schluss mit „Rezept im 1. Kommentar“,
+                       erzeugt von tools/video/folgen_rezeptzeile.py). Instagram und Shorts weiter ohne Karte.
