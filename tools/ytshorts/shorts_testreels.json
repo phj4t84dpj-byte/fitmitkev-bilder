@@ -2,7 +2,7 @@
  {
   "key": "KlossWaffeln",
   "date": "2026-12-25T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 481487352,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -42,12 +42,13 @@
      "waffeln"
     ]
    }
-  }
+  },
+  "uuid": "8753763998597268192"
  },
  {
   "key": "Zimtschnecken",
   "date": "2026-12-26T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 481487372,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -87,6 +88,7 @@
      "backen"
     ]
    }
-  }
+  },
+  "uuid": "-3759412353824306938"
  }
 ]
