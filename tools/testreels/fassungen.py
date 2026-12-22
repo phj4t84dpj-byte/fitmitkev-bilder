@@ -28,6 +28,8 @@
 # Kürzer: env PLAN = "tools/testreels/plan_2212.json" (liegt im Repo, voice leer) und STIMMEN = {"Zimtschnecken": "https://…mp3"} statt JOBS.
 # env RAW = Basis der Repo-Dateien (mit Commit), MUSIK = Musik-Datei, VOR = Schnitt so viele s vor dem Wort (0.10), NACH = Nachlauf (1.5)
 # env NUR = z. B. "A,D" (nur diese Fassungen), DRY = 1 (nichts hochladen, "roh"/"voice" dürfen lokale Dateien sein, "worte" ersetzt die Ausrichtung)
+# Nachträglich eine weitere Fassung (seit 22.12.2026 abends): statt "voice" im Job "ton_aus": Link zu einer fertigen Stimm-Fassung desselben Rezepts. Ton (Stimme + Musik) wird unverändert übernommen,
+#   die Wortzeiten werden daran gemessen; "bogen_name": anderer Name für die beiden Bögen, damit die ersten nicht überschrieben werden.
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
 import os, re, json, subprocess, requests, sys, time
 from PIL import Image, ImageDraw, ImageFont
@@ -141,7 +143,7 @@ if __name__ == "__main__":
         if api: api.upload_file(path_or_fileobj=p, path_in_repo=ziel, repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset")
     lade(MUSIK, "m.audio"); nur = [x for x in os.environ.get("NUR", "").split(",") if x]
     if os.environ.get("PLAN"):   # Plan aus dem Repo, nur die Stimm-Links kommen über env
-        lade(f"{RAW}/{os.environ['PLAN']}", "plan.json"); st = json.loads(os.environ["STIMMEN"]); JOBS = [dict(j, voice=st[j["name"]]) for j in json.load(open("plan.json")) if j["name"] in st]
+        lade(f"{RAW}/{os.environ['PLAN']}", "plan.json"); st = json.loads(os.environ.get("STIMMEN", "{}")); JOBS = [dict(j, voice=st.get(j["name"])) for j in json.load(open("plan.json")) if j["name"] in st or (j.get("ton_aus") and j["name"] in os.environ.get("NAMEN", j["name"]).split(","))]
     else: JOBS = json.loads(os.environ["JOBS"])
     for j in JOBS:
         n = j["name"]
@@ -153,8 +155,9 @@ if __name__ == "__main__":
                "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "9", "-c:a", "aac", "-b:a", "256k", "roh.mp4")
         else: lade(j["roh"], "roh.mp4")
         dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
-        lade(j["voice"], "s.audio"); ff("-i", "s.audio", "-af", f"{AF},{PUTZEN}", "-ar", "44100", "-ac", "2", "s.wav")
-        w = j.get("worte") or ausrichten(j["text"], "s.wav"); worte = [{"w": x["w"], "s": 0.3 + x["s"], "e": 0.3 + x["e"]} for x in w]; ende = worte[-1]["e"]
+        fertig = j.get("ton_aus"); lade(fertig or j["voice"], "s.audio"); vs = 0.0 if fertig else 0.3      # fertiger Ton hat die 0,3 s Vorlauf schon
+        ff("-i", "s.audio", "-vn", "-af", AF if fertig else f"{AF},{PUTZEN}", "-ar", "44100", "-ac", "2", "s.wav")
+        w = j.get("worte") or ausrichten(j["text"], "s.wav"); worte = [{"w": x["w"], "s": vs + x["s"], "e": vs + x["e"]} for x in w]; ende = worte[-1]["e"]
         print("Wörter:", " ".join(f"{i}:{x['w']}@{x['s']:.2f}" for i, x in enumerate(worte)), f"| Stimme endet {ende:.2f}", flush=True)
         if ende > 13.0: print("  WARNUNG: Stimme endet nach 13,0 s")
         kev, pruef = [], []
@@ -168,7 +171,9 @@ if __name__ == "__main__":
                 if spez.get("hook"): hook("asmr.mp4", spez["hook"], aus, "font.ttf", min(dv, float(spez.get("hook_dauer", 2.8))), spez.get("hook_gelb"))
                 else: os.replace("asmr.mp4", aus); ki_markieren(aus)
             else:
-                ton_stimme(dv, "ton.mp4"); untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien")
+                if fertig: ff("-i", "schnitt.mp4", "-i", "s.wav", "-map", "0:v", "-map", "1:a", "-af", "apad", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "ton.mp4")
+                else: ton_stimme(dv, "ton.mp4")
+                untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien")
                 if spez.get("hook"): hook("ut.mp4", spez["hook"], aus, "font.ttf", min(dv, float(spez.get("hook_dauer", 2.8))), spez.get("hook_gelb"))
                 else: os.replace("ut.mp4", aus); ki_markieren(aus)
             d3, gr, f3, t3 = info(aus); stufen = [laut(aus, a, min(a + 3, d3 - 0.3)) for a in range(0, int(d3 - 1), 3)]
@@ -178,7 +183,8 @@ if __name__ == "__main__":
             z = [0.15, 1.0] + [1.0 + (d3 - 1.6) * i / 5 for i in range(1, 6)]; kev.append((f"{fa} · {spez.get('art') or ART.get(fa, '')} · {d3:.0f} s".replace(".", ","), bilder(aus, z, 270)))
             pruef.append((f"{fa}  {d3:.2f} s", bilder(aus, [min(d3 - 0.06, 0.05 + 0.5 * i) for i in range(int(d3 / 0.5) + 1)], 150)))
         if nur: print("OK", n, "(nur", ",".join(nur) + ", Bögen unverändert)", flush=True); continue
-        bogen(kev, "bogen.jpg", j.get("titel") or n, 270, 26); hoch("bogen.jpg", f"{j['ziel']}/{n}_bogen.jpg")
-        bogen(pruef, "pruef.jpg", n, 150, 16); hoch("pruef.jpg", f"{j['ziel']}/{n}_pruef.jpg")
+        bn = j.get("bogen_name", n)
+        bogen(kev, "bogen.jpg", j.get("titel") or n, 270, 26); hoch("bogen.jpg", f"{j['ziel']}/{bn}_bogen.jpg")
+        bogen(pruef, "pruef.jpg", n, 150, 16); hoch("pruef.jpg", f"{j['ziel']}/{bn}_pruef.jpg")
         if DRY: os.replace("bogen.jpg", f"{n}_bogen.jpg"); os.replace("pruef.jpg", f"{n}_pruef.jpg")
         print("OK", n, flush=True)

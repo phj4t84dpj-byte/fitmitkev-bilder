@@ -53,6 +53,18 @@ P = {
   "D": [s(7.65, 9.7, 4, G), s(0.6, 2.45, 6, E), s(2.55, 4.9, 10, G), z(2.6, 5.2, 12), s(6.35, 7.45, 14, G, CF), z(5.4, 7.4, 16, G), s(9.85, 11.7, 19, G), z(12.55, 14.9, 22), z(10.4, 12.4, 24), z(0.1, 2.45, ENDE, G)]},
  "SpekKaeseReel": {
   "A": [s(0.05, 2.95, 4), s(3.05, 5.45, 6, G), s(5.6, 7.4, 9, G), s(7.55, 9.3, 11, G), s(1.9, 2.95, 13, E, NAH), s(9.55, 10.95, 16, G), s(11.9, 14.95, ENDE, G)]}}
+# Fassung E (Kev Di 22.12., 20:36: „Untertitel und stimme + direkt aus dem Ofen bzw diese zeitraffer funktioniert wahrscheinlich am besten“) ersetzt C (nur Geräusche):
+#   Ofen oder Zeitraffer zuerst, Stimme + Untertitel, dazu oben eine kurze Frage mit Antwort (wie „Klöße übrig? Ab ins Waffeleisen!“). Ton kommt aus der fertigen Fassung A.
+#   python3 plan2412.py E > plan_2412e.json
+E_TEILE = {
+ "Quarkbaellchen": [s(0.05, 2.65, 5, G, NAH), z(0.9, 2.45, 9), s(2.85, 5.2, 14, G), s(5.4, 7.4, 16, G), z(10.1, 12.3, 18), s(7.8, 10.2, 21, G), z(2.6, 4.9, 24, G), s(12.72, 14.95, ENDE, G)],
+ "KalterHundKokos": [s(7.35, 9.7, 4, G), z(0.1, 2.3, 7, G), s(5.3, 7.1, 8, G), s(2.95, 5.1, 10, G), z(7.6, 10.2, 11, G), z(5.1, 7.4, 16, G), s(11.9, 14.9, 19, G), z(10.6, 12.3, 22), s(0.3, 2.75, ENDE, G)],
+ "ButterChicken": [z(2.6, 4.9, 5, G), s(0.3, 2.4, 7), z(0.1, 2.4, 9), s(7.65, 9.4, 11, G), s(9.55, 10.85, 14, G), s(11.0, 12.1, 15), z(10.1, 12.4, 21, G), s(12.5, 14.9, 23, G), z(12.6, 14.95, ENDE, G)],
+ "DonauwelleFuerDich": [s(0.05, 3.45, 4, G, NAH), s(3.7, 6.0, 8, G), s(6.35, 8.05, 10, G), s(2.0, 3.45, 12, E), s(8.2, 10.35, 14, G), s(10.5, 12.3, 17, G), z(10.6, 12.3, 21), z(12.5, 14.95, ENDE, G)],
+ "CordonBleuAuflauf": [s(0.05, 2.45, 4, G, NAH), z(10.4, 12.4, 6), s(2.55, 4.9, 10, G), s(6.35, 7.45, 14, G, CF), s(7.65, 9.7, 16, G), s(9.85, 11.7, 19, G), z(12.55, 14.9, 22), z(0.1, 2.45, 24, G), s(12.2, 14.95, ENDE, G)]}
+E_HOOK = {"Quarkbaellchen": "Lust auf Kirmes?|Ab in den Ofen!", "KalterHundKokos": "Keine Lust zu backen?|Einfach schichten!", "ButterChicken": "Lieferdienst hat zu?|Dann koch das hier!",
+          "DonauwelleFuerDich": "Ganzes Blech zu viel?|Back nur eine Form!", "CordonBleuAuflauf": "Keine Lust zu panieren?|Ab in die Form!"}
+E_ERST = {"Quarkbaellchen": "Ofen-Zeitraffer", "KalterHundKokos": "Kekse-Zeitraffer", "ButterChicken": "Soße blubbert", "DonauwelleFuerDich": "Ofen-Zeitraffer", "CordonBleuAuflauf": "Ofen-Zeitraffer"}
 HOOK = {"Quarkbaellchen": ("Kirmes für zu Hause:|nur 65 Kalorien", "65"), "KalterHundKokos": ("Kindergeburtstag 1985,|nur mit Kokos", "Kokos"), "ButterChicken": ("Statt 720 Kalorien|nur 445", "445"),
         "DonauwelleFuerDich": ("Omas Donauwelle,|aber alles für mich", None), "CordonBleuAuflauf": ("Cordon bleu ohne|Fettspritzer am Herd", None)}
 ERST = {"Quarkbaellchen": ("Bällchen aufbrechen", "Ofen zuerst", "in Zimt wälzen", "Teig am Löffel"), "KalterHundKokos": ("Anschnitt", "Schokolade gießen", "Gabelbissen", "Schichten wachsen"),
@@ -75,4 +87,9 @@ def jobs(namen=None):
         roh = [HF + f"testreels2412/roh/{n}_{i}.mp4" for i in (1, 2)] if n != "SpekKaeseReel" else HF + "testreels2412/roh/SpekKaeseReel.mp4"
         out.append({"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": roh, "voice": None, "text": T[n]["sprecher"], "ziel": "testreels2412", "fassungen": fassungen(n)})
     return out
-if __name__ == "__main__": print(json.dumps(jobs(sys.argv[1].split(",") if len(sys.argv) > 1 else None), ensure_ascii=False))
+def jobs_e():
+    T = json.load(open(HIER + "/tr2412_texte.json", encoding="utf-8"))
+    return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": [HF + f"testreels2412/roh/{n}_{i}.mp4" for i in (1, 2)], "ton_aus": HF + f"testreels2412/{n}_A.mp4", "text": T[n]["sprecher"],
+             "ziel": "testreels2412", "bogen_name": n + "_E", "fassungen": {"E": {"teile": t, "hook": E_HOOK[n], "art": f"{E_ERST[n]} zuerst · Frage oben + Stimme"}}} for n, t in E_TEILE.items()]
+if __name__ == "__main__" and sys.argv[1:] == ["E"]: print(json.dumps(jobs_e(), ensure_ascii=False))
+elif __name__ == "__main__": print(json.dumps(jobs(sys.argv[1].split(",") if len(sys.argv) > 1 else None), ensure_ascii=False))
