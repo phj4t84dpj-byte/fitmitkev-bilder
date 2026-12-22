@@ -12,7 +12,7 @@
 # Mehrere Stimm-Fassungen je Sprechertext auf einmal prüfen (Probe-Reels ab 22.12.2026, fünf Texte × 3 Fassungen am Tag):
 #   1. Ähnlichkeit zu Kevs freigegebener Probe (wie stimme_vergleich.py, ECAPA; mindestens 0.85)
 #   2. Länge der gesäuberten Stimme (gleiche Kette wie reel_ton.py) und Wortzeiten (MMS_FA wie reel_untertitel.py)
-#   3. was Whisper versteht (falsch gesprochene Wörter fallen so auf)
+#   3. was Whisper large-v3 versteht (falsch gesprochene Wörter fallen so auf; „medium“ hörte am 22.12. fälschlich „Firmchen“)
 # env JOBS = JSON [{"name": "...", "text": "Sprechertext", "links": ["url a", "url b", "url c"]}]   (Links nur über env, nie ins Repo)
 # env REF = Referenz (Standard: Datensatz stimme/Probe-A-ohne-Ploppen.mp3).
 # Ausgabe je Fassung: Ähnlichkeit, Länge, Wortzeiten, erkannter Text; am Ende je Text die Wahl (höchste Ähnlichkeit, bei <0.01 Abstand die kürzere).
@@ -34,7 +34,7 @@ def emb(p):
     ff("-i", p, "-vn", "-ac", "1", "-ar", "16000", "e.wav"); w, _ = torchaudio.load("e.wav")
     return torch.nn.functional.normalize(m.encode_batch(w).squeeze(), dim=0)
 m = EncoderClassifier.from_hparams(source="speechbrain/spkrec-ecapa-voxceleb", savedir="ecapa")
-hole(REF, "ref.mp3"); ref = emb("ref.mp3"); wm = WhisperModel("medium", device="cpu", compute_type="int8")
+hole(REF, "ref.mp3"); ref = emb("ref.mp3"); wm = WhisperModel("large-v3", device="cpu", compute_type="int8")
 wahl = {}
 for j in json.loads(os.environ["JOBS"]):
     erg = []

@@ -90,7 +90,7 @@ def bildschnitt(teile, W, H, fps, aus):
             if abs((x1 - x0) - (y1 - y0)) > 0.011: print("Ausschnitt muss das Seitenverhältnis behalten:", box); raise SystemExit(1)
             cw, ch = int(W * (x1 - x0)) // 2 * 2, int(H * (y1 - y0)) // 2 * 2
             k += f",crop={cw}:{ch}:{int(W * x0)}:{int(H * y0)},scale={W}:{H}:flags=lanczos"
-        if f > 1.02: k += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        if f > 1.05: k += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
         n = round(D * fps); k += f",fps={fps:g},tpad=stop_mode=clone:stop_duration=0.5,trim=end_frame={n},setpts=N/({fps:g}*TB),setsar=1,format=yuv420p[v{i}]"
         filt.append(k); namen.append(f"[v{i}]")
     filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0[v]")
