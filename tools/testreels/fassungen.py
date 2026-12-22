@@ -23,6 +23,7 @@
 #   crop = [x0,y0,x1,y1] in Anteilen (gleiches Seitenverhältnis), schneidet Finger oder Schrift am Rand weg
 #   halt = "anfang" (Standard: vom Anfang des Ausschnitts an), "ende" (die letzten Sekunden) oder "ganz" (alles zeigen, notfalls schneller, höchstens 1,6-fach)
 #   Ist der Ausschnitt zu kurz, wird er gedehnt (Zwischenbilder); über 1,4-fach gibt es eine Warnung.
+# Kürzer: env PLAN = "tools/testreels/plan_2212.json" (liegt im Repo, voice leer) und STIMMEN = {"Zimtschnecken": "https://…mp3"} statt JOBS.
 # env RAW = Basis der Repo-Dateien (mit Commit), MUSIK = Musik-Datei, VOR = Schnitt so viele s vor dem Wort (0.10), NACH = Nachlauf (1.5)
 # env NUR = z. B. "A,D" (nur diese Fassungen), DRY = 1 (nichts hochladen, "roh"/"voice" dürfen lokale Dateien sein, "worte" ersetzt die Ausrichtung)
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
@@ -134,7 +135,10 @@ if __name__ == "__main__":
     def hoch(p, ziel):
         if api: api.upload_file(path_or_fileobj=p, path_in_repo=ziel, repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset")
     lade(MUSIK, "m.audio"); nur = [x for x in os.environ.get("NUR", "").split(",") if x]
-    for j in json.loads(os.environ["JOBS"]):
+    if os.environ.get("PLAN"):   # Plan aus dem Repo, nur die Stimm-Links kommen über env
+        lade(f"{RAW}/{os.environ['PLAN']}", "plan.json"); st = json.loads(os.environ["STIMMEN"]); JOBS = [dict(j, voice=st[j["name"]]) for j in json.load(open("plan.json")) if j["name"] in st]
+    else: JOBS = json.loads(os.environ["JOBS"])
+    for j in JOBS:
         n = j["name"]; lade(j["roh"], "roh.mp4"); dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
         lade(j["voice"], "s.audio"); ff("-i", "s.audio", "-af", f"{AF},{PUTZEN}", "-ar", "44100", "-ac", "2", "s.wav")
         w = j.get("worte") or ausrichten(j["text"], "s.wav"); worte = [{"w": x["w"], "s": 0.3 + x["s"], "e": 0.3 + x["e"]} for x in w]; ende = worte[-1]["e"]
