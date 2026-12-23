@@ -16,6 +16,10 @@ def s(a, b, bis=None, halt="ganz", crop=None, d=None, zeit=None):
     return p
 E, ENDE, SCHLUSS = "ende", "ende", "schluss"
 NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
+def voll(r): return r if r.startswith("http") else HF + r
+# Pingui-Bowl: In BEIDEN Schluss-Szenen des alten Videos (0,0–3,0 und 13,3–14,6 s) fehlt vorne ein Stück der Porzellanschale. Kev 23.12., 15:35: „sieht sowas von ai slop fake aus“ → nie wieder benutzen.
+# Stattdessen das echte Rezeptfoto mit langsamer Fahrt (tools/testreels/foto_szene.py): 0–2 s weiter, 2–6 s näher.
+PINGUI_FOTO = "https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/tools/testreels/szenen/pingui_foto.mp4"
 # ---------------- H: ältere Reels ----------------
 # Name: Rohvideo, Tonspur, Abschnitte der Tonspur (Sekunden), Tempo, Ordner, Frage oben, erste Szene, Teile
 H = {
@@ -32,8 +36,8 @@ H = {
  "MiniMarmor": ("fmkreels/MarmorkuchenBowl.mp4", "fmkreels/MiniMarmorkuchen_Kev_voiceover.mp4", None, 1.06, "testreels2512", "Ganzer Kuchen zu viel?|Back nur einen kleinen!", "Kuchen geht im Ofen auf",
   [s(9.57, 11.02, 4), s(12.9, 14.1, 7), s(0.02, 1.66, 12, crop=[0.0, 0.30, 0.68, 0.98]), s(1.74, 3.26, 18), s(3.32, 4.22, 22), s(5.57, 6.72, 23), s(7.2, 8.7, 25, crop=[0.10, 0.42, 0.66, 0.98]), s(9.6, 11.02, 28, crop=NAH), s(11.1, 14.97, SCHLUSS)]),
  # 0 Pingui 1 als 2 Bowl, 3 nur 4 für 5 dich. 6 Unten 7 Schoko-Biskuit, 8 dann 9 dicke 10 Milchcreme 11 aus 12 Skyr 13 und 14 obendrauf 15 eine 16 knackige 17 Schokoschicht. 18 Die 19 ganze 20 Bowl 21 hat 22 nur 23 400 24 Kalorien.
- "PinguiBowl": ("reels1112/PinguiBowl_ohneHand.mp4", "reels1112/PinguiBowl_voiceover.mp4", [[0, 12.35]], 1.0, "testreels2512", "Lust auf Pingui?|Ab in die Bowl!", "Schokolade fließt über die Creme",
-  [s(10.45, 13.15, 6), s(6.1, 7.9, 8), s(8.45, 10.35, 13), s(10.5, 13.15, 18, crop=NAH), s(13.28, 14.55, 23, crop=[0.06, 0.12, 0.94, 1.0]), s(0.1, 2.9, SCHLUSS)]),
+ "PinguiBowl": (["reels1112/PinguiBowl_ohneHand.mp4", PINGUI_FOTO], "reels1112/PinguiBowl_voiceover.mp4", [[0, 12.35]], 1.0, "testreels2512", "Lust auf Pingui?|Ab in die Bowl!", "Schokolade fließt über die Creme",
+  [s(10.45, 13.15, 6), s(6.1, 7.9, 8), s(8.45, 10.35, 13), s(10.5, 13.15, 18, crop=NAH), s(15.05, 16.0, 21), s(17.05, 20.3, SCHLUSS)]),
  # 0 Döner 1 vom 2 Blech, 3 ganz 4 ohne 5 Brot. 6 Kartoffeln 7 würfeln, 8 würzen, 9 aufs 10 Blech. 11 Hähnchen 12 mit 13 Dönergewürz 14 dazu 15 und 16 ab 17 in 18 den 19 Ofen. 20 Skyr 21 mit 22 Knoblauch 23 wird 24 zur 25 Soße. 26 Salat, 27 Tomate, 28 Zwiebel 29 drauf, 30 nur 31 355 32 Kalorien.
  "DoenerBlech": ("fmkreels/DoenerKartoffeln.mp4", "fmkreels/DoenerKartoffeln_Kev_voiceover.mp4", None, 1.06, "testreels2612", "Lust auf Döner?|Ab aufs Blech!", "Soße läuft über das Blech",
   [s(11.45, 13.3, 6), s(1.70, 2.66, 8, crop=[0.44, 0.10, 0.98, 0.64]), s(3.62, 4.2, 9, crop=[0.15, 0.07, 0.68, 0.60]), s(4.24, 4.97, 11, crop=[0.07, 0.07, 0.93, 0.93]), s(6.22, 7.2, 14, crop=[0.0, 0.28, 0.70, 0.98]), s(8.05, 9.6, 20, crop=[0.12, 0.02, 0.86, 0.76]), s(9.85, 11.28, 26, crop=[0.0, 0.15, 0.66, 0.81]), s(11.32, 12.75, 30, crop=NAH), s(12.75, 14.97, SCHLUSS)]),
@@ -83,10 +87,10 @@ S = {
   teile=[s(6.2, 8.7, 6), s(9.32, 11.15, 10), s(15.1, 17.2, 12), s(26.55, 27.42, 15), s(33.1, 34.6, d=0.74), s(30.2, 31.5, d=0.74), s(42.9, 44.9, 21), s(47.75, 49.5, 23), s(58.05, 59.9, 26), s(62.8, 64.4, 28), s(60.2, 61.5, d=0.80), s(70.48, 72.6, ENDE)],
   tafeln=[("Kloß-Waffeln|360 kcal", "360", 6, 10), ("Braten-Burger|450 kcal", "450", 10, 15), ("Püree-Taler|120 kcal", "120", 15, 21), ("Spaghetti-Pizza|325 kcal", "325", 21, 26), ("Stollen aus der Pfanne|320 kcal", "320", 26, None)]),
  "KuchenNurFuerDich": dict(ziel="testreels2512", tempo=1.05, hook="Lust auf Kuchen?|4 Mal nur für dich!", hook_dauer=1.5, laenge=20.0, erst="Käsekuchen-Creme fließt",
-  roh=["topreels/SpekKaeseBowl.mp4", "topreels/ZimtschneckenBowl.mp4", "reels1212/MilchschnitteBowl.mp4", "reels1112/PinguiBowl_ohneHand.mp4"],
+  roh=["topreels/SpekKaeseBowl.mp4", "topreels/ZimtschneckenBowl.mp4", "reels1212/MilchschnitteBowl.mp4", "reels1112/PinguiBowl_ohneHand.mp4", PINGUI_FOTO],
   schnipsel=[("SpekKaeseBowl", 0, 3, "Spekulatius-Käsekuchen, nur für dich.", 0.45), ("ZimtschneckenBowl", 0, 6, "Eine Zimtschnecke als Bowl, nur für dich.", 0.30), ("MilchschnitteBowl", 0, 5, "Milchschnitte als Bowl, nur für dich.", 0.30), ("PinguiBowl", 0, 5, "Pingui als Bowl, nur für dich.", 0.0)],
   # 0 Spekulatius-Käsekuchen, 1 nur 2 für 3 dich. 4 Eine 5 Zimtschnecke 6 als 7 Bowl, 8 nur 9 für 10 dich. 11 Milchschnitte 12 als 13 Bowl, 14 nur 15 für 16 dich. 17 Pingui 18 als 19 Bowl, 20 nur 21 für 22 dich.
-  teile=[s(9.12, 10.92, 1), s(1.95, 2.98, 4), s(33.0, 35.5, 7), s(35.75, 36.9, 11, crop=[0.0, 0.24, 0.72, 0.96]), s(47.12, 49.9, 14), s(41.6, 43.9, 17), s(70.45, 73.1, 20), s(60.1, 62.9, ENDE)],
+  teile=[s(9.12, 10.92, 1), s(1.95, 2.98, 4), s(33.0, 35.5, 7), s(35.75, 36.9, 11, crop=[0.0, 0.24, 0.72, 0.96]), s(47.12, 49.9, 14), s(41.6, 43.9, 17), s(70.45, 73.1, 20), s(82.05, 84.9, ENDE)],
   tafeln=[("Spekulatius-Käsekuchen|450 kcal", "450", 1, 4), ("Zimtschnecken-Bowl|435 kcal", "435", 4, 11), ("Milchschnitte-Bowl|335 kcal", "335", 11, 17), ("Pingui-Bowl|400 kcal", "400", 17, None)]),
  "ResteKueche": dict(ziel="testreels2612", tempo=1.08, hook="Kühlschrank voller Reste?|5 neue Gerichte!", hook_dauer=1.5, laenge=15.0, erst="Auflauf bräunt im Ofen",
   roh=["testreels2612/roh/KartoffelsalatAuflauf.mp4", "testreels2612/roh/KlossteigGnocchi.mp4", "testreels2612/roh/ToastMuffins.mp4", "testreels2612/roh/BananenPancakes.mp4", "testreels2612/roh/PlaetzchenCrumble.mp4"],
@@ -100,7 +104,7 @@ def texte(d=None):
 def jobs():
     T = texte(); L = []
     for n, (roh, ton, stuecke, tempo, ziel, hook, erst, teile) in H.items():
-        j = {"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": HF + roh, "ton_aus": HF + ton, "ton_tempo": tempo, "text": T[n]["sprecher"], "ziel": ziel,
+        j = {"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": [voll(r) for r in roh] if isinstance(roh, list) else voll(roh), "ton_aus": HF + ton, "ton_tempo": tempo, "text": T[n]["sprecher"], "ziel": ziel,
              "fassungen": {"H": {"teile": teile, "hook": hook, "art": f"{erst} zuerst · Frage oben + Stimme"}}}
         if stuecke: j["ton_teile"] = stuecke
         L.append(j)
@@ -111,7 +115,7 @@ def jobs():
 def sammel():
     T = texte(); L = []
     for n, x in S.items():
-        L.append({"name": n, "titel": T[n]["titel"], "roh": [HF + r for r in x["roh"]], "roh_laenge": x["laenge"], "tempo": x.get("tempo", 1.0), "ziel": x["ziel"], "text": T[n]["sprecher"],
+        L.append({"name": n, "titel": T[n]["titel"], "roh": [voll(r) for r in x["roh"]], "roh_laenge": x["laenge"], "tempo": x.get("tempo", 1.0), "ziel": x["ziel"], "text": T[n]["sprecher"],
                   "schnipsel": [{"gericht": g, "von": a, "bis": b, "anzeige": t, "pause": p} for g, a, b, t, p in x["schnipsel"]],
                   "fassungen": {"S": {"teile": x["teile"], "hook": x["hook"], "hook_dauer": x["hook_dauer"], "art": f"{x['erst']} zuerst · Titel oben, je Gericht Name und kcal",
                                       "tafeln": [dict(text=t, gelb=g, von=a, **({} if b is None else {"bis": b})) for t, g, a, b in x["tafeln"]]}}})
