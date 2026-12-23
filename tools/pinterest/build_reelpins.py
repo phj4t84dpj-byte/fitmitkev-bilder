@@ -47,7 +47,7 @@ for p in json.load(open(f'{R}/tools/ytshorts/shorts_posts.json')):
 EXTRA={'Gewuerzkuchen':'reels07/Gewuerzkuchen_voiceover.mp4','LavaCake':'reels07/LavaCake_voiceover.mp4','Donauwelle':'reels0812/Donauwelle_voiceover.mp4',
  'KaesekuchenOhneBoden':'reels0912/KaesekuchenOhneBoden_v4_untertitel.mp4','WeisserKalterHund':'reels0912/WeisserKalterHund_v4_untertitel.mp4','Zitronenkuchen':'reels0912/Zitronenkuchen_untertitel.mp4',
  'QuarkSchokokern':'reels1012/QuarkSchokokern_v4_voiceover.mp4','EinTeigDreiSorten':'reels1012/EinTeigDreiSorten_v4_voiceover.mp4','KaeseSterne':'reels1112/KaeseSterne_v4_untertitel.mp4',
- 'PinguiBowlReel':'reels1112/PinguiBowl_untertitel.mp4','SpekZimtstern':'reels1112/SpekZimtstern_untertitel.mp4','MilchschnitteBowlReel':'reels1212/MilchschnitteBowl_untertitel.mp4',
+ 'PinguiBowlReel':'testreels2512/PinguiBowl_H.mp4','SpekZimtstern':'reels1112/SpekZimtstern_untertitel.mp4','MilchschnitteBowlReel':'reels1212/MilchschnitteBowl_untertitel.mp4',
  'KalterHundReel':'reels1212/KalterHund_untertitel.mp4','KaeseSahneReel':'reels1212/KaeseSahne_voiceover.mp4','BienenstichReel':'reels1312/Bienenstich_voiceover.mp4',
  'PhiladelphiaReel':'reels1312/PhiladelphiaTorte2_voiceover.mp4','TiramisuKuchenReel':'reels1312/TiramisuKuchen_voiceover.mp4','SpekSkyrReel':'reels1312/SpekSkyr_voiceover.mp4',
  'ButterkuchenReel':'reels1412/Butterkuchen_untertitel.mp4','FrankfurterKranzReel':'reels1412/FrankfurterKranz_untertitel.mp4'}
