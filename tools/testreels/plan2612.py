@@ -18,9 +18,9 @@ NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
 #   Plätzchen      0 Plätzchen übrig? 2 Ab auf die Beeren. 6 Grob zerbröseln, 8 Haferflocken dazu, 10 dick auf gefrorene Beeren streuen. 15 Goldbraun backen, 17 Vanille-Skyr drauf. 19 Eine Portion hat 22 nur 315 Kalorien.
 P = {
  "KartoffelsalatAuflauf": {
-  "A": [s(0.05, 2.45, 2), s(3.35, 4.95, 6), s(5.2, 7.4, 10), s(7.75, 9.2, 14), s(9.3, 10.2, 16), s(1.0, 2.45, 18, E, NAH), s(10.3, 12.2, 21), s(12.5, 14.95, ENDE)]},
+  "A": [s(0.1, 2.4, 2), s(3.4, 4.95, 6), s(5.2, 7.4, 10), s(7.75, 9.2, 14), s(9.3, 10.2, 16), s(1.0, 2.45, 18, E, NAH), s(10.6, 11.85, 21), s(12.3, 14.95, ENDE)]},
  "PlaetzchenCrumble": {
-  "A": [s(0.05, 2.15, 2), s(2.35, 3.95, 6), s(1.0, 2.15, 8, E, NAH), s(4.1, 5.1, 10), s(6.2, 7.95, 15), s(8.3, 10.2, 17), s(12.7, 13.95, 19), s(13.9, 14.95, 22, "ganz", NAH), s(10.4, 12.6, ENDE)]}}
+  "A": [s(0.4, 2.1, 2), s(2.35, 3.95, 6), s(1.0, 2.15, 8, E, NAH), s(4.06, 5.15, 10), s(6.2, 7.95, 15), s(8.3, 10.2, 17), s(12.7, 13.95, 19), s(13.9, 14.95, 22, "ganz", NAH), s(10.28, 12.6, ENDE)]}}
 HOOK = {"KartoffelsalatAuflauf": "Kartoffelsalat übrig?|Ab in den Ofen!", "PlaetzchenCrumble": "Plätzchen übrig?|Ab auf die Beeren!"}
 ERST = {"KartoffelsalatAuflauf": {"A": "Ofen-Zeitraffer"}, "PlaetzchenCrumble": {"A": "Plätzchen zerbröseln"}}
 def jobs(namen=None):
