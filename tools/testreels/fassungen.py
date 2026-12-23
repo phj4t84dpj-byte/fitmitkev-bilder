@@ -89,9 +89,9 @@ def bewegung(datei, a, b, box=None):
         w = cv2.remap(u, gx + f[..., 0], gy + f[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); R.append(np.percentile(np.abs(w.astype(np.int16) - v.astype(np.int16)), 97))
     d = np.array([0.0] + [float(np.abs(u.astype(np.int16) - v.astype(np.int16)).mean()) for u, v in zip(F, F[1:])]); ruhe = float(np.median(d[1:])) if len(d) > 1 else 0.0
     return float(np.percentile(M, 85)), float(np.percentile(R, 85)), [i for i, x in enumerate(d) if x > 22 and x > 4 * ruhe]
-def ausgleich(teile, G, flink, weit=0.45):
+def ausgleich(teile, G, flink, weit=0.45, still=()):
     """Schnelle Szenen nicht dehnen: lieber die Schnittstellen verschieben (höchstens „weit“ Sekunden), wenn eine Nachbarszene noch Material hat. Kleinste Summe aus Dehnung (schnelle Szenen zählen viel) und Verschiebung."""
-    L = [float(p["q"][1]) - float(p["q"][0]) for p in teile]; G0 = list(G); lang = [l / (0.97 if f else 0.80) for l, f in zip(L, flink)]; kurz = [min(0.45, G0[i + 1] - G0[i]) for i in range(len(L))]
+    L = [float(p["q"][1]) - float(p["q"][0]) for p in teile]; G0 = list(G); lang = [l / (0.97 if f else 0.55 if n in still else 0.80) for n, (l, f) in enumerate(zip(L, flink))]; kurz = [min(0.45, G0[i + 1] - G0[i]) for i in range(len(L))]
     def kosten(i, x):           # nur die beiden Szenen an der Schnittstelle i
         k = 0.5 * (x - G0[i]) ** 2
         for n, D in ((i - 1, x - G[i - 1]), (i, G[i + 1] - x)): k += (40 if flink[n] else 10) * max(0.0, D - lang[n]) ** 2 + 400 * max(0.0, kurz[n] - D) ** 2
@@ -108,7 +108,7 @@ def ausgleich(teile, G, flink, weit=0.45):
     return G
 def plan(teile, worte, stimm_ende, roh="roh.mp4"):
     """Aus Wort-Ankern feste Dauern machen → [(a, b, dauer, crop, schnell)]"""
-    G, out, flink = [0.0], [], []; teile = [dict(p, q=list(map(float, p["q"]))) for p in teile]; takt = info(roh)[2] if os.path.exists(roh) else 24.0
+    G, out, flink, still = [0.0], [], [], set(); teile = [dict(p, q=list(map(float, p["q"]))) for p in teile]; takt = info(roh)[2] if os.path.exists(roh) else 24.0
     for n, p in enumerate(teile):
         a, b = map(float, p["q"]); t = G[-1]
         if p.get("d") is not None: ende = t + float(p["d"])
@@ -125,9 +125,10 @@ def plan(teile, worte, stimm_ende, roh="roh.mp4"):
             elif (b - a) - i / takt < 0.25: p["q"][1] = round(a + (i - 0.5) / takt, 3)
             print(f"  Szene {n}: Szenenwechsel im Rohvideo bei {a + i / takt:.2f} s → Ausschnitt {p['q'][0]:.2f}–{p['q'][1]:.2f}", flush=True)
         if wechsel and p["q"] != [a, b]: m, r, _ = bewegung(roh, *p["q"], p.get("crop"))
+        if m < 1.0 and r < 8: still.add(n)      # Standbild-artig: verträgt starke Zeitlupe
         if p.get("flink") is not None: flink.append(bool(p["flink"])); continue
         flink.append(m > 12 or r > 28); print(f"  Szene {n}: Bewegung {m:.1f}, Rest {r:.0f} → {'schnell' if flink[-1] else 'ruhig'}", flush=True)
-    if os.environ.get("AUSGLEICH", "1") != "0": G = ausgleich(teile, G, flink, float(os.environ.get("AUSGLEICH", "0.45")))
+    if os.environ.get("AUSGLEICH", "1") != "0": G = ausgleich(teile, G, flink, float(os.environ.get("AUSGLEICH", "0.45")), still)
     for n, p in enumerate(teile):
         a, b = map(float, p["q"]); L = b - a; t, ende = G[n], G[n + 1]; D = ende - t
         if D < 0.35: print(f"  FEHLER Teil {n}: nur {D:.2f} s"); raise SystemExit(1)
