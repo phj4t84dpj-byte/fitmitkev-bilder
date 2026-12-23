@@ -30,9 +30,9 @@ def lade(u, p):
 def groesse(p):
     e = subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
     import re; m = re.search(r"Video:.*?(\d{3,4})x(\d{3,4})", e); return int(m.group(1)), int(m.group(2))
-def karte(text, w, h, font, gelb=None):
+def karte(text, w, h, font, gelb=None, anteil=0.075):
     zeilen = [z.strip() for z in text.split("|") if z.strip()]
-    gr = int(w * 0.075)
+    gr = int(w * anteil)
     while True:
         f = ImageFont.truetype(font, gr)
         breiten = [f.getlength(z) for z in zeilen]
@@ -62,6 +62,18 @@ def hook(video, text, out, font, dauer=2.8, gelb=None, check=None):
                     "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], check=True)
     ki_markieren(out)
     if check: subprocess.run([FF, "-y", "-loglevel", "error", "-ss", "1.0", "-i", out, "-frames:v", "1", "-q:v", "3", check], check=True)
+def tafeln(video, liste, out, font):
+    """Mehrere Texttafeln oben nacheinander (für Sammel-Reels: je Gericht Name und Kalorien). liste = [{"text": "Zeile 1|Zeile 2", "von": s, "bis": s, "gelb": "120", "anteil": 0.075}].
+    Beginnt eine Tafel bei 0, steht sie ab dem ersten Bild (sonst weich eingeblendet)."""
+    w, h = groesse(video); ein, flt, v = [], [], "[0:v]"
+    for i, t in enumerate(liste):
+        a, b = float(t["von"]), float(t["bis"]); karte(t["text"], w, h, font, t.get("gelb"), float(t.get("anteil", 0.075))).save(f"tafel{i}.png")
+        ein += ["-loop", "1", "-t", f"{b:.2f}", "-i", f"tafel{i}.png"]; auf = "" if a < 0.05 else f"fade=t=in:st={a:.2f}:d=0.12:alpha=1,"
+        flt.append(f"[{i + 1}:v]format=rgba,{auf}fade=t=out:st={b - 0.18:.2f}:d=0.18:alpha=1[k{i}]"); flt.append(f"{v}[k{i}]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[v{i}]"); v = f"[v{i}]"
+    r = subprocess.run([FF, "-y", "-loglevel", "error", "-i", video, *ein, "-filter_complex", ";".join(flt), "-map", v, "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
+                        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out], capture_output=True, text=True)
+    if r.returncode: print(r.stderr[-3000:]); raise SystemExit(1)
+    ki_markieren(out)
 if __name__ == "__main__":
     from huggingface_hub import HfApi
     api = HfApi(token=os.environ.get("HF_TOKEN")); REPO = "kevrsztorm/fitmitkev-bilder"
