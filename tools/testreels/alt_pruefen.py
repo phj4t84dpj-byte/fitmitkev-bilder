@@ -1,11 +1,12 @@
 # /// script
-# dependencies = ["huggingface_hub>=0.30", "requests", "pillow", "imageio-ffmpeg", "faster-whisper==1.1.1"]
+# dependencies = ["huggingface_hub>=0.30", "requests", "pillow", "numpy", "imageio-ffmpeg", "faster-whisper==1.1.1"]
 # ///
 # Ältere fertige Reels für eine zweite Runde als Probe-Reel vorbereiten (23.12.2026, ohne neue Credits):
 #   je Gericht ein 60er-Bogen vom Rohvideo (alle 0,25 s, mit Sekundenangabe) und der gesprochene Text aus der fertigen Stimm-Fassung mit Wortzeiten.
 # env JOBS = JSON [["Name", Rohvideo-Link, Link der Stimm-Fassung], …] · env ZIEL = Ordner im Datensatz · env MODELL (Standard large-v3-turbo)
 # Ergebnis: <ZIEL>/<Name>_bogen60.jpg; Dauer, Größe, Schnitte und Text stehen im Protokoll.
-import os, json, re, subprocess, requests
+import os, json, re, subprocess, requests, wave
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from huggingface_hub import HfApi
 import imageio_ffmpeg
@@ -25,14 +26,16 @@ for name, roh, stimme in json.loads(os.environ["JOBS"]):
     x = subprocess.run([FF, "-i", "v.mp4", "-vf", "select='gt(scene,0.30)',showinfo", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
     print("  Schnitte", [round(float(t), 2) for t in re.findall(r"pts_time:([\d.]+)", x)])
     ims = []
-    for i in range(int(dv / 0.25)):
+    for i in range(0 if name in os.environ.get("OHNE_BOGEN", "").split(",") else int(dv / 0.25)):
         t = i * 0.25 + 0.05
         subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", "v.mp4", "-frames:v", "1", "-vf", f"scale={B}:-2", "f.jpg"], check=True)
         im = Image.open("f.jpg").convert("RGB"); d = ImageDraw.Draw(im)
         d.rectangle([0, 0, 74, 32], fill=(0, 0, 0)); d.text((5, 1), f"{t:.2f}", font=font, fill=(255, 230, 0)); ims.append(im)
-    a, b = ims[0].size; S = Image.new("RGB", (a * SP, b * ((len(ims) + SP - 1) // SP)), "white")
-    for i, im in enumerate(ims): S.paste(im, ((i % SP) * a, (i // SP) * b))
-    S.save("bogen.jpg", quality=86); api.upload_file(path_or_fileobj="bogen.jpg", path_in_repo=f"{ZIEL}/{name}_bogen60.jpg", repo_id=REPO, repo_type="dataset")
+    if ims:
+        a, b = ims[0].size; S = Image.new("RGB", (a * SP, b * ((len(ims) + SP - 1) // SP)), "white")
+        for i, im in enumerate(ims): S.paste(im, ((i % SP) * a, (i // SP) * b))
+        S.save("bogen.jpg", quality=86); api.upload_file(path_or_fileobj="bogen.jpg", path_in_repo=f"{ZIEL}/{name}_bogen60.jpg", repo_id=REPO, repo_type="dataset")
     subprocess.run([FF, "-y", "-loglevel", "error", "-i", "s.mp4", "-vn", "-ar", "16000", "-ac", "1", "s.wav"], check=True)
-    seg, _ = M.transcribe("s.wav", language="de", word_timestamps=True, beam_size=5); W = [w for g in seg for w in g.words]
+    x = wave.open("s.wav"); ton = np.frombuffer(x.readframes(x.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0      # als Zahlenreihe übergeben: das Datei-Lesen von faster-whisper verträgt sich nicht mit dem neuen PyAV
+    seg, _ = M.transcribe(ton, language="de", word_timestamps=True, beam_size=5); W = [w for g in seg for w in g.words]
     print("  TEXT:", "".join(w.word for w in W).strip()); print("  ZEITEN:", " ".join(f"{i}:{w.word.strip()}@{w.start:.2f}" for i, w in enumerate(W)), f"| Ende {W[-1].end:.2f}" if W else "", flush=True)
