@@ -152,7 +152,11 @@ if __name__ == "__main__":
         from huggingface_hub import HfApi
         api = HfApi(token=os.environ["HF_TOKEN"])
     def hoch(p, ziel):
-        if api: api.upload_file(path_or_fileobj=p, path_in_repo=ziel, repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset")
+        for v in range(5 if api else 0):          # Hugging Face antwortet manchmal mit 502: dann noch einmal, statt den ganzen Job zu verlieren
+            try: api.upload_file(path_or_fileobj=p, path_in_repo=ziel, repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset"); break
+            except Exception as e:
+                if v == 4: raise
+                print("   Hochladen noch einmal:", ziel, str(e)[:90], flush=True); time.sleep(8 * (v + 1))
     lade(MUSIK, "m.audio"); nur = [x for x in os.environ.get("NUR", "").split(",") if x]
     if os.environ.get("PLAN"):   # Plan aus dem Repo, nur die Stimm-Links kommen über env
         lade(f"{RAW}/{os.environ['PLAN']}", "plan.json"); st = json.loads(os.environ.get("STIMMEN", "{}")); JOBS = [dict(j, voice=st.get(j["name"])) for j in json.load(open("plan.json")) if j["name"] in st or (j.get("ton_aus") and j["name"] in os.environ.get("NAMEN", j["name"]).split(","))]
