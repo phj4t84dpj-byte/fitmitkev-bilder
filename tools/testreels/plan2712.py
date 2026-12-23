@@ -13,7 +13,7 @@
 #   RaclettePizza    Schüssel-Szene weg (darin liegt ein Eigelb, im Rezept ist kein Ei); Glas nur bis 6,42 (danach klebt der Teig am Glas und kippt);
 #                    Soße/Belag: Fingerspitzen am oberen Rand → OBW; Heber: Finger unten links bis 9,6 → ab 9,9 und HEB; Glas: Fingerspitzen ganz oben → GLA.
 #   GefuellteEier    Ei halbieren: Fingerspitze am oberen Rand bei 3,6 → näher (NAH). Anfang: Fingerspitzen am Sieb ganz oben rechts → EIA (erst auf dem Großbogen des fertigen Reels gesehen).
-#   BlechFrikadellen Schüssel: Fingerspitzen links unten und rechts → NAH. Platt drücken nicht gebraucht.
+#   BlechFrikadellen Schüssel: Fingerspitzen links unten und rechts → FRI (enger als NAH; mit NAH blieb bei 4,7 s im Reel eine Fingerspitze am rechten Rand). Platt drücken nicht gebraucht.
 #   MandarinenQuark  Anfangsszene nur bis 1,4 (danach Loch mit regelmäßigem Punktmuster); Unterheben nur bis 11,3 (danach rötliche Schlieren).
 #   Zwiebelringe     Dip-Szene nur 12,1–13,4 (danach hängt der Dip in Zacken am Ring).
 # Gewählte Stimm-Fassungen (stimmen_pruefen.py, Ähnlichkeit zu Kevs Probe): BrotChips c 0,874 · Apfelringe c 0,873 · QuetschKartoffeln a 0,896 · BlumenkohlWings c 0,871 · RotkohlFlammkuchen a 0,906 ·
@@ -35,6 +35,7 @@ OBW = [0.08, 0.14, 0.92, 0.98]   # Raclette Soße/Belag: ohne den oberen Rand
 HEB = [0.12, 0.10, 0.92, 0.90]   # Raclette Heber: ohne die Ecke unten links
 GLA = [0.02, 0.04, 0.98, 1.0]    # Raclette Glas: Fingerspitzen ganz oben am Rand (6,1–6,3 s) weg
 EIA = [0.03, 0.06, 0.97, 1.0]    # Eier-Platte: Fingerspitzen am Sieb ganz oben rechts (0,2–0,6 s) weg
+FRI = [0.10, 0.16, 0.84, 0.90]   # Frikadellen-Schüssel: Fingerspitze am rechten Rand (roh etwa 4,2–4,35 s, x ab 0,88) weg
 ROH = {"BrotChips": "BrotChips2"}  # zweites Rohvideo (das erste wurde verworfen)
 # Sprecher (Wort-Nummern):
 #   BrotChips   0 Brot zu hart? 3 Mach Chips draus. 6 Hauchdünn schneiden, 8 mit Öl und Paprika bepinseln, 13 im Ofen knusprig backen. 17 Dazu Kräuter-Dip. 19 Eine Portion hat 22 nur 185 Kalorien.
@@ -64,7 +65,7 @@ P = {
  "GefuellteEier": {      # F: volle Platte mit Paprika · Ei halbieren · Creme rühren · spritzen · Schnittlauch · eine Hälfte auf der Gabel
   "F": [s(0.05, 2.45, 4, "ganz", EIA), s(2.6, 4.7, 8, "ganz", NAH), s(5.4, 7.45, 12), s(7.7, 9.1, 16), s(10.2, 12.05, 21), s(12.2, 14.95, ENDE)]},
  "BlechFrikadellen": {   # D: Ofen · Schüssel · Kugeln aufs Blech · Ofen näher · Turm mit Senf · aufbrechen
-  "D": [s(0.05, 2.45, 6), s(2.6, 4.95, 11, "ganz", NAH), s(5.2, 6.7, 15), s(0.6, 2.45, 19, "ganz", NAH), s(9.9, 12.0, 24), s(12.55, 14.95, ENDE)]},
+  "D": [s(0.05, 2.45, 6), s(2.6, 4.95, 11, "ganz", FRI), s(5.2, 6.7, 15), s(0.6, 2.45, 19, "ganz", NAH), s(9.9, 12.0, 24), s(12.55, 14.95, ENDE)]},
  "MandarinenQuark": {    # F: Löffel hebt die Creme · Löffel taucht ein · Sprudel · aufschlagen · Mandarinen · unterheben · Löffel näher
   "F": [s(12.7, 14.95, 3), s(0.05, 1.4, 5), s(2.6, 4.95, 11), s(5.1, 7.7, 17), s(7.9, 10.0, 21), s(10.15, 11.3, 24), s(12.9, 14.95, ENDE, "ganz", NAH)]},
  "Zwiebelringe": {       # F: Turm mit Dip · Ofen · schneiden · Ei · Cornflakes · Ofen näher · Ring in den Dip · Turm näher
