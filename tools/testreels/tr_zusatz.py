@@ -125,9 +125,9 @@ SOLL={'CheeseburgerKuchen':265,'Gewuerzkuchen':110,'PuddingStreusel':155,'MiniMa
 # ---------------- Sammel-Reels ----------------
 RESTE='Wichtig bei Resten: Nimm nur, was durchgehend im Kühlschrank stand und höchstens 2 Tage alt ist, und mach es richtig heiß.'
 SAMMEL={
- 'ResteFest':dict(titel='5 Reste vom Fest, 5 neue Essen',kcal='120 bis 450',portion='pro Portion',
+ 'ResteFest':dict(titel='5 Reste vom Fest, 5 neue Gerichte',kcal='120 bis 450',portion='pro Portion',
   sprecher='Wusstest du, dass übrige Klöße im Waffeleisen richtig knusprig werden? Braten übrig? Ab ins Brötchen. Püree übrig? Ab in die Pfanne. Nudeln übrig? Mach Pizza draus. Stollen übrig? Ab in die Pfanne.',
-  text='''5 Reste vom Fest? 5 neue Essen 😍 Alle unter 500 kcal.
+  text='''5 Reste vom Fest? 5 neue Gerichte 😍 Alle unter 500 kcal.
 
 Rezept von Fitmitkev 💪
 
@@ -186,9 +186,9 @@ Biskuit wie bei Nummer 3 mit 50 g Skyr backen. 150 g Skyr mit 10 g Erythrit dara
 Bleib satt! 💪
 
 Welchen machst du zuerst?''',igtags='#nurfürdich #minikuchen #bowl #milchschnitte #fitmitkev'),
- 'ResteKueche':dict(titel='5 Reste aus der Küche, 5 neue Essen',kcal='105 bis 445',portion='pro Portion',
+ 'ResteKueche':dict(titel='5 Reste aus der Küche, 5 neue Gerichte',kcal='105 bis 445',portion='pro Portion',
   sprecher='Kartoffelsalat übrig? Ab in den Ofen. Kloßteig übrig? Mach Gnocchi draus. Toast übrig? Ab ins Muffinblech. Bananen zu braun? Ab in die Pfanne. Plätzchen übrig? Ab auf die Beeren.',
-  text='''Kühlschrank voller Reste? 5 neue Essen 😍 Alle unter 500 kcal.
+  text='''Kühlschrank voller Reste? 5 neue Gerichte 😍 Alle unter 500 kcal.
 
 Rezept von Fitmitkev 💪
 

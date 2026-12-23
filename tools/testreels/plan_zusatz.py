@@ -21,7 +21,7 @@ NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
 H = {
  # 0 Cheeseburger 1 als 2 Kuchen. 3 Schau 4 dir 5 dieses 6 Stück 7 an. 8 Hack 9 mit 10 Zwiebeln 11 drauf, 12 dann 13 ein 14 Guss 15 aus 16 Ei, 17 Skyr 18 und 19 Senf. 20 Gurken 21 und 22 Käse 23 obendrauf, 24 ab 25 in 26 den 27 Ofen. 28 Nur 29 265 30 Kalorien 31 pro 32 Stück.
  "CheeseburgerKuchen": ("topreels/CheeseburgerKuchen2.mp4", "topreels/CheeseburgerKuchen2_Kev_voiceover.mp4", [[0, 3.2], [5.58, 15.0]], 1.06, "testreels2512", "Lust auf Burger?|Ab in die Form!", "Käse bräunt im Ofen",
-  [s(11.25, 12.42, 3), s(0.7, 3.15, 8), s(5.70, 6.52, 12), s(6.56, 8.42, 20), s(8.55, 9.2, 23, crop=[0.0, 0.40, 0.58, 0.98]), s(9.5, 10.2, 24, crop=[0.12, 0.40, 0.70, 0.98]), s(11.35, 12.42, 28, crop=NAH), s(12.58, 14.97, SCHLUSS)]),
+  [s(11.25, 12.42, 3), s(0.7, 3.15, 8), s(5.70, 6.52, 12), s(6.56, 8.42, 20), s(8.55, 9.2, 23, crop=[0.08, 0.40, 0.66, 0.98]), s(9.5, 10.2, 24, crop=[0.12, 0.40, 0.70, 0.98]), s(11.35, 12.42, 28, crop=NAH), s(12.58, 14.97, SCHLUSS)]),
  # 0 Omas 1 Gewürzkuchen 2 vom 3 Blech, 4 saftig 5 durch 6 Apfelmus 7 und 8 Skyr. 9 Eier 10 schaumig 11 schlagen, 12 Skyr 13 und 14 Apfelmus 15 rein, 16 dann 17 Mehl, 18 Kakao 19 und 20 Lebkuchengewürz. 21 Aufs 22 Blech 23 und 24 20 25 Minuten 26 backen. 27 Schokolade 28 drüber. 29 Ein 30 Stück 31 hat 32 nur 33 110 34 Kalorien.
  "Gewuerzkuchen": ("reels07/Gewuerzkuchen.mp4", "reels07/Gewuerzkuchen_voiceover.mp4", None, 1.06, "testreels2512", "Lebkuchengewürz übrig?|Ab in den Kuchen!", "Schokolade fließt",
   [s(10.56, 11.72, 4), s(1.4, 3.7, 9), s(3.82, 4.76, 12), s(4.84, 6.15, 16, crop=[0.07, 0.07, 0.93, 0.93]), s(6.2, 7.95, 21), s(9.17, 10.53, 27, crop=[0.0, 0.28, 0.70, 0.98]), s(10.6, 11.72, 29, crop=NAH), s(2.0, 3.6, 32, crop=NAH), s(13.28, 14.97, SCHLUSS)]),
@@ -33,13 +33,13 @@ H = {
   [s(9.57, 11.02, 4), s(12.9, 14.1, 7), s(0.02, 1.66, 12, crop=[0.0, 0.30, 0.68, 0.98]), s(1.74, 3.26, 18), s(3.32, 4.22, 22), s(5.57, 6.72, 23), s(7.2, 8.7, 25, crop=[0.10, 0.42, 0.66, 0.98]), s(9.6, 11.02, 28, crop=NAH), s(11.1, 14.97, SCHLUSS)]),
  # 0 Pingui 1 als 2 Bowl, 3 nur 4 für 5 dich. 6 Unten 7 Schoko-Biskuit, 8 dann 9 dicke 10 Milchcreme 11 aus 12 Skyr 13 und 14 obendrauf 15 eine 16 knackige 17 Schokoschicht. 18 Die 19 ganze 20 Bowl 21 hat 22 nur 23 400 24 Kalorien.
  "PinguiBowl": ("reels1112/PinguiBowl_ohneHand.mp4", "reels1112/PinguiBowl_voiceover.mp4", [[0, 12.35]], 1.0, "testreels2512", "Lust auf Pingui?|Ab in die Bowl!", "Schokolade fließt über die Creme",
-  [s(10.45, 13.15, 6), s(6.1, 7.9, 8), s(8.45, 10.35, 13), s(10.5, 13.1, 17, crop=NAH), s(3.2, 4.6, 18), s(13.28, 14.55, 23, crop=[0.06, 0.12, 0.94, 1.0]), s(0.1, 2.9, SCHLUSS)]),
+  [s(10.45, 13.15, 6), s(6.1, 7.9, 8), s(8.45, 10.35, 13), s(10.5, 13.15, 18, crop=NAH), s(13.28, 14.55, 23, crop=[0.06, 0.12, 0.94, 1.0]), s(0.1, 2.9, SCHLUSS)]),
  # 0 Döner 1 vom 2 Blech, 3 ganz 4 ohne 5 Brot. 6 Kartoffeln 7 würfeln, 8 würzen, 9 aufs 10 Blech. 11 Hähnchen 12 mit 13 Dönergewürz 14 dazu 15 und 16 ab 17 in 18 den 19 Ofen. 20 Skyr 21 mit 22 Knoblauch 23 wird 24 zur 25 Soße. 26 Salat, 27 Tomate, 28 Zwiebel 29 drauf, 30 nur 31 355 32 Kalorien.
  "DoenerBlech": ("fmkreels/DoenerKartoffeln.mp4", "fmkreels/DoenerKartoffeln_Kev_voiceover.mp4", None, 1.06, "testreels2612", "Lust auf Döner?|Ab aufs Blech!", "Soße läuft über das Blech",
   [s(11.45, 13.3, 6), s(1.35, 2.62, 8, crop=[0.42, 0.10, 0.98, 0.66]), s(3.62, 4.2, 9, crop=[0.18, 0.10, 0.74, 0.66]), s(4.22, 4.95, 11), s(6.22, 7.2, 14, crop=[0.0, 0.28, 0.70, 0.98]), s(8.05, 9.6, 20, crop=[0.12, 0.02, 0.86, 0.76]), s(9.78, 11.2, 26, crop=[0.0, 0.10, 0.80, 0.90]), s(11.32, 12.75, 30, crop=NAH), s(12.75, 14.97, SCHLUSS)]),
  # 0 Mutzen 1 wie 2 von 3 der 4 Kirmes, 5 aber 6 ohne 7 Fritteuse. 8 Quark, 9 Eier 10 und 11 Vanille 12 verrühren, 13 Mehl 14 und 15 Backpulver 16 dazu. 17 Kleine 18 Häufchen 19 aufs 20 Blech 21 und 22 ab 23 in 24 den 25 Ofen. 26 Noch 27 warm 28 in 29 Zimt 30 wälzen. 31 Nur 32 60 33 Kalorien 34 pro 35 Stück.
  "Mutzen": ("fmkreels/Mutzen.mp4", "fmkreels/Mutzen_Kev_voiceover.mp4", None, 1.06, "testreels2612", "Lust auf Mutzen?|Ab in den Ofen!", "Mutzen gehen im Ofen auf",
-  [s(6.9, 9.5, 5), s(10.36, 11.95, 8), s(0.05, 2.12, 13), s(2.3, 3.98, 17), s(4.2, 6.0, 21, crop=[0.0, 0.26, 0.70, 0.96]), s(8.2, 10.2, 26, crop=NAH), s(10.4, 11.95, 31, crop=NAH), s(12.95, 14.97, SCHLUSS, crop=[0.08, 0.46, 0.62, 1.0])]),
+  [s(6.9, 9.5, 5), s(10.36, 11.95, 8), s(0.05, 2.12, 13), s(2.3, 3.98, 17), s(4.2, 6.0, 21, crop=[0.0, 0.26, 0.70, 0.96]), s(8.2, 10.2, 26, crop=NAH), s(10.4, 11.95, 31, crop=NAH), s(13.3, 14.97, SCHLUSS, crop=[0.06, 0.51, 0.55, 1.0])]),
  # 0 Lotus-Tiramisu 1 aus 2 der 3 Form, 4 cremig 5 und 6 ohne 7 Backen. 8 Kekse 9 kurz 10 in 11 Kaffee 12 tauchen, 13 Creme 14 aus 15 Quark 16 und 17 Skyr 18 darauf, 19 noch 20 eine 21 Schicht. 22 Obendrauf 23 warme 24 Lotus-Creme. 25 Ein 26 Stück 27 hat 28 nur 29 195 30 Kalorien.
  "LotusTiramisu": ("reels07/LotusTiramisu.mp4", "reels07/LotusTiramisu_voiceover.mp4", None, 1.06, "testreels2612", "Dessert für Silvester?|Einfach schichten!", "Lotus-Creme fließt",
   [s(9.76, 11.46, 4), s(2.42, 3.66, 8, crop=[0.04, 0.06, 0.88, 0.90]), s(4.0, 4.78, 11, crop=[0.18, 0.28, 0.74, 0.84]), s(5.4, 6.2, 13, crop=[0.0, 0.40, 0.60, 1.0]), s(6.22, 6.98, 17), s(7.0, 7.9, 19, crop=[0.0, 0.32, 0.68, 1.0]), s(8.0, 8.78, 22), s(10.0, 11.46, 24, crop=NAH), s(11.5, 12.45, 25), s(12.8, 14.95, 30, crop=[0.44, 0.42, 1.0, 0.98]), s(2.35, 3.72, SCHLUSS)]),
@@ -48,7 +48,7 @@ H = {
   [s(11.3, 13.15, 4), s(13.35, 14.45, 7), s(3.52, 5.85, 12), s(6.02, 7.6, 14), s(9.28, 11.15, 18), s(11.9, 13.15, 22, crop=NAH), s(1.5, 3.42, 28), s(13.32, 14.97, SCHLUSS, crop=[0.0, 0.16, 0.84, 1.0])]),
  # 0 Milchschnitte 1 als 2 Bowl, 3 nur 4 für 5 dich. 6 Unten 7 saftiger 8 Schoko-Biskuit, 9 oben 10 kühle 11 Milchcreme 12 aus 13 Skyr 14 mit 15 einem 16 Hauch 17 Honig. 18 Die 19 ganze 20 Bowl 21 hat 22 nur 23 335 24 Kalorien.
  "MilchschnitteBowl": ("reels1212/MilchschnitteBowl.mp4", "reels1212/MilchschnitteBowl_voiceover.mp4", [[0, 12.75]], 1.0, "testreels2612", "Lust auf Milchschnitte?|Ab in die Bowl!", "Creme fällt auf den Biskuit",
-  [s(7.12, 9.3, 3), s(10.1, 11.9, 6), s(4.5, 6.95, 9), s(7.15, 8.9, 12, crop=NAH), s(8.9, 9.95, 14), s(10.4, 12.2, 18, crop=NAH), s(12.4, 13.9, 22), s(0.7, 4.25, SCHLUSS)]),
+  [s(7.12, 9.3, 3), s(10.1, 11.9, 6), s(4.5, 6.95, 9), s(7.15, 8.9, 12, crop=NAH), s(8.9, 9.95, 14), s(10.4, 12.2, 18, crop=NAH), s(12.4, 13.9, 22), s(0.7, 3.86, SCHLUSS)]),
  # 0 Weißer 1 Kalter 2 Hund 3 mit 4 Beeren. 5 Butterkekse, 6 eine 7 Creme 8 aus 9 Skyr 10 und 11 weißer 12 Schokolade 13 und 14 Himbeeren 15 schichten. 16 Über 17 Nacht 18 kalt 19 stellen. 20 Nur 21 135 22 Kalorien 23 pro 24 Scheibe.
  "WeisserKalterHund": ("reels0912/WeisserKalterHund.mp4", "reels0912/WeisserKalterHund_v4_voiceover.mp4", [[0, 12.4]], 1.0, "testreels2612", "Kalter Hund in Weiß?|Mit Beeren noch besser!", "Himbeeren fallen in die Form",
   [s(7.5, 9.35, 5), s(9.47, 10.5, 6), s(4.4, 7.2, 13), s(8.3, 9.38, 16, crop=NAH), s(10.5, 11.92, 20), s(12.1, 13.9, 22, crop=[0.0, 0.22, 0.74, 0.96]), s(0.1, 3.55, SCHLUSS)])}
@@ -75,20 +75,20 @@ G = {
 # ---------------- S: Sammel-Reels ----------------
 # Schnipsel: (Gericht, erstes Wort, letztes Wort, Anzeige, Pause danach). Rohvideos stehen in dieser Reihenfolge hintereinander (jedes "laenge" Sekunden).
 S = {
- "ResteFest": dict(ziel="testreels2512", hook="5 Reste vom Fest?|5 neue Essen!", hook_dauer=2.1, laenge=15.0, erst="Kloß im Waffeleisen",
+ "ResteFest": dict(ziel="testreels2512", tempo=1.08, hook="5 Reste vom Fest?|5 neue Gerichte!", hook_dauer=2.1, laenge=15.0, erst="Kloß im Waffeleisen",
   roh=["testreels2212/roh/KlossWaffeln_rein.mp4", "testreels2512/roh/BratenBurger.mp4", "testreels2512/roh/PuereeTaler.mp4", "testreels2512/roh/NudelPizza.mp4", "testreels2512/roh/StollenRitter.mp4"],
   schnipsel=[("KlossWaffeln", 0, 9, "Wusstest du, dass übrige Klöße im Waffeleisen richtig knusprig werden?", 0.30), ("BratenBurger", 0, 4, "Braten übrig? Ab ins Brötchen.", 0.28),
              ("PuereeTaler", 0, 1, "Püree übrig?", 0.10), ("PuereeTaler", 10, 13, "Ab in die Pfanne.", 0.28), ("NudelPizza", 0, 4, "Nudeln übrig? Mach Pizza draus.", 0.28), ("StollenRitter", 0, 5, "Stollen übrig? Ab in die Pfanne.", 0.0)],
   # 0 Wusstest 1 du, 2 dass 3 übrige 4 Klöße 5 im 6 Waffeleisen 7 richtig 8 knusprig 9 werden? 10 Braten 11 übrig? 12 Ab 13 ins 14 Brötchen. 15 Püree 16 übrig? 17 Ab 18 in 19 die 20 Pfanne. 21 Nudeln 22 übrig? 23 Mach 24 Pizza 25 draus. 26 Stollen 27 übrig? 28 Ab 29 in 30 die 31 Pfanne.
-  teile=[s(6.2, 8.7, 6), s(9.32, 11.1, 10), s(15.1, 17.2, 12), s(26.6, 27.45, 15), s(33.1, 34.6, 17), s(30.2, 32.3, 19), s(42.9, 44.9, 21), s(47.7, 49.6, 23), s(58.1, 59.9, 26), s(62.8, 64.4, 28), s(60.15, 61.7, 31), s(70.48, 72.6, ENDE)],
+  teile=[s(6.2, 8.7, 6), s(9.32, 11.15, 10), s(15.1, 17.2, 12), s(26.55, 27.42, 15), s(33.1, 34.6, d=0.74), s(30.2, 31.5, d=0.74), s(42.9, 44.9, 21), s(47.75, 49.5, 23), s(58.05, 59.9, 26), s(62.8, 64.4, 28), s(60.2, 61.5, d=0.80), s(70.48, 72.6, ENDE)],
   tafeln=[("Kloß-Waffeln|360 kcal", "360", 6, 10), ("Braten-Burger|450 kcal", "450", 10, 15), ("Püree-Taler|120 kcal", "120", 15, 21), ("Spaghetti-Pizza|325 kcal", "325", 21, 26), ("Stollen aus der Pfanne|320 kcal", "320", 26, None)]),
- "KuchenNurFuerDich": dict(ziel="testreels2512", hook="Lust auf Kuchen?|4 Mal nur für dich!", hook_dauer=1.5, laenge=20.0, erst="Käsekuchen-Creme fließt",
+ "KuchenNurFuerDich": dict(ziel="testreels2512", tempo=1.05, hook="Lust auf Kuchen?|4 Mal nur für dich!", hook_dauer=1.5, laenge=20.0, erst="Käsekuchen-Creme fließt",
   roh=["topreels/SpekKaeseBowl.mp4", "topreels/ZimtschneckenBowl.mp4", "reels1212/MilchschnitteBowl.mp4", "reels1112/PinguiBowl_ohneHand.mp4"],
   schnipsel=[("SpekKaeseBowl", 0, 3, "Spekulatius-Käsekuchen, nur für dich.", 0.45), ("ZimtschneckenBowl", 0, 6, "Eine Zimtschnecke als Bowl, nur für dich.", 0.30), ("MilchschnitteBowl", 0, 5, "Milchschnitte als Bowl, nur für dich.", 0.30), ("PinguiBowl", 0, 5, "Pingui als Bowl, nur für dich.", 0.0)],
   # 0 Spekulatius-Käsekuchen, 1 nur 2 für 3 dich. 4 Eine 5 Zimtschnecke 6 als 7 Bowl, 8 nur 9 für 10 dich. 11 Milchschnitte 12 als 13 Bowl, 14 nur 15 für 16 dich. 17 Pingui 18 als 19 Bowl, 20 nur 21 für 22 dich.
   teile=[s(9.12, 10.92, 1), s(1.95, 2.98, 4), s(33.0, 35.5, 7), s(35.75, 36.9, 11, crop=[0.0, 0.24, 0.72, 0.96]), s(47.12, 49.9, 14), s(41.6, 43.9, 17), s(70.45, 73.1, 20), s(60.1, 62.9, ENDE)],
   tafeln=[("Spekulatius-Käsekuchen|450 kcal", "450", 1, 4), ("Zimtschnecken-Bowl|435 kcal", "435", 4, 11), ("Milchschnitte-Bowl|335 kcal", "335", 11, 17), ("Pingui-Bowl|400 kcal", "400", 17, None)]),
- "ResteKueche": dict(ziel="testreels2612", hook="Kühlschrank voller Reste?|5 neue Essen!", hook_dauer=1.5, laenge=15.0, erst="Auflauf bräunt im Ofen",
+ "ResteKueche": dict(ziel="testreels2612", tempo=1.08, hook="Kühlschrank voller Reste?|5 neue Gerichte!", hook_dauer=1.5, laenge=15.0, erst="Auflauf bräunt im Ofen",
   roh=["testreels2612/roh/KartoffelsalatAuflauf.mp4", "testreels2612/roh/KlossteigGnocchi.mp4", "testreels2612/roh/ToastMuffins.mp4", "testreels2612/roh/BananenPancakes.mp4", "testreels2612/roh/PlaetzchenCrumble.mp4"],
   schnipsel=[("KartoffelsalatAuflauf", 0, 5, "Kartoffelsalat übrig? Ab in den Ofen.", 0.55), ("KlossteigGnocchi", 0, 4, "Kloßteig übrig? Mach Gnocchi draus.", 0.28), ("ToastMuffins", 0, 4, "Toast übrig? Ab ins Muffinblech.", 0.28),
              ("BananenPancakes", 0, 6, "Bananen zu braun? Ab in die Pfanne.", 0.28), ("PlaetzchenCrumble", 0, 5, "Plätzchen übrig? Ab auf die Beeren.", 0.0)],
@@ -111,7 +111,7 @@ def jobs():
 def sammel():
     T = texte(); L = []
     for n, x in S.items():
-        L.append({"name": n, "titel": T[n]["titel"], "roh": [HF + r for r in x["roh"]], "roh_laenge": x["laenge"], "ziel": x["ziel"], "text": T[n]["sprecher"],
+        L.append({"name": n, "titel": T[n]["titel"], "roh": [HF + r for r in x["roh"]], "roh_laenge": x["laenge"], "tempo": x.get("tempo", 1.0), "ziel": x["ziel"], "text": T[n]["sprecher"],
                   "schnipsel": [{"gericht": g, "von": a, "bis": b, "anzeige": t, "pause": p} for g, a, b, t, p in x["schnipsel"]],
                   "fassungen": {"S": {"teile": x["teile"], "hook": x["hook"], "hook_dauer": x["hook_dauer"], "art": f"{x['erst']} zuerst · Titel oben, je Gericht Name und kcal",
                                       "tafeln": [dict(text=t, gelb=g, von=a, **({} if b is None else {"bis": b})) for t, g, a, b in x["tafeln"]]}}})

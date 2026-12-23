@@ -1,0 +1,802 @@
+[
+ {
+  "id": "T076",
+  "rezept": "ResteFest",
+  "test": "Sammel-Reel: mehrere Gerichte in einem Video, Titel oben, je Gericht Name und kcal",
+  "variante": "S Kloß im Waffeleisen zuerst, oben „5 Reste vom Fest? / 5 neue Gerichte!“",
+  "video": "testreels2512/ResteFest_S.mp4",
+  "zeit": "2026-12-25T13:05:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/ResteFest_S.mp4"
+   ],
+   "mediaAltText": [
+    "Fünf Gerichte aus Resten vom Weihnachtsessen: Kloß-Waffeln, Braten-Burger, Püree-Taler, Spaghetti-Pizza und Stollen aus der Pfanne"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T13:05:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "5 Reste vom Fest? 5 neue Gerichte 😍 Alle unter 5OO kcal.\n\nRezept von Fitmitkev 💪\n\n1️⃣ Kloß-Waffeln: 36O kcal pro Teller\n2 Teller: 4 Klöße vom Vortag, 2OO g Magerquark, 2OO g Rotkohl, 1 TL Öl, Schnittlauch\nWaffeleisen einölen, je 1 Kloß hinein, Deckel zu, 8 Minuten backen. Dazu Kräuterquark und warmer Rotkohl.\n\n2️⃣ Braten-Burger: 45O kcal pro Stück\n4 Stück: 4 Burgerbrötchen, 4OO g Braten, 12O ml Bratensoße, 24O g Rotkohl, 16O g Skyr, 4O g Senf, 1 TL Honig\nBraten zerzupfen und in der Soße heiß machen. Skyr, Senf und Honig verrühren, alles ins Brötchen schichten.\n\n3️⃣ Püree-Taler: 12O kcal pro Stück\n8 Stück: 5OO g Püree, 1 Ei, 6O g Dinkelmehl, 1OO g Mozzarella light, 2 TL Öl\nPüree, Ei und Mehl verkneten und würzen. In jeden Taler 1 Würfel Mozzarella stecken, je Seite 4 Minuten braten.\n\n4️⃣ Spaghetti-Pizza: 325 kcal pro Stück\n4 Stück: 4OO g gekochte Spaghetti, 2 Eier, 12O g Reibekäse light, 15O g passierte Tomaten, 8O g Kochschinken, 2 TL Öl\nNudeln, Eier und 5O g Käse mischen, 6 Minuten braten, wenden. Belegen und mit Deckel 5 Minuten weiterbraten.\n\n5️⃣ Stollen aus der Pfanne: 32O kcal pro Scheibe mit Soße\n4 Scheiben: 18O g Stollen, 3 Eier, 4OO ml Milch, 1O g Butter, 15 g Vanillepudding-Pulver, 15 g Erythrit oder 1O g Zucker, Zimt\nScheiben in Eiern, 15O ml Milch und Zimt wenden und in Butter je Seite 3 Minuten braten. Aus dem Rest Vanillesoße kochen.\n\n📌 Speicher dir die Rezepte hier gern ab, dann findest du sie jederzeit wieder.\n\nWichtig bei Resten: Nimm nur, was durchgehend im Kühlschrank stand und höchstens 2 Tage alt ist, und mach es richtig heiß.\n\nBleib satt! 💪\n\nWas ist bei euch übrig?\n\n#resteessen #resteverwertung #weihnachtsessen #schnellerezepte #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T077",
+  "rezept": "CheeseburgerKuchen",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Käse bräunt im Ofen zuerst, oben „Lust auf Burger? / Ab in die Form!“",
+  "video": "testreels2512/CheeseburgerKuchen_H.mp4",
+  "zeit": "2026-12-25T13:48:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/CheeseburgerKuchen_H.mp4"
+   ],
+   "mediaAltText": [
+    "Cheeseburger-Kuchen aus der Form mit Hack, Gurken und Käse, ein Stück auf dem Teller"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T13:48:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Burger? Ab in die Form 🍔 265 kcal pro Stück statt 65O.\n\nRezept von Fitmitkev 💪\nBurger für alle auf einmal, ohne dass du am Herd stehst und Brötchen belegst: Hack, Gewürzgurken, Senf und Käse kommen auf einen Teig aus Mehl und Quark und backen in einer Form. Schmeckt auch kalt, zum Beispiel am nächsten Tag aus der Brotdose. 265 kcal und 25 g Eiweiß pro Stück statt 65O für einen Cheeseburger vom Drive-in!\n\nZutaten (8 Stücke, Auflaufform 2O × 3O cm):\n• 2OO g Dinkelmehl\n• 125 g Magerquark\n• 5OO g Rinderhack (mager)\n• 1 Stück Zwiebel\n• 1 EL Tomatenmark\n• 2 Stück Eier\n• 15O g Skyr\n• 1 EL Senf\n• 4 Stück Gewürzgurken\n• 8O g Reibekäse light\n• 2 EL Öl, 1 TL Backpulver, 3 EL Wasser\n• Paprikapulver, Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Mehl, Quark, Öl, Backpulver, Wasser und eine Prise Salz verkneten und in eine Auflaufform (2O × 3O cm) mit Backpapier drücken, dabei einen kleinen Rand formen.\n2. Die Zwiebel würfeln und mit dem Hack in einer beschichteten Pfanne krümelig braten. Tomatenmark kurz mitrösten, kräftig würzen und auf dem Teig verteilen.\n3. Eier, Skyr und Senf verquirlen und darübergießen. Gurken in Scheiben schneiden, darauflegen und den Käse darüberstreuen.\n4. 3O–35 Minuten backen, bis der Guss fest und der Käse goldbraun ist. 1O Minuten ruhen lassen und in 8 Stücke schneiden.\n\nNährwerte pro Stück: ca. 265 kcal | 25 g Eiweiß | 2O g Kohlenhydrate | 9 g Fett\n\nBleib satt! 💪\n\nCheeseburger: mit Gurke oder ohne?\n\n#cheeseburger #burgerkuchen #ofengericht #partyrezept #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T078",
+  "rezept": "NudelPizza",
+  "test": "dritter Schnitt: Zahl oben statt Frage, dritte Anfangs-Szene (Vergleich mit D und F über Überspring-Quote und Sehdauer)",
+  "variante": "G Pizza wird geschnitten zuerst, oben „325 statt 560 / Kalorien pro Stück“",
+  "video": "testreels2512/NudelPizza_G.mp4",
+  "zeit": "2026-12-25T14:51:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/NudelPizza_G.mp4"
+   ],
+   "mediaAltText": [
+    "Spaghetti-Pizza aus der Pfanne mit Schinken und Käsefäden"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T14:51:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Nudeln übrig? Mach Pizza daraus 🍕 325 kcal pro Stück statt 56O.\n\nRezept von Fitmitkev 💪\nNudeln von gestern und Lust auf Pizza? Dann mach beides auf einmal: Spaghetti mit Ei und Käse mischen und in der Pfanne zu einem knusprigen Boden braten, oben drauf Tomate, Schinken und noch mehr Käse. Ganz ohne Teig: 325 kcal und 22 g Eiweiß pro Stück statt 56O für die gleiche Menge Pizza vom Lieferdienst!\n\nZutaten (4 Stücke, Pfanne 28 cm):\n• 4OO g Gekochte Spaghetti vom Vortag\n• 2 Stück Eier\n• 12O g Reibekäse light\n• 15O g Passierte Tomaten\n• 8O g Kochschinken\n• 2 TL Öl\n• 1 TL Oregano\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Spaghetti mit den Eiern, 5O g Käse, Salz und Pfeffer mischen.\n2. Das Öl in einer beschichteten Pfanne (28 cm) erhitzen, die Nudeln hineingeben, flach drücken und bei mittlerer Hitze 6 Minuten braten. Mit Hilfe eines Tellers wenden.\n3. Die passierten Tomaten mit Oregano, Salz und Pfeffer würzen und darauf verstreichen. Mit Schinken in Streifen und 7O g Käse belegen.\n4. Den Deckel auflegen und 5 Minuten bei kleiner Hitze weiterbraten, bis der Käse geschmolzen und der Boden knusprig ist. In 4 Stücke schneiden.\n\nNährwerte pro Stück: ca. 325 kcal | 22 g Eiweiß | 32 g Kohlenhydrate | 11 g Fett\n\nBleib satt! 💪\n\nNudeln vom Vortag: aufwärmen, braten oder als Pizza?\n\n#nudelpizza #spaghetti #resteessen #pfannengericht #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T079",
+  "rezept": "KuchenNurFuerDich",
+  "test": "Sammel-Reel: mehrere Gerichte in einem Video, Titel oben, je Gericht Name und kcal",
+  "variante": "S Käsekuchen-Creme fließt zuerst, oben „Lust auf Kuchen? / 4 Mal nur für dich!“",
+  "video": "testreels2512/KuchenNurFuerDich_S.mp4",
+  "zeit": "2026-12-25T15:44:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/KuchenNurFuerDich_S.mp4"
+   ],
+   "mediaAltText": [
+    "Vier kleine Kuchen für eine Person: Spekulatius-Käsekuchen, Zimtschnecke, Milchschnitte und Pingui in der Form"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T15:44:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Kuchen? 4 Mal nur für dich 😍 Jeder unter 5OO kcal.\n\nRezept von Fitmitkev 💪\nAlle vier backst du in einer kleinen Form (15 × 1O cm) bei 18O °C Ober-/Unterhitze.\n\n1️⃣ Spekulatius-Käsekuchen: 45O kcal\n25O g Skyr, 1 Ei, 15 g Vanillepudding-Pulver, 2O g Erythrit oder 15 g Zucker, 4 Spekulatius\n2 Spekulatius zerbröseln und in die Form drücken. Den Rest glatt rühren, darauf geben, 25 Minuten bei 17O °C backen. 1 Stunde kalt stellen, 2 Spekulatius darüberbröseln.\n\n2️⃣ Zimtschnecke: 435 kcal\n4O g zarte Haferflocken, 15O g Skyr, 1 Ei, 2O g Erythrit oder 15 g Zucker, ½ TL Backpulver, 2 TL Zimt, 8 g Butter, 3O g Frischkäse light\nHaferflocken, 1OO g Skyr, Ei, Backpulver und 15 g Erythrit verrühren. Butter, Zimt und 5 g Erythrit in Spiralen daraufgeben, 2O Minuten backen. Frischkäse und 5O g Skyr als Guss.\n\n3️⃣ Milchschnitte: 335 kcal\n1 Ei, 1O g Backkakao, 15 g Dinkelmehl, 1O g Erythrit oder 5 g Zucker, ½ TL Backpulver, 13O g Skyr, 3O g Frischkäse light, 1O g Honig\nEi, Kakao, Mehl, Erythrit, Backpulver und 3O g Skyr verrühren, 12 Minuten backen, abkühlen lassen. Den Rest als Creme daraufstreichen.\n\n4️⃣ Pingui: 4OO kcal\n1 Ei, 2O g Dinkelmehl, 1O g Backkakao, 25 g Erythrit oder 2O g Zucker, ½ TL Backpulver, 2OO g Skyr, 15 g Zartbitterschokolade\nBiskuit wie bei Nummer 3 mit 5O g Skyr backen. 15O g Skyr mit 1O g Erythrit daraufstreichen, geschmolzene Schokolade darüber, kalt stellen.\n\n📌 Speicher dir die Rezepte hier gern ab, dann findest du sie jederzeit wieder.\n\nBleib satt! 💪\n\nWelchen machst du zuerst?\n\n#nurfürdich #minikuchen #bowl #milchschnitte #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T080",
+  "rezept": "PufferWaffeln",
+  "test": "dritter Schnitt: Zahl oben statt Frage, dritte Anfangs-Szene (Vergleich mit D und F über Überspring-Quote und Sehdauer)",
+  "variante": "G Teig fällt ins Waffeleisen zuerst, oben „140 statt 240 / Kalorien pro Waffel“",
+  "video": "testreels2512/PufferWaffeln_G.mp4",
+  "zeit": "2026-12-25T16:37:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/PufferWaffeln_G.mp4"
+   ],
+   "mediaAltText": [
+    "Kartoffelpuffer-Waffeln mit Apfelmus auf einem weißen Teller"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T16:37:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Kartoffelpuffer aus dem Waffeleisen 😍 14O kcal pro Waffel statt 24O.\n\nRezept von Fitmitkev 💪\nKartoffelpuffer wie vom Weihnachtsmarkt, nur ohne Fettbad und ohne Spritzer auf dem Herd: Das Waffeleisen macht sie von beiden Seiten gleichzeitig knusprig, und du musst nichts wenden. 14O kcal und 5 g Eiweiß pro Waffel mit Apfelmus statt 24O für einen Kartoffelpuffer aus der Pfanne!\n\nZutaten (8 Waffeln):\n• 8OO g Kartoffeln\n• 1 Stück Zwiebel\n• 2 Stück Eier\n• 4O g Zarte Haferflocken\n• 2 TL Öl\n• 2OO g Apfelmus\n• 1 TL Salz, etwas Muskat\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Kartoffeln und Zwiebel fein reiben, in ein sauberes Tuch geben und kräftig ausdrücken. Je trockener, desto knuspriger.\n2. Mit Eiern, Haferflocken, Salz und Muskat verrühren und 5 Minuten quellen lassen.\n3. Das Waffeleisen gut vorheizen und dünn mit Öl einpinseln. Je einen großen Löffel Teig hineingeben, den Deckel zudrücken und 8 Minuten goldbraun backen.\n4. Heiß mit einem Klecks Apfelmus servieren.\n\nNährwerte pro Waffel: ca. 14O kcal | 5 g Eiweiß | 23 g Kohlenhydrate | 3 g Fett\n\nBleib satt! 💪\n\nKartoffelpuffer: mit Apfelmus oder herzhaft?\n\n#kartoffelpuffer #reibekuchen #waffeleisen #apfelmus #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T086",
+  "rezept": "FondueBrot",
+  "test": "dritter Schnitt: Zahl oben statt Frage, dritte Anfangs-Szene (Vergleich mit D und F über Überspring-Quote und Sehdauer)",
+  "variante": "G Käse fließt ins Brot zuerst, oben „305 statt 900 / Kalorien pro Portion“",
+  "video": "testreels2512/FondueBrot_G.mp4",
+  "zeit": "2026-12-25T21:37:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/FondueBrot_G.mp4"
+   ],
+   "mediaAltText": [
+    "Käsefondue im ausgehöhlten Brot mit Brotwürfeln"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T21:37:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Käsefondue ohne Topf, direkt im Brot 🧀 3O5 kcal pro Portion statt 9OO.\n\nRezept von Fitmitkev 💪\nFondue ohne Topf, ohne Rechaud und ohne langes Schrubben danach: Der Käse schmilzt direkt im Brot, und die Schüssel wird am Ende einfach mitgegessen. In die Mitte vom Tisch stellen, und alle tunken: 3O5 kcal und 17 g Eiweiß pro Portion statt 9OO für klassisches Käsefondue mit Brot!\n\nZutaten (6 Portionen, 1 rundes Brot):\n• 5OO g Rundes Bauernbrot\n• 15O g Frischkäse light\n• 15O g Reibekäse light\n• 1OO ml Milch (1,5 %)\n• 1 EL Speisestärke\n• 1 Zehe Knoblauch\n• ½ Bund Schnittlauch\n• Salz, Pfeffer, etwas Muskat\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Vom Brot einen Deckel abschneiden und das Innere herausholen, dabei einen Rand von 2 cm stehen lassen. Das Innere in Würfel schneiden.\n2. Frischkäse, 1OO g Reibekäse, Milch, Stärke, gepressten Knoblauch, Salz, Pfeffer und Muskat verrühren und in das Brot füllen. Den restlichen Käse darüberstreuen.\n3. Das Brot auf ein Blech mit Backpapier setzen und die Brotwürfel rundherum verteilen. 25 Minuten backen, bis der Käse blubbert. Die Würfel nach 1O Minuten herausnehmen, wenn sie knusprig sind.\n4. Mit Schnittlauch bestreuen, die Brotwürfel eintunken und zum Schluss das Brot aufessen.\n\nNährwerte pro Portion: ca. 3O5 kcal | 17 g Eiweiß | 4O g Kohlenhydrate | 8 g Fett\n\nBleib satt! 💪\n\nFondue: lieber mit Käse oder mit Brühe?\n\n#käsefondue #fondue #silvester #partysnack #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T087",
+  "rezept": "MiniMarmor",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Kuchen geht im Ofen auf zuerst, oben „Ganzer Kuchen zu viel? / Back nur einen kleinen!“",
+  "video": "testreels2512/MiniMarmor_H.mp4",
+  "zeit": "2026-12-25T22:07:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/MiniMarmor_H.mp4"
+   ],
+   "mediaAltText": [
+    "Kleiner Marmorkuchen, angeschnitten auf einem weißen Brett"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T22:07:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Ganzer Kuchen zu viel? Back nur einen kleinen 🤤 33O kcal pro Kuchen statt 65O.\n\nRezept von Fitmitkev 💪\nEin ganzer Marmorkuchen steht drei Tage herum und ruft ständig nach dir? Dann back nur einen kleinen: hell und dunkel marmoriert wie bei Oma, saftig aus Haferflocken und Skyr und in 5 Minuten gerührt. 33O kcal und 25 g Eiweiß für den ganzen Kuchen statt 65O für zwei Stück Marmorkuchen vom Bäcker!\n\nZutaten (1 Kuchen, Glasform 15 × 1O cm):\n• 4O g Zarte Haferflocken\n• 1OO g Skyr\n• 1 Stück Ei\n• 15 g Erythrit oder 1O g Zucker\n• 8 g Backkakao\n• ½ TL Backpulver\n• 1 TL Vanilleextrakt\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Haferflocken, Skyr, Ei, Erythrit, Backpulver und Vanille verrühren.\n2. Die Hälfte in eine gefettete Glasform (15 × 1O cm) füllen. Den Rest mit dem Kakao verrühren, daraufgeben und mit einem Stäbchen spiralförmig durchziehen.\n3. 2O–22 Minuten backen, 1O Minuten abkühlen lassen, aus der Form lösen und lauwarm oder kalt genießen.\n\nNährwerte pro Kuchen: ca. 33O kcal | 25 g Eiweiß | 29 g Kohlenhydrate | 11 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 1O g): ca. 37O kcal und 39 g Kohlenhydrate pro Kuchen.\n\nBleib satt! 💪\n\nMarmorkuchen: lieber das helle oder das dunkle Stück?\n\n#marmorkuchen #minikuchen #nurfürdich #backen #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T088",
+  "rezept": "PinguiBowl",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Schokolade fließt über die Creme zuerst, oben „Lust auf Pingui? / Ab in die Bowl!“",
+  "video": "testreels2512/PinguiBowl_H.mp4",
+  "zeit": "2026-12-25T22:37:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/PinguiBowl_H.mp4"
+   ],
+   "mediaAltText": [
+    "Pingui-Bowl mit Schoko-Biskuit, Milchcreme und Schokoschicht in einer weißen Form"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T22:37:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Pingui? Ab in die Bowl 😍 4OO kcal für die ganze Bowl statt 56O.\n\nRezept von Fitmitkev 💪\nAußen Schokolade, innen Milchcreme und Biskuit: Pingui lag bei vielen früher im Kühlschrank ganz vorne. Als Bowl hast du alle drei Schichten auf dem Löffel, und die Schokoschicht knackt beim ersten Stich. Kalt am besten: 4OO kcal und 35 g Eiweiß für die ganze Bowl statt 56O für 4 Pingui!\n\nZutaten (1 Bowl, Form 15 × 1O cm):\n• 1 Stück Ei\n• 2O g Dinkelmehl\n• 1O g Backkakao\n• 25 g Erythrit oder 2O g Zucker\n• 2OO g Skyr\n• 15 g Zartbitterschokolade\n• ½ TL Backpulver\n• 1 TL Vanilleextrakt\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Ei, Mehl, Kakao, 15 g Erythrit, 5O g Skyr und Backpulver glatt rühren, in eine gefettete Form (15 × 1O cm) geben und 12 Minuten backen. Abkühlen lassen.\n2. 15O g Skyr mit Vanille und 1O g Erythrit glatt rühren und dick auf den Biskuit streichen.\n3. Die Schokolade schmelzen, dünn über die Creme gießen und 3O Minuten kalt stellen, bis sie fest ist.\n\nNährwerte für die ganze Bowl: ca. 4OO kcal | 35 g Eiweiß | 28 g Kohlenhydrate | 15 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 2O g): ca. 48O kcal und 48 g Kohlenhydrate für die ganze Bowl.\n\nBleib satt! 💪\n\nPingui: Wer hat sie früher auch direkt aus dem Kühlschrank gegessen?\n\n#pingui #bowl #nurfürdich #dessert #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T089",
+  "rezept": "Gewuerzkuchen",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Schokolade fließt zuerst, oben „Lebkuchengewürz übrig? / Ab in den Kuchen!“",
+  "video": "testreels2512/Gewuerzkuchen_H.mp4",
+  "zeit": "2026-12-25T23:07:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/Gewuerzkuchen_H.mp4"
+   ],
+   "mediaAltText": [
+    "Zwei Stücke Gewürzkuchen mit Schokoglasur auf einem weißen Teller"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T23:07:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lebkuchengewürz übrig? Ab in den Kuchen 😍 11O kcal pro Stück statt 3OO.\n\nRezept von Fitmitkev 💪\nDie angebrochene Tüte Lebkuchengewürz muss nicht bis zum nächsten Winter im Schrank liegen: In Omas Gewürzkuchen ist sie genau richtig. Apfelmus und Skyr machen ihn saftig, obendrauf kommt eine dünne Schicht Schokolade. 11O kcal und 5 g Eiweiß pro Stück statt 3OO für den Gewürzkuchen vom Bäcker!\n\nZutaten (16 Stücke, Blech 3O × 4O cm):\n• 25O g Dinkelmehl\n• 2OO g Skyr\n• 3 Stück Eier\n• 1OO g Erythrit oder 75 g Zucker\n• 1OO g Apfelmus\n• 2O g Backkakao\n• 3 TL Lebkuchengewürz\n• 8O g Zartbitterschokolade\n• 1 Päckchen Backpulver\n• 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Die Eier mit dem Erythrit schaumig schlagen, dann Skyr und Apfelmus unterrühren.\n2. Mehl, Kakao, Lebkuchengewürz, Backpulver und Salz mischen und unterheben.\n3. Auf ein Blech (3O × 4O cm) mit Backpapier streichen, 2O–25 Minuten backen und auskühlen lassen.\n4. Die Schokolade schmelzen, darüberstreichen, fest werden lassen und in 16 Stücke schneiden.\n\nNährwerte pro Stück: ca. 11O kcal | 5 g Eiweiß | 14 g Kohlenhydrate | 4 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 75 g): ca. 13O kcal und 19 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nGewürzkuchen: mit Schokolade oder mit Zuckerguss?\n\n#gewürzkuchen #blechkuchen #lebkuchengewürz #resteverwertung #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T090",
+  "rezept": "PuddingStreusel",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Pudding fließt aufs Blech zuerst, oben „Lust auf Streuselkuchen? / Ab aufs Blech!“",
+  "video": "testreels2512/PuddingStreusel_H.mp4",
+  "zeit": "2026-12-25T23:37:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/PuddingStreusel_H.mp4"
+   ],
+   "mediaAltText": [
+    "Ein Stück Pudding-Streuselkuchen auf einem weißen Teller"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-25T23:37:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Streuselkuchen? Ab aufs Blech 😍 155 kcal pro Stück statt 42O.\n\nRezept von Fitmitkev 💪\nUnten ein dünner Boden, in der Mitte eine dicke Schicht Vanillepudding und obendrauf goldene Streusel: So kennt man Streuselkuchen vom Bäcker. Meiner kommt ohne Hefe aus, und den Pudding strecke ich mit Skyr, das macht ihn frisch und leicht. 155 kcal und 1O g Eiweiß pro Stück statt 42O!\n\nZutaten (12 Stücke, Blech 25 × 35 cm):\n• 25O g Dinkelmehl\n• 65O g Skyr\n• 1 Stück Ei\n• 9O g Erythrit oder 65 g Zucker\n• 5OO ml Milch (1,5 %)\n• 2 Päckchen Vanillepudding-Pulver\n• 1 TL Backpulver\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Aus Puddingpulver, Milch und 3O g Erythrit einen Pudding kochen, etwas abkühlen lassen und 45O g Skyr unterrühren.\n2. 15O g Mehl, 15O g Skyr, Ei, 3O g Erythrit und Backpulver verkneten, auf einem kleinen Blech (25 × 35 cm) mit Backpapier ausrollen und den Pudding daraufstreichen.\n3. 1OO g Mehl, 3O g Erythrit und 5O g Skyr mit den Fingern zu Streuseln verreiben und darüberstreuen.\n4. Bei 18O °C Ober-/Unterhitze 35–4O Minuten goldbraun backen und komplett auskühlen lassen, dann wird er schnittfest.\n\nNährwerte pro Stück: ca. 155 kcal | 1O g Eiweiß | 24 g Kohlenhydrate | 2 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 65 g): ca. 175 kcal und 3O g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nStreuselkuchen: mit Pudding oder lieber mit Obst?\n\n#streuselkuchen #puddingkuchen #blechkuchen #backen #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T096",
+  "rezept": "ResteKueche",
+  "test": "Sammel-Reel: mehrere Gerichte in einem Video, Titel oben, je Gericht Name und kcal",
+  "variante": "S Auflauf bräunt im Ofen zuerst, oben „Kühlschrank voller Reste? / 5 neue Gerichte!“",
+  "video": "testreels2612/ResteKueche_S.mp4",
+  "zeit": "2026-12-26T13:08:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/ResteKueche_S.mp4"
+   ],
+   "mediaAltText": [
+    "Fünf Gerichte aus Resten: Kartoffelsalat-Auflauf, Gnocchi aus Kloßteig, Toast-Muffins, Bananen-Pancakes und Plätzchen-Crumble"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T13:08:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Kühlschrank voller Reste? 5 neue Gerichte 😍 Alle unter 5OO kcal.\n\nRezept von Fitmitkev 💪\n\n1️⃣ Kartoffelsalat-Auflauf: 445 kcal pro Portion\n4 Portionen: 8OO g Kartoffelsalat ohne Mayo, 4 Geflügelwürstchen, 4 Eier, 15O g Skyr, 1OO g Reibekäse light\nSalat und Würstchen in eine Form geben, Eier und Skyr verquirlen, darüber, Käse drauf. 35 Minuten bei 18O °C.\n\n2️⃣ Gnocchi aus Kloßteig: 435 kcal pro Portion\n3 Portionen: 75O g Kloßteig, 3O g Dinkelmehl, 2O g Butter, 25O g Kirschtomaten, 4O g Parmesan\nTeig und Mehl verkneten, Rollen formen, klein schneiden und in Butter goldbraun braten. Tomaten und Parmesan dazu.\n\n3️⃣ Toast-Muffins: 21O kcal pro Stück\n6 Stück: 6 Scheiben Toast, 6 Eier, 6 Scheiben Kochschinken, 5O g Reibekäse light, 1 TL Öl\nToast platt rollen und in ein geöltes Muffinblech drücken. Schinken und je 1 Ei hinein, Käse drauf. 15 Minuten bei 18O °C.\n\n4️⃣ Bananen-Pancakes: 1O5 kcal pro Stück\n8 Stück: 2 reife Bananen, 3 Eier, 5O g zarte Haferflocken, 1 TL Öl, dazu Himbeeren und Honig\nBananen zerdrücken, Eier und Haferflocken unterrühren, klein und dick ausbacken.\n\n5️⃣ Plätzchen-Crumble: 315 kcal pro Portion mit Skyr\n4 Portionen: 5OO g TK-Beeren, 12O g Plätzchen, 4O g zarte Haferflocken, 15 g Butter, 1O g Speisestärke, 3O g Erythrit oder 2O g Zucker, 25O g Skyr\nBeeren mit Stärke und Erythrit mischen. Plätzchen zerbröseln, mit Haferflocken und Butter daraufgeben. 25 Minuten bei 18O °C.\n\n📌 Speicher dir die Rezepte hier gern ab, dann findest du sie jederzeit wieder.\n\nWichtig bei Resten: Nimm nur, was durchgehend im Kühlschrank stand und höchstens 2 Tage alt ist, und mach es richtig heiß.\n\nBleib satt! 💪\n\nWas bleibt bei dir am häufigsten übrig?\n\n#resteessen #resteverwertung #schnellerezepte #kochenmitresten #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T097",
+  "rezept": "KaesekuchenOhneBoden",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Kuchen bräunt im Ofen zuerst, oben „Käsekuchen ohne Boden? / Alles in eine Schüssel!“",
+  "video": "testreels2612/KaesekuchenOhneBoden_H.mp4",
+  "zeit": "2026-12-26T13:48:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/KaesekuchenOhneBoden_H.mp4"
+   ],
+   "mediaAltText": [
+    "Hoher Käsekuchen ohne Boden mit goldbrauner Oberfläche, angeschnitten"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T13:48:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Käsekuchen ohne Boden? Alles in eine Schüssel 😍 11O kcal pro Stück statt 29O.\n\nRezept von Fitmitkev 💪\nKein Boden, kein Ausrollen, kein Vorbacken: Alles kommt in eine Schüssel, wird glatt gerührt und wandert in die Form. Heraus kommt ein hoher, cremiger Käsekuchen mit goldbrauner Oberfläche und einem Hauch Zitrone, so wie Oma ihn gebacken hat. 11O kcal und 12 g Eiweiß pro Stück statt 29O für ein Stück vom Bäcker!\n\nZutaten (12 Stücke, Springform 26 cm):\n• 75O g Magerquark\n• 25O g Skyr\n• 4 Stück Eier\n• 2 Päckchen Vanillepudding-Pulver\n• 12O g Erythrit oder 9O g Zucker\n• 1 Bio-Zitrone (Abrieb)\n• 1 TL Backpulver\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 17O °C Ober-/Unterhitze vorheizen und eine Springform (26 cm) mit Backpapier auslegen.\n2. Quark, Skyr, Eier, Puddingpulver, Erythrit, Backpulver und Zitronenabrieb glatt rühren und in die Form füllen.\n3. 55–6O Minuten backen, bei leicht geöffneter Ofentür 3O Minuten abkühlen lassen und mindestens 3 Stunden kalt stellen. In 12 Stücke schneiden.\n\nNährwerte pro Stück: ca. 11O kcal | 12 g Eiweiß | 9 g Kohlenhydrate | 2 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 9O g): ca. 14O kcal und 16 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nKäsekuchen: mit Boden oder ohne?\n\n#käsekuchen #käsekuchenohneboden #wiebeioma #backen #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T098",
+  "rezept": "BananenPancakes",
+  "test": "dritter Schnitt: Zahl oben statt Frage, dritte Anfangs-Szene (Vergleich mit D und F über Überspring-Quote und Sehdauer)",
+  "variante": "G Teig fließt in die Pfanne zuerst, oben „105 statt 180 / Kalorien pro Pancake“",
+  "video": "testreels2612/BananenPancakes_G.mp4",
+  "zeit": "2026-12-26T14:54:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/BananenPancakes_G.mp4"
+   ],
+   "mediaAltText": [
+    "Turm aus Bananen-Pancakes mit Himbeeren und Honig"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T14:54:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Bananen zu braun? Ab in die Pfanne damit 🥞 1O5 kcal pro Stück statt 18O.\n\nRezept von Fitmitkev 💪\nJe brauner die Banane, desto besser: Dann ist sie so süß, dass der Teig sonst nichts mehr braucht. Nur Banane, Ei und Haferflocken, einmal verrühren und klein und dick ausbacken. 1O5 kcal und 4 g Eiweiß pro Stück mit Himbeeren und Honig statt 18O für einen Pancake mit Butter und Sirup!\n\nZutaten (8 Stück):\n• 2½ Stück Sehr reife Bananen (½ für obendrauf)\n• 3 Stück Eier\n• 5O g Zarte Haferflocken\n• 1 TL Öl\n• 1OO g Himbeeren (TK)\n• 2 TL Honig\n• 1 Prise Zimt\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. 2 Bananen mit einer Gabel fein zerdrücken. Eier, Haferflocken und Zimt unterrühren und den Teig 5 Minuten quellen lassen.\n2. Eine beschichtete Pfanne dünn mit Öl auspinseln und bei mittlerer Hitze heiß werden lassen.\n3. Je 2 Esslöffel Teig hineingeben. Erst wenden, wenn oben kleine Blasen zu sehen sind, dann noch 1–2 Minuten backen. Kleine Pancakes lassen sich am leichtesten wenden.\n4. Mit Bananenscheiben, aufgetauten Himbeeren und Honig servieren.\n\nNährwerte pro Stück: ca. 1O5 kcal | 4 g Eiweiß | 14 g Kohlenhydrate | 4 g Fett\n\nBleib satt! 💪\n\nWas machst du mit braunen Bananen?\n\n#bananenpancakes #pancakes #3zutaten #frühstück #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T099",
+  "rezept": "DoenerBlech",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Soße läuft über das Blech zuerst, oben „Lust auf Döner? / Ab aufs Blech!“",
+  "video": "testreels2612/DoenerBlech_H.mp4",
+  "zeit": "2026-12-26T15:47:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/DoenerBlech_H.mp4"
+   ],
+   "mediaAltText": [
+    "Döner-Kartoffeln vom Blech mit Hähnchen, Salat, Tomaten und Knoblauchsoße"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T15:47:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Döner? Ab aufs Blech 🤗 355 kcal pro Portion statt 9OO.\n\nRezept von Fitmitkev 💪\nAlles, was in einen Döner gehört, nur auf knusprigen Ofenkartoffeln statt im Brot: gewürztes Hähnchen, Salat, Tomate, Zwiebel und eine Knoblauchsoße aus Skyr. Kartoffeln und Fleisch backen auf einem Blech, in der Zeit schneidest du den Rest. 355 kcal und 39 g Eiweiß pro Portion statt 9OO für den Dönerteller mit Pommes!\n\nZutaten (4 Portionen, 1 Backblech):\n• 8OO g Kartoffeln\n• 5OO g Hähnchenbrust\n• 2OO g Skyr\n• 15O g Eisbergsalat\n• 2 Stück Tomaten\n• 1 Stück Rote Zwiebel\n• 2 EL Döner- oder Gyrosgewürz\n• 1 EL Öl, 1 TL Paprikapulver\n• 1 Zehe Knoblauch\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 22O °C Ober-/Unterhitze vorheizen. Die Kartoffeln in 2 cm große Würfel schneiden, mit der Hälfte vom Öl, Paprikapulver und Salz mischen und auf einem Blech mit Backpapier 15 Minuten backen.\n2. Die Hähnchenbrust in dünne Streifen schneiden, mit dem Gewürz und dem restlichen Öl mischen, dazugeben und alles weitere 15 Minuten backen, bis die Kartoffeln goldbraun sind.\n3. Den Skyr mit gepresstem Knoblauch, Salz, Pfeffer und 2–3 EL Wasser glatt rühren. Salat, Tomaten und Zwiebel klein schneiden.\n4. Alles auf dem heißen Blech verteilen und die Soße darübergeben.\n\nNährwerte pro Portion: ca. 355 kcal | 39 g Eiweiß | 38 g Kohlenhydrate | 5 g Fett\n\nBleib satt! 💪\n\nDöner: mit Knoblauchsoße, Kräutersoße oder scharf?\n\n#döner #blechgericht #kartoffeln #ofengericht #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T100",
+  "rezept": "MozzarellaSticks",
+  "test": "dritter Schnitt: Zahl oben statt Frage, dritte Anfangs-Szene (Vergleich mit D und F über Überspring-Quote und Sehdauer)",
+  "variante": "G Rollen in Cornflakes zuerst, oben „100 statt 160 / Kalorien pro Stick“",
+  "video": "testreels2612/MozzarellaSticks_G.mp4",
+  "zeit": "2026-12-26T16:40:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/MozzarellaSticks_G.mp4"
+   ],
+   "mediaAltText": [
+    "Knusprige Mozzarella-Sticks aus dem Ofen mit Tomatendip"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T16:40:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Mozzarella-Sticks ohne Fritteuse 🧀 1OO kcal pro Stick statt 16O.\n\nRezept von Fitmitkev 💪\nMozzarella-Sticks gibt es sonst nur aus der Fritteuse. Mit zerdrückten Cornflakes werden sie im Ofen genauso knusprig, und beim Auseinanderziehen zieht der Käse lange Fäden. Der Snack für den Silvesterabend: 1OO kcal und 7 g Eiweiß pro Stick mit Tomatendip statt 16O aus der Fritteuse!\n\nZutaten (12 Sticks):\n• 3OO g Mozzarella light (am Stück)\n• 2 Stück Eier\n• 4O g Dinkelmehl\n• 8O g Cornflakes\n• 2OO g Passierte Tomaten\n• 1 TL Öl\n• 1 TL Paprikapulver\n• 1 TL Oregano\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Mozzarella trocken tupfen und in 12 Sticks schneiden. Die Cornflakes fein zerdrücken und mit Paprikapulver und Salz mischen.\n2. Die Sticks erst in Mehl, dann in verquirltem Ei und zum Schluss in den Cornflakes wälzen. Ei und Cornflakes wiederholen, damit kein Käse ausläuft.\n3. Mindestens 1 Stunde einfrieren. Das ist der wichtigste Schritt, sonst ist der Käse geschmolzen, bevor die Hülle knusprig ist.\n4. Mit Öl besprühen und bei 22O °C Ober-/Unterhitze 1O Minuten backen. Die passierten Tomaten mit Oregano, Salz und Pfeffer erwärmen und dazu servieren.\n\nNährwerte pro Stick: ca. 1OO kcal | 7 g Eiweiß | 9 g Kohlenhydrate | 4 g Fett\n\nBleib satt! 💪\n\nMozzarella-Sticks: mit Tomatendip oder Knoblauchsoße?\n\n#mozzarellasticks #silvester #fingerfood #käsefäden #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T106",
+  "rezept": "TassenKuchen",
+  "test": "dritter Schnitt: Zahl oben statt Frage, dritte Anfangs-Szene (Vergleich mit D und F über Überspring-Quote und Sehdauer)",
+  "variante": "G Schokolade fällt in den Teig zuerst, oben „335 statt 560 / Kalorien pro Tasse“",
+  "video": "testreels2612/TassenKuchen_G.mp4",
+  "zeit": "2026-12-26T21:40:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/TassenKuchen_G.mp4"
+   ],
+   "mediaAltText": [
+    "Schoko-Tassenkuchen mit flüssigem Kern in einer weißen Tasse"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T21:40:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Kuchen? Ab in die Mikrowelle 😍 335 kcal pro Tasse statt 56O.\n\nRezept von Fitmitkev 💪\nAbends um neun, und auf einmal muss es Schokokuchen sein? Dafür brauchst du keinen Ofen und keine Rührschüssel: Alles direkt in der Tasse verrühren, ein Stück Schokolade in die Mitte drücken und ab in die Mikrowelle. 335 kcal und 2O g Eiweiß für die ganze Tasse statt 56O für ein Schokoküchlein mit Butter und Sahne!\n\nZutaten (1 große Tasse):\n• 25 g Dinkelmehl\n• 1O g Backkakao\n• 15 g Erythrit oder 1O g Zucker\n• 1 Stück Ei\n• 5O g Skyr\n• 15 g Zartbitterschokolade\n• ½ TL Backpulver\n• 2 EL Milch\n• etwas Puderzucker oder Puder-Erythrit\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Mehl, Kakao, Erythrit und Backpulver in einer großen Tasse mischen.\n2. Ei, Skyr und Milch dazugeben und mit einer Gabel glatt rühren. Die Tasse darf höchstens halb voll sein, der Kuchen geht stark auf.\n3. Die Schokolade in die Mitte drücken und mit etwas Teig bedecken.\n4. Bei 8OO Watt 9O Sekunden in die Mikrowelle stellen und 1 Minute ruhen lassen. Mit Puderzucker bestäuben und warm essen.\n\nNährwerte pro Tasse: ca. 335 kcal | 2O g Eiweiß | 27 g Kohlenhydrate | 16 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 1O g): ca. 375 kcal und 37 g Kohlenhydrate pro Tasse.\n\nBleib satt! 💪\n\nTassenkuchen: mit Schokolade oder mit Zimt?\n\n#tassenkuchen #mugcake #schokokuchen #schnellerkuchen #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T107",
+  "rezept": "Mutzen",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Mutzen gehen im Ofen auf zuerst, oben „Lust auf Mutzen? / Ab in den Ofen!“",
+  "video": "testreels2612/Mutzen_H.mp4",
+  "zeit": "2026-12-26T22:10:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/Mutzen_H.mp4"
+   ],
+   "mediaAltText": [
+    "Weiße Schüssel mit Mutzen aus dem Ofen in Zimt und Puder"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T22:10:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Mutzen? Ab in den Ofen 🥰 6O kcal pro Stück statt 12O.\n\nRezept von Fitmitkev 💪\nZu Silvester gehören bei vielen frisch gebackene Mutzen auf den Tisch. Meine kommen aus dem Ofen statt aus dem heißen Fett: fluffig durch Magerquark und noch warm in Zimt gewälzt. Der Teig ist in 5 Minuten gerührt. 6O kcal und 4 g Eiweiß pro Stück statt 12O für die frittierten vom Stand!\n\nZutaten (2O Stück, 1 Backblech):\n• 25O g Magerquark\n• 2 Stück Eier\n• 25O g Dinkelmehl\n• 7O g Erythrit oder 5O g Zucker\n• 2 TL Backpulver\n• 1 TL Zimt\n• 1 TL Vanilleextrakt\n• 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Quark, Eier, 5O g Erythrit, Vanille und Salz glatt rühren, dann Mehl und Backpulver unterrühren.\n2. Mit zwei Teelöffeln 2O kleine Häufchen auf ein Blech mit Backpapier setzen und 12–14 Minuten goldbraun backen (im Airfryer 8–1O Minuten).\n3. 2O g Erythrit fein mahlen, mit dem Zimt mischen und die warmen Mutzen darin wälzen.\n\nNährwerte pro Stück: ca. 6O kcal | 4 g Eiweiß | 9 g Kohlenhydrate | 1 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5O g), statt gemahlenem Erythrit Puderzucker: ca. 7O kcal und 12 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nMutzen oder Quarkbällchen: Was gibt es bei dir zu Silvester?\n\n#mutzen #ohnefritteuse #silvester #quarkteig #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T108",
+  "rezept": "LotusTiramisu",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Lotus-Creme fließt zuerst, oben „Dessert für Silvester? / Einfach schichten!“",
+  "video": "testreels2612/LotusTiramisu_H.mp4",
+  "zeit": "2026-12-26T22:40:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/LotusTiramisu_H.mp4"
+   ],
+   "mediaAltText": [
+    "Lotus-Tiramisu in einer weißen Form mit Karamellguss und Keksen"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T22:40:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Dessert für Silvester? Einfach schichten 😍 195 kcal pro Stück statt 45O.\n\nRezept von Fitmitkev 💪\nFür das Silvester-Dessert muss niemand am Herd stehen: Karamellkekse kurz in Kaffee tauchen, mit dicker Creme schichten und einen Guss aus Lotus-Creme darübergießen. Am besten schon am Tag vorher machen, dann ist es richtig durchgezogen. Mit Quark und Skyr statt Mascarpone und Sahne: 195 kcal und 11 g Eiweiß pro Stück statt 45O!\n\nZutaten (12 Stücke, Form 16 × 24 cm):\n• 29 Stück Karamellkekse (Lotus)\n• 5OO g Magerquark\n• 5OO g Skyr\n• 1OO g Karamellkeks-Creme (Lotus)\n• 6O g Erythrit oder 45 g Zucker\n• 15O ml kalter Kaffee\n• 2 EL Milch (für den Guss)\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Quark, Skyr, 5O g Karamellkeks-Creme und Erythrit glatt rühren.\n2. 12 Kekse kurz in den Kaffee tauchen und in eine Form (16 × 24 cm) legen. Die Hälfte der Creme daraufstreichen. Noch einmal 12 getauchte Kekse und die restliche Creme daraufgeben.\n3. 5O g Karamellkeks-Creme mit der Milch kurz erwärmen, darübergießen und die Form schwenken, bis die Oberfläche glatt ist.\n4. Mit 3 ganzen und 2 zerbröselten Keksen belegen. Mindestens 4 Stunden kalt stellen und in 12 Stücke teilen.\n\nNährwerte pro Stück: ca. 195 kcal | 11 g Eiweiß | 22 g Kohlenhydrate | 7 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 45 g): ca. 21O kcal und 26 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nTiramisu: mit Lotus-Keksen oder klassisch mit Löffelbiskuits?\n\n#lotustiramisu #tiramisu #silvester #ohnebacken #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T109",
+  "rezept": "MilchschnitteBowl",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Creme fällt auf den Biskuit zuerst, oben „Lust auf Milchschnitte? / Ab in die Bowl!“",
+  "video": "testreels2612/MilchschnitteBowl_H.mp4",
+  "zeit": "2026-12-26T23:10:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/MilchschnitteBowl_H.mp4"
+   ],
+   "mediaAltText": [
+    "Milchschnitte-Bowl mit Schoko-Biskuit und Milchcreme in einer weißen Form"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T23:10:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Milchschnitte? Ab in die Bowl 😍 335 kcal für die ganze Bowl statt 47O.\n\nRezept von Fitmitkev 💪\nWie Milchschnitte aus dem Kühlregal, nur mit dem Löffel: unten saftiger Schoko-Biskuit, oben kühle Milchcreme mit einem Hauch Honig. Der Biskuit backt nur 12 Minuten, danach kurz kalt stellen und genießen. 335 kcal und 29 g Eiweiß für die ganze Bowl statt 47O für vier Milchschnitten!\n\nZutaten (1 Bowl, Form 15 × 1O cm):\n• 1 Stück Ei\n• 1O g Backkakao\n• 15 g Dinkelmehl\n• 1O g Erythrit oder 5 g Zucker\n• 13O g Skyr\n• 3O g Frischkäse light\n• 1O g Honig\n• ½ TL Backpulver\n• etwas Vanille\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Ei, Kakao, Mehl, Erythrit, 3O g Skyr und Backpulver glatt rühren, in eine gefettete Form (15 × 1O cm) füllen und 12 Minuten backen.\n2. Den Biskuit vollständig abkühlen lassen.\n3. 1OO g Skyr mit Frischkäse, Honig und Vanille cremig rühren, daraufstreichen, mit etwas Kakao bestäuben und 3O Minuten kalt stellen.\n\nNährwerte für die ganze Bowl: ca. 335 kcal | 29 g Eiweiß | 26 g Kohlenhydrate | 12 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 5 g): ca. 355 kcal und 31 g Kohlenhydrate für die ganze Bowl.\n\nBleib satt! 💪\n\nMilchschnitte: Kennst du sie noch aus der Brotdose?\n\n#milchschnitte #bowl #nurfürdich #dessert #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
+  "id": "T110",
+  "rezept": "WeisserKalterHund",
+  "test": "älteres eigenes Reel, noch nie als Probe-Reel gelaufen: neuer Anfang (Handlung oder Hitze), Frage oben, gekürzte alte Stimme",
+  "variante": "H Himbeeren fallen in die Form zuerst, oben „Kalter Hund in Weiß? / Mit Beeren noch besser!“",
+  "video": "testreels2612/WeisserKalterHund_H.mp4",
+  "zeit": "2026-12-26T23:40:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/WeisserKalterHund_H.mp4"
+   ],
+   "mediaAltText": [
+    "Weißer Kalter Hund mit Himbeeren, eine Scheibe auf einem Holzbrett"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-26T23:40:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Kalter Hund in Weiß? Mit Beeren noch besser 😍 135 kcal pro Scheibe statt 33O.\n\nRezept von Fitmitkev 💪\nKalter Hund mal ganz in Weiß: Butterkekse, eine Creme aus Skyr, Frischkäse und weißer Schokolade und dazwischen Himbeeren. Ohne Backen und ohne Kokosfett, einfach schichten und über Nacht kalt stellen. Das macht ihn zum perfekten Kuchen für Gäste. 135 kcal und 5 g Eiweiß pro Scheibe statt 33O für eine Scheibe vom Original!\n\nZutaten (14 Scheiben, Kastenform 25 cm):\n• 4O Stück Butterkekse (ca. 22O g)\n• 25O g Skyr\n• 15O g Frischkäse light\n• 8O g Weiße Schokolade\n• 4O g Erythrit oder 3O g Zucker\n• 15O g Himbeeren (frisch oder TK)\n• 5O ml Milch (1,5 %)\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die weiße Schokolade mit der Milch über dem Wasserbad schmelzen. Skyr, Frischkäse und Erythrit glatt rühren und die Schokomilch zügig unterrühren.\n2. Eine Kastenform (25 cm) mit Frischhaltefolie auslegen. Abwechselnd Butterkekse, eine dünne Schicht Creme und Himbeeren einschichten, mit Creme abschließen und ein paar Himbeeren obenauf setzen.\n3. Mindestens 4 Stunden, am besten über Nacht, kalt stellen, stürzen und in 14 Scheiben schneiden.\n\nNährwerte pro Scheibe: ca. 135 kcal | 5 g Eiweiß | 16 g Kohlenhydrate | 5 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 3O g): ca. 14O kcal und 18 g Kohlenhydrate pro Scheibe.\n\nBleib satt! 💪\n\nKalter Hund: klassisch mit Schoko oder ganz in Weiß?\n\n#kalterhund #ohnebacken #himbeeren #kekskuchen #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ }
+]

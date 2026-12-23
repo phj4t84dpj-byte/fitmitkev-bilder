@@ -57,7 +57,8 @@ for j in json.load(open("plan_sammel.json")):
         h = np.sqrt((y[:len(y) // 441 * 441].reshape(-1, 441) ** 2).mean(1)); laut = float(np.sqrt((h[h > h.max() * 0.1] ** 2).mean())); y *= 0.10 / max(laut, 1e-4)       # alle Sätze gleich laut
         print(f"  {k['gericht']} {a:.2f}–{b:.2f} s ({b - a:.2f} s) „{k['anzeige']}“, Pause {k['pause']}", flush=True); teile += [y, np.zeros(int(k["pause"] * SR), np.float32)]
     z = np.clip(np.concatenate(teile), -0.98, 0.98); o = wave.open("sammel.wav", "wb"); o.setnchannels(1); o.setsampwidth(2); o.setframerate(SR); o.writeframes((z * 32767).astype(np.int16).tobytes()); o.close()
-    print(f"===== {j['name']}: Tonspur {len(z) / SR:.2f} s", flush=True)
-    job = {k: v for k, v in j.items() if k != "schnipsel"}; job["voice"] = os.path.abspath("sammel.wav"); env = {k: v for k, v in os.environ.items() if k not in ("PLAN", "STIMMEN", "NAMEN")}; env["JOBS"] = json.dumps([job], ensure_ascii=False)
+    if j.get("tempo"): os.replace("sammel.wav", "s0.wav"); subprocess.run([FF, "-y", "-loglevel", "error", "-i", "s0.wav", "-af", f"atempo={float(j['tempo']):.4f}", "-ar", str(SR), "-c:a", "pcm_s16le", "sammel.wav"], check=True)
+    print(f"===== {j['name']}: Tonspur {len(z) / SR / float(j.get('tempo', 1)):.2f} s", flush=True)
+    job = {k: v for k, v in j.items() if k not in ("schnipsel", "tempo")}; job["voice"] = os.path.abspath("sammel.wav"); env = {k: v for k, v in os.environ.items() if k not in ("PLAN", "STIMMEN", "NAMEN")}; env["JOBS"] = json.dumps([job], ensure_ascii=False)
     r = subprocess.run([sys.executable, "fassungen.py"], env=env)
     if r.returncode: raise SystemExit(r.returncode)
