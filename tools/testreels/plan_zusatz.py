@@ -73,7 +73,7 @@ G = {
  # 0 Bananen zu braun? 3 Ab in die Pfanne. 7 Zerdrücken, 8 Eier und Haferflocken dazu, 12 klein und 14 dick ausbacken. 16 Himbeeren und Honig drauf. 20 Ein Pancake hat 23 nur 105 Kalorien.
  # Rohvideo: 8,95–9,2 s Überblendung (doppelte Kelle), 1,35–1,9 s durchsichtiger Pfannenwender, 13,6–13,9 s springt das Stück heraus → aussparen
  "BananenPancakes": ("2612", "105 statt 180|Kalorien pro Pancake", "105", "Teig fließt in die Pfanne",
-  [s(7.7, 8.93, d=1.30), s(9.24, 10.1, 3), s(0.05, 1.32, 7), s(3.6, 4.9, 8), s(5.0, 7.4, 12), s(7.9, 8.93, 14, "ganz", NAH), s(0.7, 1.32, d=0.5, crop=NAH), s(1.95, 2.47, 16, "ganz", NAH), s(10.3, 12.45, 22), s(12.55, 13.5, d=1.0), s(13.95, 14.97, ENDE)]),
+  [s(7.7, 8.93, d=1.30), s(9.24, 10.1, 3), s(0.05, 1.32, 7), s(3.6, 4.9, 8), s(5.0, 7.4, 12), s(7.9, 8.93, 14, "ganz", NAH), s(0.7, 1.32, d=0.5, crop=NAH), s(1.95, 2.47, 16, "ganz", NAH), s(10.3, 12.45, 23), s(12.5, 13.62, d=1.3), s(13.95, 14.97, ENDE)]),
  # 0 Mozzarella-Sticks ohne Fritteuse. 3 Käse in Streifen schneiden, 7 erst in Ei, 10 dann in Cornflakes wälzen. 14 Einfrieren und 16 knusprig backen. 18 Ein Stick hat 21 nur 100 Kalorien.
  "MozzarellaSticks": ("2612", "100 statt 160|Kalorien pro Stick", "100", "Rollen in Cornflakes",
   [s(7.55, 9.85, 3), s(2.6, 4.9, 7), s(5.9, 7.4, 10), s(8.2, 9.85, 14, "ganz", NAH), s(0.05, 2.45, 18), s(10.1, 12.0, 21), s(12.35, 14.97, ENDE)]),
