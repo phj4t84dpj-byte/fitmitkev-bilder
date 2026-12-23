@@ -101,7 +101,7 @@ S = {
   schnipsel=[("KartoffelsalatAuflauf", 0, 5, "Kartoffelsalat übrig? Ab in den Ofen.", 0.55), ("KlossteigGnocchi", 0, 4, "Kloßteig übrig? Mach Gnocchi draus.", 0.28), ("ToastMuffins", 0, 4, "Toast übrig? Ab ins Muffinblech.", 0.28),
              ("BananenPancakes", 0, 6, "Bananen zu braun? Ab in die Pfanne.", 0.28), ("PlaetzchenCrumble", 0, 5, "Plätzchen übrig? Ab auf die Beeren.", 0.0)],
   # 0 Kartoffelsalat 1 übrig? 2 Ab 3 in 4 den 5 Ofen. 6 Kloßteig 7 übrig? 8 Mach 9 Gnocchi 10 draus. 11 Toast 12 übrig? 13 Ab 14 ins 15 Muffinblech. 16 Bananen 17 zu 18 braun? 19 Ab 20 in 21 die 22 Pfanne. 23 Plätzchen 24 übrig? 25 Ab 26 auf 27 die 28 Beeren.
-  teile=[s(0.1, 2.4, 3), s(12.35, 14.6, 6), s(17.6, 19.9, 8), s(15.1, 17.35, 11), s(30.1, 32.4, 13), s(42.7, 44.9, 16), s(48.1, 49.9, 19), s(45.3, 47.4, 23), s(60.4, 62.1, 25), s(66.2, 67.95, 28), s(70.3, 72.6, ENDE)],
+  teile=[s(0.1, 2.4, 3), s(12.35, 14.6, 6), s(17.6, 19.9, 8), s(15.1, 17.35, 11), s(30.1, 32.4, 13), s(42.7, 44.9, 16), s(48.1, 49.9, 19), s(45.22, 46.36, 23), s(60.4, 62.1, 25), s(66.2, 67.95, 28), s(70.3, 72.6, ENDE)],
   tafeln=[("Kartoffelsalat-Auflauf|445 kcal", "445", 3, 6), ("Gnocchi aus Kloßteig|435 kcal", "435", 6, 11), ("Toast-Muffins|210 kcal", "210", 11, 16), ("Bananen-Pancakes|105 kcal", "105", 16, 23), ("Plätzchen-Crumble|315 kcal", "315", 23, None)])}
 def texte(d=None):
     return json.load(open(HIER + ("/tr_zusatz_texte.json" if d is None else f"/tr{d}_texte.json"), encoding="utf-8"))
