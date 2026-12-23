@@ -36,6 +36,7 @@
 # Seit 23.12.2026, 16 Uhr (Kev: „sieht sowas von ai slop fake aus“): Schnelle Szenen (Rühren, Wälzen, Streuen, Gabeln) werden nie mehr mit errechneten Zwischenbildern gedehnt, dabei reißen Löffel und Essen auf.
 #   Jede Szene wird vorher gemessen (bewegung). Fehlt einer schnellen Szene Material, bekommt die Nachbarszene bis zu 0,45 s ab; was dann noch fehlt, wird ohne Zwischenbilder gedehnt (Hinweis im Log → längeren Ausschnitt wählen).
 #   Im Teil geht auch "flink": true/false, um die Messung zu überstimmen. AUSGLEICH=0 (env) schaltet das Verschieben ab.
+#   Texttafeln (Sammel-Reels) wandern mit dem verschobenen Schnitt mit.
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
 import os, re, json, subprocess, requests, sys, time
 from PIL import Image, ImageDraw, ImageFont
@@ -71,6 +72,10 @@ def laut(p, a, b):
     r = subprocess.run([FF, "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", p, "-vn", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
     m = re.search(r"mean_volume: (-?[\d.]+)", r); return float(m.group(1)) if m else -99.0
 TON_LAENGE = 0.0
+SCHNITTE = []      # (geplante, verschobene) Schnittzeiten der letzten Fassung
+def am_schnitt(t):
+    """Texttafel genau am Schnitt wechseln, auch wenn er verschoben wurde (sonst steht der alte Gerichtsname noch über dem neuen Bild)."""
+    g0, g = min(SCHNITTE, key=lambda x: abs(x[0] - t), default=(9e9, 0.0)); return g if abs(g0 - t) < 0.3 else t
 def ton_schneiden(ein, teile, tempo, aus):
     """Aus einem fertigen Ton (Stimme + Musik) nur bestimmte Abschnitte nehmen, mit kurzen Übergängen, dazu Tempo und weicher Schluss."""
     f = [f"[0:a]{AF},atrim=start={a:.3f}:end={b:.3f},asetpts=N/SR/TB[t{i}]" for i, (a, b) in enumerate(teile)]; akt = "[t0]"
@@ -128,7 +133,9 @@ def plan(teile, worte, stimm_ende, roh="roh.mp4"):
         if m < 1.0 and r < 8: still.add(n)      # Standbild-artig: verträgt starke Zeitlupe
         if p.get("flink") is not None: flink.append(bool(p["flink"])); continue
         flink.append(m > 12 or r > 28); print(f"  Szene {n}: Bewegung {m:.1f}, Rest {r:.0f} → {'schnell' if flink[-1] else 'ruhig'}", flush=True)
+    global SCHNITTE; G0 = list(G)
     if os.environ.get("AUSGLEICH", "1") != "0": G = ausgleich(teile, G, flink, float(os.environ.get("AUSGLEICH", "0.45")), still)
+    SCHNITTE = list(zip(G0, G))
     for n, p in enumerate(teile):
         a, b = map(float, p["q"]); L = b - a; t, ende = G[n], G[n + 1]; D = ende - t
         if D < 0.35: print(f"  FEHLER Teil {n}: nur {D:.2f} s"); raise SystemExit(1)
@@ -245,7 +252,7 @@ if __name__ == "__main__":
                 if spez.get("tafeln"):
                     L = [dict(text=spez["hook"], von=0, bis=hd, gelb=spez.get("hook_gelb"))] if spez.get("hook") else []
                     for x in spez["tafeln"]:
-                        a = worte[x["von"]]["s"] - 0.05; b = dv if x.get("bis") is None else worte[x["bis"]]["s"] - 0.12
+                        a = am_schnitt(worte[x["von"]]["s"] - VOR); b = dv if x.get("bis") is None else am_schnitt(worte[x["bis"]]["s"] - VOR) - 0.02
                         a = max(a, L[-1]["bis"] + 0.02) if L else max(0.0, a); L.append(dict(x, von=round(a, 2), bis=round(b, 2)))
                     print("  Tafeln:", " · ".join(f"{x['text']} {x['von']:.2f}–{x['bis']:.2f}" for x in L), flush=True); tafeln("ut.mp4", L, aus, "font.ttf")
                 elif spez.get("hook"): hook("ut.mp4", spez["hook"], aus, "font.ttf", hd, spez.get("hook_gelb"))
