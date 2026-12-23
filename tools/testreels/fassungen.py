@@ -1,5 +1,5 @@
 # /// script
-# dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow", "numpy", "num2words",
+# dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow", "numpy", "num2words", "opencv-python-headless",
 #                 "torch==2.5.1", "torchaudio==2.5.1"]
 # [[tool.uv.index]]
 # name = "pytorch-cpu"
@@ -27,12 +27,15 @@
 #   Ist der Ausschnitt zu kurz, wird er gedehnt (Zwischenbilder); über 1,4-fach gibt es eine Warnung.
 # Kürzer: env PLAN = "tools/testreels/plan_2212.json" (liegt im Repo, voice leer) und STIMMEN = {"Zimtschnecken": "https://…mp3"} statt JOBS.
 # env RAW = Basis der Repo-Dateien (mit Commit), MUSIK = Musik-Datei, VOR = Schnitt so viele s vor dem Wort (0.10), NACH = Nachlauf (1.5)
-# env NUR = z. B. "A,D" (nur diese Fassungen), DRY = 1 (nichts hochladen, "roh"/"voice" dürfen lokale Dateien sein, "worte" ersetzt die Ausrichtung)
+# env NUR_PLAN = 1: nur messen und die Zeiten je Szene ausgeben, nichts rendern (schnelle Probe).  env NUR = z. B. "A,D" (nur diese Fassungen), DRY = 1 (nichts hochladen, "roh"/"voice" dürfen lokale Dateien sein, "worte" ersetzt die Ausrichtung)
 # Nachträglich eine weitere Fassung (seit 22.12.2026 abends): statt "voice" im Job "ton_aus": Link zu einer fertigen Stimm-Fassung desselben Rezepts. Ton (Stimme + Musik) wird unverändert übernommen,
 #   die Wortzeiten werden daran gemessen; "bogen_name": anderer Name für die beiden Bögen, damit die ersten nicht überschrieben werden.
 # Seit 23.12.2026 (ältere fertige Reels neu schneiden, 0 Credits): "ton_teile": [[von, bis], …] nimmt nur diese Abschnitte aus "ton_aus" (z. B. ohne „Rezept im ersten Kommentar“), "ton_tempo": 1.06 macht ihn etwas schneller;
 #   der Schluss wird weich ausgeblendet. In den Teilen: "bis": "schluss" = bis der Ton zu Ende ist, "zeit": 9.5 = bis zu dieser Sekunde. Rohvideos ohne Ton gehen jetzt auch in einer Liste ("roh_laenge" gilt für alle).
 #   "tafeln": [{"text": "Kloß-Waffeln|140 kcal", "gelb": "140", "von": Wort, "bis": Wort}] = Texttafeln nach dem Hook (Sammel-Reels), "von"/"bis" sind Wort-Nummern, ohne "bis" bis zum Ende.
+# Seit 23.12.2026, 16 Uhr (Kev: „sieht sowas von ai slop fake aus“): Schnelle Szenen (Rühren, Wälzen, Streuen, Gabeln) werden nie mehr mit errechneten Zwischenbildern gedehnt, dabei reißen Löffel und Essen auf.
+#   Jede Szene wird vorher gemessen (bewegung). Fehlt einer schnellen Szene Material, bekommt die Nachbarszene bis zu 0,45 s ab; was dann noch fehlt, wird ohne Zwischenbilder gedehnt (Hinweis im Log → längeren Ausschnitt wählen).
+#   Im Teil geht auch "flink": true/false, um die Messung zu überstimmen. AUSGLEICH=0 (env) schaltet das Verschieben ab.
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
 import os, re, json, subprocess, requests, sys, time
 from PIL import Image, ImageDraw, ImageFont
@@ -74,18 +77,59 @@ def ton_schneiden(ein, teile, tempo, aus):
     for i in range(1, len(teile)): f.append(f"{akt}[t{i}]acrossfade=d=0.06:c1=tri:c2=tri[x{i}]"); akt = f"[x{i}]"
     L = (sum(b - a for a, b in teile) - 0.06 * (len(teile) - 1)) / tempo
     f.append(f"{akt}atempo={tempo:.4f},afade=t=out:st={L - 0.9:.3f}:d=0.9[a]"); ff("-i", ein, "-filter_complex", ";".join(f), "-map", "[a]", "-ar", "44100", "-ac", "2", aus); return L
-def plan(teile, worte, stimm_ende):
-    """Aus Wort-Ankern feste Dauern machen → [(a, b, dauer, crop)]"""
-    t, out = 0.0, []
+def bewegung(datei, a, b, box=None):
+    """Wie schnell bewegt sich etwas? → (Weg der schnellsten 3 % der Bildpunkte je Bild bei 180 Punkten Breite, Rest nach der Vorhersage, Szenenwechsel). Ruhig: Gießen, Ofen. Schnell: Rühren, Wälzen, Streuen.
+    Szenenwechsel = Bildnummern im Ausschnitt, ab denen schon die nächste Szene des Rohvideos zu sehen ist (sonst blitzt sie am Schnitt kurz auf)."""
+    import numpy as np, cv2
+    c = "" if not box else f",crop=iw*{box[2] - box[0]}:ih*{box[3] - box[1]}:iw*{box[0]}:ih*{box[1]}"
+    x = subprocess.run([FF, "-loglevel", "error", "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", datei, "-vf", f"setpts=PTS-STARTPTS{c},scale=180:320,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+    F = np.frombuffer(x, np.uint8).reshape(-1, 320, 180); M, R = [0.0], [0.0]; gx, gy = np.meshgrid(np.arange(180, dtype=np.float32), np.arange(320, dtype=np.float32))
+    for u, v in zip(F, F[1:]):
+        f = cv2.calcOpticalFlowFarneback(v, u, None, 0.5, 4, 21, 3, 5, 1.2, 0); M.append(np.percentile(np.hypot(f[..., 0], f[..., 1]), 97))
+        w = cv2.remap(u, gx + f[..., 0], gy + f[..., 1], cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE); R.append(np.percentile(np.abs(w.astype(np.int16) - v.astype(np.int16)), 97))
+    d = np.array([0.0] + [float(np.abs(u.astype(np.int16) - v.astype(np.int16)).mean()) for u, v in zip(F, F[1:])]); ruhe = float(np.median(d[1:])) if len(d) > 1 else 0.0
+    return float(np.percentile(M, 85)), float(np.percentile(R, 85)), [i for i, x in enumerate(d) if x > 22 and x > 4 * ruhe]
+def ausgleich(teile, G, flink, weit=0.45):
+    """Schnelle Szenen nicht dehnen: lieber die Schnittstellen verschieben (höchstens „weit“ Sekunden), wenn eine Nachbarszene noch Material hat. Kleinste Summe aus Dehnung (schnelle Szenen zählen viel) und Verschiebung."""
+    L = [float(p["q"][1]) - float(p["q"][0]) for p in teile]; G0 = list(G); lang = [l / (0.97 if f else 0.80) for l, f in zip(L, flink)]; kurz = [min(0.45, G0[i + 1] - G0[i]) for i in range(len(L))]
+    def kosten(i, x):           # nur die beiden Szenen an der Schnittstelle i
+        k = 0.5 * (x - G0[i]) ** 2
+        for n, D in ((i - 1, x - G[i - 1]), (i, G[i + 1] - x)): k += (40 if flink[n] else 10) * max(0.0, D - lang[n]) ** 2 + 400 * max(0.0, kurz[n] - D) ** 2
+        return k
+    for schritt in (0.04, 0.02, 0.01):
+        for _ in range(400):
+            ruhig = True
+            for i in range(1, len(G) - 1):
+                x = min((G[i] - schritt, G[i], G[i] + schritt), key=lambda x: (kosten(i, x) if abs(x - G0[i]) <= weit else 1e9, abs(x - G[i])))
+                if x != G[i] and kosten(i, x) < kosten(i, G[i]) - 1e-7: G[i] = x; ruhig = False
+            if ruhig: break
+    v = [f"{i}: {G0[i]:.2f}→{G[i]:.2f}" for i in range(1, len(G) - 1) if abs(G[i] - G0[i]) > 0.02]
+    if v: print("  Schnitte verschoben (schnelle Szenen nicht dehnen):", " · ".join(v), flush=True)
+    return G
+def plan(teile, worte, stimm_ende, roh="roh.mp4"):
+    """Aus Wort-Ankern feste Dauern machen → [(a, b, dauer, crop, schnell)]"""
+    G, out, flink = [0.0], [], []; teile = [dict(p, q=list(map(float, p["q"]))) for p in teile]; takt = info(roh)[2] if os.path.exists(roh) else 24.0
     for n, p in enumerate(teile):
-        a, b = map(float, p["q"]); L = b - a
+        a, b = map(float, p["q"]); t = G[-1]
         if p.get("d") is not None: ende = t + float(p["d"])
         elif p.get("zeit") is not None: ende = float(p["zeit"])
         elif p.get("bis") == "schluss": ende = TON_LAENGE
         elif p.get("bis") == "ende": ende = stimm_ende + NACH
         elif p.get("bis") is not None: ende = worte[int(p["bis"])]["s"] - VOR
-        else: ende = t + L
-        D = ende - t
+        else: ende = t + b - a
+        G.append(ende)
+        try: m, r, wechsel = bewegung(roh, a, b, p.get("crop"))
+        except Exception as e: print("  Messung geht nicht:", str(e)[:120], flush=True); m, r, wechsel = 99.0, 99.0, []
+        for i in wechsel:       # fremde Bilder am Rand abschneiden
+            if i / takt < 0.25: p["q"][0] = round(a + (i + 0.5) / takt, 3)
+            elif (b - a) - i / takt < 0.25: p["q"][1] = round(a + (i - 0.5) / takt, 3)
+            print(f"  Szene {n}: Szenenwechsel im Rohvideo bei {a + i / takt:.2f} s → Ausschnitt {p['q'][0]:.2f}–{p['q'][1]:.2f}", flush=True)
+        if wechsel and p["q"] != [a, b]: m, r, _ = bewegung(roh, *p["q"], p.get("crop"))
+        if p.get("flink") is not None: flink.append(bool(p["flink"])); continue
+        flink.append(m > 12 or r > 28); print(f"  Szene {n}: Bewegung {m:.1f}, Rest {r:.0f} → {'schnell' if flink[-1] else 'ruhig'}", flush=True)
+    if os.environ.get("AUSGLEICH", "1") != "0": G = ausgleich(teile, G, flink, float(os.environ.get("AUSGLEICH", "0.45")))
+    for n, p in enumerate(teile):
+        a, b = map(float, p["q"]); L = b - a; t, ende = G[n], G[n + 1]; D = ende - t
         if D < 0.35: print(f"  FEHLER Teil {n}: nur {D:.2f} s"); raise SystemExit(1)
         halt = p.get("halt", "anfang")
         if D < L:
@@ -95,19 +139,20 @@ def plan(teile, worte, stimm_ende):
             else: b = a + D
         f = D / (b - a)
         if f > 1.4: print(f"  WARNUNG Teil {n}: {f:.2f}-fach gedehnt")
-        print(f"  Teil {n}: {a:5.2f}–{b:5.2f} → {t:5.2f}–{ende:5.2f} ({D:.2f} s, Tempo {1 / f:.2f})" + (f" Ausschnitt {p['crop']}" if p.get("crop") else ""), flush=True)
-        out.append((a, b, D, p.get("crop"))); t = ende
-    return out, t
+        if flink[n] and f > 1.08: print(f"  HINWEIS Teil {n}: schnelle Szene {f:.2f}-fach gedehnt (ohne Zwischenbilder, kann ruckeln) → längeren Ausschnitt wählen")
+        print(f"  Teil {n}: {a:5.2f}–{b:5.2f} → {t:5.2f}–{ende:5.2f} ({D:.2f} s, Tempo {1 / f:.2f}{', schnell' if flink[n] else ''})" + (f" Ausschnitt {p['crop']}" if p.get("crop") else ""), flush=True)
+        out.append((a, b, D, p.get("crop"), flink[n]))
+    return out, G[-1]
 def bildschnitt(teile, W, H, fps, aus):
     filt, namen = [], []
-    for i, (a, b, D, box) in enumerate(teile):
+    for i, (a, b, D, box, flink) in enumerate(teile):
         f = D / (b - a); k = f"[0:v]trim=start={a:.3f}:end={b:.3f},setpts=(PTS-STARTPTS)*{f:.5f}"
         if box:
             x0, y0, x1, y1 = box
             if abs((x1 - x0) - (y1 - y0)) > 0.011: print("Ausschnitt muss das Seitenverhältnis behalten:", box); raise SystemExit(1)
             cw, ch = int(W * (x1 - x0)) // 2 * 2, int(H * (y1 - y0)) // 2 * 2
             k += f",crop={cw}:{ch}:{int(W * x0)}:{int(H * y0)},scale={W}:{H}:flags=lanczos"
-        if f > 1.05: k += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        if f > 1.05 and not flink: k += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
         n = round(D * fps); k += f",fps={fps:g},tpad=stop_mode=clone:stop_duration=0.5,trim=end_frame={n},setpts=N/({fps:g}*TB),setsar=1,format=yuv420p[v{i}]"
         filt.append(k); namen.append(f"[v{i}]")
     filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0[v]")
@@ -121,7 +166,7 @@ def ton_stimme(dv, aus):
     ff("-i", "schnitt.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", aus)
 def ton_asmr(teile, dv, aus):
     filt, namen = [], []
-    for i, (a, b, D, _) in enumerate(teile):
+    for i, (a, b, D, *_) in enumerate(teile):
         tempo = (b - a) / D
         filt.append(f"[0:a]{AF},atrim=start={a:.3f}:end={b:.3f},asetpts=N/SR/TB,atempo={tempo:.4f},apad,atrim=0:{D:.3f},afade=t=in:d=0.04,afade=t=out:st={D - 0.06:.3f}:d=0.06[a{i}]"); namen.append(f"[a{i}]")
     filt.append("".join(namen) + f"concat=n={len(namen)}:v=0:a=1,highpass=f=60,acompressor=threshold=-24dB:ratio=2.5:attack=5:release=80,volume=1.4,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB[a]")
@@ -184,6 +229,7 @@ if __name__ == "__main__":
         for fa, spez in j["fassungen"].items():
             if nur and fa not in nur: continue
             print(f"--- {n} {fa}", flush=True); teile, dv = plan(spez["teile"], worte, ende); dv = round(dv * fps) / fps
+            if os.environ.get("NUR_PLAN"): continue
             bildschnitt(teile, W, H, fps, "schnitt.mp4"); d2 = info("schnitt.mp4")[0]; dv = min(dv, d2); aus = f"{n}_{fa}.mp4"
             if spez.get("asmr"):
                 if not ton: print("FEHLER: Rohvideo ohne Ton"); raise SystemExit(1)
@@ -209,6 +255,7 @@ if __name__ == "__main__":
             hoch(aus, f"{j['ziel']}/{aus}")
             z = [0.15, 1.0] + [1.0 + (d3 - 1.6) * i / 5 for i in range(1, 6)]; kev.append((f"{fa} · {spez.get('art') or ART.get(fa, '')} · {d3:.0f} s".replace(".", ","), bilder(aus, z, 270)))
             pruef.append((f"{fa}  {d3:.2f} s", bilder(aus, [min(d3 - 0.06, 0.05 + 0.5 * i) for i in range(int(d3 / 0.5) + 1)], 150)))
+        if os.environ.get("NUR_PLAN"): print("OK", n, "(nur Plan)", flush=True); continue
         if nur: print("OK", n, "(nur", ",".join(nur) + ", Bögen unverändert)", flush=True); continue
         bn = j.get("bogen_name", n)
         bogen(kev, "bogen.jpg", j.get("titel") or n, 270, 26); hoch("bogen.jpg", f"{j['ziel']}/{bn}_bogen.jpg")

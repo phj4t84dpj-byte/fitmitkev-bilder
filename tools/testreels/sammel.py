@@ -1,5 +1,5 @@
 # /// script
-# dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow", "numpy", "num2words",
+# dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow", "numpy", "num2words", "opencv-python-headless",
 #                 "torch==2.5.1", "torchaudio==2.5.1"]
 # [[tool.uv.index]]
 # name = "pytorch-cpu"
