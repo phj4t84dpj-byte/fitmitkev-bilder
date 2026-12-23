@@ -14,6 +14,7 @@ def s(a, b, bis=None, halt="ganz", crop=None, d=None):
     return p
 E, ENDE = "ende", "ende"
 NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
+# Spaghetti-Pizza schneiden erst ab 10,85 s (davor ist oben am Messer eine Fingerspitze zu sehen).
 # Sprecher (Wort-Nummern):
 #   Puffer    0 Kartoffelpuffer ohne Fettspritzer. 3 Kartoffeln reiben, 5 Ei und Haferflocken dazu, 9 ab ins Waffeleisen. 12 Außen knusprig, 14 innen weich, 16 dazu Apfelmus. 18 Eine Waffel hat 21 nur 140 Kalorien.
 #   Püree     0 Püree übrig? 2 Ei und Mehl dazu, 6 Mozzarella in die Mitte, 10 ab in die Pfanne. 14 Außen knusprig, 16 innen 17 zieht der Käse Fäden. 21 Ein Taler hat 24 nur 120 Kalorien.
@@ -34,8 +35,8 @@ P = {
   "D": [s(0.05, 1.9, 2), s(12.5, 13.9, 8), s(1.3, 2.45, 10, "ganz", NAH), s(2.6, 4.9, 12), s(5.6, 7.45, 14), s(7.6, 9.9, 16), s(10.3, 12.35, 24), s(12.55, 14.95, ENDE)],
   "F": [s(12.5, 14.95, 2), s(0.05, 2.45, 10), s(2.6, 4.9, 12), s(5.6, 7.45, 14), s(7.6, 9.9, 16), s(10.3, 12.35, 24), s(12.5, 14.95, ENDE, "ganz", NAH)]},
  "NudelPizza": {
-  "D": [s(0.05, 2.45, 5), s(2.55, 4.95, 11), s(5.05, 7.3, 18), s(7.6, 8.9, 19), s(9.0, 10.15, 22), s(10.3, 11.9, 25), s(12.2, 14.95, ENDE)],
-  "F": [s(13.0, 14.95, 5), s(2.55, 4.95, 11), s(5.05, 7.3, 18), s(7.6, 8.9, 19), s(9.0, 10.15, 22), s(0.4, 2.45, 25), s(10.3, 11.9, 27), s(12.1, 14.95, ENDE, "ganz", NAH)]},
+  "D": [s(0.05, 2.45, 5), s(2.55, 4.95, 11), s(5.05, 7.3, 18), s(7.6, 8.9, 19), s(9.0, 10.15, 22), s(10.85, 11.9, 25), s(12.2, 14.95, ENDE)],
+  "F": [s(13.0, 14.95, 5), s(2.55, 4.95, 11), s(5.05, 7.3, 18), s(7.6, 8.9, 19), s(9.0, 10.15, 22), s(0.4, 2.45, 25), s(10.85, 11.9, 27), s(12.1, 14.95, ENDE, "ganz", NAH)]},
  "FondueBrot": {
   "D": [s(0.05, 2.45, 3), s(3.3, 5.1, 5), s(5.3, 7.6, 10), s(7.9, 10.0, 13), s(1.0, 2.45, 17, "ganz", NAH), s(10.3, 12.35, 20), s(8.4, 9.4, 23, E, NAH), s(12.5, 14.95, ENDE)],
   "F": [s(12.5, 14.95, 3), s(3.3, 5.1, 5), s(5.3, 7.6, 10), s(7.9, 10.0, 13), s(0.05, 2.45, 17), s(10.3, 12.35, 20), s(8.4, 9.4, 23, E, NAH), s(12.55, 14.97, ENDE, "ganz", NAH)]},
