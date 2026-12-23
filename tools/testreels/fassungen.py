@@ -263,7 +263,7 @@ if __name__ == "__main__":
             hoch(aus, f"{j['ziel']}/{aus}")
             z = [0.15, 1.0] + [1.0 + (d3 - 1.6) * i / 5 for i in range(1, 6)]
             for i, x in enumerate(z[2:], 2):      # nicht genau auf einen Schnitt: sonst steht auf dem Bogen der alte Untertitel unter dem neuen Bild
-                von = max([g for _, g in SCHNITTE if g <= x] or [0.0]); bis = min([g for _, g in SCHNITTE if g > x] or [d3])
+                von = max([g for _, g in SCHNITTE if g <= x + 0.08] or [0.0]); bis = min([g for _, g in SCHNITTE if g > x + 0.08] or [d3])
                 if x - von < 0.3 and bis - von > 0.5: z[i] = von + min(0.45, 0.6 * (bis - von))
             kev.append((f"{fa} · {spez.get('art') or ART.get(fa, '')} · {d3:.0f} s".replace(".", ","), bilder(aus, z, 270)))
             pruef.append((f"{fa}  {d3:.2f} s", bilder(aus, [min(d3 - 0.06, 0.05 + 0.5 * i) for i in range(int(d3 / 0.5) + 1)], 150)))
