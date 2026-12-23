@@ -81,7 +81,7 @@ R['MilchreisKuchen']=dict(key='MilchreisKuchen',titel='Milchreiskuchen mit Zimt'
             'Skyr, Eier und 90 g Erythrit glatt rühren, den Milchreis unterheben und in die Form füllen.',
             '45 Minuten goldbraun backen und in der Form auskühlen lassen, dann wird er schnittfest. Zimt mit 10 g Erythrit mischen, darüberstreuen und in 12 Stücke schneiden.'],
   hook='Milchreis als Kuchen? Ja, das geht 😍',frage='Milchreis: mit Zimt oder mit Kirschen?',igtags='#milchreis #milchreiskuchen #zimt #kindheit #fitmitkev',
-  sprecher='Milchreis als Kuchen? Ja, das geht. Milchreis kochen, mit Skyr und Ei verrühren, ab in die Form. Goldbraun backen, Zimt drüber. Ein Stück hat nur {k} Kalorien.')
+  sprecher='Milchreis als Kuchen? Ja, das geht. Milchreis kochen, mit Skyr und Eiern verrühren, ab in die Form. Goldbraun backen, Zimt drüber. Ein Stück hat nur {k} Kalorien.')
 R['BratenBurger']=dict(key='BratenBurger',titel='Braten-Burger mit Rotkohl',portion='pro Burger',anzahl=4,vs=750,menge='4 Burger',
   zutaten=[Z('4 Stück','Burgerbrötchen (à 70 g)','','burgerbroetchen',280),Z('400 g','Braten vom Vortag (mager)','','braten',400),Z('240 g','Rotkohl (gekocht)','','rotkohl',240),Z('160 g','Skyr','','skyr',160),Z('40 g','Senf','','senf',40),Z('120 ml','Bratensoße','','bratensosse',120)],
   ex=['1 TL Honig','Salz, Pfeffer'],exnut=[[21,0,5,0]],

@@ -21,7 +21,7 @@ NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
 #   Nudel     0 Nudeln übrig? 2 Mach Pizza draus. 5 Spaghetti mit Ei und Käse mischen, 11 ab in die Pfanne und knusprig braten. 18 Tomatensoße, 19 Schinken, Käse drauf. 22 Ein Stück hat 25 nur 325 27 Kalorien.
 #   Fondue    0 Käsefondue ohne Topf. 3 Brot aushöhlen, 5 Frischkäse, Käse und Milch verrühren, 10 hinein damit und 13 ab in den Ofen. 17 Brotwürfel eintunken, fertig. 20 Eine Portion hat 23 nur 305 Kalorien.
 #   Stollen   0 Stollen übrig? 2 Ab in die Pfanne. 6 Scheiben 7 in Eiermilch tunken, 10 goldbraun braten, 12 warme Vanillesoße darüber. 15 Innen weich, 17 außen knusprig. 19 Eine Scheibe hat 22 nur 23 320 Kalorien.
-#   Milchreis 0 Milchreis als Kuchen? 3 Ja, das geht. 6 Milchreis kochen, 8 mit Skyr und Ei verrühren, 13 ab in die Form. 17 Goldbraun backen, 19 Zimt drüber. 21 Ein Stück hat 24 nur 160 Kalorien.
+#   Milchreis 0 Milchreis als Kuchen? 3 Ja, das geht. 6 Milchreis kochen, 8 mit Skyr und Eiern verrühren, 13 ab in die Form. 17 Goldbraun backen, 19 Zimt drüber. 21 Ein Stück hat 24 nur 160 Kalorien.
 #   Braten    0 Braten übrig? 2 Ab ins Brötchen. 5 Fleisch zupfen, 7 in der Soße erhitzen 11 und auf den Rotkohl legen. 16 Senfsoße mit 18 Skyr drüber, 20 Deckel drauf. 22 Ein Burger 24 hat nur 450 Kalorien.
 P = {
  "PufferWaffeln": {
@@ -40,9 +40,9 @@ P = {
   "D": [s(0.05, 2.45, 3), s(3.3, 5.1, 5), s(5.3, 7.6, 10), s(7.9, 10.0, 13), s(1.0, 2.45, 17, "ganz", NAH), s(10.3, 12.35, 20), s(8.4, 9.4, 23, E, NAH), s(12.5, 14.95, ENDE)],
   "F": [s(12.5, 14.95, 3), s(3.3, 5.1, 5), s(5.3, 7.6, 10), s(7.9, 10.0, 13), s(0.05, 2.45, 17), s(10.3, 12.35, 20), s(8.4, 9.4, 23, E, NAH), s(12.55, 14.97, ENDE, "ganz", NAH)]},
  "StollenRitter": {
-  "A": [s(2.75, 4.6, 2), s(0.1, 1.9, 6), s(6.95, 7.6, 7), s(7.8, 9.4, 10), s(1.3, 2.45, 12), s(10.5, 12.5, 17), s(1.5, 2.45, 19, E, NAH), s(11.3, 12.5, 23, E, NAH), s(12.75, 14.95, ENDE)]},
+  "A": [s(2.75, 4.6, 2), s(0.1, 1.9, 6), s(7.8, 9.9, 10), s(1.3, 2.45, 12), s(10.48, 12.6, 17), s(1.3, 2.45, 19, E, NAH), s(11.3, 12.6, 23, E, NAH), s(12.75, 14.97, ENDE)]},
  "MilchreisKuchen": {
-  "A": [s(0.05, 2.45, 6), s(2.6, 4.4, 8), s(5.3, 7.4, 13), s(7.55, 8.75, 17), s(1.0, 2.45, 19, E, NAH), s(10.05, 12.3, 24), s(12.5, 14.95, ENDE)]},
+  "A": [s(0.05, 2.45, 3), s(12.9, 14.6, 6), s(2.6, 4.4, 8), s(5.3, 7.4, 13), s(7.55, 8.75, 17), s(1.0, 2.45, 19, E, NAH), s(10.05, 12.3, 24), s(12.5, 14.95, ENDE)]},
  "BratenBurger": {
   "A": [s(10.25, 12.4, 5), s(2.6, 4.4, 7), s(0.1, 2.3, 11), s(7.55, 10.05, 16), s(5.35, 6.35, 18), s(10.3, 12.4, 24, "ganz", NAH), s(12.55, 14.95, ENDE)]}}
 HOOK = {"PufferWaffeln": "Reibekuchen ohne Pfanne?|Ab ins Waffeleisen!", "PuereeTaler": "Püree übrig?|Mach Käse-Taler draus!", "WeihnachtsmannKuchen": "Weihnachtsmann übrig?|Ab in den Kuchen!",

@@ -1,5 +1,5 @@
 {
- "hinweis": "Runde 3 (Bild-Pins n aus pins3.json) und Reel-Pins (v aus reelpins.json), eingeplant ab 14.12. 14:25; täglich den nächsten Tag einplanen (12 Bild + 2 Video) | So 20.12. (n61–72, v11–12) eingeplant Fr 18.12. 08:45.  | Mo 21.12. (n73–84, v13–14) eingeplant Fr 18.12. | Di 22.12. (n85–96, v15–16) eingeplant So 20.12. 09:00. Nächster Tag: n97 ff., v17 ff. | Mi 23.12. (n97–108, v17–18) eingeplant Mo 21.12. 10:04. Nächster Tag: n109 ff., v19 ff. | Do 24.12. (n109–120, v19–20) eingeplant Di 22.12. 08:17. | Fr 25.12. (n121–132, v21–22) eingeplant Di 22.12. 20:16. Nächster Tag: n133 ff., v23 ff. (Bild-Pins reichen bis n139 = Sa 26.12., 17:05, vorher Runde 4 bauen)",
+ "hinweis": "Runde 3 (Bild-Pins n aus pins3.json) und Reel-Pins (v aus reelpins.json), eingeplant ab 14.12. 14:25; täglich den nächsten Tag einplanen (12 Bild + 2 Video) | So 20.12. (n61–72, v11–12) eingeplant Fr 18.12. 08:45.  | Mo 21.12. (n73–84, v13–14) eingeplant Fr 18.12. | Di 22.12. (n85–96, v15–16) eingeplant So 20.12. 09:00. Nächster Tag: n97 ff., v17 ff. | Mi 23.12. (n97–108, v17–18) eingeplant Mo 21.12. 10:04. Nächster Tag: n109 ff., v19 ff. | Do 24.12. (n109–120, v19–20) eingeplant Di 22.12. 08:17. | Fr 25.12. (n121–132, v21–22) eingeplant Di 22.12. 20:16. Nächster Tag: n133 ff., v23 ff. (Bild-Pins reichen bis n139 = Sa 26.12., 17:05, vorher Runde 4 bauen) | Sa 26.12. (n133–144, v23–24) eingeplant Mi 23.12. 09:32. Runde 4 = pins4.json (n140–n179, reicht bis Di 29.12., 21:25). Nächster Tag: n145 ff., v25 ff.",
  "pins3": {
   "1": 467692102,
   "2": 467692342,
@@ -132,7 +132,14 @@
   "129": 481088295,
   "130": 481088395,
   "131": 481088499,
-  "132": 481088611
+  "132": 481088611,
+  "133": 481951172,
+  "134": 481951244,
+  "135": 481951361,
+  "136": 481951449,
+  "137": 481951562,
+  "138": 481951643,
+  "139": 481951736
  },
  "reelpins": {
   "1": 467691472,
@@ -156,6 +163,15 @@
   "19": 479925440,
   "20": 479925521,
   "21": 481088724,
-  "22": 481088872
+  "22": 481088872,
+  "23": 481952448,
+  "24": 481952555
+ },
+ "pins4": {
+  "140": 481951948,
+  "141": 481952030,
+  "142": 481952149,
+  "143": 481952248,
+  "144": 481952348
  }
 }
