@@ -37,8 +37,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482901285",
+  "status": "PENDING",
+  "uuid": "-6812106172810836388"
  },
  {
   "id": "T112",
@@ -78,8 +79,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482901497",
+  "status": "PENDING",
+  "uuid": "1020941989514988539"
  },
  {
   "id": "T113",
@@ -119,8 +121,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482901828",
+  "status": "PENDING",
+  "uuid": "6096544657880009814"
  },
  {
   "id": "T114",
@@ -160,8 +163,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482902538",
+  "status": "PENDING",
+  "uuid": "-6868360808378577419"
  },
  {
   "id": "T115",
@@ -201,8 +205,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482902686",
+  "status": "PENDING",
+  "uuid": "-1129188873777558190"
  },
  {
   "id": "T116",
@@ -242,8 +247,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482902889",
+  "status": "PENDING",
+  "uuid": "-2791672782398995132"
  },
  {
   "id": "T117",
@@ -283,8 +289,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482903105",
+  "status": "PENDING",
+  "uuid": "-3882829366093461876"
  },
  {
   "id": "T118",
@@ -324,8 +331,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482903540",
+  "status": "PENDING",
+  "uuid": "7621016597459583496"
  },
  {
   "id": "T119",
@@ -365,8 +373,9 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482903766",
+  "status": "PENDING",
+  "uuid": "3980311910375114782"
  },
  {
   "id": "T120",
@@ -406,7 +415,8 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": "482904007",
+  "status": "PENDING",
+  "uuid": "-5745387715921360345"
  }
 ]
