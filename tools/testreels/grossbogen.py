@@ -4,6 +4,7 @@
 # Große Prüfbögen (7 Bilder je Zeile, 368 px breit), um KI-Fehler zu finden: fehlende Gefäßwände, schwebende Stücke, falsche Hände, Schrift.
 # (Kev 23.12.2026: Bei der Pingui-Bowl fehlte ein Stück der Schale; auf den kleinen Streifen war das nicht aufgefallen.)
 # env VIDEOS = JSON [["Name", Link], …] · env ZIEL = Ordner im Datensatz · env TAKT = Abstand in Sekunden (0.7) · Ergebnis <ZIEL>/<Name>_gross.jpg
+# env BREIT = 720: volle Bildbreite, wenn man eine Stelle ganz genau sehen muss
 # Lupe: ["Name", Link, [[von, bis], …]] zeigt nur diese Abschnitte, dafür Bild für Bild (env LUPE = Abstand, 0.0834 = jedes zweite Bild bei 24 fps), 10 je Zeile, 250 px breit → <ZIEL>/<Name>_lupe.jpg
 import os, json, re, subprocess, requests, time
 from PIL import Image, ImageDraw, ImageFont
@@ -19,6 +20,7 @@ for name, link, *rest in json.loads(os.environ["VIDEOS"]):
     r.raise_for_status(); open("v.mp4", "wb").write(r.content)
     e = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr; h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups(); d = int(h) * 3600 + int(m) * 60 + float(s)
     B, SP, art = (250, 10, "lupe") if rest else (368, 7, "gross"); ims, zeiten = [], []
+    if os.environ.get("BREIT"): B = int(os.environ["BREIT"]); SP = max(1, 2600 // B)
     if rest:
         for von, bis in rest[0]:
             t = von
