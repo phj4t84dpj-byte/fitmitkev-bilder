@@ -5,6 +5,7 @@
 #   S = Sammel-Reel aus mehreren Gerichten (Sätze aus vorhandenen Aufnahmen; Stimm-Links stehen in einer privaten Datei, nicht im Repo)
 # So wenig Hände wie möglich: wo im alten Rohvideo Hände sind, wird der Ausschnitt so gelegt, dass sie nicht zu sehen sind.
 #   python3 plan_zusatz.py > plan_zusatz.json      (H und G)        python3 plan_zusatz.py sammel  → plan_sammel.json (S)
+#   python3 plan_zusatz.py sammelton → plan_sammelton.json: fertige Sammel-Reels neu schneiden, Ton bleibt (dann fassungen.py statt sammel.py, NACH=1.2)
 #   python3 plan_zusatz.py probe                   rechnet Dauer und Tempo je Szene mit den gemessenen Zeiten nach (ZEIT)
 import json, sys, os
 HF = "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/"
@@ -124,6 +125,9 @@ def sammel():
                                       "tafeln": [dict(text=t, gelb=g, von=a, **({} if b is None else {"bis": b})) for t, g, a, b in x["tafeln"]]}}})
         assert " ".join(k["anzeige"] for k in L[-1]["schnipsel"]) == T[n]["sprecher"], n
     return L
+def sammelton():
+    """Fertige Sammel-Reels nur neu schneiden: Ton (Stimme + Musik) kommt unverändert aus dem schon fertigen Video, dafür reicht fassungen.py und die privaten Stimm-Links werden nicht gebraucht."""
+    return [{**{k: v for k, v in j.items() if k not in ("schnipsel", "tempo")}, "ton_aus": HF + f"{j['ziel']}/{j['name']}_S.mp4"} for j in sammel()]
 # gemessene Wortanfänge der alten Tonspuren (Whisper, 23.12.) nur für die Probe: Name → ([Anfang je Wort …], Ende)
 ZEIT = {
  "CheeseburgerKuchen": ([0.0, .66, .90, 1.50, 1.82, 1.90, 2.36, 2.64, 3.32, 3.48, 3.64, 4.04, 4.54, 4.64, 4.86, 5.08, 5.28, 5.78, 6.10, 6.36, 7.06, 7.38, 7.50, 7.82, 8.44, 8.70, 8.84, 8.94, 9.54, 9.72, 10.80, 11.20, 11.36], 11.62, 12.56),
@@ -148,4 +152,4 @@ def probe():
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else ""
     if a == "probe": probe()
-    else: print(json.dumps(sammel() if a == "sammel" else jobs(), ensure_ascii=False))
+    else: print(json.dumps(sammel() if a == "sammel" else sammelton() if a == "sammelton" else jobs(), ensure_ascii=False))
