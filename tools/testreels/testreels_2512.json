@@ -45,7 +45,7 @@
   "rezept": "WeihnachtsmannKuchen",
   "test": "Anfang: D Handlung/Hitze zuerst gegen F fertiges Gericht zuerst, sonst alles gleich (Frage oben, Stimme, Untertitel)",
   "variante": "D Weihnachtsmann zerbricht zuerst, Frage oben + Stimme „Weihnachtsmann übrig? / Ab in den Kuchen!“",
-  "video": "testreels2512/WeihnachtsmannKuchen_D.mp4",
+  "video": "testreels_tausch/WeihnachtsmannKuchen_D.mp4",
   "zeit": "2026-12-25T09:34:00",
   "info": {
    "autoPublish": true,
@@ -53,7 +53,7 @@
    "hasNotReadNotes": false,
    "firstCommentText": "",
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/WeihnachtsmannKuchen_D.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels_tausch/WeihnachtsmannKuchen_D.mp4"
    ],
    "mediaAltText": [
     "Lockerer Schokokuchen aus Schoko-Weihnachtsmännern, angeschnitten"
@@ -77,9 +77,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": 482391725,
+  "metricool_id": 482647937,
   "status": "PENDING",
-  "uuid": "6252755904266848542"
+  "uuid": "6252755904266848542",
+  "getauscht": "Mi 23.12.2026, 16:52: saubere Fassung ohne Blitzer (Kev 16:51 „go“)"
  },
  {
   "id": "T073",
@@ -250,7 +251,7 @@
   "rezept": "WeihnachtsmannKuchen",
   "test": "Anfang: D Handlung/Hitze zuerst gegen F fertiges Gericht zuerst, sonst alles gleich (Frage oben, Stimme, Untertitel)",
   "variante": "F Kuchenstück zuerst, Frage oben + Stimme „Weihnachtsmann übrig? / Ab in den Kuchen!“",
-  "video": "testreels2512/WeihnachtsmannKuchen_F.mp4",
+  "video": "testreels_tausch/WeihnachtsmannKuchen_F.mp4",
   "zeit": "2026-12-25T18:32:00",
   "info": {
    "autoPublish": true,
@@ -258,7 +259,7 @@
    "hasNotReadNotes": false,
    "firstCommentText": "",
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/WeihnachtsmannKuchen_F.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels_tausch/WeihnachtsmannKuchen_F.mp4"
    ],
    "mediaAltText": [
     "Lockerer Schokokuchen aus Schoko-Weihnachtsmännern, angeschnitten"
@@ -282,9 +283,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": 482392932,
+  "metricool_id": 482648186,
   "status": "PENDING",
-  "uuid": "9118416309097874183"
+  "uuid": "9118416309097874183",
+  "getauscht": "Mi 23.12.2026, 16:52: saubere Fassung ohne Blitzer (Kev 16:51 „go“)"
  },
  {
   "id": "T083",
@@ -332,7 +334,7 @@
   "rezept": "PuereeTaler",
   "test": "Anfang: D Handlung/Hitze zuerst gegen F fertiges Gericht zuerst, sonst alles gleich (Frage oben, Stimme, Untertitel)",
   "variante": "F Käsefäden zuerst, Frage oben + Stimme „Püree übrig? / Mach Käse-Taler draus!“",
-  "video": "testreels2512/PuereeTaler_F.mp4",
+  "video": "testreels_tausch/PuereeTaler_F.mp4",
   "zeit": "2026-12-25T20:48:00",
   "info": {
    "autoPublish": true,
@@ -340,7 +342,7 @@
    "hasNotReadNotes": false,
    "firstCommentText": "",
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/PuereeTaler_F.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels_tausch/PuereeTaler_F.mp4"
    ],
    "mediaAltText": [
     "Goldbraune Püree-Taler mit geschmolzenem Käsekern und Schnittlauch"
@@ -364,9 +366,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": 482393271,
+  "metricool_id": 482648448,
   "status": "PENDING",
-  "uuid": "-964288263758985421"
+  "uuid": "-964288263758985421",
+  "getauscht": "Mi 23.12.2026, 16:52: saubere Fassung ohne Blitzer (Kev 16:51 „go“)"
  },
  {
   "id": "T085",

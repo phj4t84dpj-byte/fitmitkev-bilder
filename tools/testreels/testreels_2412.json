@@ -45,7 +45,7 @@
   "rezept": "KalterHundKokos",
   "test": "A fertiges Gericht / B Hitze / D Zubereitung + Text / E Ofen oder Zeitraffer + Frage, zwei Rohvideos je Gericht",
   "variante": "E Kekse-Zeitraffer zuerst, Frage oben + Stimme „Keine Lust zu backen? / Einfach schichten!“",
-  "video": "testreels2412/KalterHundKokos_E.mp4",
+  "video": "testreels_tausch/KalterHundKokos_E.mp4",
   "zeit": "2026-12-24T09:32:00",
   "info": {
    "autoPublish": true,
@@ -53,7 +53,7 @@
    "hasNotReadNotes": false,
    "firstCommentText": "",
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2412/KalterHundKokos_E.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels_tausch/KalterHundKokos_E.mp4"
    ],
    "mediaAltText": [
     "Kalter Hund mit heller Kokoscreme und Schokocreme"
@@ -77,9 +77,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": 481169984,
+  "metricool_id": 482647706,
   "status": "PENDING",
-  "uuid": "6946236015762885622"
+  "uuid": "6946236015762885622",
+  "getauscht": "Mi 23.12.2026, 16:52: saubere Fassung ohne Blitzer (Kev 16:51 „go“)"
  },
  {
   "id": "T053",
