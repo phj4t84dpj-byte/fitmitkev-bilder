@@ -6,7 +6,7 @@ B=os.path.dirname(os.path.abspath(__file__)); HF='https://huggingface.co/dataset
 PLAN=[
  ('KlossWaffeln','tr2212_texte.json','testreels2212/KlossWaffeln_D.mp4','2026-12-25T19:00:00','Klöße übrig? Ab ins Waffeleisen! Nur {k} kcal pro Teller','#klöße #resteessen #waffeln'),
  ('Zimtschnecken','tr2212_texte.json','testreels2212/ZimtschneckenNeu_A.mp4','2026-12-26T19:00:00','Zimtschnecken ohne Hefe – nur {k} kcal pro Stück','#zimtschnecken #ohnehefe #backen'),
- ('KaesespaetzlePfaennchen','tr2212_texte.json','testreels2212/KaesespaetzlePfaennchen_D.mp4','2026-12-27T19:00:00','Käsespätzle im Raclette-Pfännchen: Wieso macht das nicht jeder? Nur {k} kcal','#raclette #käsespätzle #silvester'),
+ ('KaesespaetzlePfaennchen','tr2212_texte.json','reels2712/KaesespaetzlePfaennchen_D_sauber.mp4','2026-12-27T19:00:00','Käsespätzle im Raclette-Pfännchen: Wieso macht das nicht jeder? Nur {k} kcal','#raclette #käsespätzle #silvester'),
 ]
 null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
 out=[]; txt=[]
