@@ -6,6 +6,7 @@ B=os.path.dirname(os.path.abspath(__file__)); HF='https://huggingface.co/dataset
 PLAN=[
  ('KlossWaffeln','tr2212_texte.json','testreels2212/KlossWaffeln_D.mp4','2026-12-25T19:00:00','Klöße übrig? Ab ins Waffeleisen! Nur {k} kcal pro Teller','#klöße #resteessen #waffeln'),
  ('Zimtschnecken','tr2212_texte.json','testreels2212/ZimtschneckenNeu_A.mp4','2026-12-26T19:00:00','Zimtschnecken ohne Hefe – nur {k} kcal pro Stück','#zimtschnecken #ohnehefe #backen'),
+ ('KaesespaetzlePfaennchen','tr2212_texte.json','testreels2212/KaesespaetzlePfaennchen_D.mp4','2026-12-27T19:00:00','Käsespätzle im Raclette-Pfännchen: Wieso macht das nicht jeder? Nur {k} kcal','#raclette #käsespätzle #silvester'),
 ]
 null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
 out=[]; txt=[]
@@ -21,6 +22,15 @@ for key,quelle,video,termin,titel,tags in PLAN:
       publicationDate=dict(dateTime=termin,timezone='Europe/Berlin'),shortener=False,smartLinkData=dict(ids=[]),text=text,
       youtubeData=dict(title=T,type='short',privacy='public',madeForKids=False,isAiGeneratedContent=True,category='HOWTO_STYLE',tags=['rezept','kalorienarm']+[x.lstrip('#') for x in tags.split()]))
     out.append(dict(key=key,date=termin,metricool_id=None,info=info)); txt.append(f"===== {termin[8:10]}.{termin[5:7]}. um {termin[11:16]} · YouTube Short · {r['titel']}\n\nTITEL:\n{T}\n\nBESCHREIBUNG:\n{text}\n")
+# schon eingeplante Shorts behalten ihre Metricool-Nummer (merke.py trägt sie in dieselbe Datei ein)
+if os.path.exists(f'{B}/shorts_testreels.json'):
+    ALT={x['key']:x for x in json.load(open(f'{B}/shorts_testreels.json',encoding='utf-8'))}
+    for o in out:
+        a=ALT.get(o['key'])
+        if a and a.get('metricool_id'):
+            assert a['info']==o['info'],(o['key'],'Text oder Termin weicht vom Eingeplanten ab')
+            o['metricool_id']=a['metricool_id']
+            if a.get('uuid'): o['uuid']=a['uuid']
 json.dump(out,open(f'{B}/shorts_testreels.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 if os.environ.get('TXT'): open(os.environ['TXT'],'w',encoding='utf-8').write('\n\n'.join(txt))
 print('\n\n'.join(txt))

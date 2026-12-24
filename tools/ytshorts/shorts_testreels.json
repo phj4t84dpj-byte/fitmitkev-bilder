@@ -90,5 +90,50 @@
    }
   },
   "uuid": "-3759412353824306938"
+ },
+ {
+  "key": "KaesespaetzlePfaennchen",
+  "date": "2026-12-27T19:00:00",
+  "metricool_id": null,
+  "info": {
+   "autoPublish": true,
+   "descendants": [],
+   "draft": false,
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2212/KaesespaetzlePfaennchen_D.mp4"
+   ],
+   "mediaAltText": [],
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-27T19:00:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Käsespätzle direkt aus dem Raclette-Pfännchen 😍 170 kcal pro Pfännchen statt 300.\n\nKäsespätzle wie auf der Hütte, nur direkt aus dem Raclette-Pfännchen: außen knusprig überbacken, innen cremig. Mit Frischkäse light und Käse light: 170 kcal und 10 g Eiweiß pro Pfännchen statt 300 mit Bergkäse und Butter!\n\nZutaten (8 Pfännchen):\n• 400 g Spätzle (Kühlregal)\n• 80 g Frischkäse light\n• 160 g Reibekäse light\n• 30 g Röstzwiebeln\n• 2 EL Schnittlauch\n• Salz, Pfeffer, Muskat\n\nSo geht's:\n1. Die Spätzle kurz in Salzwasser erwärmen, abgießen und mit dem Frischkäse, Salz, Pfeffer und Muskat mischen.\n2. In 8 Raclette-Pfännchen füllen und den geriebenen Käse darüberstreuen.\n3. Etwa 5 Minuten unter den Raclette-Grill schieben, bis der Käse Blasen wirft und goldbraun ist.\n4. Mit Röstzwiebeln und Schnittlauch bestreuen und direkt aus dem Pfännchen essen.\n\nNährwerte pro Pfännchen: ca. 170 kcal | 10 g Eiweiß | 17 g Kohlenhydrate | 7 g Fett\n\nWas kommt bei euch immer ins Raclette-Pfännchen?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #raclette #käsespätzle #silvester",
+   "youtubeData": {
+    "title": "Käsespätzle im Raclette-Pfännchen: Wieso macht das nicht jeder? Nur 170 kcal #shorts",
+    "type": "short",
+    "privacy": "public",
+    "madeForKids": false,
+    "isAiGeneratedContent": true,
+    "category": "HOWTO_STYLE",
+    "tags": [
+     "rezept",
+     "kalorienarm",
+     "raclette",
+     "käsespätzle",
+     "silvester"
+    ]
+   }
+  }
  }
 ]
