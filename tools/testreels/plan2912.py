@@ -7,7 +7,8 @@
 #   KaeseChips        Löffel setzt Häufchen (4,4–4,9 s): Fingerkuppe am rechten Rand → RE8. Chip auf dem Pfannenwender nur bis 9,2 (danach steht er senkrecht auf der Kante).
 #   TortelliniSalat   Tortellini fallen in den Topf (4,0–4,4): Finger am oberen Rand → OB14. Tomaten fallen (5,5–5,9): eine rote Hand voll Tomaten am oberen Rand → Szene erst ab 6,0, dazu OB8.
 #   Huehnerfrikassee  Hähnchen fällt in die Soße (7,45–9,6): die Stücke am oberen Rand sehen aus wie Finger → Szene ganz weg; „Hähnchen und Gemüse hinein“ läuft über der Gemüse-Szene
-#                     (dort kippt eine Schale Erbsen, Möhren und Pilze hinein). Endprüfung am fertigen Reel: bei 7,9–8,2 s hautfarbene Formen am oberen Rand → OB14.
+#                     (dort kippt eine Schale Erbsen, Möhren und Pilze hinein). Endprüfung am fertigen Reel: wenn Möhren und Pilze fallen (roh ab 10,55), sind am oberen Rand hautfarbene Formen, auch mit OB14
+#                     → nur der Anfang mit den Erbsen (9,75–10,45, OB14: Schalenrand und Erbsen, keine Hand); „Gemüse hinein“ läuft schon über dem Rühren im vollen Topf.
 #   Pumpernickel      Schüssel mit Schnittlauch nur bis 4,5 (danach Finger am rechten Rand), dazu RE8. Schinken-Zange (10,7–10,9): Fingerkuppe am oberen Rand → OB8.
 #                     Endprüfung: bei 11,1 s ist die Zange von einem Bild zum nächsten weg (Sprung im Rohvideo) → Zangen-Szene nur bis 11,0; Schnittlauch erst ab 11,45 und näher (NAH),
 #                     so ist es ein normaler Schnitt auf eine nähere Einstellung, und die Fingerkuppen am oberen Rand (11,3–11,4) sind mit weg.
@@ -55,7 +56,7 @@ ROH = {}
 P = {
  "KaeseChips": {"D": [s(0.05, 3.45, 7), s(3.55, 5.3, 13, "ganz", RE8), s(5.75, 6.9, 15), s(7.55, 9.2, 18, AN), s(10.6, 12.4, 22, AN), s(12.6, 14.95, ENDE, AN)]},
  "TortelliniSalat": {"F": [s(0.05, 3.1, 5), s(3.6, 5.4, 8, "ganz", OB14), s(6.0, 7.45, 12, "ganz", OB8), s(7.6, 9.45, 15), s(9.55, 11.45, 19), s(11.6, 14.95, ENDE, AN)]},
- "Huehnerfrikassee": {"D": [s(0.05, 2.75, None, "ganz", None, 2.7), s(12.3, 14.95, 7, AN, NAH), s(2.9, 4.95, 11), s(5.15, 7.3, 15, AN), s(9.75, 12.05, 19, "ganz", OB14), s(1.0, 2.75, 23, AN, NAH), s(12.3, 14.95, ENDE, AN)]},
+ "Huehnerfrikassee": {"D": [s(0.05, 2.75, None, "ganz", None, 2.7), s(12.3, 14.95, 7, AN, NAH), s(2.9, 4.95, 11), s(5.15, 7.3, 15, AN), s(9.75, 10.45, 17, "ganz", OB14), s(1.0, 2.75, 23, "ganz", NAH), s(12.3, 14.95, ENDE, AN)]},
  "PumpernickelHaeppchen": {"F": [s(0.05, 2.9, 5), s(3.05, 4.5, 9, "ganz", RE8), s(5.6, 7.4, 13, AN), s(8.05, 9.0, 15, AN), s(10.05, 11.0, 17, "ganz", OB8), s(11.45, 12.45, 21, "ganz", NAH), s(12.55, 14.95, ENDE, AN)]},
  "OfenRisotto": {"D": [s(0.1, 2.45, 3), s(7.6, 10.0, 7, AN), s(2.9, 4.9, 10, AN), s(5.3, 7.4, 13, AN), s(0.9, 2.45, 16, "ganz", NAH), s(10.15, 11.9, 20), s(11.9, 12.75, 24),
                        s(12.9, 14.95, None, "ganz", None, 2.05), s(13.3, 14.95, ENDE, AN, NAH)]},
