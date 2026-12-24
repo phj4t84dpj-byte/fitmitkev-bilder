@@ -9,8 +9,12 @@
 #   StrammerMax       nichts beschnitten. Ei gleitet aus der Schale in die Pfanne: nur 8,9–9,5 (kurz, für das Wort „Spiegelei“).
 #   Bauernfruehstueck Pfannenwender nur 5,3–6,0 (danach dreht sich das Wender-Blatt groß durchs Bild). Schinken und Zwiebeln (8,25–8,45): Fingerkuppe ganz oben am Rand → OB8.
 #                     Stocken nur 9,7–10,85: ab 11,1 liegt von einem Bild zum nächsten Schnittlauch auf dem Ei (sprung_pruefen: Sprung bei 11,12).
+#                     Endprüfung am fertigen Reel: das Bild danach (11,25–12,1, mit Schnittlauch) läuft NAH. Im gleichen Bildausschnitt sah der Schnitt aus,
+#                     als tauche der Schnittlauch aus dem Nichts auf; mit dem näheren Ausschnitt ist es ein neues Bild.
 #   Wurstsalat        Wurststreifen nur 3,1–3,9 (im Fallen): danach liegt in der Mitte ein beigefarbenes ausgefranstes Stück (sieht aus wie Wurstpelle); die Schale ist bei 4,8 schlagartig weg.
 #                     Käse erst ab 5,25, dann fällt er genau auf diese Stelle.
+#                     Endprüfung am fertigen Reel: auch in 3,1–3,9 lag das Stück Pelle schon eine halbe Sekunde gut sichtbar mitten im Bild → die Wurst-Szene ist ganz raus;
+#                     „Fleischwurst, Käse,“ läuft über EIN Bild (Käse fällt auf die Wurststreifen, 5,25–6,6 in Originalgeschwindigkeit).
 #   GyrosNudelsalat   nichts beschnitten (Löffel, Wender, Schalen und Kännchen sauber).
 #   Champignons       Füllen nur 7,35–8,5 (danach schwebt der leere Löffel hoch über der Form). Rühren und Käse streuen sauber.
 #   HalloumiPommes    Stifte in den Korb nur 8,8–10,4 (bei 10,8 ist die Schale schlagartig weg). Der Teller am Schluss ist nur 1,65 s lang: Schluss über zwei Bilder (Teller, dann Dip nah).
@@ -54,8 +58,8 @@ ROH = {}
 P = {
  "StrammerMax": {"F": [s(0.05, 3.85, 5), s(4.9, 6.1, 7), s(6.3, 8.4, 9, AN), s(8.9, 9.5, 10), s(10.85, 12.7, 12, AN), s(12.9, 14.95, 18), s(0.3, 3.85, ENDE, AN, NAH)]},
  "Bauernfruehstueck": {"D": [s(0.05, 2.5, None, "ganz", None, 2.45), s(12.3, 14.95, 7, AN, NAH), s(3.0, 4.6, 9, AN), s(5.3, 6.0, 10), s(7.5, 9.5, 14, "ganz", OB8), s(1.4, 2.45, 16, AN, NAH),
-                             s(9.7, 10.85, 19), s(11.25, 12.1, 22), s(12.3, 14.95, ENDE, AN)]},
- "Wurstsalat": {"F": [s(0.05, 2.75, 8), s(3.1, 3.9, 9), s(5.25, 6.6, 10, AN), s(7.0, 8.95, 15), s(9.1, 11.3, 18), s(0.3, 2.75, 23, "ganz", NAH), s(12.1, 14.95, ENDE, AN)]},
+                             s(9.7, 10.85, 19), s(11.25, 12.1, 22, "ganz", NAH), s(12.3, 14.95, ENDE, AN)]},
+ "Wurstsalat": {"F": [s(0.05, 2.75, 8), s(5.25, 6.6, 10), s(7.0, 8.95, 15), s(9.1, 11.3, 18), s(0.3, 2.75, 23, "ganz", NAH), s(12.1, 14.95, ENDE, AN)]},
  "GyrosNudelsalat": {"F": [s(0.05, 2.95, 7), s(3.1, 5.4, 11), s(6.2, 7.5, 12, AN), s(7.85, 10.1, 16), s(10.3, 12.0, 18), s(0.6, 2.95, 23, "ganz", NAH), s(12.9, 14.95, ENDE, AN)]},
  "GefuellteChampignons": {"D": [s(0.05, 2.75, 6), s(2.9, 5.2, 8, AN), s(5.35, 7.25, 13), s(7.35, 8.5, 14), s(10.0, 12.0, 16, AN), s(0.9, 2.75, 19, "ganz", NAH), s(12.35, 14.95, ENDE, AN)]},
  "HalloumiPommes": {"D": [s(0.1, 2.75, 5), s(4.1, 6.1, 8, AN), s(6.5, 8.3, 11), s(8.8, 10.4, 14, AN), s(2.8, 3.9, 16), s(11.3, 13.1, 19, AN), s(13.3, 14.95, 24), s(11.5, 13.1, ENDE, "ganz", NAH)]},
