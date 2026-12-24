@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Reels So 27.12.2026: 07:00 Käse-Puffs aus 4 Zutaten (nur Facebook, Gewinner der Probe-Reels vom 23.12., Fassung C; Kevs Go vom 24.12., 08:28)
-#   · 16:50 Käse-Reis-Taler aus der Pfanne · 19:00 Kirschenmichel wie bei Oma. 16:50 und 19:00 auf Facebook + Instagram (neue Videos, nicht als Probe-Reel gelaufen).
+#   · 16:50 Käse-Reis-Taler aus der Pfanne · 19:00 Omas Kirschenmichel in leicht. 16:50 und 19:00 auf Facebook + Instagram (neue Videos, nicht als Probe-Reel gelaufen).
 #   Ab So 27.12. laufen die Reels um 07:00 · 16:50 · 19:00. Facebook-Fassung mit Schlusskarte „Rezept im 1. Kommentar“, Instagram ohne.
 # Rezepte und Texte aus tools/testreels/tr2312.py und tr2712r.py. 16:50 und 19:00 erst nach Kevs eigenem Go einplanen. Aufruf: python3 reels2712.py → reels_2712.json und Texte im Arbeitsordner.
 import sys, os, json, re

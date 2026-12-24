@@ -94,7 +94,7 @@
  {
   "key": "KaesespaetzlePfaennchen",
   "date": "2026-12-27T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 483897932,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -134,6 +134,7 @@
      "silvester"
     ]
    }
-  }
+  },
+  "uuid": "228514391922131810"
  }
 ]

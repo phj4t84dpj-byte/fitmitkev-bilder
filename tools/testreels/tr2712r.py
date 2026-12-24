@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Öffentliche Reels So 27.12.2026 (Facebook + Instagram): 16:50 Käse-Reis-Taler aus der Pfanne · 19:00 Kirschenmichel wie bei Oma.
+# Öffentliche Reels So 27.12.2026 (Facebook + Instagram): 16:50 Käse-Reis-Taler aus der Pfanne · 19:00 Omas Kirschenmichel in leicht (Titel am 24.12. geändert: „wie bei Oma“ nur mit „in leicht“; Beitragstext unter 200 Zeichen).
 # Aufbau wie die Test-Reels (kurze Frage oben, Stimme, Untertitel), je Gericht EIN Muse-Rohvideo (15 s). Rezepte und Texte hier, Schnitt in plan2712r.py.
 # Nährwerte über die gemeinsame Tabelle (NUT), dazu zwei Lebensmittel nur hier (je 100 g).
 import sys, json, re, glob
@@ -22,7 +22,7 @@ R['KaeseReisTaler']=dict(key='KaeseReisTaler',titel='Käse-Reis-Taler aus der Pf
   hook='Reis übrig? Mach Taler daraus 🧀',frage='Reis vom Vortag: braten oder Taler daraus machen?',igtags='#reis #resteessen #pfannengericht #käse #fitmitkev',
   oben=['Reis übrig?','Mach Taler draus!'],
   sprecher='Reis übrig? Mach Taler draus. Mit Eiern und Käse verrühren, löffelweise in die Pfanne setzen, goldbraun braten. Dazu Kräuter-Dip. Eine Portion hat nur {k} Kalorien.')
-R['Kirschenmichel']=dict(key='Kirschenmichel',titel='Kirschenmichel wie bei Oma',portion='pro Portion',anzahl=4,vs=520,menge='4 Portionen, Auflaufform 20 × 30 cm',
+R['Kirschenmichel']=dict(key='Kirschenmichel',titel='Omas Kirschenmichel in leicht',portion='pro Portion',anzahl=4,vs=520,menge='4 Portionen, Auflaufform 20 × 30 cm',
   zutaten=[Z('4 Stück','Brötchen vom Vortag (oder ½ Baguette, ca. 200 g)','','broetchen',200),Z('350 g','Sauerkirschen (Glas, abgetropft)','','kirschen',350),Z('3 Stück','Eier','','ei',st=3),
            Z('300 ml','Milch (1,5 %)','','milch',300),Z('200 g','Skyr','','skyr',200),Z('40 g','Erythrit','','erythrit',40),Z('15 g','Mandelblättchen','','mandelblaettchen',15)],
   ex=['1 TL Zimt','1 TL Vanilleextrakt','1 Prise Salz','1 TL Butter für die Form'],exnut=[[37,0,0,4]],
@@ -31,7 +31,7 @@ R['Kirschenmichel']=dict(key='Kirschenmichel',titel='Kirschenmichel wie bei Oma'
             'Eier, Milch, Skyr, Erythrit, Zimt, Vanille und Salz verquirlen.',
             'Die Brötchenscheiben wie Dachziegel in die Form schichten und die Kirschen dazwischen verteilen. Die Eiermilch darübergießen und 10 Minuten einziehen lassen.',
             'Mit den Mandelblättchen bestreuen und 35–40 Minuten goldbraun backen. Warm servieren.'],
-  schluss='',hook='Brötchen von gestern? Ab in den Ofen damit 🍒',frage='Kirschenmichel: kennt ihr den noch von früher?',igtags='#kirschenmichel #altebrötchen #resteverwertung #omasrezepte #fitmitkev',
+  schluss='',hook='Brötchen von gestern? Ab in den Ofen 🍒',frage='Kirschenmichel: kennt ihr den noch von früher?',igtags='#kirschenmichel #omasrezepte #auflauf #fitmitkev',
   oben=['Brötchen von gestern?','Ab in den Ofen!'],
   sprecher='Brötchen von gestern? Ab in den Ofen. In Scheiben schneiden, Kirschen dazu, Eiermilch drüber, goldbraun backen. Das ist Omas Kirschenmichel. Eine Portion hat nur {k} Kalorien.')
 out={}

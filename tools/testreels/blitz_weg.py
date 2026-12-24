@@ -41,9 +41,16 @@ for job in json.loads(os.environ["JOBS"]):
     weg = {i: a - 1 for a, b in blitz for i in range(a, b)}  # Blitzbild -> letztes sauberes Bild davor
     assert all(q >= 0 for q in weg.values()), "Blitzer am Videoanfang: von Hand lösen"
     gr = w * h * 3 // 2
+    # Farb-Kennzeichnung der Quelle übernehmen (z. B. „yuv420p(tv, smpte170m/bt709/bt709, progressive)“), sonst deuten Abspieler die Farben anders
+    farbe = []; fm = re.search(r"Video:[^\n]*?yuv420p\(([^)]*)\)", e)
+    for teil in (fm.group(1).split(", ") if fm else []):
+        if teil in ("tv", "pc"): farbe += ["-color_range", teil]
+        elif teil.count("/") == 2: cs, pr, tr = teil.split("/"); farbe += ["-colorspace", cs, "-color_primaries", pr, "-color_trc", tr]
+        elif teil in ("bt709", "smpte170m", "bt470bg"): farbe += ["-colorspace", teil, "-color_primaries", teil, "-color_trc", teil]
+    print("  Farb-Kennzeichnung:", " ".join(farbe) or "keine", flush=True)
     lesen = subprocess.Popen([FF, "-loglevel", "error", "-i", "v.mp4", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"], stdout=subprocess.PIPE)
     schreiben = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{w}x{h}", "-r", fps_t, "-i", "-", "-i", "v.mp4", "-map", "0:v", "-map", "1:a?",
-                                  "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", "neu.mp4"], stdin=subprocess.PIPE)
+                                  "-vf", "setsar=1", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", *farbe, "-c:a", "copy", "-movflags", "+faststart", "neu.mp4"], stdin=subprocess.PIPE)
     i = 0; letzt = None; ersetzt = 0
     while True:
         b = lesen.stdout.read(gr)
@@ -57,6 +64,7 @@ for job in json.loads(os.environ["JOBS"]):
     assert n2 == n, "Bildzahl nach dem Ersetzen anders"
     d1 = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr; d2 = subprocess.run([FF, "-i", "neu.mp4"], capture_output=True, text=True).stderr
     print("  Dauer vorher/nachher:", re.search(r"Duration: ([\d:.]+)", d1).group(1), re.search(r"Duration: ([\d:.]+)", d2).group(1), "· Ton:", "ja" if "Audio:" in d2 else "NEIN", flush=True)
+    print("  Video vorher: ", (re.search(r"Video: ([^\n]*)", d1) or [0, "?"])[1][:110]); print("  Video nachher:", (re.search(r"Video: ([^\n]*)", d2) or [0, "?"])[1][:110], flush=True)
     f = ImageFont.load_default(size=22); zeilen = []
     for a, b in blitz:
         nn = [k for k in range(max(0, a - 2), min(n - 1, max(0, a - 2) + 7))]
