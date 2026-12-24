@@ -8,7 +8,8 @@
 # env VIDEOS = JSON [["Name", Link, 0|1], …]   (1 = fertiges Reel: Untertitel-Band und in den ersten 3 s die Frage oben werden ausgeblendet; 0 = Rohvideo)
 # env ZIEL = Ordner im Datensatz → <ZIEL>/spruenge_1.jpg, _2.jpg … (je Fund 4 Bilder: zwei vor, zwei nach dem Sprung) · env FAKTOR (2.0) · env MIN (18)
 # Ausgabe je Video: Schnitte (das ganze Bild ändert sich in genau einem Bild; mit dem Schnittplan vergleichen – ein Schnitt, der nicht im Plan steht, ist ein
-#   versteckter Sprung im Rohvideo) und Sprünge (nur ein kleiner Teil ändert sich, 4 Bilder davor und danach ist es ruhiger). Anhaltend starke Bewegung zählt nicht.
+#   versteckter Sprung im Rohvideo), Sprünge (nur ein kleiner Teil ändert sich, 4 Bilder davor und danach ist es ruhiger) und Abrisse (ein Teil bewegt sich schnell
+#   und ist im nächsten Bild einfach weg: danach ist es schlagartig ruhig – so verschwand die Schinken-Zange). Anhaltend starke Bewegung zählt nicht.
 # env DEBUG = JSON ["Name", von, bis] druckt für diesen Abschnitt die Werte je Bild (zum Einstellen der Schwellen).
 import os, json, re, subprocess, requests, time
 import numpy as np
@@ -39,17 +40,19 @@ for name, link, *rest in json.loads(os.environ["VIDEOS"]):
         if schnitt[i] or l[i] < MIN or schnitt[max(0, i - 2):i + 3].any(): continue
         nb = np.concatenate([l[max(0, i - 4):i], l[i + 1:i + 5]])
         if len(nb) and l[i] > FAKTOR * nb.max(): funde.append(i)
+    abriss = [i for i in range(2, len(D) - 3) if i not in funde and l[i] >= 40 and not schnitt[i - 2:i + 3].any() and l[i + 1:i + 4].max() <= 0.25 * l[i]]
     if DEBUG and DEBUG[0] == name:
         for i in range(len(D)):
             if DEBUG[1] <= (i + 1) / fps <= DEBUG[2]: print(f"   {(i + 1) / fps:6.2f}  örtlich {l[i]:5.1f}  gesamt {g[i]:5.1f}", flush=True)
     print(name, f"| {len(F)} Bilder, {fps:g} fps | Schnitte:", [round(float((i + 1) / fps), 2) for i in np.where(schnitt)[0]],
-          "| Sprünge (Zeit, örtlich, gesamt):", [(round((i + 1) / fps, 2), round(float(l[i])), round(float(g[i]), 1)) for i in funde], flush=True)
-    for i in funde:
+          "| Sprünge (Zeit, örtlich, gesamt):", [(round((i + 1) / fps, 2), round(float(l[i])), round(float(g[i]), 1)) for i in funde],
+          "| Abrisse:", [(round((i + 1) / fps, 2), round(float(l[i]))) for i in abriss], flush=True)
+    for i in sorted(funde + abriss):
         ims = []
         for j in range(i - 1, i + 3):
             subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{(max(0, j) + 0.5) / fps:.3f}", "-i", "v.mp4", "-frames:v", "1", "-vf", "scale=270:-2", "f.png"], check=True)
             ims.append(Image.open("f.png").convert("RGB"))
-        funde_alle.append((f"{name} · {(i + 1) / fps:.2f} s", ims))
+        funde_alle.append((f"{name} · {(i + 1) / fps:.2f} s" + (" · Abriss" if i in abriss else ""), ims))
 for s in range(0, len(funde_alle), 10):
     teil = funde_alle[s:s + 10]; S = Image.new("RGB", (2 * 4 * 270 + 20, 514 * ((len(teil) + 1) // 2)), "white"); d = ImageDraw.Draw(S)
     for n, (titel, ims) in enumerate(teil):
