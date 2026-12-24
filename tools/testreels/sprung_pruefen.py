@@ -6,15 +6,17 @@
 # (Do 24.12.2026: Schinken-Zange, Stärke-Schale und Honiglöffel waren im Rohvideo von einem Bild zum nächsten verschwunden; auf den Bögen mit
 #  0,25–0,35 s Abstand sieht man das nicht.)
 # env VIDEOS = JSON [["Name", Link, 0|1], …]   (1 = fertiges Reel: Untertitel-Band und in den ersten 3 s die Frage oben werden ausgeblendet; 0 = Rohvideo)
-# env ZIEL = Ordner im Datensatz → <ZIEL>/spruenge_1.jpg, _2.jpg … (je Fund 4 Bilder: zwei vor, zwei nach dem Sprung) · env FAKTOR (2.2) · env MIN (22)
-# Ausgabe je Video: erkannte Schnitte (ganzes Bild ändert sich) und Sprünge (nur ein Teil ändert sich, 4 Bilder davor und danach ist es ruhig).
+# env ZIEL = Ordner im Datensatz → <ZIEL>/spruenge_1.jpg, _2.jpg … (je Fund 4 Bilder: zwei vor, zwei nach dem Sprung) · env FAKTOR (2.0) · env MIN (18)
+# Ausgabe je Video: Schnitte (das ganze Bild ändert sich in genau einem Bild; mit dem Schnittplan vergleichen – ein Schnitt, der nicht im Plan steht, ist ein
+#   versteckter Sprung im Rohvideo) und Sprünge (nur ein kleiner Teil ändert sich, 4 Bilder davor und danach ist es ruhiger). Anhaltend starke Bewegung zählt nicht.
+# env DEBUG = JSON ["Name", von, bis] druckt für diesen Abschnitt die Werte je Bild (zum Einstellen der Schwellen).
 import os, json, re, subprocess, requests, time
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from huggingface_hub import HfApi
 import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe(); api = HfApi(token=os.environ["HF_TOKEN"]); W, H = 90, 160
-FAKTOR = float(os.environ.get("FAKTOR", "2.2")); MIN = float(os.environ.get("MIN", "22")); font = ImageFont.load_default(size=24); funde_alle = []
+FAKTOR = float(os.environ.get("FAKTOR", "2.0")); MIN = float(os.environ.get("MIN", "18")); DEBUG = json.loads(os.environ.get("DEBUG", "null")); font = ImageFont.load_default(size=24); funde_alle = []
 for name, link, *rest in json.loads(os.environ["VIDEOS"]):
     fertig = bool(rest and rest[0])
     for v in range(5):
@@ -28,15 +30,19 @@ for name, link, *rest in json.loads(os.environ["VIDEOS"]):
     if fertig:
         D[:, int(H * 0.69):int(H * 0.81), :] = 0                       # Untertitel
         D[:int(3.0 * fps), int(H * 0.09):int(H * 0.26), :] = 0          # Frage oben (steht 2,8 s)
-    flach = D.reshape(len(D), -1); g = flach.mean(1); k = int(W * H * 0.08); l = np.sort(flach, axis=1)[:, -k:].mean(1)
-    schnitt = g > max(10.0, 5 * float(np.median(g))); funde = []
+    flach = D.reshape(len(D), -1); g = flach.mean(1); k = int(W * H * 0.03); l = np.sort(flach, axis=1)[:, -k:].mean(1)
+    schnitt = np.zeros(len(D), bool); funde = []
+    for i in range(len(D)):   # Schnitt = einzelne Spitze im ganzen Bild (nicht: viele Bilder hintereinander mit starker Bewegung)
+        nb = np.concatenate([g[max(0, i - 6):i], g[i + 1:i + 7]])
+        schnitt[i] = g[i] > max(10.0, 5 * float(np.median(g))) and g[i] > 2.5 * float(np.median(nb))
     for i in range(len(D)):
-        if schnitt[i] or l[i] < MIN: continue
-        a, b = max(0, i - 4), min(len(D), i + 5)
-        if schnitt[a:b].any(): continue
-        nb = np.concatenate([l[a:i], l[i + 1:b]])
+        if schnitt[i] or l[i] < MIN or schnitt[max(0, i - 2):i + 3].any(): continue
+        nb = np.concatenate([l[max(0, i - 4):i], l[i + 1:i + 5]])
         if len(nb) and l[i] > FAKTOR * nb.max(): funde.append(i)
-    print(name, f"| {len(F)} Bilder, {fps:g} fps | Schnitte:", [round((i + 1) / fps, 2) for i in np.where(schnitt)[0]],
+    if DEBUG and DEBUG[0] == name:
+        for i in range(len(D)):
+            if DEBUG[1] <= (i + 1) / fps <= DEBUG[2]: print(f"   {(i + 1) / fps:6.2f}  örtlich {l[i]:5.1f}  gesamt {g[i]:5.1f}", flush=True)
+    print(name, f"| {len(F)} Bilder, {fps:g} fps | Schnitte:", [round(float((i + 1) / fps), 2) for i in np.where(schnitt)[0]],
           "| Sprünge (Zeit, örtlich, gesamt):", [(round((i + 1) / fps, 2), round(float(l[i])), round(float(g[i]), 1)) for i in funde], flush=True)
     for i in funde:
         ims = []
