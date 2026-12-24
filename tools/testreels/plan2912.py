@@ -7,11 +7,15 @@
 #   KaeseChips        Löffel setzt Häufchen (4,4–4,9 s): Fingerkuppe am rechten Rand → RE8. Chip auf dem Pfannenwender nur bis 9,2 (danach steht er senkrecht auf der Kante).
 #   TortelliniSalat   Tortellini fallen in den Topf (4,0–4,4): Finger am oberen Rand → OB14. Tomaten fallen (5,5–5,9): eine rote Hand voll Tomaten am oberen Rand → Szene erst ab 6,0, dazu OB8.
 #   Huehnerfrikassee  Hähnchen fällt in die Soße (7,45–9,6): die Stücke am oberen Rand sehen aus wie Finger → Szene ganz weg; „Hähnchen und Gemüse hinein“ läuft über der Gemüse-Szene
-#                     (dort kippt eine Schale Erbsen, Möhren und Pilze hinein, keine Hand).
+#                     (dort kippt eine Schale Erbsen, Möhren und Pilze hinein). Endprüfung am fertigen Reel: bei 7,9–8,2 s hautfarbene Formen am oberen Rand → OB14.
 #   Pumpernickel      Schüssel mit Schnittlauch nur bis 4,5 (danach Finger am rechten Rand), dazu RE8. Schinken-Zange (10,7–10,9): Fingerkuppe am oberen Rand → OB8.
+#                     Endprüfung: bei 11,1 s ist die Zange von einem Bild zum nächsten weg (Sprung im Rohvideo) → Zangen-Szene nur bis 11,0; Schnittlauch erst ab 11,45 und näher (NAH),
+#                     so ist es ein normaler Schnitt auf eine nähere Einstellung, und die Fingerkuppen am oberen Rand (11,3–11,4) sind mit weg.
 #   OfenFeta          Feta in die Form erst ab 3,05 (bei 2,8 schwebt der Block rechts oben, der Wender ist noch nicht im Bild). Tomaten fallen (5,2–6,4): Finger am oberen Rand → OB16.
 #   MiniPaprika       Leere Hälften: nur 3,7–4,85 (orange Hälften vorn; die roten ganz vorn bei 2,6–3,4 sehen innen aus wie Grapefruit). Rühren nur 6,05–6,9 (ab 7,05 Hand rechts), dazu RE8.
 #                     Schnittlauch streuen erst ab 10,2 (bei 9,75–9,95 Finger am oberen Rand), dazu OB8.
+#                     Endprüfung: beim Rühren 6,5–6,6 doch eine Fingerkuppe ganz rechts → RE16. Leere Hälften: ab 4,5 schieben sich links wieder rote Hälften ins Bild, die innen wie Grapefruit
+#                     aussehen → nur 3,7–4,45, links beschnitten (LI16); die Szene beginnt erst bei „halbieren,“, davor läuft die Nahaufnahme weiter.
 #   Quesadilla        nichts beschnitten (Wender, Zange und Ränder sauber).
 #   Neujahrsbrezel    nichts beschnitten. Mandeln streuen (10,05–11,1) nicht benutzt.
 #   RoteGruetze       Köcheln (6,3 und 7,1 s): Fingerkuppe am rechten Rand → RE8. Die Schalen, aus denen Beeren und Stärke kommen, sind am oberen Rand zu sehen (ohne Hand) und bleiben.
@@ -43,16 +47,18 @@ RE8 = [0.0, 0.04, 0.92, 0.96]    # ohne die rechten 8 % (dort verlässt ein Stie
 OB8 = [0.04, 0.08, 0.96, 1.0]    # ohne die oberen 8 % (dort fällt etwas ins Bild oder wird etwas gehalten)
 OB14 = [0.07, 0.14, 0.93, 1.0]   # ohne die oberen 14 %
 OB16 = [0.08, 0.16, 0.92, 1.0]   # ohne die oberen 16 %
+RE16 = [0.0, 0.08, 0.84, 0.92]   # ohne die rechten 16 %
+LI16 = [0.16, 0.08, 1.0, 0.92]   # ohne die linken 16 %
 ROH = {}
 P = {
  "KaeseChips": {"D": [s(0.05, 3.45, 7), s(3.55, 5.3, 13, "ganz", RE8), s(5.75, 6.9, 15), s(7.55, 9.2, 18, AN), s(10.6, 12.4, 22, AN), s(12.6, 14.95, ENDE, AN)]},
  "TortelliniSalat": {"F": [s(0.05, 3.1, 5), s(3.6, 5.4, 8, "ganz", OB14), s(6.0, 7.45, 12, "ganz", OB8), s(7.6, 9.45, 15), s(9.55, 11.45, 19), s(11.6, 14.95, ENDE, AN)]},
- "Huehnerfrikassee": {"D": [s(0.05, 2.75, None, "ganz", None, 2.7), s(12.3, 14.95, 7, AN, NAH), s(2.9, 4.95, 11), s(5.15, 7.3, 15, AN), s(9.75, 12.05, 19), s(1.0, 2.75, 23, AN, NAH), s(12.3, 14.95, ENDE, AN)]},
- "PumpernickelHaeppchen": {"F": [s(0.05, 2.9, 5), s(3.05, 4.5, 9, "ganz", RE8), s(5.6, 7.4, 13, AN), s(8.05, 9.0, 15, AN), s(10.05, 11.3, 17, "ganz", OB8), s(11.3, 12.45, 21), s(12.55, 14.95, ENDE, AN)]},
+ "Huehnerfrikassee": {"D": [s(0.05, 2.75, None, "ganz", None, 2.7), s(12.3, 14.95, 7, AN, NAH), s(2.9, 4.95, 11), s(5.15, 7.3, 15, AN), s(9.75, 12.05, 19, "ganz", OB14), s(1.0, 2.75, 23, AN, NAH), s(12.3, 14.95, ENDE, AN)]},
+ "PumpernickelHaeppchen": {"F": [s(0.05, 2.9, 5), s(3.05, 4.5, 9, "ganz", RE8), s(5.6, 7.4, 13, AN), s(8.05, 9.0, 15, AN), s(10.05, 11.0, 17, "ganz", OB8), s(11.45, 12.45, 21, "ganz", NAH), s(12.55, 14.95, ENDE, AN)]},
  "OfenRisotto": {"D": [s(0.1, 2.45, 3), s(7.6, 10.0, 7, AN), s(2.9, 4.9, 10, AN), s(5.3, 7.4, 13, AN), s(0.9, 2.45, 16, "ganz", NAH), s(10.15, 11.9, 20), s(11.9, 12.75, 24),
                        s(12.9, 14.95, None, "ganz", None, 2.05), s(13.3, 14.95, ENDE, AN, NAH)]},
  "OfenFeta": {"D": [s(0.05, 2.7, 8), s(3.05, 4.9, 12, AN), s(5.2, 7.4, 14, AN, OB16), s(7.6, 9.4, 16, AN), s(1.2, 2.7, 19, "ganz", NAH), s(10.6, 12.3, 24), s(12.6, 14.95, ENDE, AN)]},
- "MiniPaprika": {"F": [s(0.05, 2.5, None, "ganz", None, 2.45), s(12.4, 14.8, 6, AN, NAH), s(3.7, 4.85, 8, AN), s(5.05, 5.9, 11), s(6.05, 6.9, 13, "ganz", RE8), s(7.6, 9.6, 15), s(10.2, 12.1, 20, "ganz", OB8),
+ "MiniPaprika": {"F": [s(0.05, 2.5, None, "ganz", None, 2.45), s(12.4, 14.8, 7, AN, NAH), s(3.7, 4.45, 8, "ganz", LI16), s(5.05, 5.9, 11), s(6.05, 6.9, 13, "ganz", RE16), s(7.6, 9.6, 15), s(10.2, 12.1, 20, "ganz", OB8),
                        s(12.35, 14.95, ENDE, AN)]},
  "Quesadilla": {"D": [s(0.05, 2.7, None, "ganz", None, 2.65), s(9.9, 11.6, 8), s(3.05, 4.9, 11, AN), s(5.3, 7.2, 15), s(7.45, 9.6, 19), s(12.2, 14.95, ENDE)]},
  "Neujahrsbrezel": {"F": [s(0.05, 3.95, 6), s(4.1, 6.1, 11), s(6.3, 8.35, 14, AN), s(8.55, 10.0, 17), s(11.3, 12.8, 20), s(13.05, 14.95, 24, AN), s(0.6, 3.9, ENDE, AN, NAH)]},
