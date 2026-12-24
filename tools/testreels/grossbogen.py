@@ -6,6 +6,9 @@
 # env VIDEOS = JSON [["Name", Link], …] · env ZIEL = Ordner im Datensatz · env TAKT = Abstand in Sekunden (0.7) · Ergebnis <ZIEL>/<Name>_gross.jpg
 # env BREIT = 720: volle Bildbreite, wenn man eine Stelle ganz genau sehen muss
 # Lupe: ["Name", Link, [[von, bis], …]] zeigt nur diese Abschnitte, dafür Bild für Bild (env LUPE = Abstand, 0.0834 = jedes zweite Bild bei 24 fps), 10 je Zeile, 250 px breit → <ZIEL>/<Name>_lupe.jpg
+# Rand-Lupe: ["Name", Link, [[von, bis], …], "o"] zeigt von jedem Bild nur das obere Drittel (500 px breit, 5 je Zeile), "r" nur die rechten 42 % (250 px breit, 10 je Zeile).
+#   So sieht man Fingerkuppen und gehaltene Gefäße am Bildrand groß genug; bis 40 Bilder ("o") oder 20 Bilder ("r") passen auf einen Bogen, den man noch in voller Größe ansehen kann.
+#   → <ZIEL>/<Name>_lupe.jpg (den Rand in den Namen schreiben, z. B. "Frikassee_o")
 import os, json, re, subprocess, requests, time
 from PIL import Image, ImageDraw, ImageFont
 from huggingface_hub import HfApi
@@ -21,6 +24,9 @@ for name, link, *rest in json.loads(os.environ["VIDEOS"]):
     e = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr; h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups(); d = int(h) * 3600 + int(m) * 60 + float(s)
     B, SP, art = (250, 10, "lupe") if rest else (368, 7, "gross"); ims, zeiten = [], []
     if os.environ.get("BREIT"): B = int(os.environ["BREIT"]); SP = max(1, 2600 // B)
+    rand = rest[1] if len(rest) > 1 else None; vf = "scale={B}:-2"
+    if rand == "o": B, SP, vf = 500, 5, "crop=iw:ih*0.34:0:0,scale={B}:-2"
+    elif rand == "r": B, SP, vf = 250, 10, "crop=iw*0.42:ih:iw*0.58:0,scale={B}:-2"
     if rest:
         for von, bis in rest[0]:
             t = von
@@ -29,7 +35,7 @@ for name, link, *rest in json.loads(os.environ["VIDEOS"]):
         t = 0.15
         while t < d - 0.03: zeiten.append(t); t += T
     for t in zeiten:
-        subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{t:.3f}", "-i", "v.mp4", "-frames:v", "1", "-vf", f"scale={B}:-2", "f.png"], check=True)
+        subprocess.run([FF, "-y", "-loglevel", "error", "-ss", f"{t:.3f}", "-i", "v.mp4", "-frames:v", "1", "-vf", vf.format(B=B), "f.png"], check=True)
         im = Image.open("f.png").convert("RGB"); k = ImageDraw.Draw(im); k.rectangle([0, 0, 78, 32], fill=(0, 0, 0)); k.text((5, 1), f"{t:.2f}", font=font, fill=(255, 230, 0)); ims.append(im)
     a, b = ims[0].size; S = Image.new("RGB", (a * SP, b * ((len(ims) + SP - 1) // SP)), "white")
     for i, im in enumerate(ims): S.paste(im, ((i % SP) * a, (i // SP) * b))
