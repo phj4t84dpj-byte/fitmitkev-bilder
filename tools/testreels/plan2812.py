@@ -30,8 +30,8 @@ MES = [0.0, 0.07, 0.86, 0.93]    # Senfeier, Ei halbieren: ohne das Zeichen auf 
 GRA = [0.16, 0.27, 0.89, 1.0]    # Gratin, Löffel hebt die Portion: ohne den Dampf im oberen Viertel
 TOM = [0.06, 0.12, 0.94, 1.0]    # Mitternachtssuppe, Tomaten: ohne den oberen Rand (dort ragt eine Fingerkuppe ins Bild)
 DIP = [0.0, 0.035, 0.93, 0.965]  # Raclette-Dips, drei Schälchen: ohne den rechten Rand (Fingerkuppe am Löffelstiel)
-KRU = [0.0, 0.02, 0.96, 0.98]    # Schoko-Lasagne, Boden andrücken: ohne den rechten Rand (Fingerkuppe)
-CRE = [0.0, 0.025, 0.95, 0.975]  # Schoko-Lasagne, Creme verstreichen: ohne den rechten Rand (Fingerkuppe)
+KRU = [0.0, 0.04, 0.92, 0.96]    # Schoko-Lasagne, Boden andrücken: ohne den rechten Rand (Fingerkuppe; 0,96 reichte nicht)
+CRE = [0.0, 0.05, 0.90, 0.95]    # Schoko-Lasagne, Creme verstreichen: ohne den rechten Rand (Fingerkuppe; 0,95 reichte nicht)
 ROH = {"Rouladentopf": ["Rouladentopf", "Rouladentopf2"]}   # zweites Rohvideo (Zeiten + 15,0): Fleisch fällt in den Topf · Löffel im vollen Topf · Teller mit langsamer Fahrt
 # Sprecher (Wort-Nummern):
 #   MaisPuffer  0 Dose Mais im Schrank? 4 Mach Puffer draus. 7 Mais, Ei und Mehl 11 verrühren, 12 in wenig Öl goldbraun braten. 17 Dazu Kräuter-Dip. 19 Ein Puffer hat 22 nur 100 24 Kalorien.
