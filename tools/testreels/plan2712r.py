@@ -8,7 +8,7 @@
 #                   Löffel-Szene erst ab 5,5 (bei 5,3 hängt Reis ohne Löffel in der Luft). Nahaufnahme 7,5–9,5 ganz weg (Käsefäden am Rand ringeln sich wie Schweineschwänzchen).
 #                   Gabel-Szene: Fingerspitze am rechten Rand 12,6–13,2 und Dampf als Spirale oben ab 14,0 → erst ab 13,3 und Ausschnitt UNT.
 #   Kirschenmichel  Brot schneiden: Finger oben links (3,0–3,45 · 3,9–4,5 · ab 4,95) → Ausschnitt MES. Fertige Form: Kräuterzweig unten links → HRB.
-# Gewählte Stimm-Fassungen (stimmen_pruefen.py, Ähnlichkeit zu Kevs Probe): KaeseReisTaler b 0,857 (bei a und c hörte Whisper „Thala“ statt „Taler“) · Kirschenmichel siehe WAHL unten.
+# Gewählte Stimm-Fassungen (stimmen_pruefen.py, Ähnlichkeit zu Kevs Probe): KaeseReisTaler b 0,857 (bei a und c hörte Whisper „Thala“ statt „Taler“) · Kirschenmichel c 0,895 (alle Wörter richtig).
 import json, sys, os
 HF = "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/"
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -33,10 +33,10 @@ P = {
         s(13.3, 14.85, None, "ganz", UNT, 1.9), s(9.6, 11.6, ENDE, "ganz", NAH)]},
  "Kirschenmichel": {   # E: Ofen-Zeitraffer · Brot schneiden · Kirschen · Eiermilch · Ofen näher · fertige Form · Form näher · Löffel hebt eine Portion
   "E": [s(0.05, 2.45, 7), s(2.7, 3.9, 10, "anfang", MES), s(5.5, 6.6, 12), s(7.7, 8.9, 14), s(1.2, 2.45, 16, "ganz", NAH), s(10.15, 12.05, 20, "ganz", HRB),
-        s(10.4, 11.6, None, "anfang", NAB, 1.0), s(12.2, 14.9, ENDE)]}}
+        s(10.4, 11.75, None, "anfang", NAB, 1.3), s(12.2, 14.9, ENDE)]}}
 HOOK = {"KaeseReisTaler": "Reis übrig?|Mach Taler draus!", "Kirschenmichel": "Brötchen von gestern?|Ab in den Ofen!"}
 ERST = {"KaeseReisTaler": {"D": "Wenden in der Pfanne"}, "Kirschenmichel": {"E": "Ofen-Zeitraffer"}}
-WAHL = {"KaeseReisTaler": "b", "Kirschenmichel": "b"}
+WAHL = {"KaeseReisTaler": "b", "Kirschenmichel": "c"}
 def jobs(namen=None):
     T = json.load(open(HIER + "/tr2712r_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": HF + f"reels2712/roh/{n}.mp4", "voice": None, "text": T[n]["sprecher"], "ziel": "reels2712",
