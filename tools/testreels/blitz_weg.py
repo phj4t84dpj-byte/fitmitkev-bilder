@@ -34,7 +34,7 @@ for job in json.loads(os.environ["JOBS"]):
             time.sleep(6 * (v + 1))
         if not r.ok: print("FEHLT", name, r.status_code, flush=True); raise SystemExit(1)
         open("v.mp4", "wb").write(r.content)
-    e = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr
+    e = subprocess.run([FF, "-i", "v.mp4"], capture_output=True, text=True).stderr; print("ffmpeg:", e.split("\n")[0][:60], flush=True)
     m = re.search(r"Video:.*?\b(\d{3,4})x(\d{3,4})\b", e); w, h = int(m.group(1)), int(m.group(2)); fps_t = re.search(r"([\d.]+) fps", e).group(1); fps = float(fps_t)
     n, cut, blitz = finde("v.mp4"); print(f"{name}: {w}x{h}, {fps_t} Bilder/s, {n} Bilder, {len(cut)} Schnitte, Blitzer: " + (", ".join(f"{a / fps:.2f} s ({b - a} Bilder, Nr. {a}–{b - 1})" for a, b in blitz) or "keine"), flush=True)
     if not blitz: print("Nichts zu tun:", name); continue
@@ -42,15 +42,19 @@ for job in json.loads(os.environ["JOBS"]):
     assert all(q >= 0 for q in weg.values()), "Blitzer am Videoanfang: von Hand lösen"
     gr = w * h * 3 // 2
     # Farb-Kennzeichnung der Quelle übernehmen (z. B. „yuv420p(tv, smpte170m/bt709/bt709, progressive)“), sonst deuten Abspieler die Farben anders
-    farbe = []; fm = re.search(r"Video:[^\n]*?yuv420p\(([^)]*)\)", e)
+    # ffmpeg 7 nimmt Farbwerte aus dem Filter und nicht mehr aus den Ausgabe-Optionen: deshalb zusätzlich über den Filter setparams setzen.
+    farbe = []; sp = []; fm = re.search(r"Video:[^\n]*?yuv420p\(([^)]*)\)", e)
     for teil in (fm.group(1).split(", ") if fm else []):
-        if teil in ("tv", "pc"): farbe += ["-color_range", teil]
-        elif teil.count("/") == 2: cs, pr, tr = teil.split("/"); farbe += ["-colorspace", cs, "-color_primaries", pr, "-color_trc", tr]
-        elif teil in ("bt709", "smpte170m", "bt470bg"): farbe += ["-colorspace", teil, "-color_primaries", teil, "-color_trc", teil]
-    print("  Farb-Kennzeichnung:", " ".join(farbe) or "keine", flush=True)
+        if teil in ("tv", "pc"): farbe += ["-color_range", teil]; sp.append(f"range={teil}")
+        elif teil.count("/") == 2 or teil in ("bt709", "smpte170m", "bt470bg"):
+            cs, pr, tr = teil.split("/") if "/" in teil else (teil, teil, teil)
+            for opt, name, wert in (("-colorspace", "colorspace", cs), ("-color_primaries", "color_primaries", pr), ("-color_trc", "color_trc", tr)):
+                if wert != "unknown": farbe += [opt, wert]; sp.append(f"{name}={wert}")
+    vf = (("setparams=" + ":".join(sp) + ",") if sp else "") + "setsar=1"
+    print("  Farb-Kennzeichnung:", " ".join(farbe) or "keine", "· Filter:", vf, flush=True)
     lesen = subprocess.Popen([FF, "-loglevel", "error", "-i", "v.mp4", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-"], stdout=subprocess.PIPE)
     schreiben = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{w}x{h}", "-r", fps_t, "-i", "-", "-i", "v.mp4", "-map", "0:v", "-map", "1:a?",
-                                  "-vf", "setsar=1", "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", *farbe, "-c:a", "copy", "-movflags", "+faststart", "neu.mp4"], stdin=subprocess.PIPE)
+                                  "-vf", vf, "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-pix_fmt", "yuv420p", *farbe, "-c:a", "copy", "-movflags", "+faststart", "neu.mp4"], stdin=subprocess.PIPE)
     i = 0; letzt = None; ersetzt = 0
     while True:
         b = lesen.stdout.read(gr)
