@@ -11,6 +11,10 @@
 #   NachosPfaennchen  Käsefäden nur bis 14,5 (danach ist der Chip aus dem Bild und nur noch Fäden).
 #   DattelnSpeck      8,55–9,25 ist eine Überblendung (milchig) → weggelassen; Zange nur bis 12,05.
 # Am Schluss fehlt oft ruhiges Material für den Nachlauf (1,5 s): dort steht ein Schlussbild aus einer schon gezeigten Szene, näher herangeholt (NAH).
+# Abgleich mit den Stimm-Zeiten (zeiten2812.py, Do 24.12.): Die Frage am Anfang ist oft länger als die erste Rohszene (2,4 s). Damit nichts über 1,4-fach gedehnt wird,
+#   bekommt die erste Szene eine feste Dauer ("d") in Originalgeschwindigkeit, und der Rest der Frage läuft über ein zweites Bild (fertiges Gericht oder eine spätere Szene).
+#   Keine Szene ist kürzer als 0,45 s; "anfang" nimmt nur den Beginn eines Ausschnitts (kein Raffen).
+#   SchokoLasagne     Boden andrücken erst ab 3,85 (davor ragen Fingerspitzen von oben ins Bild).
 import json, sys, os
 HF = "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/"
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -36,28 +40,30 @@ ROH = {"Rouladentopf": ["Rouladentopf", "Rouladentopf_stand"]}   # zweites Rohvi
 #   Datteln     0 Snack aus nur zwei Zutaten? 5 Datteln im Speckmantel. 8 Jede Dattel in eine halbe Scheibe Speck wickeln, 16 im Airfryer knusprig 19 backen. 20 Ein Stück hat nur 24 45 25 Kalorien.
 #   Lasagne     0 Dessert für Silvester? 3 Schoko-Lasagne ohne Backen. 6 Keksboden andrücken, 8 Schokopudding drauf, 10 Quarkcreme drüber, 12 mit Kakao bestäuben und kalt stellen. 18 Ein Stück hat nur 22 160 23 Kalorien.
 P = {
- "MaisPuffer": {         # D: Puffer wenden · Mais in die Schüssel · rühren · Teig in die Pfanne · Teller mit Dip · aufbrechen · Teller näher
-  "D": [s(0.05, 2.45, 7), s(2.7, 4.9, 11, AN), s(5.2, 7.4, 12, AN), s(7.6, 10.2, 17, AN), s(10.35, 11.95, 19), s(12.1, 14.95, 24), s(10.4, 11.95, ENDE, "ganz", NAH)]},
- "Senfeier": {           # F: Teller mit Gabel · Eier im Topf · Mehlschwitze · Milch · Senf · Ei halbieren · Eier in die Soße · Schnittlauch · Teller näher
-  "F": [s(0.05, 2.45, 6), s(13.6, 14.95, 9), s(2.6, 4.95, 13, AN), s(5.3, 7.3, 15, AN), s(7.6, 9.5, 17), s(10.3, 11.6, 18, E, MES), s(11.85, 12.8, 20),
-        s(12.85, 14.95, 25), s(0.3, 2.45, ENDE, "ganz", NAH)]},
- "Rouladentopf": {       # D: anbraten · Fleisch schneiden · Zwiebeln + Schinken · Senf · Gurken · Brühe · Teller · Standbild mit Fahrt
-  "D": [s(0.05, 2.45, 7), s(2.6, 4.95, 11, AN), s(5.25, 7.4, 13, AN), s(7.7, 8.5, 15), s(8.65, 9.8, 17), s(10.1, 12.45, 20, AN), s(12.55, 13.375, 23), s(15.0, 19.5, ENDE, AN)]},
- "Mitternachtssuppe": {  # F: Kelle · Hack · Paprika · Bohnen + Mais · Tomaten · köcheln · Schale mit Schmand · Kelle näher · Topf näher
-  "F": [s(0.05, 2.45, 5), s(2.6, 4.5, 7, AN), s(5.25, 7.4, 8, AN), s(7.65, 8.7, 11), s(8.8, 9.9, 13), s(10.1, 12.7, 17, AN), s(12.85, 14.95, 24), s(0.5, 2.45, 26, "ganz", NAH),
-        s(10.4, 12.6, ENDE, "ganz", NAH)]},
- "BrokkoliGratin": {     # D: Ofen · Kartoffel schneiden · Brokkoli · Soße · Käse · Löffel hebt die Portion (ohne Dampf) · Ofen näher
-  "D": [s(0.05, 2.45, 5), s(2.6, 4.95, 8, AN), s(5.1, 7.4, 10, AN), s(7.6, 9.9, 16), s(10.2, 12.3, 20), s(12.6, 14.95, 25, "ganz", GRA), s(0.6, 2.45, ENDE, "ganz", NAH)]},
- "NachosPfaennchen": {   # D: Grill · Chips · Salsa · Käse · Grill näher · Klecks Dip · Käsefäden · Grill (Schlussbild)
-  "D": [s(0.05, 2.45, 6), s(3.0, 5.0, 8, AN), s(5.35, 7.4, 10, AN), s(7.6, 9.2, 12, AN), s(1.0, 2.45, 16, "ganz", NAH), s(10.6, 12.3, 20), s(12.6, 14.5, 25), s(0.9, 2.45, ENDE)]},
- "RacletteDips": {       # F: drei Schälchen mit Kartoffel · glatt rühren · Kräuter · Curry + Honig · Paprika · drei Schälchen vor dem Grill · Kartoffel näher
-  "F": [s(0.05, 2.45, 5), s(2.6, 4.95, 11), s(5.2, 7.2, 13, AN), s(7.6, 9.6, 17), s(10.3, 12.0, 19), s(12.7, 14.95, 24), s(0.2, 2.45, ENDE, "ganz", NAH)]},
- "FlammkuchenMuffins": { # D: Ofen · Schinken + Zwiebeln unterheben · Portionierer · Schmand + Ringe · Ofen näher · aufschneiden · Brett näher
-  "D": [s(0.05, 2.9, 6), s(3.1, 5.45, 12), s(6.0, 7.9, 13, AN), s(8.1, 10.2, 17), s(1.2, 2.9, 19, "ganz", NAH), s(12.55, 14.95, 24), s(10.4, 12.3, ENDE, "ganz", NAH)]},
- "DattelnSpeck": {       # F: Teller mit Zange · Zange hebt eine aus dem Korb · Datteln auf Speck · Korb roh · Korb knusprig · halbieren · Teller näher
-  "F": [s(0.05, 2.45, 5, AN), s(10.1, 12.05, 8, AN), s(2.6, 4.95, 16), s(5.3, 8.4, 19, AN), s(9.3, 10.0, 20), s(12.6, 14.95, 25), s(0.3, 2.45, ENDE, "ganz", NAH)]},
- "SchokoLasagne": {      # F: Löffel hebt die Schichten · Boden andrücken · Pudding · Quarkcreme · Kakao · Gabel am Stück · Löffel näher
-  "F": [s(0.05, 2.9, 6), s(4.05, 5.3, 8), s(5.8, 8.0, 10, AN), s(8.4, 9.9, 12), s(10.6, 12.3, 18), s(12.55, 14.95, 23), s(0.9, 2.9, ENDE, "ganz", NAH)]}}
+ "MaisPuffer": {         # D: Puffer wenden (2,4 s) · Mais in die Schüssel · rühren · Teig in die Pfanne · Teller mit Dip · aufgebrochener Puffer · Teller näher
+  "D": [s(0.05, 2.45, None, "ganz", None, 2.4), s(2.7, 4.9, 11, AN), s(5.2, 7.4, 12, AN), s(7.6, 10.2, 17, AN), s(10.35, 11.95, 19), s(13.6, 14.95, 24), s(10.4, 11.95, ENDE, "ganz", NAH)]},
+ "Senfeier": {           # F: Teller mit Gabel (2,4 s) · Eier im Topf näher · Mehlschwitze · Milch · Senf · Ei halbieren · Eier in die Soße + Schnittlauch · Teller näher
+  "F": [s(0.05, 2.45, None, "ganz", None, 2.4), s(13.6, 14.95, 9, "ganz", NAH), s(2.6, 4.95, 13, AN), s(5.3, 7.3, 15, AN), s(7.6, 9.5, 17, AN), s(10.3, 11.6, 20, "ganz", MES),
+        s(11.85, 14.95, 25), s(0.3, 2.45, ENDE, "ganz", NAH)]},
+ "Rouladentopf": {       # D: anbraten · Brühe in den vollen Topf · Fleisch schneiden · Zwiebeln + Schinken · Senf · Gurken · Topf köchelt · Teller · Standbild mit Fahrt
+  "D": [s(0.05, 2.45, 3), s(10.1, 12.3, 7, AN), s(2.6, 4.95, 11, AN), s(5.25, 7.4, 13, AN), s(7.7, 8.5, 15), s(8.65, 9.8, 17), s(11.3, 12.45, 20), s(12.55, 13.375, 23), s(15.0, 19.5, ENDE, AN)]},
+ "Mitternachtssuppe": {  # F: Kelle (2,4 s) · Schale mit Schmand und Petersilie · Hack · Paprika · Bohnen + Mais · Tomaten · köcheln · Schale mit Schmand · Kelle näher · Topf näher
+  "F": [s(0.05, 2.45, None, "ganz", None, 2.4), s(13.75, 14.95, 5), s(2.6, 4.5, 7, AN), s(5.25, 7.4, 8, AN), s(7.65, 8.7, 11), s(8.8, 9.9, 13), s(10.1, 12.7, 17, AN), s(12.85, 14.95, 24),
+        s(0.5, 2.45, 26, "ganz", NAH), s(10.4, 12.6, ENDE, "ganz", NAH)]},
+ "BrokkoliGratin": {     # D: Ofen (2,4 s) · Kartoffel schneiden · Brokkoli · Soße · Käse · Löffel hebt die Portion (ohne Dampf) · Ofen näher
+  "D": [s(0.05, 2.45, None, "ganz", None, 2.4), s(2.6, 4.95, 8, AN), s(5.1, 7.4, 10, AN), s(7.6, 9.9, 16), s(10.2, 12.3, 20), s(12.6, 14.95, 25, "ganz", GRA), s(0.6, 2.45, ENDE, "ganz", NAH)]},
+ "NachosPfaennchen": {   # D: Grill (2,4 s) · Chips · Salsa (0,8 s) · Käse · Grill näher · Klecks Dip · Käsefäden · Grill (Schlussbild)
+  "D": [s(0.05, 2.45, None, "ganz", None, 2.4), s(3.0, 5.0, 8, AN), s(5.45, 7.2, None, AN, None, 0.8), s(7.7, 9.2, 12, AN), s(1.0, 2.45, 16, "ganz", NAH), s(10.6, 12.3, 20), s(12.6, 14.5, 25),
+        s(0.4, 2.45, ENDE)]},
+ "RacletteDips": {       # F: Kartoffel in den Kräuter-Dip (2,4 s) · glatt rühren · drei Schälchen · Kräuter · Curry + Honig · Paprika · drei Schälchen vor dem Grill · Kartoffel näher
+  "F": [s(0.05, 2.45, None, "ganz", None, 2.4), s(2.6, 4.95, 9, AN), s(12.7, 14.95, 11, AN), s(5.2, 7.2, 13, AN), s(7.6, 9.6, 17), s(10.3, 12.0, 19), s(12.7, 14.95, 24), s(0.2, 2.45, ENDE, "ganz", NAH)]},
+ "FlammkuchenMuffins": { # D: Ofen (2,85 s) · fertige Muffins · Schinken + Zwiebeln unterheben · Portionierer · Schmand + Ringe · Ofen näher · aufschneiden · Brett näher
+  "D": [s(0.05, 2.9, None, "ganz", None, 2.85), s(10.4, 11.3, 6, AN), s(3.1, 5.45, 12), s(6.0, 7.9, 13, AN), s(8.1, 10.2, 17), s(1.2, 2.9, 19, "ganz", NAH), s(12.55, 14.95, 24), s(10.4, 12.3, ENDE, "ganz", NAH)]},
+ "DattelnSpeck": {       # F: Teller mit Zange (2,4 s) · aufgeschnittene Dattel · Zange hebt eine aus dem Korb · Datteln auf Speck · Korb roh · Korb knusprig · halbieren · Teller näher
+  "F": [s(0.05, 2.45, None, "ganz", None, 2.4), s(14.3, 14.95, 5, AN), s(10.1, 12.05, 8), s(2.6, 4.95, 16), s(5.3, 8.4, 19, AN), s(9.3, 10.0, 20), s(12.6, 14.95, 25), s(0.3, 2.45, ENDE, "ganz", NAH)]},
+ "SchokoLasagne": {      # F: Löffel hebt die Schichten (2,85 s) · Stück auf dem Teller · Boden andrücken · Pudding · Quarkcreme · Kakao (1,7 s) · fertige Form · Gabel am Stück · Löffel näher
+  "F": [s(0.05, 2.9, None, "ganz", None, 2.85), s(12.55, 14.0, 6, AN), s(3.85, 5.3, 8), s(5.8, 8.0, 10, AN), s(8.4, 9.9, 12), s(10.6, 12.3, None, "ganz", None, 1.7), s(0.05, 0.85, 18),
+        s(13.4, 14.95, 23), s(0.9, 2.9, ENDE, "ganz", NAH)]}}
 HOOK = {"MaisPuffer": "Dose Mais im Schrank?|Mach Puffer draus!", "Senfeier": "Lust auf Senfeier?|Wie bei Oma, nur in leicht!", "Rouladentopf": "Rouladen ohne Wickeln?|Alles in einen Topf!",
         "Mitternachtssuppe": "Gäste an Silvester?|Koch Mitternachtssuppe!", "BrokkoliGratin": "Gratin ohne Sahne?|Nimm Frischkäse!", "NachosPfaennchen": "Nachos beim Raclette?|Ab ins Pfännchen!",
         "RacletteDips": "Dips ohne Mayo?|Nimm Skyr!", "FlammkuchenMuffins": "Flammkuchen als Muffin?|Ab ins Muffinblech!", "DattelnSpeck": "Snack aus 2 Zutaten?|Datteln im Speckmantel!",
