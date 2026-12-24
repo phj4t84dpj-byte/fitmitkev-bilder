@@ -12,6 +12,7 @@
 #                     Endprüfung: bei 11,1 s ist die Zange von einem Bild zum nächsten weg (Sprung im Rohvideo) → Zangen-Szene nur bis 11,0; Schnittlauch erst ab 11,45 und näher (NAH),
 #                     so ist es ein normaler Schnitt auf eine nähere Einstellung, und die Fingerkuppen am oberen Rand (11,3–11,4) sind mit weg.
 #   OfenFeta          Feta in die Form erst ab 3,05 (bei 2,8 schwebt der Block rechts oben, der Wender ist noch nicht im Bild). Tomaten fallen (5,2–6,4): Finger am oberen Rand → OB16.
+#                     Endprüfung: bei 8,3 s zuckt der Honiglöffel in zwei Bildern aus dem Bild und der Honigfaden ist sofort weg → Honig-Szene nur 7,6–8,25 (leicht gedehnt).
 #   MiniPaprika       Leere Hälften: nur 3,7–4,85 (orange Hälften vorn; die roten ganz vorn bei 2,6–3,4 sehen innen aus wie Grapefruit). Rühren nur 6,05–6,9 (ab 7,05 Hand rechts), dazu RE8.
 #                     Schnittlauch streuen erst ab 10,2 (bei 9,75–9,95 Finger am oberen Rand), dazu OB8.
 #                     Endprüfung: beim Rühren 6,5–6,6 doch eine Fingerkuppe ganz rechts → RE16. Leere Hälften: ab 4,5 schieben sich links wieder rote Hälften ins Bild, die innen wie Grapefruit
@@ -19,6 +20,7 @@
 #   Quesadilla        nichts beschnitten (Wender, Zange und Ränder sauber).
 #   Neujahrsbrezel    nichts beschnitten. Mandeln streuen (10,05–11,1) nicht benutzt.
 #   RoteGruetze       Köcheln (6,3 und 7,1 s): Fingerkuppe am rechten Rand → RE8. Die Schalen, aus denen Beeren und Stärke kommen, sind am oberen Rand zu sehen (ohne Hand) und bleiben.
+#                     Endprüfung: bei 8,4 s ist die Stärke-Schale von einem Bild zum nächsten weg (das Rohvideo springt auf eine andere Einstellung) → Stärke-Szene nur 7,55–8,3.
 # Abgleich mit den Stimm-Zeiten (zeiten2912.py, Do 24.12.): keine Szene über 1,4-fach gedehnt, keine unter 0,45 s. Ist die Frage länger als die erste Rohszene, bekommt die erste Szene
 #   eine feste Dauer ("d") in Originalgeschwindigkeit und der Rest der Frage läuft über ein zweites Bild. Beim Risotto ist der Teller am Schluss zu kurz (2,05 s): er läuft einmal ganz
 #   und danach noch einmal näher herangeholt (NAH).
@@ -57,12 +59,12 @@ P = {
  "PumpernickelHaeppchen": {"F": [s(0.05, 2.9, 5), s(3.05, 4.5, 9, "ganz", RE8), s(5.6, 7.4, 13, AN), s(8.05, 9.0, 15, AN), s(10.05, 11.0, 17, "ganz", OB8), s(11.45, 12.45, 21, "ganz", NAH), s(12.55, 14.95, ENDE, AN)]},
  "OfenRisotto": {"D": [s(0.1, 2.45, 3), s(7.6, 10.0, 7, AN), s(2.9, 4.9, 10, AN), s(5.3, 7.4, 13, AN), s(0.9, 2.45, 16, "ganz", NAH), s(10.15, 11.9, 20), s(11.9, 12.75, 24),
                        s(12.9, 14.95, None, "ganz", None, 2.05), s(13.3, 14.95, ENDE, AN, NAH)]},
- "OfenFeta": {"D": [s(0.05, 2.7, 8), s(3.05, 4.9, 12, AN), s(5.2, 7.4, 14, AN, OB16), s(7.6, 9.4, 16, AN), s(1.2, 2.7, 19, "ganz", NAH), s(10.6, 12.3, 24), s(12.6, 14.95, ENDE, AN)]},
+ "OfenFeta": {"D": [s(0.05, 2.7, 8), s(3.05, 4.9, 12, AN), s(5.2, 7.4, 14, AN, OB16), s(7.6, 8.25, 16), s(1.2, 2.7, 19, "ganz", NAH), s(10.6, 12.3, 24), s(12.6, 14.95, ENDE, AN)]},
  "MiniPaprika": {"F": [s(0.05, 2.5, None, "ganz", None, 2.45), s(12.4, 14.8, 7, AN, NAH), s(3.7, 4.45, 8, "ganz", LI16), s(5.05, 5.9, 11), s(6.05, 6.9, 13, "ganz", RE16), s(7.6, 9.6, 15), s(10.2, 12.1, 20, "ganz", OB8),
                        s(12.35, 14.95, ENDE, AN)]},
  "Quesadilla": {"D": [s(0.05, 2.7, None, "ganz", None, 2.65), s(9.9, 11.6, 8), s(3.05, 4.9, 11, AN), s(5.3, 7.2, 15), s(7.45, 9.6, 19), s(12.2, 14.95, ENDE)]},
  "Neujahrsbrezel": {"F": [s(0.05, 3.95, 6), s(4.1, 6.1, 11), s(6.3, 8.35, 14, AN), s(8.55, 10.0, 17), s(11.3, 12.8, 20), s(13.05, 14.95, 24, AN), s(0.6, 3.9, ENDE, AN, NAH)]},
- "RoteGruetze": {"F": [s(0.05, 2.95, 6), s(3.05, 5.4, 9, AN), s(5.6, 7.45, 10, AN, RE8), s(7.6, 10.1, 13, AN), s(10.5, 12.3, 16), s(0.9, 2.9, 22, "ganz", NAH), s(12.85, 14.95, ENDE, AN)]}}
+ "RoteGruetze": {"F": [s(0.05, 2.95, 6), s(3.05, 5.4, 9, AN), s(5.6, 7.45, 10, AN, RE8), s(7.55, 8.3, 13), s(10.5, 12.3, 16), s(0.9, 2.9, 22, "ganz", NAH), s(12.85, 14.95, ENDE, AN)]}}
 HOOK = {"KaeseChips": "Chips aus nur 1 Zutat?|Nimm Käse!", "TortelliniSalat": "Nudelsalat für Silvester?|Mit Tortellini!", "Huehnerfrikassee": "Frikassee ohne Sahne?|So wird es cremig!",
         "PumpernickelHaeppchen": "Häppchen für Gäste?|Nimm Pumpernickel!", "OfenRisotto": "Risotto ohne Rühren?|Ab in den Ofen!", "OfenFeta": "Feta aus dem Ofen?|Mit Tomaten und Honig!",
         "MiniPaprika": "Fingerfood in 5 Minuten?|Gefüllte Mini-Paprika!", "Quesadilla": "Quesadilla aus der Pfanne?|Außen knusprig, innen Käse!", "Neujahrsbrezel": "Neujahrsbrezel backen?|Geht ohne Hefe!",
