@@ -5,8 +5,9 @@
 #   python3 plan2812.py > plan_2812.json   (ohne Stimmen; die Links kommen beim HF-Job über env STIMMEN)
 # Was ich in den Rohvideos weglasse oder beschneide (60er-Bögen und Lupe, „Keine KI-Fehler“ und „kein Markenschriftzug“):
 #   Senfeier          Messer-Szene: Zeichen auf der Klinge ganz rechts (ab 10,4 s) → Ausschnitt MES.
-#   Rouladentopf      Schluss ab 13,45: das angehobene Fleischstück hängt wie ein steifer Bogen in der Luft → nur bis 13,375, danach dasselbe Bild als Standbild mit langsamer Fahrt
-#                     (stand_szene.py → Rouladentopf_stand.mp4 = zweites Rohvideo, Zeiten + 15,0).
+#   Rouladentopf      Fleisch schneiden (2,6–4,95): auf der Klinge ist ein rundes Zeichen mit Schrift → Szene ganz weg. Schluss ab 13,45: das angehobene Fleischstück hängt wie ein
+#                     steifer Bogen in der Luft → Teller-Szene ganz weg. Ersatz aus einem zweiten Muse-Video (Rouladentopf2, Zeiten + 15,0): rohe Streifen fallen in den Topf,
+#                     Holzlöffel hebt Fleisch aus dem vollen Topf, fertiger Teller mit langsamer Fahrt (kein Standbild mehr).
 #   BrokkoliGratin    Schluss: der Dampf dreht sich ab 13,4 zu Kringeln (oben links eine Spirale) → Ausschnitt GRA ohne das obere Viertel.
 #   NachosPfaennchen  Käsefäden nur bis 14,5 (danach ist der Chip aus dem Bild und nur noch Fäden).
 #   DattelnSpeck      8,55–9,25 ist eine Überblendung (milchig) → weggelassen; Zange nur bis 12,05.
@@ -31,7 +32,7 @@ TOM = [0.06, 0.12, 0.94, 1.0]    # Mitternachtssuppe, Tomaten: ohne den oberen R
 DIP = [0.0, 0.035, 0.93, 0.965]  # Raclette-Dips, drei Schälchen: ohne den rechten Rand (Fingerkuppe am Löffelstiel)
 KRU = [0.0, 0.02, 0.96, 0.98]    # Schoko-Lasagne, Boden andrücken: ohne den rechten Rand (Fingerkuppe)
 CRE = [0.0, 0.025, 0.95, 0.975]  # Schoko-Lasagne, Creme verstreichen: ohne den rechten Rand (Fingerkuppe)
-ROH = {"Rouladentopf": ["Rouladentopf", "Rouladentopf_stand"]}   # zweites Rohvideo = Standbild-Szene (ab 15,0 s)
+ROH = {"Rouladentopf": ["Rouladentopf", "Rouladentopf2"]}   # zweites Rohvideo (Zeiten + 15,0): Fleisch fällt in den Topf · Löffel im vollen Topf · Teller mit langsamer Fahrt
 # Sprecher (Wort-Nummern):
 #   MaisPuffer  0 Dose Mais im Schrank? 4 Mach Puffer draus. 7 Mais, Ei und Mehl 11 verrühren, 12 in wenig Öl goldbraun braten. 17 Dazu Kräuter-Dip. 19 Ein Puffer hat 22 nur 100 24 Kalorien.
 #   Senfeier    0 Lust auf Senfeier? 3 Wie bei Oma, 6 nur in leicht. 9 Mehl in Butter anschwitzen, 13 Milch und 15 Senf einrühren, 17 halbe 18 Eier hinein. 20 Eine Portion hat nur 24 425 25 Kalorien.
@@ -49,8 +50,8 @@ P = {
  "Senfeier": {           # F: Teller mit Gabel (2,4 s) · Eier im Topf näher · Mehlschwitze · Milch · Senf · Ei halbieren · Eier in die Soße + Schnittlauch · Teller näher
   "F": [s(0.05, 2.45, None, "ganz", None, 2.4), s(13.6, 14.95, 9, "ganz", NAH), s(2.6, 4.95, 13, AN), s(5.3, 7.3, 15, AN), s(7.6, 9.5, 17, AN), s(10.3, 11.6, 20, "ganz", MES),
         s(11.85, 14.95, 25), s(0.3, 2.45, ENDE, "ganz", NAH)]},
- "Rouladentopf": {       # D: anbraten · Brühe in den vollen Topf · Fleisch schneiden · Zwiebeln + Schinken · Senf · Gurken · Topf köchelt · Teller · Standbild mit Fahrt
-  "D": [s(0.05, 2.45, 3), s(10.1, 12.3, 7, AN), s(2.6, 4.95, 11, AN), s(5.25, 7.4, 13, AN), s(7.7, 8.5, 15), s(8.65, 9.8, 17), s(11.3, 12.45, 20), s(12.55, 13.375, 23), s(15.0, 19.5, ENDE, AN)]},
+ "Rouladentopf": {       # D: anbraten · Brühe in den vollen Topf · rohe Streifen fallen in den Topf (2. Video) · Zwiebeln + Schinken · Senf · Gurken · Brühe · Löffel hebt Fleisch (2. Video) · Teller (2. Video)
+  "D": [s(0.05, 2.45, 3), s(10.1, 12.3, 7, AN), s(15.75, 17.75, 11, AN), s(5.25, 7.4, 13, AN), s(7.7, 8.5, 15), s(8.65, 9.8, 17), s(11.3, 12.45, 20), s(21.85, 22.75, 23), s(25.6, 29.95, ENDE, AN)]},
  "Mitternachtssuppe": {  # F: Kelle (2,4 s) · Schale mit Schmand und Petersilie · Hack · Paprika · Bohnen + Mais · Tomaten · köcheln · Schale mit Schmand · Kelle näher · Topf näher
   "F": [s(0.05, 2.45, None, "ganz", None, 2.4), s(13.75, 14.95, 5), s(2.6, 4.5, 7, AN), s(5.25, 7.4, 8, AN), s(7.65, 8.7, 11), s(8.8, 9.9, 13, "ganz", TOM), s(10.1, 12.7, 17, AN), s(12.85, 14.95, 24),
         s(0.5, 2.45, 26, "ganz", NAH), s(10.4, 12.6, ENDE, "ganz", NAH)]},
