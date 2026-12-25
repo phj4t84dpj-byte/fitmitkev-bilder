@@ -136,5 +136,51 @@
    }
   },
   "uuid": "228514391922131810"
+ },
+ {
+  "key": "KaesePuffs",
+  "date": "2026-12-28T19:00:00",
+  "metricool_id": 486135097,
+  "info": {
+   "autoPublish": true,
+   "descendants": [],
+   "draft": false,
+   "firstCommentText": "",
+   "hasNotReadNotes": false,
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2312/KaesePuffs_C.mp4"
+   ],
+   "mediaAltText": [],
+   "providers": [
+    {
+     "network": "youtube"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-28T19:00:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Käse-Puffs aus 4 Zutaten, der Snack für Silvester 🧀 80 kcal pro Stück statt 120.\n\nDer Snack für den Silvesterabend: außen goldbraun, innen luftig und mit Käsefäden. Körniger Frischkäse, Eier, Käse und Mehl in eine Schüssel, ab ins Muffinblech und in den Ofen. 80 kcal und 7 g Eiweiß pro Stück statt 120 für ein Stück klassisches Käsegebäck!\n\nZutaten (12 Stück, Muffinblech):\n• 200 g Körniger Frischkäse\n• 2 Stück Eier\n• 120 g Reibekäse light\n• 80 g Dinkelmehl\n• 1 TL Backpulver\n• Salz, Pfeffer, ½ TL Paprikapulver\n• 2 EL Schnittlauch\n\nSo geht's:\n1. Den Ofen auf 200 °C Ober-/Unterhitze vorheizen und ein Muffinblech dünn fetten.\n2. Körnigen Frischkäse, Eier, zwei Drittel vom Käse, Mehl, Backpulver und Gewürze zu einem dicken Teig verrühren.\n3. In 12 Mulden füllen und den restlichen Käse darüberstreuen.\n4. 18–20 Minuten goldbraun backen, 5 Minuten abkühlen lassen, aus der Form lösen und mit Schnittlauch bestreuen. Warm schmecken sie am besten.\n\nNährwerte pro Stück: ca. 80 kcal | 7 g Eiweiß | 5 g Kohlenhydrate | 3 g Fett\n\nSilvester-Buffet: lieber warm oder kalt?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #käsepuffs #fingerfood #silvester",
+   "youtubeData": {
+    "title": "Fingerfood für Silvester: Käse-Puffs aus 4 Zutaten – nur 80 kcal pro Stück #shorts",
+    "type": "short",
+    "privacy": "public",
+    "madeForKids": false,
+    "isAiGeneratedContent": true,
+    "category": "HOWTO_STYLE",
+    "tags": [
+     "rezept",
+     "kalorienarm",
+     "käsepuffs",
+     "fingerfood",
+     "silvester"
+    ]
+   }
+  },
+  "uuid": "3847463885267816157"
  }
 ]
