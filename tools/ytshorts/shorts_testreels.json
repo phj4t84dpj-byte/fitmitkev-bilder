@@ -232,7 +232,7 @@
  {
   "key": "FondueBrot",
   "date": "2026-12-30T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 486470701,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -272,6 +272,7 @@
      "partysnack"
     ]
    }
-  }
+  },
+  "uuid": "4792213778884018991"
  }
 ]
