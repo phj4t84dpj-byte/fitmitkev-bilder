@@ -140,7 +140,7 @@ R['Obatzda']=dict(key='Obatzda',titel='Obatzda aus Camembert-Resten',portion='pr
   sprecher='Camembert übrig? Mach Obatzda daraus. Käse mit der Gabel zerdrücken, Frischkäse, Zwiebel und Paprikapulver unterrühren, Schnittlauch obendrauf. Eine Portion hat nur {k} Kalorien.')
 # Nummern und Anfang (D = Handlung oder Hitze zuerst, F = fertiges Gericht zuerst); REIHE = Klassiker, die bei fortgesetzter Zählung oben „Klassiker in leicht“ tragen
 NR={'RacletteKaesenudeln':('T161','D'),'Geschnetzeltes':('T162','D'),'ChipsHaehnchen':('T163','D'),'Shakshuka':('T164','D'),'KaiserschmarrnBlech':('T165','D'),
-    'Amerikaner':('T166','F'),'SchokoMousse':('T167','F'),'Reisfleisch':('T168','F'),'MaultaschenPfanne':('T169','F'),'Obatzda':('T170','F')}
+    'SchokoMousse':('T166','F'),'Amerikaner':('T167','F'),'Reisfleisch':('T168','F'),'MaultaschenPfanne':('T169','F'),'Obatzda':('T170','F')}
 REIHE=('Amerikaner','Reisfleisch','MaultaschenPfanne')
 VERBOTEN=('abnehm','ohne zucker','zuckerfrei','kein zucker','zugesetzter zucker','xylit','kommentiere','konditor','im glas','höfliche menschen','weihnacht','advent','skyr','erythrit')
 out={}

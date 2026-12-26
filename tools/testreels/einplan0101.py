@@ -2,7 +2,8 @@
 # Zeitplan und Metricool-Daten der Probe-Reels T161–T170 (Fr 1.1.2027, Neujahr), eingeplant wird erst nach Kevs Go.
 # Aufruf: python3 einplan0101.py [ueblich]   → testreels_0101.json
 # Wie die Tage davor: 10 am Tag, 10 verschiedene neue Gerichte, jedes nur EINMAL. 5× D (Handlung/Hitze zuerst), 5× F (fertiges Gericht zuerst), alle mit zwei Zeilen oben, Stimme und Untertiteln.
-#   Fünf Reste-Fragen (Raclette-Käse, Fondue-Fleisch, Chips, Raclette-Gemüse, Camembert), drei süße (Kaiserschmarrn vom Blech, Amerikaner, Mousse), zwei herzhafte Klassiker in leicht.
+#   Fünf Reste-Fragen (Raclette-Käse, Fondue-Fleisch, Chips, Raclette-Gemüse, Camembert), zwei süße (Kaiserschmarrn vom Blech, Mousse) und drei „Klassiker in leicht“:
+#   6 von 10 Amerikaner, 7 von 10 Reisfleisch, 8 von 10 Maultaschen (Kev Sa 26.12., 20:16: Reihe bis 10 zählen, im Format „n von 10“). Die drei laufen abends hintereinander.
 # Zeiten: VORSCHLAG „neujahr“ = die fünf Vormittags-Plätze rund anderthalb Stunden später (am Neujahrsmorgen schlafen die meisten aus; die Reste-Fragen laufen so
 #   in der Zeit, in der man überlegt, was mittags aus den Resten wird), die fünf Abend-Plätze wie immer. „ueblich“ = die gewohnten Plätze. Kev entscheidet.
 # Auswertung nach 48 Stunden (So 3.1.): Aufrufe UND „geteilt“ und „gespeichert“ je 1.000 Erreichte (Gewinner: mindestens 10.000 Aufrufe und geteilt ≥ 3 oder gespeichert ≥ 20 je 1.000).
@@ -12,7 +13,7 @@ HIER = os.path.dirname(os.path.abspath(__file__)); TAG = "2027-01-01"
 HF = "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0101/"
 import plan0101
 T = json.load(open(HIER + "/tr0101_texte.json", encoding="utf-8"))
-REIHE = ["RacletteKaesenudeln", "Geschnetzeltes", "ChipsHaehnchen", "Shakshuka", "KaiserschmarrnBlech", "Amerikaner", "SchokoMousse", "Reisfleisch", "MaultaschenPfanne", "Obatzda"]
+REIHE = ["RacletteKaesenudeln", "Geschnetzeltes", "ChipsHaehnchen", "Shakshuka", "KaiserschmarrnBlech", "SchokoMousse", "Amerikaner", "Reisfleisch", "MaultaschenPfanne", "Obatzda"]
 ZEITEN = {"neujahr": ["10:15", "11:05", "11:55", "12:45", "13:35", "18:35", "19:45", "20:51", "21:40", "22:40"],
           "ueblich": ["08:45", "09:37", "10:30", "11:23", "12:16", "18:35", "19:45", "20:51", "21:40", "22:40"]}
 ART = "ueblich" if "ueblich" in sys.argv[1:] else "neujahr"
@@ -26,7 +27,7 @@ ALT = {"RacletteKaesenudeln": "Teller mit Käsenudeln aus Makkaroni, obenauf Rö
 def eintrag(zeit, n, f):
     t = D.datetime.fromisoformat(f"{TAG}T{zeit}")
     for h, m in OEFFENTLICH: assert abs((t - t.replace(hour=h, minute=m)).total_seconds()) >= 720, t
-    return dict(id=T[n]["nr"], rezept=n, test="Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+    return dict(id=T[n]["nr"], rezept=n, test="Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
         variante=f"{f} {plan0101.ERST[n][f]} zuerst, zwei Zeilen oben + Stimme „{' / '.join(T[n]['oben'])}“", tageszeit="morgens" if t.hour < 14 else ("nachmittags" if t.hour < 17 else "abends"),
         video=f"testreels0101/{n}_{f}.mp4", zeit=t.isoformat(),
         info=dict(autoPublish=True, draft=False, hasNotReadNotes=False, firstCommentText="", media=[HF + f"{n}_{f}.mp4"], mediaAltText=[ALT[n]], providers=[{"network": "instagram"}],

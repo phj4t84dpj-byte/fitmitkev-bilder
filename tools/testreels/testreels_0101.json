@@ -2,7 +2,7 @@
  {
   "id": "T161",
   "rezept": "RacletteKaesenudeln",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "D Käse schmilzt in Milch zuerst, zwei Zeilen oben + Stimme „Raclette-Käse übrig? / Mach Käsenudeln daraus!“",
   "tageszeit": "morgens",
   "video": "testreels0101/RacletteKaesenudeln_D.mp4",
@@ -43,7 +43,7 @@
  {
   "id": "T162",
   "rezept": "Geschnetzeltes",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "D Fleisch brät an zuerst, zwei Zeilen oben + Stimme „Fondue-Fleisch übrig? / Mach Geschnetzeltes!“",
   "tageszeit": "morgens",
   "video": "testreels0101/Geschnetzeltes_D.mp4",
@@ -84,7 +84,7 @@
  {
   "id": "T163",
   "rezept": "ChipsHaehnchen",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "D Airfryer-Zeitraffer zuerst, zwei Zeilen oben + Stimme „Chips übrig? / Panier dein Hähnchen!“",
   "tageszeit": "morgens",
   "video": "testreels0101/ChipsHaehnchen_D.mp4",
@@ -125,7 +125,7 @@
  {
   "id": "T164",
   "rezept": "Shakshuka",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "D Ei gleitet in die Soße zuerst, zwei Zeilen oben + Stimme „Raclette-Gemüse übrig? / Schlag Eier rein!“",
   "tageszeit": "morgens",
   "video": "testreels0101/Shakshuka_D.mp4",
@@ -166,7 +166,7 @@
  {
   "id": "T165",
   "rezept": "KaiserschmarrnBlech",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "D Ofen-Zeitraffer zuerst, zwei Zeilen oben + Stimme „Kaiserschmarrn für alle? / Ab aufs Blech!“",
   "tageszeit": "morgens",
   "video": "testreels0101/KaiserschmarrnBlech_D.mp4",
@@ -206,53 +206,12 @@
  },
  {
   "id": "T166",
-  "rezept": "Amerikaner",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
-  "variante": "F fertige Amerikaner zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 6 von 10: Amerikaner“",
-  "tageszeit": "abends",
-  "video": "testreels0101/Amerikaner_F.mp4",
-  "zeit": "2027-01-01T18:35:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0101/Amerikaner_F.mp4"
-   ],
-   "mediaAltText": [
-    "Teller mit gestapelten Amerikanern, oben einer mit hellem und dunklem Guss"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2027-01-01T18:35:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Klassiker in leicht, Teil 6 von 1O: Amerikaner wie vom Bäcker 🍪 155 kcal pro Stück statt 29O.\n\nRezept von Fitmitkev 💪\nAmerikaner vom Bäcker: weich, rund und obendrauf halb hell, halb dunkel. Genau so, nur leichter, gehen sie zu Hause: Der Teig wird mit Quark statt Butter gerührt und bleibt trotzdem saftig. Wer mag, macht nur den dunklen Guss. In 3O Minuten sind 12 Stück fertig: 155 kcal und 7 g Eiweiß pro Stück statt 29O beim Bäcker!\n\nZutaten (12 Stück):\n• 25O g Magerquark\n• 2 Stück Eier\n• 8O g Erythrit oder 6O g Zucker\n• 1 Päckchen Vanillepudding-Pulver\n• 25O g Dinkelmehl\n• 5O ml Milch (1,5 %)\n• 4O g Zartbitterschokolade\n• 3O ml neutrales Öl\n• 1 Päckchen Backpulver\n• 4O g Puder-Erythrit und 1–2 EL Wasser (für den hellen Guss)\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen und zwei Bleche mit Backpapier belegen.\n2. Quark, Eier, Süße, Öl und Milch glatt rühren. Mehl, Puddingpulver und Backpulver mischen und kurz unterrühren.\n3. Mit zwei Esslöffeln 12 Häufchen mit Abstand auf die Bleche setzen und 15–18 Minuten backen, bis sie hell goldgelb sind. Abkühlen lassen.\n4. Die flache Unterseite verzieren: Puder-Erythrit mit Wasser zu einem dicken Guss rühren und eine Hälfte bestreichen, die Schokolade schmelzen und die andere Hälfte damit bestreichen.\n\nNährwerte pro Stück: ca. 155 kcal | 7 g Eiweiß | 19 g Kohlenhydrate | 5 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 6O g): ca. 175 kcal und 24 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nAmerikaner: lieber die helle oder die dunkle Seite?\n\n#amerikaner #bäckerklassiker #kindheit #backen #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": null,
-  "status": "wartet auf Go"
- },
- {
-  "id": "T167",
   "rezept": "SchokoMousse",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "F Schälchen mit fertiger Mousse zuerst, zwei Zeilen oben + Stimme „Mousse au Chocolat? / Aus nur 3 Zutaten!“",
   "tageszeit": "abends",
   "video": "testreels0101/SchokoMousse_F.mp4",
-  "zeit": "2027-01-01T19:45:00",
+  "zeit": "2027-01-01T18:35:00",
   "info": {
    "autoPublish": true,
    "draft": false,
@@ -270,7 +229,7 @@
     }
    ],
    "publicationDate": {
-    "dateTime": "2027-01-01T19:45:00",
+    "dateTime": "2027-01-01T18:35:00",
     "timezone": "Europe/Berlin"
    },
    "shortener": false,
@@ -287,9 +246,50 @@
   "status": "wartet auf Go"
  },
  {
+  "id": "T167",
+  "rezept": "Amerikaner",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
+  "variante": "F fertige Amerikaner zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 6 von 10: Amerikaner“",
+  "tageszeit": "abends",
+  "video": "testreels0101/Amerikaner_F.mp4",
+  "zeit": "2027-01-01T19:45:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0101/Amerikaner_F.mp4"
+   ],
+   "mediaAltText": [
+    "Teller mit gestapelten Amerikanern, oben einer mit hellem und dunklem Guss"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2027-01-01T19:45:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Klassiker in leicht, Teil 6 von 1O: Amerikaner wie vom Bäcker 🍪 155 kcal pro Stück statt 29O.\n\nRezept von Fitmitkev 💪\nAmerikaner vom Bäcker: weich, rund und obendrauf halb hell, halb dunkel. Genau so, nur leichter, gehen sie zu Hause: Der Teig wird mit Quark statt Butter gerührt und bleibt trotzdem saftig. Wer mag, macht nur den dunklen Guss. In 3O Minuten sind 12 Stück fertig: 155 kcal und 7 g Eiweiß pro Stück statt 29O beim Bäcker!\n\nZutaten (12 Stück):\n• 25O g Magerquark\n• 2 Stück Eier\n• 8O g Erythrit oder 6O g Zucker\n• 1 Päckchen Vanillepudding-Pulver\n• 25O g Dinkelmehl\n• 5O ml Milch (1,5 %)\n• 4O g Zartbitterschokolade\n• 3O ml neutrales Öl\n• 1 Päckchen Backpulver\n• 4O g Puder-Erythrit und 1–2 EL Wasser (für den hellen Guss)\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen und zwei Bleche mit Backpapier belegen.\n2. Quark, Eier, Süße, Öl und Milch glatt rühren. Mehl, Puddingpulver und Backpulver mischen und kurz unterrühren.\n3. Mit zwei Esslöffeln 12 Häufchen mit Abstand auf die Bleche setzen und 15–18 Minuten backen, bis sie hell goldgelb sind. Abkühlen lassen.\n4. Die flache Unterseite verzieren: Puder-Erythrit mit Wasser zu einem dicken Guss rühren und eine Hälfte bestreichen, die Schokolade schmelzen und die andere Hälfte damit bestreichen.\n\nNährwerte pro Stück: ca. 155 kcal | 7 g Eiweiß | 19 g Kohlenhydrate | 5 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 6O g): ca. 175 kcal und 24 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nAmerikaner: lieber die helle oder die dunkle Seite?\n\n#amerikaner #bäckerklassiker #kindheit #backen #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": null,
+  "status": "wartet auf Go"
+ },
+ {
   "id": "T168",
   "rezept": "Reisfleisch",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "F Teller mit Reisfleisch zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 7 von 10: Reisfleisch“",
   "tageszeit": "abends",
   "video": "testreels0101/Reisfleisch_F.mp4",
@@ -330,7 +330,7 @@
  {
   "id": "T169",
   "rezept": "MaultaschenPfanne",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "F Pfanne mit fertigen Maultaschen zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 8 von 10: Maultaschen“",
   "tageszeit": "abends",
   "video": "testreels0101/MaultaschenPfanne_F.mp4",
@@ -371,7 +371,7 @@
  {
   "id": "T170",
   "rezept": "Obatzda",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, drei süße, zwei herzhafte Klassiker in leicht",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Fünf Reste-Fragen, zwei süße, drei „Klassiker in leicht“ (6–8 von 10)",
   "variante": "F Schälchen mit Brezel zuerst, zwei Zeilen oben + Stimme „Camembert übrig? / Mach Obatzda daraus!“",
   "tageszeit": "abends",
   "video": "testreels0101/Obatzda_F.mp4",
