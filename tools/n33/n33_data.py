@@ -74,5 +74,8 @@ for _r in R:
 ZT={'KHKaesefuesse':['250 g Mehl','200 g kalte Butter','200 g geriebener Emmentaler','1 Eigelb','2 EL Milch','1 TL Paprikapulver edelsüß','½ TL Salz','Kümmel, Sesam oder Mohn zum Bestreuen'],
     'KHFantakuchen':['4 Eier','250 g Zucker','125 ml Öl','150 ml Fanta (Orangenlimonade)','300 g Mehl','2 Dosen Mandarinen (je 175 g Abtropfgewicht)','600 g Schmand','400 ml Sahne'],
     'OKMitternachtssuppe':['500 g gemischtes Hackfleisch','2 Zwiebeln','2 rote Paprika','1 Dose Mais (285 g)','1 Dose Kidneybohnen (400 g)','1 große Dose stückige Tomaten (800 g)','750 ml Fleischbrühe','3 EL Tomatenmark']}
+ZTV={'HHBerliner':['500 g Mehl','1 Würfel frische Hefe (42 g)','200 ml Milch','60 g Zucker','60 g weiche Butter','2 Eier','200 g Marmelade (Erdbeere oder Himbeere)','2 EL Puderzucker','1 Prise Salz, 1 Pck. Vanillezucker','30 g flüssige Butter zum Bestreichen']}
+for _r in R:
+    if _r['key'] in ZTV: _r['ztv']=ZTV[_r['key']]      # Zutatenliste im Kommentar (auf dem Bild stehen die Kachel-Namen)
 for _r in R:
     if _r['key'] in ZT: assert len(ZT[_r['key']])==len(_r['zl']); _r['zt']=ZT[_r['key']]
