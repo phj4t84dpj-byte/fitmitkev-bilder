@@ -7,7 +7,8 @@
 # Rohvideos (60er-Bogen, Lupe, sprung_pruefen.py vom 26.12.) – was ich weglasse („Keine KI-Fehler“):
 #   HackMuffins   Käsewürfel-Szene nur 5,35–6,7: danach liegt der Löffel in der Mulde und der Würfel ist kurz weg. Schüssel mit Ausschnitt RE8 (Löffelstiel am rechten Rand).
 #                 Im Rohvideo springt das Bild bei 3,96 (Schüssel roh → vermengt) und bei 13,92 (Messer im Muffin → Hälften auseinander, Käse läuft): beides als Schnitt genutzt.
-#   MiniLangos    Pfanne nur 0,05–1,75: ab 1,8 kommt ein dickes schwarzes Werkzeug von rechts ins Bild. Schüssel mit RE16: bei 4,27 ist am rechten Rand eine Fingerkuppe.
+#   MiniLangos    Pfanne nur 0,05–1,82: ab 1,95 drückt ein dickes schwarzes Werkzeug von rechts auf den Fladen. (Mit Ende 1,75 kürzte fassungen.py auf 1,53, weil es das Wenden bei 1,55
+#                 für einen Szenenwechsel hält und dieser dann näher als 0,25 s am Ende lag; der Fladen landete nicht mehr.) Schüssel mit RE16: bei 4,27 ist am rechten Rand eine Fingerkuppe.
 #                 Nudelholz nur 6,3–7,95: bei 8,04 verschwindet das Nudelholz von einem Bild zum nächsten. Pinsel 11,0–12,65 und Löffel 12,8–14,4 (Sprung bei 12,71 dazwischen).
 #   MiniLangosB2  = Verlängerung von MiniLangos (Muse „video_extend“): beginnt auf dem letzten Bild, Fladen sehen gleich aus. Käse erst ab 1,2 (bei 0,88 springt das Bild,
 #                 bei 1,0 hängt der Käse einen Moment ohne Löffel im Bild), Schnittlauch 3,65–5,1 (bei 3,5 dasselbe). Der erste Versuch MiniLangosB (Fladen wie frittiert,
@@ -35,7 +36,7 @@ P = {
   "E": [s(0.05, 2.45, 3), s(13.97, 14.95, 5, "ganz", NAH), s(2.55, 3.9, 7, "ganz", RE8), s(5.35, 6.7, 10), s(7.55, 10.1, 18), s(1.2, 2.45, 20, "ganz", NAH),
         s(10.25, 12.35, 25), s(13.05, 13.9, None, "ganz", None, 0.85), s(13.97, 14.95, ENDE)]},   # der Sprung bei 13,92 liegt genau zwischen den letzten zwei Teilen
  "MiniLangos": {    # D: Wenden in der Pfanne · Platte mit den fertigen · Schüssel · Nudelholz · Pfanne mit Blasen · Pinsel · Quark-Creme · Käse · Schnittlauch · Platte näher · Schlussbild
-  "D": [s(0.05, 1.75, 3), s(B + 6.4, B + 8.4, 6), s(3.05, 5.45, 11, "ganz", RE16), s(6.3, 7.95, 14), s(8.45, 10.9, 23), s(11.0, 12.65, 26, "ganz", RE8),
+  "D": [s(0.05, 1.82, 3), s(B + 6.4, B + 8.4, 6), s(3.05, 5.45, 11, "ganz", RE16), s(6.3, 7.95, 14), s(8.45, 10.9, 23), s(11.0, 12.65, 26, "ganz", RE8),
         s(12.8, 14.4, 29, "ganz", RE8), s(B + 1.2, B + 2.95, 32, "ganz", RE8), s(B + 3.65, B + 5.1, 34, "ganz", RE8), s(B + 8.7, B + 10.2, 36), s(B + 10.5, B + 14.95, ENDE, AN)]}}
 HOOK = {"HackMuffins": "Hackbraten als Muffin?|Mit flüssigem Käsekern!", "MiniLangos": "Langos ohne Fritteuse?|Geht in der Pfanne!"}
 ERST = {"HackMuffins": {"E": "Ofen-Zeitraffer"}, "MiniLangos": {"D": "Wenden in der Pfanne"}}
