@@ -11,6 +11,8 @@
 #   Bauerntopf        Kartoffeln gleiten: nur 4,1–5,45 · Paprika gleitet: nur 6,35–7,6 (davor und danach kommt und geht die leere Schale).
 #   Schinkennudeln    Nudeln gleiten aus der Schüssel: nur 4,85–6,6 (bei 6,92 ist die Schüssel von einem Bild zum nächsten weg). Rezept ans Bild angepasst: 1 TL Paprikapulver (Nudeln orange-golden).
 #   Alle anderen      nichts beschnitten.
+# Endprüfung am fertigen Reel (Sa 26.12., Großbögen alle 0,4 s): in den Gleit-Szenen hing die Schale am Anfang noch ruhig im Bild, das Gleiten kam erst danach. Deshalb beginnen sie später:
+#   Schinkennudeln Nudeln ab 5,75 (vorher 4,85: 0,75 s lang nur die volle Schüssel über der Pfanne, kein Gleiten) · Bauerntopf Kartoffeln ab 4,35 und Paprika ab 6,55 · Milchnudeln ab 5,6.
 # Die ersten Einstellungen sind nur 2,5–3,0 s lang (außer Bauerntopf, 4 s). Wo die erste Zeile länger dauert: ruhige Bilder (fertiges Gericht) werden leicht gedehnt (höchstens 1,3-fach),
 #   bewegte Bilder (Ei läuft, Würstchen brutzeln) laufen in Originalgeschwindigkeit, und der Rest der Zeile liegt über dem fertigen Teller (NAH).
 # Der Teller am Schluss beginnt erst bei der Zahl oder bei „Kalorien“; davor läuft ein früheres Bild noch einmal näher (NAH), damit kein Schlussbild über 1,3-fach gedehnt wird.
@@ -46,12 +48,12 @@ P = {
  # Schüssel · ganz nah mit Mandeln · Häufchen · Creme gleitet aus der Schale · gemischt mit Löffel · Schüssel näher · Schüssel unten
  "Gefluegelsalat": {"F": [s(0.05, 2.77, 4), s(10.15, 12.36, 7, AN), s(2.9, 4.9, 12), s(5.03, 7.69, 17, AN), s(7.82, 10.02, 20, AN), s(0.4, 2.77, 25, AN, NAH), s(12.5, 14.95, ENDE, AN)]},
  # Teller mit Zimt · Milch im Topf · Nudeln gleiten · Topf mit Holzlöffel · ganz nah · Teller näher (Zimt) · ganz nah, näher · Teller mit Apfelmark
- "Milchnudeln": {"F": [s(0.05, 2.77, 6), s(2.9, 5.27, 8, AN), s(5.4, 6.9, 11, AN), s(7.45, 8.6, 13, AN), s(9.78, 12.32, 18, AN), s(0.4, 2.77, 20, AN, NAH), s(9.78, 12.32, 25, "ganz", NAH),
+ "Milchnudeln": {"F": [s(0.05, 2.77, 6), s(2.9, 5.27, 8, AN), s(5.6, 6.9, 11, AN), s(7.45, 8.6, 13, AN), s(9.78, 12.32, 18, AN), s(0.4, 2.77, 20, AN, NAH), s(9.78, 12.32, 25, "ganz", NAH),
                        s(12.45, 14.95, ENDE, AN)]},
  # Hack bräunt (Zeitraffer) · Kartoffeln gleiten · Paprika gleitet · Soße blubbert · ganz nah · Soße näher · Teller mit Saurer Sahne
- "Bauerntopf": {"D": [s(0.05, 3.98, 8), s(4.1, 5.45, 9, AN), s(6.35, 7.6, 11, AN), s(8.5, 10.65, 13, AN), s(10.78, 12.69, 19), s(8.5, 10.65, 24, "ganz", NAH), s(12.82, 14.95, ENDE, AN)]},
+ "Bauerntopf": {"D": [s(0.05, 3.98, 8), s(4.35, 5.45, 9, AN), s(6.55, 7.6, 11, AN), s(8.5, 10.65, 13, AN), s(10.78, 12.69, 19), s(8.5, 10.65, 24, "ganz", NAH), s(12.82, 14.95, ENDE, AN)]},
  # Ei läuft aus dem Kännchen (Originaltempo) · Teller näher · Schinken und Zwiebeln · Nudeln gleiten · Nudeln braten · Ei näher · ganz nah mit Ei und Schnittlauch · Teller
- "Schinkennudeln": {"D": [s(0.05, 2.45, None, "ganz", None, 2.4), s(11.92, 14.95, 6, AN, NAH), s(2.66, 4.72, 10, AN), s(4.85, 6.6, 12, AN), s(7.25, 9.55, 13, AN), s(0.3, 2.45, 15, AN, NAH),
+ "Schinkennudeln": {"D": [s(0.05, 2.45, None, "ganz", None, 2.4), s(11.92, 14.95, 6, AN, NAH), s(2.66, 4.72, 10, AN), s(5.75, 6.6, 12, AN), s(7.25, 9.55, 13, AN), s(0.3, 2.45, 15, AN, NAH),
                           s(9.7, 11.76, 21), s(11.92, 14.95, ENDE)]},
  # Scheiben mit Ei · rohes Hack-Bett mit Eiern · dasselbe näher · roher Laib · Ofen-Zeitraffer (Schluss) · Anschnitt nah · Teller
  "FalscherHase": {"F": [s(0.05, 2.44, 7), s(2.58, 4.69, 9, AN), s(3.0, 4.69, 14, AN, NAH), s(4.83, 6.94, 17, AN), s(7.9, 9.48, 19), s(9.62, 11.73, 23, AN), s(11.87, 14.95, ENDE, AN)]},
