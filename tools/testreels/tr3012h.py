@@ -21,7 +21,7 @@ R['MiniHoernchen']=dict(key='MiniHoernchen',titel='Mini-Schinken-Käse-Hörnchen
             'Den Teig halbieren und jede Hälfte auf wenig Mehl zu einem Kreis (ca. 28 cm) ausrollen. Jeden Kreis wie eine Pizza in 8 Dreiecke schneiden.',
             'Schinken und Käse in 16 Stücke teilen. Jedes Dreieck an der breiten Seite mit Schinken und Käse belegen, zur Spitze hin aufrollen und leicht zum Hörnchen biegen.',
             'Auf das Blech legen, mit verquirltem Ei bestreichen und 15–18 Minuten goldbraun backen.'],
-  schluss='',hook='Auf dem Silvester-Buffet zuerst weg: Mini-Hörnchen mit Schinken und Käse 🥐',frage='Hörnchen: mit Schinken oder mit Salami?',igtags='#hörnchen #silvester #fingerfood #fitmitkev',
+  schluss='',hook='Mini-Hörnchen mit Schinken und Käse fürs Silvester-Buffet 🥐',frage='Mit Schinken oder mit Salami?',igtags='#hörnchen #silvester #fingerfood #fitmitkev',
   oben=['Silvester-Buffet?','Die sind zuerst weg!'],
   sprecher='Schinken-Käse-Hörnchen fürs Silvester-Buffet, ohne Hefe und ohne Blätterteig. Teig ausrollen, in Dreiecke schneiden, mit Schinken und Käse aufrollen, goldbraun backen. Ein Hörnchen hat nur {k} Kalorien.')
 out={}
