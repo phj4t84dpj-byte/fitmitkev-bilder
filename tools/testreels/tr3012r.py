@@ -11,7 +11,7 @@ import sys, json, re
 T='/home/claude/fitmitkev-bilder/tools/'
 sys.path[:0]=[T+'einplanen']
 import schutz, tausch
-LINK_PLAN='https://fitmitkev.de/plan'
+LINK_PLAN='https://fitmitkev.de/plan/'
 KEY='KaeseBurger'; TITEL='Burger mit Käsefüllung'; K,P=410,40; TAG_IM_PLAN=13; SEITE=145
 EINSTIEG='Juicy Lucy: Der Käse steckt im Patty und läuft beim Reinbeißen heraus. Mit Tomate, Gurke und Skyr-Senf-Soße.'
 ZUTATEN=['250 g Rinderhack (5 % Fett)','2 Scheiben Cheddar light (ca. 40 g)','2 Burgerbrötchen','2 Blätter Eisbergsalat','1 kleine Tomate','1 Gewürzgurke',

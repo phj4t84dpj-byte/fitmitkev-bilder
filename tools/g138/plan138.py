@@ -17,7 +17,7 @@ sys.path.insert(0,"/home/claude/fitmitkev-bilder/tools/einplanen"); import schut
 D=os.path.dirname(os.path.abspath(__file__))
 URL="https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main/boards/{}.jpg"
 TAG='2026-12-28'
-LINK_PLAN='https://fitmitkev.de/plan'
+LINK_PLAN='https://fitmitkev.de/plan/'
 FR=[('06:00','PinguiBowl'),('07:40','Eiweissbrot'),('08:25','Zitronenkuchen'),('09:05','FantaKuchen'),('09:50','BountyKuchen'),('10:30','BerlinerBowl'),
     ('11:10','GefuellteEier'),('11:55','CheeseburgerAuflauf'),('12:35','HaehnchenTaschen'),('13:20','SkyrKaesekuchen'),
     ('14:45','Schmalzkuchen'),('15:25','GyrosAuflauf'),('16:10','KalterHund'),('17:35','HotDogAuflauf'),
