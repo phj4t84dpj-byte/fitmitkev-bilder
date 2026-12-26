@@ -11,11 +11,16 @@ PLAN=[
  # Dauerregel (Kev Sa 26.12.2026, 01:25 „Ja kannst du“): Gewinner der Probe-Reels ohne Nachfrage als Short um 19:00, höchstens einer am Tag; Kev bekommt nur Bescheid.
  ('Gluecksschweinchen','tr2312_texte.json','testreels2312/Gluecksschweinchen_A.mp4','2026-12-29T19:00:00','Glücksschweinchen für Silvester: ohne Hefe, nur {k} kcal pro Stück','#glücksschwein #silvester #neujahr'),
  ('FondueBrot','tr2512_texte.json','gewinner2612/FondueBrot_D.mp4','2026-12-30T19:00:00','Käsefondue ohne Topf: direkt im Brot gebacken – nur {k} kcal pro Portion','#käsefondue #silvester #partysnack'),
+ # Reel-Plan bis Di 5.1. (Kev Sa 26.12.2026, 16:44 „Ja go“): Fr 1.1. der Milchreiskuchen (öffentliches Reel vom 25.12., Instagram-Fassung ohne Folgen-Karte), Sa 2.1. der Cordon-Bleu-Auflauf (Probe-Reel T055, Fassung D). Do 31.12. bleibt frei (Silvesterabend).
+ ('MilchreisKuchen','../reels07/reels_2512.json','testreels2512/MilchreisKuchen_A.mp4','2027-01-01T19:00:00','Milchreis als Kuchen? Ja, das geht! Nur {k} kcal pro Stück','#milchreis #milchreiskuchen #kindheit'),
+ ('CordonBleuAuflauf','tr2412_texte.json','testreels2412/CordonBleuAuflauf_D.mp4','2027-01-02T19:00:00','Cordon bleu als Auflauf: ohne Panieren, ohne Fritteuse – nur {k} kcal pro Portion','#cordonbleu #auflauf #abendessen'),
 ]
 null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
 out=[]; txt=[]
 for key,quelle,video,termin,titel,tags in PLAN:
-    r=json.load(open(f'{B}/../testreels/{quelle}',encoding='utf-8'))[key]; t=null(r['ig']); k=str(r['kcal'])
+    Q=json.load(open(f'{B}/../testreels/{quelle}',encoding='utf-8'))
+    if isinstance(Q,list): Q={x['key']:x for x in Q}                                     # Reel-Dateien (tools/reels07) sind Listen
+    r=Q[key]; t=null(r['ig']); k=str(r['kcal'])
     t=re.sub(r'\n\n#.*\Z','',t,flags=re.S)
     for weg in ('Rezept von Fitmitkev 💪\n','📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\n','Bleib satt! 💪\n\n'): assert weg in t,weg; t=t.replace(weg,'')
     text=f"{t}\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {tags}"; T=titel.format(k=k)+' #shorts'
