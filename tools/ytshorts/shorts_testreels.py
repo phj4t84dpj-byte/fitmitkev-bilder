@@ -10,7 +10,7 @@ PLAN=[
  ('KaesePuffs','tr2312_texte.json','testreels2312/KaesePuffs_C.mp4','2026-12-28T19:00:00','Fingerfood für Silvester: Käse-Puffs aus 4 Zutaten – nur {k} kcal pro Stück','#käsepuffs #fingerfood #silvester'),
  # Dauerregel (Kev Sa 26.12.2026, 01:25 „Ja kannst du“): Gewinner der Probe-Reels ohne Nachfrage als Short um 19:00, höchstens einer am Tag; Kev bekommt nur Bescheid.
  ('Gluecksschweinchen','tr2312_texte.json','testreels2312/Gluecksschweinchen_A.mp4','2026-12-29T19:00:00','Glücksschweinchen für Silvester: ohne Hefe, nur {k} kcal pro Stück','#glücksschwein #silvester #neujahr'),
- ('FondueBrot','tr2512_texte.json','testreels2512/FondueBrot_D.mp4','2026-12-30T19:00:00','Käsefondue ohne Topf: direkt im Brot gebacken – nur {k} kcal pro Portion','#käsefondue #silvester #partysnack'),
+ ('FondueBrot','tr2512_texte.json','gewinner2612/FondueBrot_D.mp4','2026-12-30T19:00:00','Käsefondue ohne Topf: direkt im Brot gebacken – nur {k} kcal pro Portion','#käsefondue #silvester #partysnack'),
 ]
 null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
 out=[]; txt=[]

@@ -7,6 +7,8 @@
 # linker Rand: der Streifen rechts davon). Länge, Ton, Untertitel und alle anderen Bilder bleiben gleich.
 # env JOBS = JSON [{"video": url, "ziel": "ordner/Name.mp4", "stellen": [[von, bis, x0, y0, x1, y1], …]}]   (x/y in Anteilen; x1 = 1 heißt bis zum rechten Rand)
 # Prüfen mit tools/testreels/grossbogen.py (Rand-Lupe "r" über dieselben Zeiten).
+# Erfahrung vom ersten Einsatz: Läuft durch die Stelle eine klare Linie (Schüsselrand), sieht man in der Lupe einen Knick. Dann lieber die Szene
+# mit fassungen.py neu schneiden und beschneiden (so geschehen: tools/testreels/plan2512_fondue.py). Für glatte Flächen ist dieses Skript gut.
 import os, json, re, subprocess, requests
 from huggingface_hub import HfApi
 import imageio_ffmpeg

@@ -27,7 +27,7 @@ out.append(dict(key='GluecksschweinchenFB',date='2026-12-28T07:00:00',titel=r['t
     sprecher=r['sprecher'].format(k=k),hinweis='Probe-Reel vom 23.12., Fassung A (Basteln zuerst, ohne Text oben); lief auf Instagram schon als Probe-Reel'))
 # --- die drei anderen: fertige Texte aus den Probe-Reel-Dateien
 for key,quelle,fass,datum,hinweis in (
-    ('FondueBrot','tr2512_texte.json','D','2026-12-29','Probe-Reel vom 25.12., Fassung D (Ofen-Zeitraffer zuerst, oben „Fondue ohne Topf? / Ab ins Brot!“)'),
+    ('FondueBrot','tr2512_texte.json','D','2026-12-29','Probe-Reel vom 25.12., Fassung D (Ofen-Zeitraffer zuerst, oben „Fondue ohne Topf? / Ab ins Brot!“); neu geschnitten mit plan2512_fondue.py: Rühr-Szene rechts um 8 % beschnitten (Fingerkuppe am Rand)'),
     ('Quarkbaellchen','tr2412_texte.json','B','2026-12-30','Probe-Reel vom 24.12., Fassung B (Ofen zuerst, Stimme)'),
     ('CordonBleuAuflauf','tr2412_texte.json','D','2026-12-31','Probe-Reel vom 24.12., Fassung D (Soße gießen zuerst, oben „Cordon bleu ohne / Fettspritzer am Herd“)')):
     S=json.load(open(T+'testreels/'+quelle,encoding='utf-8'))[key]
