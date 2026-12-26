@@ -12,12 +12,13 @@
 #   RacletteKaesenudeln  Nudeln gleiten nur bis 7,15 (danach ist die Schale leer).
 #   Shakshuka         Ei gleitet bis etwa 2,2 (danach hängt die leere Schale oben); Tomaten bis 8,3.
 #   Alle anderen      nichts beschnitten.
-# Die ersten Einstellungen sind 2,5–3,0 s lang (Shakshuka und Reisfleisch 4 s). Wo die erste Zeile länger dauert, liegt ihr Rest über dem fertigen Gericht oder einem zweiten Bild.
-# Der Teller am Schluss beginnt erst bei der Zahl oder bei „Kalorien“; davor läuft ein früheres Bild noch einmal näher (NAH), damit kein Schlussbild über 1,3-fach gedehnt wird.
+# Die ersten Einstellungen sind 2,5–3,0 s lang (Shakshuka und Reisfleisch 4 s). Wo die erste Zeile länger dauert (Käsenudeln, Geschnetzeltes), zeigt ihr zweiter Satz schon das fertige Gericht.
+# Die Zahl dauert gesprochen rund 1,2 s („vierhundertfünfundvierzig“). Der Teller am Schluss beginnt deshalb erst bei „Kalorien“; davor läuft ein früheres Bild noch einmal näher (NAH),
+#   damit kein Schlussbild über 1,3-fach gedehnt wird. Gewählte Aufnahmen und Wortzeiten: stimmen_pruefen.py vom 26.12. (alle ≥ 0,86, alle Wörter verstanden; „Obatzda“ hört Whisper als „Obatz da“).
 # Sprecher (Wort-Nummern):
-#   Käsenudeln   0 Raclette-Käse übrig? Mach Käsenudeln daraus. 5 Zwiebeln goldbraun rösten, 8 den Käse in etwas Milch schmelzen, 14 gekochte Nudeln unterheben, 17 Röstzwiebeln obendrauf. 19 Eine Portion hat nur 23 445 Kalorien.
+#   Käsenudeln   0 Raclette-Käse übrig? 2 Mach Käsenudeln daraus. 5 Zwiebeln goldbraun rösten, 8 Käse in Milch schmelzen, 12 Nudeln unterheben, 14 Röstzwiebeln obendrauf. 16 Eine Portion hat nur 445 21 Kalorien.   (Text am 26.12. gekürzt: erste Fassung dauerte 13,1 s)
 #   Geschnetz.   0 Fondue-Fleisch übrig? Mach Geschnetzeltes daraus. 5 Fleisch scharf anbraten, 8 Champignons und Zwiebeln dazu, 12 mit Brühe und etwas Sahne 17 ablöschen. 18 Eine Portion 20 mit Reis hat nur 24 455 Kalorien.
-#   Chips        0 Chips übrig? Panier dein Hähnchen damit. 6 Chips zerbröseln, 8 Hähnchenstreifen in Mehl, Ei 12 und Chips wenden, 15 im Airfryer goldbraun backen. 19 Eine Portion hat nur 23 355 Kalorien.
+#   Chips        0 Chips übrig? Mach daraus eine Panade. 6 Chips zerbröseln, 8 Hähnchenstreifen in Mehl, Ei 12 und Chips wenden, 15 im Airfryer goldbraun backen. 19 Eine Portion hat nur 23 355 Kalorien.
 #   Shakshuka    0 Raclette-Gemüse übrig? Mach daraus ein Pfannengericht mit Ei. 8 Gemüse anbraten, 10 stückige Tomaten dazu, 13 Mulden formen, Eier hineinschlagen 17 und stocken lassen. 20 Eine Portion hat nur 24 405 Kalorien.
 #   Kaiserschm.  0 Kaiserschmarrn für alle auf einmal. 5 Teig aufs Blech streichen, 9 Rosinen darüber, 11 goldbraun backen 13 und in Stücke zupfen, 17 dazu Apfelmus. 19 Eine Portion hat nur 23 395 Kalorien.
 #   Amerikaner   0 Amerikaner wie vom Bäcker, nur in leicht. 7 Teig mit Quark 10 statt Butter, 12 Häufchen backen, 14 halb hell und halb dunkel glasieren. 20 Ein Stück hat nur 24 155 Kalorien.
@@ -38,12 +39,12 @@ NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
 APFELMUS = [0.30, 0.28, 1.00, 0.98]   # Kaiserschmarrn-Teller: rechter unterer Teil mit dem Apfelmus-Schälchen
 ROH = {}
 P = {
- # D: Käse schmilzt in Milch · Zwiebelringe rösten · Käse schmilzt (näher) · Nudeln gleiten in den Topf · Teller nah mit Röstzwiebeln · derselbe Teller näher · Teller unten
- "RacletteKaesenudeln": {"D": [s(0.05, 2.7, 5), s(2.9, 5.2, 8, AN), s(0.5, 2.7, 14, "ganz", NAH), s(5.38, 7.15, 17, AN), s(9.75, 12.4, 19, AN), s(10.6, 12.4, 23, AN, NAH), s(12.6, 14.95, ENDE, AN)]},
+ # D: Käsewürfel in Milch · Topf mit fertigen Käsenudeln · Zwiebelringe rösten · Käse geschmolzen (näher) · Nudeln gleiten in den Topf · Teller nah mit Röstzwiebeln · derselbe Teller näher · Teller unten
+ "RacletteKaesenudeln": {"D": [s(0.05, 2.7, 2, AN), s(7.6, 9.55, 5, AN), s(2.9, 5.2, 8, AN), s(0.5, 2.7, 12, E, NAH), s(5.38, 7.15, 14, AN), s(9.75, 12.4, 16, AN), s(10.6, 12.4, 21, AN, NAH), s(12.6, 14.95, ENDE, AN)]},
  # D: Fleisch brät an · Teller nah mit Reis · Fleisch näher (gebräunt) · Champignons und Zwiebeln · Sahne läuft in die Pfanne · Pfanne mit Rahmsoße · Teller näher · Teller unten
  "Geschnetzeltes": {"D": [s(0.05, 2.45, 2, AN), s(10.55, 12.45, 5, AN), s(0.9, 2.45, 8, E, NAH), s(2.65, 5.2, 12, AN), s(5.4, 7.45, 18, AN), s(7.65, 10.35, 24, AN), s(10.9, 12.45, 25, AN, NAH), s(12.65, 14.95, ENDE, AN)]},
  # D: Airfryer-Zeitraffer · zerbröselte Chips · Mehl und Ei · panierte Streifen · Airfryer näher · Anschnitt · Teller mit Dip
- "ChipsHaehnchen": {"D": [s(0.05, 2.9, 6), s(3.1, 5.0, 8, AN), s(5.15, 7.0, 12, AN), s(7.15, 9.0, 15, AN), s(0.8, 2.9, 19, "ganz", NAH), s(9.15, 11.35, 23, AN), s(11.55, 14.95, ENDE, AN)]},
+ "ChipsHaehnchen": {"D": [s(0.05, 2.9, 6), s(3.1, 5.0, 8, AN), s(5.15, 7.0, 12, AN), s(7.15, 9.0, 15, AN), s(0.8, 2.9, 19, "ganz", NAH), s(9.15, 11.35, 24, AN), s(11.55, 14.95, ENDE, AN)]},
  # D: Ei gleitet in die Soße · Gemüse brät · Tomaten gleiten in die Pfanne · Ei gleitet (näher) · vier Eier stocken · Ei nah mit Petersilie · Pfanne unten mit Brot
  "Shakshuka": {"D": [s(0.05, 3.9, 8, AN), s(4.1, 6.15, 10, AN), s(6.3, 8.3, 13, AN), s(0.05, 2.3, 17, AN, NAH), s(8.55, 10.7, 20, E), s(10.9, 12.7, 25, AN), s(12.9, 14.95, ENDE, AN)]},
  # D: Ofen-Zeitraffer · Teigschüssel · Blech mit Teig und Rosinen · Ofen näher (goldbraun) · gezupfte Stücke mit Gabeln · Apfelmus-Schälchen (Ausschnitt) · Stücke nah · Teller mit Apfelmus (letzte 2 s)
