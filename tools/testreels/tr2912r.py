@@ -20,7 +20,7 @@ R['KnusperTortellini']=dict(key='KnusperTortellini',titel='Knusper-Tortellini au
             'Die Tortellini ungekocht in einer Schüssel mit Öl, Paprikapulver und Parmesan mischen.',
             'Nebeneinander auf dem Blech verteilen und 12–15 Minuten backen, bis sie goldbraun und knusprig sind. Nach der Hälfte der Zeit einmal wenden.',
             'Den Quark mit 3 EL Wasser, Schnittlauch, Salz und Pfeffer glatt rühren und zu den Tortellini servieren.'],
-  schluss='',hook='Tortellini als Snack? Knusprig aus dem Ofen 😍',frage='Silvester-Snack: lieber Chips oder Knusper-Tortellini?',igtags='#tortellini #silvester #fingerfood #partysnack #fitmitkev',
+  schluss='',hook='Tortellini als Snack? Knusprig aus dem Ofen 😍',frage='Chips oder Knusper-Tortellini?',igtags='#tortellini #silvester #fingerfood #fitmitkev',
   oben=['Tortellini als Snack?','Knusprig aus dem Ofen!'],
   sprecher='Tortellini als Silvester-Snack, knusprig aus dem Ofen. Mit Öl, Paprika und Parmesan mischen und backen. Dazu ein Kräuter-Dip aus Quark. Eine Portion hat nur {k} Kalorien.')
 R['FaecherKartoffeln']=dict(key='FaecherKartoffeln',titel='Fächerkartoffeln mit Käse vom Blech',portion='pro Stück',anzahl=8,vs=300,menge='8 Stück, 1 Backblech',
@@ -32,7 +32,7 @@ R['FaecherKartoffeln']=dict(key='FaecherKartoffeln',titel='Fächerkartoffeln mit
             'Das Öl mit gepresstem Knoblauch, Paprikapulver, Salz und Pfeffer verrühren. Die Kartoffeln auf ein Blech mit Backpapier setzen, damit bestreichen und 40 Minuten backen.',
             'Den Käse in die Schlitze streuen und weitere 8–10 Minuten backen, bis er geschmolzen ist.',
             'Den Quark mit 3 EL Wasser, Schnittlauch, Salz und Pfeffer glatt rühren und zu den Kartoffeln servieren.'],
-  schluss='',hook='Fächerkartoffeln: der Trick mit zwei Kochlöffeln 🥔',frage='Kanntest du den Trick mit den Kochlöffeln?',igtags='#fächerkartoffeln #kartoffeln #silvester #ofenkartoffeln #fitmitkev',
+  schluss='',hook='Fächerkartoffeln: der Trick mit zwei Kochlöffeln 🥔',frage='Kanntest du den Trick schon?',igtags='#fächerkartoffeln #silvester #ofenkartoffeln #fitmitkev',
   oben=['Fächerkartoffeln?','Der Kochlöffel-Trick!'],
   sprecher='Fächerkartoffeln für Silvester. Der Trick: zwischen zwei Kochlöffeln einschneiden, so bleibt die Kartoffel unten ganz. Mit Knoblauchöl bestreichen und backen. Dann Käse in die Schlitze und noch mal kurz in den Ofen. Dazu ein schneller Kräuterquark. Eine Kartoffel hat nur {k} Kalorien.')
 out={}
