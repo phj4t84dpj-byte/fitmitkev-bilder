@@ -8,8 +8,10 @@
 # Prüfung der Rohvideos VOR dem Schnitt (Sa 26.12.): Übersichten (20 Bilder je Video), sprung_pruefen.py (0 Funde, je 5 Schnitte), Rand-Lupen der Gleit- und Gieß-Szenen,
 #   dichte Streifen der Szenen mit Gabel, Schneebesen oder Kochlöffel. Nirgends eine Hand, keine Schrift, kein kaputtes Geschirr. Was das Bild zeigt, steht im Rezept.
 # Was ich beschneide („Keine KI-Fehler“; Lehre vom 26.12.: in Gleit-Szenen hängt die Schale am Anfang kurz ruhig im Bild):
-#   Reisfleisch       Paprika gleitet erst ab 6,5 (im ersten Bild schwebt die volle Schale) und nur bis 7,82: bei 7,91–7,95 taucht in der Schale für zwei Bilder ein Holzlöffel auf und ist wieder weg
-#                     (am fertigen Reel bei 5,37–5,41 s gefunden, Rand-Lupe Bild für Bild; auf den Übersichten alle 0,3 s war das nicht zu sehen). Der Reis beginnt deshalb schon bei „und“.
+#   Reisfleisch       Paprika gleitet erst ab 6,5 (im ersten Bild schwebt die volle Schale) und nur bis 7,82. In dieser Szene schiebt ein Holzlöffel die Paprika aus der Schale: er taucht am
+#                     oberen Bildrand dreimal für zwei bis vier Bilder auf und ist wieder weg (Rohvideo 6,53–6,69 · 7,27–7,36 · 7,91–7,95; er reicht höchstens bis 10 % der Bildhöhe).
+#                     Gefunden am fertigen Reel mit der Rand-Lupe Bild für Bild; auf den Übersichten alle 0,3 s war das nicht zu sehen. Deshalb: Szene endet bei 7,82 (der Reis beginnt schon
+#                     bei „und“) und ist oben um 14 % beschnitten (PAPRIKA), so bleibt die Schale als Bogen im Bild und der Löffel ist draußen.
 #   RacletteKaesenudeln  Nudeln gleiten nur bis 7,15 (danach ist die Schale leer).
 #   Shakshuka         Ei gleitet bis etwa 2,2 (danach hängt die leere Schale oben); Tomaten bis 8,3.
 #   Alle anderen      nichts beschnitten.
@@ -38,6 +40,7 @@ def s(a, b, bis=None, halt="ganz", crop=None, d=None, zeit=None):
 E, ENDE, AN = "ende", "ende", "anfang"
 NAH = [0.10, 0.16, 0.90, 0.96]   # zweite Verwendung einer Szene, näher heran
 APFELMUS = [0.30, 0.28, 1.00, 0.98]   # Kaiserschmarrn-Teller: rechter unterer Teil mit dem Apfelmus-Schälchen
+PAPRIKA = [0.07, 0.14, 0.93, 1.00]   # Reisfleisch, Paprika-Szene: obere 14 % weg (dort taucht kurz ein Holzlöffel auf)
 ROH = {}
 P = {
  # D: Käsewürfel in Milch · Topf mit fertigen Käsenudeln · Zwiebelringe rösten · Käse geschmolzen (näher) · Nudeln gleiten in den Topf · Teller nah mit Röstzwiebeln · derselbe Teller näher · Teller unten
@@ -55,7 +58,7 @@ P = {
  # F: Schälchen mit Löffel · Schokolade schmilzt · Quarkmasse · dieselbe näher · Schokolade läuft hinein · Mousse mit Schneebesen · Schälchen näher · zwei Schälchen
  "SchokoMousse": {"F": [s(0.05, 2.7, 6), s(2.9, 5.35, 8, "ganz"), s(5.55, 7.3, 12, AN), s(6.0, 7.3, 14, AN, NAH), s(7.5, 9.75, 17, AN), s(9.95, 12.4, 20, AN), s(0.4, 2.7, 25, AN, NAH), s(12.65, 14.95, ENDE, AN)]},
  # F: Teller mit Gabel · Fleisch brät an · Paprika gleitet in den Topf · Reis rieselt · Topf fertig mit Kochlöffel · Teller näher · Teller unten
- "Reisfleisch": {"F": [s(0.05, 3.9, 6, AN), s(4.15, 6.2, 8, E), s(6.45, 7.82, 10, AN), s(8.4, 10.0, 13, AN), s(10.15, 12.7, 18, AN), s(0.4, 3.9, 23, E, NAH), s(12.95, 14.95, ENDE, AN)]},
+ "Reisfleisch": {"F": [s(0.05, 3.9, 6, AN), s(4.15, 6.2, 8, E), s(6.45, 7.82, 10, AN, PAPRIKA), s(8.4, 10.0, 13, AN), s(10.15, 12.7, 18, AN), s(0.4, 3.9, 23, E, NAH), s(12.95, 14.95, ENDE, AN)]},
  # F: Pfanne fertig · Brett mit Maultaschen · Streifen und Zwiebeln braten · Ei läuft darüber · Ei gestockt mit Schnittlauch · Pfanne näher · Teller
  "MaultaschenPfanne": {"F": [s(0.05, 2.9, 6), s(3.1, 5.15, 9, AN), s(5.35, 7.35, 13, AN), s(7.7, 10.0, 18, AN), s(10.25, 12.05, 20, AN), s(0.4, 2.9, 25, AN, NAH), s(12.3, 14.95, ENDE, AN)]},
  # F: Schälchen mit Brezel · Camembert mit Anschnitt · zerdrückter Camembert mit Gabel · Frischkäse, Zwiebel, Paprikapulver · verrührt · Schälchen näher · Schälchen unten mit Brezeln und Radieschen (die Wörter laufen dem Bild eine Szene voraus)
