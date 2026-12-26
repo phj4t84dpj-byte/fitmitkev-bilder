@@ -1,4 +1,9 @@
 {
+ "P1": {
+  "facebook": 487310290,
+  "zeit": "2026-12-27T12:00",
+  "bild": "nicht im Repo (privates Foto von Kev)"
+ },
  "B1": {
   "facebook": 487281135,
   "zeit": "2026-12-28T14:00",
@@ -9,5 +14,6 @@
   "zeit": "2026-12-29T14:00",
   "bild": "ebook30/B2-So-sieht-ein-Tag-aus.jpg"
  },
- "hinweis": "Buch-Beiträge zum Start von „Satt durch den Januar“. Link zur Verkaufsseite nur im 1. Kommentar. Eingeplant am Sa 26.12., 21:36, nachdem Kev den Link als Text geschickt hat (21:30, das zählte als sein Go). Kopien bei Metricool gegen die Quelle geprüft (gleich). K1 Pizza-Nudelauflauf (Mo 28.12., 18:15) steht in tools/g138/metricool_ids.json, K2 Burger-Reel (Mi 30.12., 16:50) in tools/reels07/reels_3012_metricool_ids.json."
+ "hinweis": "Buch-Beiträge zum Start von „Satt durch den Januar“. Link zur Verkaufsseite nur im 1. Kommentar. Eingeplant am Sa 26.12., 21:36, nachdem Kev den Link als Text geschickt hat (21:30, das zählte als sein Go). Kopien bei Metricool gegen die Quelle geprüft (gleich). K1 Pizza-Nudelauflauf (Mo 28.12., 18:15) steht in tools/g138/metricool_ids.json, K2 Burger-Reel (Mi 30.12., 16:50) in tools/reels07/reels_3012_metricool_ids.json.",
+ "hinweis_p1": "P1 „Es ist fertig“ ist Kevs persönlicher Beitrag. Kev am Sa 26.12., 21:54: er will, dass er eingeplant wird; 22:00 sein Ja dazu. Eingeplant 22:01, Text und 1. Kommentar gegen Metricool geprüft, Kopie des Bildes gleich."
 }
