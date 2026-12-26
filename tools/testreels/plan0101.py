@@ -8,7 +8,8 @@
 # Prüfung der Rohvideos VOR dem Schnitt (Sa 26.12.): Übersichten (20 Bilder je Video), sprung_pruefen.py (0 Funde, je 5 Schnitte), Rand-Lupen der Gleit- und Gieß-Szenen,
 #   dichte Streifen der Szenen mit Gabel, Schneebesen oder Kochlöffel. Nirgends eine Hand, keine Schrift, kein kaputtes Geschirr. Was das Bild zeigt, steht im Rezept.
 # Was ich beschneide („Keine KI-Fehler“; Lehre vom 26.12.: in Gleit-Szenen hängt die Schale am Anfang kurz ruhig im Bild):
-#   Reisfleisch       Paprika gleitet erst ab 6,5 (im ersten Bild schwebt die volle Schale).
+#   Reisfleisch       Paprika gleitet erst ab 6,5 (im ersten Bild schwebt die volle Schale) und nur bis 7,82: bei 7,91–7,95 taucht in der Schale für zwei Bilder ein Holzlöffel auf und ist wieder weg
+#                     (am fertigen Reel bei 5,37–5,41 s gefunden, Rand-Lupe Bild für Bild; auf den Übersichten alle 0,3 s war das nicht zu sehen). Der Reis beginnt deshalb schon bei „und“.
 #   RacletteKaesenudeln  Nudeln gleiten nur bis 7,15 (danach ist die Schale leer).
 #   Shakshuka         Ei gleitet bis etwa 2,2 (danach hängt die leere Schale oben); Tomaten bis 8,3.
 #   Alle anderen      nichts beschnitten.
@@ -23,7 +24,7 @@
 #   Kaiserschm.  0 Kaiserschmarrn für alle auf einmal. 5 Teig aufs Blech streichen, 9 Rosinen darüber, 11 goldbraun backen 13 und in Stücke zupfen, 17 dazu Apfelmus. 19 Eine Portion hat nur 23 395 Kalorien.
 #   Amerikaner   0 Amerikaner wie vom Bäcker, nur in leicht. 7 Teig mit Quark 10 statt Butter, 12 Häufchen backen, 14 halb hell und halb dunkel glasieren. 20 Ein Stück hat nur 24 155 Kalorien.
 #   Mousse       0 Mousse au Chocolat aus drei Zutaten. 6 Zartbitterschokolade schmelzen, 8 Quark mit etwas Süße 12 luftig aufschlagen, 14 die Schokolade 16 einrühren und kalt stellen. 20 Ein Schälchen hat nur 24 200 Kalorien.
-#   Reisfleisch  0 Reisfleisch wie früher, nur in leicht. 6 Fleisch anbraten, 8 Paprika, Tomaten und 11 Reis dazu, 13 mit Brühe aufgießen und garen. 18 Eine Portion hat nur 22 370 Kalorien.
+#   Reisfleisch  0 Reisfleisch wie früher, nur in leicht. 6 Fleisch anbraten, 8 Paprika, Tomaten 10 und Reis dazu, 13 mit Brühe aufgießen und garen. 18 Eine Portion hat nur 370 23 Kalorien.
 #   Maultaschen  0 Maultaschen wie früher, nur in leicht. 6 In Streifen schneiden, 9 mit Zwiebeln goldbraun rösten, 13 Eier darüber und 16 stocken lassen, Schnittlauch obendrauf. 20 Eine Portion hat nur 24 440 Kalorien.
 #   Obatzda      0 Camembert übrig? Mach Obatzda daraus. 5 Käse mit der 8 Gabel zerdrücken, 10 Frischkäse, Zwiebel und 13 Paprikapulver unterrühren, 15 Schnittlauch obendrauf. 17 Eine Portion hat nur 21 105 Kalorien.
 import json, sys, os
@@ -54,7 +55,7 @@ P = {
  # F: Schälchen mit Löffel · Schokolade schmilzt · Quarkmasse · dieselbe näher · Schokolade läuft hinein · Mousse mit Schneebesen · Schälchen näher · zwei Schälchen
  "SchokoMousse": {"F": [s(0.05, 2.7, 6), s(2.9, 5.35, 8, "ganz"), s(5.55, 7.3, 12, AN), s(6.0, 7.3, 14, AN, NAH), s(7.5, 9.75, 17, AN), s(9.95, 12.4, 20, AN), s(0.4, 2.7, 25, AN, NAH), s(12.65, 14.95, ENDE, AN)]},
  # F: Teller mit Gabel · Fleisch brät an · Paprika gleitet in den Topf · Reis rieselt · Topf fertig mit Kochlöffel · Teller näher · Teller unten
- "Reisfleisch": {"F": [s(0.05, 3.9, 6, AN), s(4.15, 6.2, 8, E), s(6.55, 8.25, 11, AN), s(8.4, 10.0, 13, AN), s(10.15, 12.7, 18, AN), s(0.4, 3.9, 23, E, NAH), s(12.95, 14.95, ENDE, AN)]},
+ "Reisfleisch": {"F": [s(0.05, 3.9, 6, AN), s(4.15, 6.2, 8, E), s(6.45, 7.82, 10, AN), s(8.4, 10.0, 13, AN), s(10.15, 12.7, 18, AN), s(0.4, 3.9, 23, E, NAH), s(12.95, 14.95, ENDE, AN)]},
  # F: Pfanne fertig · Brett mit Maultaschen · Streifen und Zwiebeln braten · Ei läuft darüber · Ei gestockt mit Schnittlauch · Pfanne näher · Teller
  "MaultaschenPfanne": {"F": [s(0.05, 2.9, 6), s(3.1, 5.15, 9, AN), s(5.35, 7.35, 13, AN), s(7.7, 10.0, 18, AN), s(10.25, 12.05, 20, AN), s(0.4, 2.9, 25, AN, NAH), s(12.3, 14.95, ENDE, AN)]},
  # F: Schälchen mit Brezel · Camembert mit Anschnitt · zerdrückter Camembert mit Gabel · Frischkäse, Zwiebel, Paprikapulver · verrührt · Schälchen näher · Schälchen unten mit Brezeln und Radieschen (die Wörter laufen dem Bild eine Szene voraus)
