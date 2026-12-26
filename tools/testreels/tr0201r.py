@@ -23,7 +23,7 @@ R['GermknoedelKuchen']=dict(key='GermknoedelKuchen',titel='Germknödel als Kuche
             'Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Die Hälfte des Teigs in eine Springform (26 cm) mit Backpapier drücken, das Pflaumenmus darauf verstreichen und dabei 2 cm Rand frei lassen. Die zweite Teighälfte rund ausrollen, als Deckel auflegen und den Rand andrücken.',
             'Die restliche Butter schmelzen, den Deckel damit bestreichen und den Kuchen 30 Minuten goldbraun backen. Mit Mohn und Puder-Erythrit bestreuen.',
             'Für die Soße 350 ml Milch aufkochen. Das Puddingpulver mit der restlichen Süße und 50 ml kalter Milch glatt rühren, einrühren und 1 Minute köcheln lassen. Warm zum Kuchen servieren.'],
-  schluss='',hook='Germknödel als Kuchen? Ja, das geht 😍',frage='Germknödel: mit Vanillesoße oder mit Butter und Mohn?',igtags='#germknödel #hefekuchen #vanillesoße #hüttenzauber #fitmitkev',
+  schluss='',hook='Germknödel als Kuchen? Ja, das geht 😍',frage='Mit Vanillesoße oder mit Butter und Mohn?',igtags='#germknödel #hefekuchen #vanillesoße #fitmitkev',
   oben=['Lust auf Germknödel?','Als Kuchen, {k} kcal'],
   sprecher='Germknödel als Kuchen. Hefeteig in die Form, Pflaumenmus darauf, Teigdeckel drüber und goldbraun backen. Dazu Mohn und warme Vanillesoße. Ein Stück hat nur {k} Kalorien.')
 out={}
