@@ -4,7 +4,8 @@
 # Mischung nach dem Reel-Plan vom Sa 26.12. (Kevs „Ja go“ 16:44): Reste-Fragen, Klassiker in neuer Form, Kindheits-Klassiker herzhaft in leicht.
 #   Am Do gibt es noch keine Reste von Silvester → drei Silvester-Snacks (Spinat-Feta-Puffs = Kevs Idee 2, Glückspilze, Wrap-Röllchen),
 #   fünf Klassiker in leicht (Geflügelsalat, Milchnudeln, Bauerntopf, Schinkennudeln, Falscher Hase) und zwei Reste-Fragen (Würstchen, Lebkuchen).
-#   Format-Test: Die fünf Klassiker tragen oben die Zeile „Klassiker in leicht“ + „Teil n“ (durchgezählte Reihe), die anderen fünf nicht.
+#   Format-Test: Die fünf Klassiker tragen oben die Zeile „Klassiker in leicht“ + „n von 10: Gericht“ (durchgezählte Reihe bis 10), die anderen fünf nicht.
+#   Kev Sa 26.12.2026, 20:16: „lass uns Reihenfolge lieber 1 von 10 machen, also möchte bis 10 die Reihe haben“ (vorher stand dort „Teil n: Gericht“).
 # 14-Tage-Prüfung am Sa 26.12. (tools/laeufe.py, alle testreels_*.json, tools/reels07/reels_*.json): keines der zehn Gerichte lief seit dem 17.12. als Bild oder Reel.
 #   Nicht genommen, weil zu nah oder schon getestet: Würzfleisch, Toast Hawaii, Eierlikörkuchen, Eiersalat, Königsberger Klopse, Ofen-Berliner, Schoko-Weihnachtsmann,
 #   Kartoffelsalat- und Plätzchen-Reste, Fladenbrot aus 2 Zutaten, Pizzabrötchen, Buchteln (erst ab 1.1.), Kaiserschmarrn vom Blech (erst ab 1.1.), Imbiss-Aufläufe.
@@ -61,8 +62,8 @@ R['Gefluegelsalat']=dict(key='Gefluegelsalat',titel='Geflügelsalat mit Mandarin
             'Joghurt, Quark, Senf, Honig, Currypulver und Zitronensaft verrühren und mit Salz und Pfeffer abschmecken.',
             'Hähnchen, Mandarinen und Ananas mit der Creme mischen und mindestens 30 Minuten kalt stellen.',
             'Die Mandelblättchen in einer Pfanne ohne Fett goldbraun rösten und kurz vor dem Servieren darüberstreuen.'],
-  schluss='',hook='Klassiker in leicht, Teil 1: Geflügelsalat mit Mandarinen 🍊',frage='Geflügelsalat: mit Mandarinen oder mit Ananas?',igtags='#geflügelsalat #partysalat #silvester #klassiker #fitmitkev',
-  oben=['Klassiker in leicht','Teil 1: Geflügelsalat'],
+  schluss='',hook='Klassiker in leicht, Teil 1 von 10: Geflügelsalat mit Mandarinen 🍊',frage='Geflügelsalat: mit Mandarinen oder mit Ananas?',igtags='#geflügelsalat #partysalat #silvester #klassiker #fitmitkev',
+  oben=['Klassiker in leicht','1 von 10: Geflügelsalat'],
   sprecher='Geflügelsalat wie vom Buffet, nur in leicht. Hähnchen, Mandarinen und Ananas mischen, statt Mayonnaise eine Creme aus Joghurt und Curry. Eine Portion hat nur {k} Kalorien.')
 R['Milchnudeln']=dict(key='Milchnudeln',titel='Milchnudeln mit Zimt in leicht',portion='pro Portion',anzahl=2,vs=530,menge='2 Portionen',
   zutaten=[Z('500 ml','Milch (1,5 %)','','milch',500),Z('120 g','Fadennudeln oder kleine Suppennudeln','','nudeln',120),Z('20 g','Erythrit','','erythrit',20),Z('100 g','Apfelmark','','apfelmus',100)],
@@ -72,8 +73,8 @@ R['Milchnudeln']=dict(key='Milchnudeln',titel='Milchnudeln mit Zimt in leicht',p
             'Die Nudeln einrühren und bei kleiner Hitze 6–8 Minuten köcheln lassen, dabei immer wieder umrühren, damit nichts ansetzt.',
             'Vom Herd nehmen und 2 Minuten ziehen lassen: Die Nudeln saugen die Milch auf und werden cremig.',
             'In tiefe Teller füllen, mit Zimt bestreuen und mit dem Apfelmark servieren.'],
-  schluss='',hook='Klassiker in leicht, Teil 2: Milchnudeln mit Zimt 🥛',frage='Milchnudeln: mit Zimt oder mit Kakao?',igtags='#milchnudeln #kindheit #süßesmittagessen #klassiker #fitmitkev',
-  oben=['Klassiker in leicht','Teil 2: Milchnudeln'],
+  schluss='',hook='Klassiker in leicht, Teil 2 von 10: Milchnudeln mit Zimt 🥛',frage='Milchnudeln: mit Zimt oder mit Kakao?',igtags='#milchnudeln #kindheit #süßesmittagessen #klassiker #fitmitkev',
+  oben=['Klassiker in leicht','2 von 10: Milchnudeln'],
   sprecher='Milchnudeln wie früher, nur in leicht. Milch aufkochen, kleine Nudeln darin weich köcheln, etwas Süße und Vanille dazu, obendrauf Zimt. Eine Portion hat nur {k} Kalorien.')
 R['Bauerntopf']=dict(key='Bauerntopf',titel='Bauerntopf mit Hack und Kartoffeln in leicht',portion='pro Portion',anzahl=4,vs=520,menge='4 Portionen',
   zutaten=[Z('400 g','Rinderhack (mager)','','hack',400),Z('600 g','Kartoffeln','','kartoffeln',600),Z('2 Stück','Paprika (rot und gelb)','','paprika_st',st=2),Z('1 Stück','Zwiebel','','zwiebel',st=1),
@@ -84,8 +85,8 @@ R['Bauerntopf']=dict(key='Bauerntopf',titel='Bauerntopf mit Hack und Kartoffeln 
             'Das Öl in einem großen Topf erhitzen und das Hackfleisch darin krümelig und braun braten. Zwiebel, Knoblauch und Tomatenmark 2 Minuten mitbraten.',
             'Kartoffeln, Paprika, Tomaten und Brühe dazugeben, mit Paprikapulver, Majoran, Salz und Pfeffer würzen und zugedeckt 20 Minuten köcheln lassen, bis die Kartoffeln weich sind.',
             'Abschmecken, auf Teller verteilen und mit je einem Löffel Saurer Sahne und Petersilie servieren.'],
-  schluss='',hook='Klassiker in leicht, Teil 3: Bauerntopf mit Hack und Kartoffeln 🥘',frage='Bauerntopf: mit Paprika oder mit Möhren?',igtags='#bauerntopf #hackfleisch #hausmannskost #klassiker #fitmitkev',
-  oben=['Klassiker in leicht','Teil 3: Bauerntopf'],
+  schluss='',hook='Klassiker in leicht, Teil 3 von 10: Bauerntopf mit Hack und Kartoffeln 🥘',frage='Bauerntopf: mit Paprika oder mit Möhren?',igtags='#bauerntopf #hackfleisch #hausmannskost #klassiker #fitmitkev',
+  oben=['Klassiker in leicht','3 von 10: Bauerntopf'],
   sprecher='Bauerntopf wie früher, nur in leicht. Hackfleisch anbraten, Kartoffeln, Paprika und Tomaten dazu, alles in einem Topf weich köcheln. Eine Portion hat nur {k} Kalorien.')
 R['Schinkennudeln']=dict(key='Schinkennudeln',titel='Schinkennudeln aus der Pfanne in leicht',portion='pro Portion',anzahl=3,vs=700,menge='3 Portionen',
   zutaten=[Z('210 g','Nudeln (z. B. Spirelli)','','nudeln',210),Z('200 g','Kochschinken (gewürfelt)','','kochschinken',200),Z('4 Stück','Eier','','ei',st=4),Z('1 Stück','Zwiebel','','zwiebel',st=1),
@@ -96,8 +97,8 @@ R['Schinkennudeln']=dict(key='Schinkennudeln',titel='Schinkennudeln aus der Pfan
             'Die Zwiebel würfeln. Das Öl in einer großen beschichteten Pfanne erhitzen und Zwiebel und Schinken darin 3 Minuten anbraten.',
             'Die Nudeln dazugeben, mit dem Paprikapulver bestäuben und 4–5 Minuten braten, bis sie am Boden leicht knusprig werden.',
             'Eier mit Milch, Salz, Pfeffer und Muskat verquirlen, über die Nudeln gießen und bei mittlerer Hitze stocken lassen, dabei nur ein- bis zweimal wenden. Mit Schnittlauch bestreuen.'],
-  schluss='',hook='Klassiker in leicht, Teil 4: Schinkennudeln aus der Pfanne 🍳',frage='Schinkennudeln: mit Ketchup oder ohne?',igtags='#schinkennudeln #pfannengericht #kindheit #klassiker #fitmitkev',
-  oben=['Klassiker in leicht','Teil 4: Schinkennudeln'],
+  schluss='',hook='Klassiker in leicht, Teil 4 von 10: Schinkennudeln aus der Pfanne 🍳',frage='Schinkennudeln: mit Ketchup oder ohne?',igtags='#schinkennudeln #pfannengericht #kindheit #klassiker #fitmitkev',
+  oben=['Klassiker in leicht','4 von 10: Schinkennudeln'],
   sprecher='Schinkennudeln wie früher, nur in leicht. Zwiebeln und Schinken anbraten, gekochte Nudeln dazu, Eier darüber und stocken lassen. Eine Portion hat nur {k} Kalorien.')
 R['FalscherHase']=dict(key='FalscherHase',titel='Falscher Hase mit Ei in leicht',portion='pro Portion',anzahl=4,vs=520,menge='4 Portionen',
   zutaten=[Z('500 g','Rinderhack (mager)','','hack',500),Z('1 Stück','Brötchen vom Vortag','','broetchen_st',st=1),Z('100 g','Magerquark','','quark',100),Z('4 Stück','Eier (3 davon hart gekocht)','','ei',st=4),
@@ -108,8 +109,8 @@ R['FalscherHase']=dict(key='FalscherHase',titel='Falscher Hase mit Ei in leicht'
             'Hackfleisch, Brötchen, Quark, das rohe Ei, Zwiebel, Senf, Paprikapulver, Majoran, Salz und Pfeffer gründlich verkneten.',
             'Die Hälfte der Masse als längliches Bett in eine Auflaufform legen, die gekochten Eier hintereinander in die Mitte setzen und mit dem Rest zu einem Laib verschließen.',
             'Brühe und Tomatenmark verrühren und angießen. 45–50 Minuten backen, 10 Minuten ruhen lassen und in Scheiben schneiden.'],
-  schluss='',hook='Klassiker in leicht, Teil 5: Falscher Hase mit Ei 🥚',frage='Falscher Hase: mit Ei in der Mitte oder ohne?',igtags='#falscherhase #hackbraten #sonntagsessen #klassiker #fitmitkev',
-  oben=['Klassiker in leicht','Teil 5: Falscher Hase'],
+  schluss='',hook='Klassiker in leicht, Teil 5 von 10: Falscher Hase mit Ei 🥚',frage='Falscher Hase: mit Ei in der Mitte oder ohne?',igtags='#falscherhase #hackbraten #sonntagsessen #klassiker #fitmitkev',
+  oben=['Klassiker in leicht','5 von 10: Falscher Hase'],
   sprecher='Falscher Hase wie früher, nur in leicht. Hackfleisch würzen, gekochte Eier in die Mitte, zum Laib formen und backen. Eine Portion hat nur {k} Kalorien.')
 R['Wuerstchengulasch']=dict(key='Wuerstchengulasch',titel='Würstchengulasch mit Nudeln',portion='pro Portion',anzahl=3,vs=680,menge='3 Portionen',
   zutaten=[Z('5 Stück','Wiener Würstchen (250 g)','','wiener',250),Z('180 g','Nudeln (z. B. Hörnchen)','','nudeln',180),Z('2 Stück','rote Paprika','','paprika_st',st=2),Z('1 Stück','Zwiebel','','zwiebel',st=1),

@@ -18,7 +18,7 @@ sys.path[:0]=[T+'einplanen',T+'g112']+sorted(glob.glob(T+'g*'))
 import schutz, suesse, tausch
 from g112_data import macros4, NUT, PIECE, Z
 for k,v in {'joghurt':(50,4,5,1.5),'raclettekaese':(350,23,0.5,28),'chips':(535,6,50,33),'camembert':(300,20,0.5,24)}.items(): NUT.setdefault(k,v)
-REIHE_ZAEHLT=False
+REIHE_ZAEHLT=True   # Kev Sa 26.12.2026, 20:16: Reihe weiterzählen, im Format „n von 10“ bis 10
 R={}
 R['RacletteKaesenudeln']=dict(key='RacletteKaesenudeln',titel='Käsenudeln aus Raclette-Käse',portion='pro Portion',anzahl=3,vs=750,menge='3 Portionen',
   zutaten=[Z('210 g','Nudeln (z. B. Makkaroni)','','nudeln',210),Z('120 g','Raclette-Käse (Reste, klein geschnitten)','','raclettekaese',120),Z('2 Stück','Zwiebeln','','zwiebel',st=2),
@@ -31,7 +31,7 @@ R['RacletteKaesenudeln']=dict(key='RacletteKaesenudeln',titel='Käsenudeln aus R
             'Die Nudeln unterheben und mit Pfeffer und Muskat würzen. Wird es zu dick, einen Schuss Kochwasser dazugeben. Mit Röstzwiebeln und Schnittlauch servieren.'],
   schluss='',hook='Raclette-Käse übrig? Mach Käsenudeln daraus 🧀',frage='Käsenudeln: mit Röstzwiebeln oder ohne?',igtags='#käsenudeln #raclettereste #resteessen #neujahr #fitmitkev',
   oben=['Raclette-Käse übrig?','Mach Käsenudeln daraus!'],
-  sprecher='Raclette-Käse übrig? Mach Käsenudeln daraus. Zwiebeln goldbraun rösten, den Käse in etwas Milch schmelzen, gekochte Nudeln unterheben, Röstzwiebeln obendrauf. Eine Portion hat nur {k} Kalorien.')
+  sprecher='Raclette-Käse übrig? Mach Käsenudeln daraus. Zwiebeln goldbraun rösten, Käse in Milch schmelzen, Nudeln unterheben, Röstzwiebeln obendrauf. Eine Portion hat nur {k} Kalorien.')
 R['Geschnetzeltes']=dict(key='Geschnetzeltes',titel='Rahmgeschnetzeltes aus Fondue-Fleisch',portion='pro Portion',anzahl=3,vs=720,menge='3 Portionen',
   zutaten=[Z('400 g','Fondue-Fleisch (Rind, Schwein oder Pute)','','schweinefilet',400),Z('250 g','Champignons','','champignons',250),Z('1 Stück','Zwiebel','','zwiebel',st=1),
            Z('150 g','Kochsahne (15 %)','','kochsahne',150),Z('150 ml','Gemüsebrühe','','bruehe',150),Z('1 TL','Öl','','oel',5),Z('1 TL','Senf','','senf',5),
@@ -56,7 +56,7 @@ R['ChipsHaehnchen']=dict(key='ChipsHaehnchen',titel='Knusper-Hähnchen mit Chips
             'Im Airfryer 10–12 Minuten backen (Ofen: 15–18 Minuten), nach der Hälfte wenden. Joghurt mit Zitronensaft, Kräutern, Salz und Pfeffer verrühren und dazu reichen.'],
   schluss='',hook='Chips übrig? Panier dein Hähnchen damit 🍗',frage='Knusper-Hähnchen: aus dem Airfryer oder aus dem Ofen?',igtags='#knusperhähnchen #chips #airfryer #resteessen #fitmitkev',
   oben=['Chips übrig?','Panier dein Hähnchen!'],
-  sprecher='Chips übrig? Panier dein Hähnchen damit. Chips zerbröseln, Hähnchenstreifen in Mehl, Ei und Chips wenden, im Airfryer goldbraun backen. Eine Portion hat nur {k} Kalorien.')
+  sprecher='Chips übrig? Mach daraus eine Panade. Chips zerbröseln, Hähnchenstreifen in Mehl, Ei und Chips wenden, im Airfryer goldbraun backen. Eine Portion hat nur {k} Kalorien.')
 R['Shakshuka']=dict(key='Shakshuka',titel='Eier in Tomaten-Paprika-Soße (Shakshuka)',portion='pro Portion',anzahl=2,vs=600,menge='2 Portionen',
   zutaten=[Z('4 Stück','Eier','','ei',st=4),Z('150 g','Paprika (vom Raclette, in Streifen)','','paprika',150),Z('100 g','Champignons (vom Raclette)','','champignons',100),Z('50 g','Mais','','mais',50),
            Z('400 g','stückige Tomaten (Dose)','','tomaten',400),Z('1 Stück','Zwiebel','','zwiebel',st=1),Z('1 TL','Öl','','oel',5),Z('60 g','Baguette vom Vortag','','broetchen',60)],
@@ -90,8 +90,8 @@ R['Amerikaner']=dict(key='Amerikaner',titel='Amerikaner wie vom Bäcker in leich
             'Quark, Eier, Süße, Öl und Milch glatt rühren. Mehl, Puddingpulver und Backpulver mischen und kurz unterrühren.',
             'Mit zwei Esslöffeln 12 Häufchen mit Abstand auf die Bleche setzen und 15–18 Minuten backen, bis sie hell goldgelb sind. Abkühlen lassen.',
             'Die flache Unterseite verzieren: Puder-Erythrit mit Wasser zu einem dicken Guss rühren und eine Hälfte bestreichen, die Schokolade schmelzen und die andere Hälfte damit bestreichen.'],
-  schluss='',hook='Amerikaner wie vom Bäcker, nur in leicht 🍪',frage='Amerikaner: lieber die helle oder die dunkle Seite?',igtags='#amerikaner #bäckerklassiker #kindheit #backen #fitmitkev',
-  oben=['Amerikaner vom Bäcker?','Geht auch in leicht!'],oben_reihe=['Klassiker in leicht','Teil 6: Amerikaner'],
+  schluss='',hook='Amerikaner wie vom Bäcker, nur in leicht 🍪',hook_reihe='Klassiker in leicht, Teil 6 von 10: Amerikaner wie vom Bäcker 🍪',frage='Amerikaner: lieber die helle oder die dunkle Seite?',igtags='#amerikaner #bäckerklassiker #kindheit #backen #fitmitkev',
+  oben=['Amerikaner vom Bäcker?','Geht auch in leicht!'],oben_reihe=['Klassiker in leicht','6 von 10: Amerikaner'],
   sprecher='Amerikaner wie vom Bäcker, nur in leicht. Teig mit Quark statt Butter, Häufchen backen, halb hell und halb dunkel glasieren. Ein Stück hat nur {k} Kalorien.')
 R['SchokoMousse']=dict(key='SchokoMousse',titel='Mousse au Chocolat aus 3 Zutaten',portion='pro Schälchen',anzahl=4,vs=380,menge='4 Schälchen',
   zutaten=[Z('100 g','Zartbitterschokolade','','schokolade',100),Z('400 g','Magerquark oder Skyr','','quark',400),Z('30 g','Erythrit','','erythrit',30)],
@@ -113,8 +113,8 @@ R['Reisfleisch']=dict(key='Reisfleisch',titel='Serbisches Reisfleisch in leicht'
             'Das Öl in einem großen Topf erhitzen und das Fleisch darin rundherum anbraten. Zwiebel, Knoblauch und Paprika 3 Minuten mitbraten, Tomatenmark und Paprikapulver kurz mitrösten.',
             'Reis, Tomaten, Ajvar und Brühe dazugeben, salzen, pfeffern und einmal aufkochen.',
             'Zugedeckt bei kleiner Hitze 18–20 Minuten garen, bis der Reis weich ist und die Flüssigkeit aufgesogen hat. Zwischendurch einmal umrühren und mit Petersilie servieren.'],
-  schluss='',hook='Serbisches Reisfleisch wie früher, nur in leicht 🍚',hook_reihe='Klassiker in leicht, Teil 7: Serbisches Reisfleisch 🍚',frage='Reisfleisch: mit Ajvar oder ohne?',igtags='#reisfleisch #eintopfgericht #kindheit #klassiker #fitmitkev',
-  oben=['Reisfleisch wie früher?','Nur in leicht!'],oben_reihe=['Klassiker in leicht','Teil 7: Reisfleisch'],
+  schluss='',hook='Serbisches Reisfleisch wie früher, nur in leicht 🍚',hook_reihe='Klassiker in leicht, Teil 7 von 10: Serbisches Reisfleisch 🍚',frage='Reisfleisch: mit Ajvar oder ohne?',igtags='#reisfleisch #eintopfgericht #kindheit #klassiker #fitmitkev',
+  oben=['Reisfleisch wie früher?','Nur in leicht!'],oben_reihe=['Klassiker in leicht','7 von 10: Reisfleisch'],
   sprecher='Reisfleisch wie früher, nur in leicht. Fleisch anbraten, Paprika, Tomaten und Reis dazu, mit Brühe aufgießen und garen. Eine Portion hat nur {k} Kalorien.')
 R['MaultaschenPfanne']=dict(key='MaultaschenPfanne',titel='Geröstete Maultaschen mit Ei in leicht',portion='pro Portion',anzahl=2,vs=640,menge='2 Portionen',
   zutaten=[Z('300 g','Maultaschen (Kühlregal)','','maultaschen',300),Z('2 Stück','Eier','','ei',st=2),Z('2 Stück','Zwiebeln','','zwiebel',st=2),Z('1 TL','Öl','','oel',5)],
@@ -124,8 +124,8 @@ R['MaultaschenPfanne']=dict(key='MaultaschenPfanne',titel='Geröstete Maultasche
             'Das Öl in einer großen beschichteten Pfanne erhitzen und die Zwiebeln darin 4–5 Minuten goldbraun braten.',
             'Die Maultaschen dazugeben und 5–6 Minuten rösten, bis sie an den Rändern knusprig sind. Nur selten wenden.',
             'Die Eier mit Salz, Pfeffer und Muskat verquirlen, über die Maultaschen gießen und bei mittlerer Hitze stocken lassen. Mit Schnittlauch bestreuen.'],
-  schluss='',hook='Geröstete Maultaschen mit Ei wie früher, nur in leicht 🍳',hook_reihe='Klassiker in leicht, Teil 8: Geröstete Maultaschen mit Ei 🍳',frage='Maultaschen: geröstet oder in der Brühe?',igtags='#maultaschen #schwäbisch #pfannengericht #klassiker #fitmitkev',
-  oben=['Maultaschen wie früher?','Nur in leicht!'],oben_reihe=['Klassiker in leicht','Teil 8: Maultaschen'],
+  schluss='',hook='Geröstete Maultaschen mit Ei wie früher, nur in leicht 🍳',hook_reihe='Klassiker in leicht, Teil 8 von 10: Geröstete Maultaschen mit Ei 🍳',frage='Maultaschen: geröstet oder in der Brühe?',igtags='#maultaschen #schwäbisch #pfannengericht #klassiker #fitmitkev',
+  oben=['Maultaschen wie früher?','Nur in leicht!'],oben_reihe=['Klassiker in leicht','8 von 10: Maultaschen'],
   sprecher='Maultaschen wie früher, nur in leicht. In Streifen schneiden, mit Zwiebeln goldbraun rösten, Eier darüber und stocken lassen, Schnittlauch obendrauf. Eine Portion hat nur {k} Kalorien.')
 R['Obatzda']=dict(key='Obatzda',titel='Obatzda aus Camembert-Resten',portion='pro Portion',anzahl=8,vs=190,menge='8 Portionen',
   zutaten=[Z('200 g','Camembert (Rest von der Käseplatte)','','camembert',200),Z('150 g','Frischkäse light','','frischkaese',150),Z('1 Stück','kleine rote Zwiebel','','zwiebel',st=1)],
