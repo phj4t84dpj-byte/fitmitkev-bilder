@@ -5,6 +5,7 @@
 # Setzt drei fertige Rezept-Reels hintereinander. Oben liegt in den ersten Sekunden jedes Rezepts ein kleines Band (Thema, „Rezept 2 von 3“, „Rezept 3 von 3“); nach jedem Rezept bleibt das
 # Schlussbild stehen (leichter Zoom) und darüber liegt die Zutaten-Karte, darunter läuft leise Musik. Die Karten stehen so lange, dass das Video sicher über eine Minute lang ist (env ZIEL_LAENGE, 62 s).
 # env JOBS = JSON [{"name": "Reste1", "ziel": "tiktok", "teile": [{"video": url, "band": url (PNG RGBA), "karte": url (PNG RGBA)}, …3]}]
+#   oder kürzer: env SETS = JSON {"silvester1": "TikTok-Silvester-Snacks"} und env RAW = https://raw.githubusercontent.com/…/<Commit>: Videos, Bänder und Karten kommen dann aus tools/tiktok/sets.json und tiktokkarten/
 # env MUSIK = Musik-Datei (Standard wie fassungen.py) · env KARTE_MIN (5.0) · env ZIEL_LAENGE (62.0) · env BAND_SEK (3.0) · DRY=1: nichts hochladen, lokale Dateien erlaubt
 # Ergebnis: <ziel>/<name>.mp4 (1080×1920, 24 Bilder/s, KI-Kennzeichnung) und <ziel>/<name>_bogen.jpg (18 Standbilder). Kostet keine Credits.
 import os, json, re, subprocess, requests, struct as _struct
@@ -40,7 +41,12 @@ def dauer(p, spur=None):
     h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups(); return int(h) * 3600 + int(m) * 60 + float(s)
 AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
 lade(MUSIK, "m.audio"); LM = dauer("m.audio")
-for j in json.loads(os.environ["JOBS"]):
+JOBS = json.loads(os.environ.get("JOBS", "[]"))
+if os.environ.get("SETS"):
+    RAW = os.environ["RAW"].rstrip("/"); q = requests.get(f"{RAW}/tools/tiktok/sets.json", timeout=120); q.raise_for_status(); ALLE = q.json(); DS = f"https://huggingface.co/datasets/{REPO}/resolve/main/"
+    for k, n in json.loads(os.environ["SETS"]).items():
+        JOBS.append({"name": n, "ziel": "tiktok", "teile": [{"video": DS + r["video"], "band": f"{RAW}/tiktokkarten/{k}_band{i}.png", "karte": f"{RAW}/tiktokkarten/{k}_karte{i}.png"} for i, r in enumerate(ALLE[k]["rezepte"], 1)]})
+for j in JOBS:
     n = j["name"]; T = j["teile"]; laengen = []
     for i, t in enumerate(T): lade(t["video"], f"v{i}.mp4"); lade(t["band"], f"b{i}.png"); lade(t["karte"], f"k{i}.png"); laengen.append(dauer(f"v{i}.mp4"))
     K = max(KMIN, (LANG - sum(laengen)) / len(T)); NK = round(K * FPS); K = NK / FPS
