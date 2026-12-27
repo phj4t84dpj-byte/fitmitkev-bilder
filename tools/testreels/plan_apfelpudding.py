@@ -9,7 +9,7 @@
 import json
 from plan_nudel import s, HF
 B = 15.0
-OFEN_NAH = [0.10, 0.12, 0.80, 0.80]
+OFEN_NAH = [0.10, 0.12, 0.80, 0.82]
 SPRECHER = ("Apfelkuchen mit einer dicken Schicht Vanillepudding. Den Teig aufs Blech drücken, den Pudding darauf verteilen, dann Apfelspalten und Zimt. "
             "Backen und kalt stellen. Ein Stück hat nur 185 Kalorien. Und den gibt es schon an Tag 1 in meinem 30-Tage-Plan.")
 # Wörter: 0 Apfelkuchen mit einer dicken 4 Schicht 5 Vanillepudding. 6 Den Teig aufs Blech 10 drücken, 11 den Pudding 13 darauf verteilen, 15 dann Apfelspalten und Zimt. 19 Backen und 21 kalt stellen.
