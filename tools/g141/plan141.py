@@ -2,9 +2,9 @@
 # G141 – Do 31.12.2026 (Silvester): 18 Boards + Buch-Rezept K3 um 18:15 im Raster mit 20 Bildern
 # (14:00 = M1 „5 Tausche hinter meinen Rezepten“, kommt aus /home/claude/ws/m1; 07:00 = Reel Cordon-Bleu-Auflauf; 16:50 und 19:00 bleiben am Silvesterabend frei).
 # Zeile „Tauschen“ im 1. Kommentar (tausch.py) und Frage-Test im Beitragstext (frage_test.py, 24.12.–6.1.).
-# Herzhaft (9 + Buch): 11:10 Obatzda (TEST), 11:55 Hackbällchen Toskana, 12:35 Gyros-Lasagne, 13:20 Hähnchen-Käse-Dip (USA-TEST), 15:25 Käsestangen, 17:35 Rösti-Auflauf,
+# Herzhaft (9 + Buch): 11:10 Schinkenroellchen (TEST), 11:55 Hackbällchen Toskana, 12:35 Gyros-Lasagne, 13:20 Hähnchen-Käse-Dip (USA-TEST), 15:25 Käsestangen, 17:35 Rösti-Auflauf,
 #   18:15 Crispy Chicken Burger (Buch „Satt durch den Januar“, Tag 27, S. 278–280: 405 kcal · 42 g, im Buch kein Vergleichswert → keiner auf dem Bild), 19:45 Carbonara, 22:00 Bami Goreng.
-# Silvester: 08:25 Berliner-Muffins, 11:10 Obatzda, 13:20 Dip, 15:25 Käsestangen, 16:10 Sektcreme · für den Neujahrsmorgen: 21:15 Bircher Müsli.
+# Silvester: 08:25 Berliner-Muffins, 11:10 Schinkenroellchen, 13:20 Dip, 15:25 Käsestangen, 16:10 Sektcreme · für den Neujahrsmorgen: 21:15 Bircher Müsli.
 # Bilder: Fotos über Hugging Face (Z-Image), Boards über tools/board_job.py → Links zeigen auf den Datensatz.
 import json, os, re, sys
 sys.dont_write_bytecode=True
@@ -15,8 +15,8 @@ D=os.path.dirname(os.path.abspath(__file__))
 URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/boards141/{}.jpg"
 TAG='2026-12-31'
 FR=[('06:00','SchokokussBowl'),('07:40','Quarktaschen'),('08:25','BerlinerMuffins'),('09:05','Granatsplitter'),('09:50','SoleroKuchen'),('10:30','OreoBowl'),
-    ('11:10','Obatzda'),('11:55','HackbaellchenToskana'),('12:35','GyrosLasagne'),('13:20','HaehnchenDip'),
-    ('14:45','Marmorkuchen'),('15:25','Kaesestangen'),('16:10','Sektcreme'),('17:35','RoestiAuflauf'),
+    ('11:10','Schinkenroellchen'),('11:55','HackbaellchenToskana'),('12:35','GyrosLasagne'),('13:20','HaehnchenDip'),
+    ('14:45','Himmelstorte'),('15:25','Kaesestangen'),('16:10','Sektcreme'),('17:35','RoestiAuflauf'),
     ('19:45','Carbonara'),('20:30','Dampfnudeln'),('21:15','BircherMuesli'),('22:00','BamiGoreng')]
 def kopf(k,lab,emo,frage,tags): return f"{k} kcal {lab} {emo}\n\n{frage}\n\nRezept im 1. Kommentar ⤵️\n\n{tags}"
 def build(key):
