@@ -1,0 +1,399 @@
+{
+ "reste1": {
+  "thema": "3 Reste, 3 neue Gerichte",
+  "rezepte": [
+   {
+    "key": "KlossWaffeln",
+    "titel": "KLOSS-WAFFELN",
+    "kcal": 360,
+    "vs": 580,
+    "portion": "Pro Teller",
+    "eiweiss": 17,
+    "menge": "2 Teller",
+    "video": "testreels2212/KlossWaffeln_D.mp4",
+    "zutaten": [
+     "4 Klöße vom Vortag",
+     "200 g Magerquark",
+     "200 g Rotkohl",
+     "2 EL Schnittlauch",
+     "1 TL Öl",
+     "Salz, Pfeffer, Zitrone"
+    ]
+   },
+   {
+    "key": "NudelPizza",
+    "titel": "SPAGHETTI-PIZZA",
+    "kcal": 325,
+    "vs": 560,
+    "portion": "Pro Stück",
+    "eiweiss": 22,
+    "menge": "4 Stücke",
+    "video": "gewinner2712/NudelPizza_D.mp4",
+    "zutaten": [
+     "400 g gekochte Spaghetti",
+     "2 Eier",
+     "120 g Reibekäse light",
+     "150 g passierte Tomaten",
+     "80 g Kochschinken",
+     "2 TL Öl",
+     "1 TL Oregano",
+     "Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "ToastMuffins",
+    "titel": "TOAST-MUFFINS",
+    "kcal": 210,
+    "vs": 330,
+    "portion": "Pro Stück",
+    "eiweiss": 15,
+    "menge": "6 Stück",
+    "video": "gewinner2712/ToastMuffins_F.mp4",
+    "zutaten": [
+     "6 Scheiben Toastbrot",
+     "6 Eier",
+     "6 Scheiben Kochschinken",
+     "50 g Reibekäse light",
+     "1 TL Öl",
+     "½ Bund Schnittlauch",
+     "Salz, Pfeffer"
+    ]
+   }
+  ]
+ },
+ "silvester1": {
+  "thema": "3 Snacks für Silvester",
+  "rezepte": [
+   {
+    "key": "KaesePuffs",
+    "titel": "KÄSE-PUFFS",
+    "kcal": 80,
+    "vs": 120,
+    "portion": "Pro Stück",
+    "eiweiss": 7,
+    "menge": "12 Stück",
+    "video": "testreels2312/KaesePuffs_C.mp4",
+    "zutaten": [
+     "200 g körniger Frischkäse",
+     "2 Eier",
+     "120 g Reibekäse light",
+     "80 g Dinkelmehl",
+     "1 TL Backpulver",
+     "½ TL Paprikapulver",
+     "2 EL Schnittlauch",
+     "Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "FondueBrot",
+    "titel": "KÄSEFONDUE IM BROT",
+    "kcal": 305,
+    "vs": 900,
+    "portion": "Pro Portion",
+    "eiweiss": 17,
+    "menge": "6 Portionen",
+    "video": "gewinner2612/FondueBrot_D_sauber.mp4",
+    "zutaten": [
+     "1 rundes Brot (500 g)",
+     "150 g Frischkäse light",
+     "150 g Reibekäse light",
+     "100 ml Milch (1,5 %)",
+     "1 EL Speisestärke",
+     "1 Zehe Knoblauch",
+     "½ Bund Schnittlauch",
+     "Salz, Pfeffer, Muskat"
+    ]
+   },
+   {
+    "key": "Schweinchen",
+    "titel": "GLÜCKSSCHWEINCHEN",
+    "kcal": 150,
+    "vs": 260,
+    "portion": "Pro Schweinchen",
+    "eiweiss": 7,
+    "menge": "10 Stück",
+    "video": "testreels2312/Gluecksschweinchen_A.mp4",
+    "zutaten": [
+     "300 g Dinkelmehl",
+     "200 g Skyr",
+     "1 Ei",
+     "30 g weiche Butter",
+     "1 Pck. Backpulver",
+     "2 EL Milch",
+     "20 Rosinen",
+     "Salz, Vanille",
+     "!40 g Erythrit oder 30 g Zucker"
+    ],
+    "hook": "Glücksschweinchen<br>ohne Hefe"
+   }
+  ]
+ },
+ "fruehstueck1": {
+  "thema": "3 süße Frühstücke",
+  "rezepte": [
+   {
+    "key": "BananenPancakes",
+    "titel": "BANANEN-PANCAKES",
+    "kcal": 105,
+    "vs": 180,
+    "portion": "Pro Stück",
+    "eiweiss": 4,
+    "menge": "8 Stück",
+    "video": "gewinner2712/BananenPancakes_D.mp4",
+    "zutaten": [
+     "2½ sehr reife Bananen",
+     "3 Eier",
+     "50 g zarte Haferflocken",
+     "1 TL Öl",
+     "100 g Himbeeren (TK)",
+     "2 TL Honig",
+     "1 Prise Zimt"
+    ]
+   },
+   {
+    "key": "Zimtschnecken",
+    "titel": "ZIMTSCHNECKEN",
+    "kcal": 140,
+    "vs": 350,
+    "portion": "Pro Stück",
+    "eiweiss": 7,
+    "menge": "12 Stück",
+    "video": "testreels2212/ZimtschneckenNeu_A.mp4",
+    "zutaten": [
+     "350 g Dinkelmehl",
+     "300 g Skyr",
+     "1 Pck. Backpulver",
+     "30 g weiche Butter",
+     "2 TL Zimt",
+     "60 g Frischkäse light",
+     "1 TL Vanilleextrakt",
+     "1–2 EL Milch, Salz",
+     "!60 g Erythrit oder 45 g Zucker"
+    ],
+    "hook": "Zimtschnecken<br>ganz ohne Hefe"
+   },
+   {
+    "key": "Kaiserschmarrn",
+    "titel": "OFEN-KAISERSCHMARRN",
+    "kcal": 460,
+    "vs": 750,
+    "portion": "Die ganze Bowl",
+    "eiweiss": 32,
+    "menge": "1 Portion",
+    "video": "reels2212/KaiserschmarrnBowl_untertitel.mp4",
+    "zutaten": [
+     "2 Eier",
+     "30 g Dinkelmehl",
+     "100 g Skyr",
+     "50 ml Milch (1,5 %)",
+     "10 g Rosinen",
+     "40 g Pflaumenmus",
+     "!10 g Erythrit oder 5 g Zucker",
+     "!5 g Puder-Erythrit oder Puderzucker"
+    ],
+    "hook": "Kaiserschmarrn<br>aus dem Ofen"
+   }
+  ]
+ },
+ "kaese1": {
+  "thema": "3 Gerichte mit viel Käse",
+  "rezepte": [
+   {
+    "key": "SpaetzlePfaennchen",
+    "titel": "KÄSESPÄTZLE",
+    "kcal": 170,
+    "vs": 300,
+    "portion": "Pro Pfännchen",
+    "eiweiss": 10,
+    "menge": "8 Pfännchen",
+    "video": "reels2712/KaesespaetzlePfaennchen_D_sauber.mp4",
+    "zutaten": [
+     "400 g Spätzle (Kühlregal)",
+     "80 g Frischkäse light",
+     "160 g Reibekäse light",
+     "30 g Röstzwiebeln",
+     "2 EL Schnittlauch",
+     "Salz, Pfeffer, Muskat"
+    ]
+   },
+   {
+    "key": "CordonBleu",
+    "titel": "CORDON-BLEU-AUFLAUF",
+    "kcal": 435,
+    "vs": 850,
+    "portion": "Pro Portion",
+    "eiweiss": 49,
+    "menge": "4 Portionen",
+    "video": "testreels2412/CordonBleuAuflauf_D.mp4",
+    "zutaten": [
+     "500 g Hähnchenbrust",
+     "600 g Kartoffeln",
+     "120 g Kochschinken",
+     "150 g Frischkäse light",
+     "150 ml Milch (1,5 %)",
+     "80 g Reibekäse light",
+     "1 Zwiebel, 1 TL Senf",
+     "1 EL Öl, Knoblauch",
+     "!Muskat, Paprikapulver, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "CheeseburgerKuchen",
+    "titel": "CHEESEBURGER-KUCHEN",
+    "kcal": 265,
+    "vs": 650,
+    "portion": "Pro Stück",
+    "eiweiss": 25,
+    "menge": "8 Stücke",
+    "video": "topreels/CheeseburgerKuchen2_Kev_voiceover.mp4",
+    "zutaten": [
+     "500 g mageres Rinderhack",
+     "200 g Dinkelmehl",
+     "125 g Magerquark",
+     "150 g Skyr",
+     "2 Eier, 1 Zwiebel",
+     "4 Gewürzgurken",
+     "80 g Reibekäse light",
+     "2 EL Öl, 1 EL Senf",
+     "!1 EL Tomatenmark, 1 TL Backpulver",
+     "!Paprikapulver, Salz, Pfeffer"
+    ],
+    "hook": "Cheeseburger<br>als Kuchen"
+   }
+  ]
+ },
+ "suess1": {
+  "thema": "3 süße Hauptgerichte",
+  "rezepte": [
+   {
+    "key": "Germknoedel",
+    "titel": "GERMKNÖDEL",
+    "kcal": 425,
+    "vs": 750,
+    "portion": "Pro Knödel mit Soße",
+    "eiweiss": 16,
+    "menge": "4 Knödel",
+    "video": "reels2212/Germknoedel_untertitel.mp4",
+    "zutaten": [
+     "300 g Dinkelmehl",
+     "½ Würfel frische Hefe",
+     "520 ml Milch (1,5 %)",
+     "1 Ei",
+     "60 g Pflaumenmus",
+     "20 g gemahlener Mohn",
+     "10 g Butter",
+     "1 Prise Salz",
+     "!½ Pck. Vanillepudding-Pulver",
+     "!50 g Erythrit oder 35 g Zucker"
+    ],
+    "hook": "Germknödel<br>wie auf der Hütte"
+   },
+   {
+    "key": "Quarkauflauf",
+    "titel": "QUARKAUFLAUF",
+    "kcal": 315,
+    "vs": 550,
+    "portion": "Pro Portion",
+    "eiweiss": 24,
+    "menge": "4 Portionen",
+    "video": "reels2112/QuarkauflaufKirsch_untertitel.mp4",
+    "zutaten": [
+     "500 g Magerquark",
+     "3 Eier",
+     "60 g Weichweizengrieß",
+     "100 ml Milch (1,5 %)",
+     "350 g Sauerkirschen",
+     "1 TL Backpulver",
+     "1 TL Zitronenabrieb",
+     "!1 Pck. Vanillepudding-Pulver",
+     "!60 g Erythrit oder 45 g Zucker"
+    ],
+    "hook": "Omas Quarkauflauf<br>mit Kirschen"
+   },
+   {
+    "key": "MilchreisKuchen",
+    "titel": "MILCHREIS-KUCHEN",
+    "kcal": 160,
+    "vs": 320,
+    "portion": "Pro Stück",
+    "eiweiss": 11,
+    "menge": "12 Stücke",
+    "video": "testreels2512/MilchreisKuchen_A.mp4",
+    "zutaten": [
+     "250 g Milchreis",
+     "1 l Milch (1,5 %)",
+     "500 g Skyr",
+     "3 Eier",
+     "2 TL Zimt",
+     "1 Pck. Vanillezucker",
+     "1 Prise Salz",
+     "!100 g Erythrit oder 75 g Zucker"
+    ]
+   }
+  ]
+ },
+ "kalterhund1": {
+  "thema": "3-mal Kalter Hund",
+  "rezepte": [
+   {
+    "key": "KalterHund",
+    "titel": "KALTER HUND",
+    "kcal": 125,
+    "vs": 320,
+    "portion": "Pro Scheibe",
+    "eiweiss": 4,
+    "menge": "14 Scheiben",
+    "video": "reels1212/KalterHund_untertitel.mp4",
+    "zutaten": [
+     "200 g Butterkekse",
+     "250 g Skyr",
+     "40 g Backkakao",
+     "100 g Zartbitterschokolade",
+     "50 ml Milch (1,5 %)",
+     "!60 g Erythrit oder 45 g Zucker"
+    ],
+    "hook": "Kalter Hund<br>ohne Kokosfett"
+   },
+   {
+    "key": "WeisserKalterHund",
+    "titel": "WEISS MIT HIMBEEREN",
+    "kcal": 135,
+    "vs": 330,
+    "portion": "Pro Scheibe",
+    "eiweiss": 5,
+    "menge": "14 Scheiben",
+    "video": "reels0912/WeisserKalterHund_v4_untertitel.mp4",
+    "zutaten": [
+     "220 g Butterkekse",
+     "250 g Skyr",
+     "150 g Frischkäse light",
+     "80 g weiße Schokolade",
+     "150 g Himbeeren",
+     "50 ml Milch (1,5 %)",
+     "!40 g Erythrit oder 30 g Zucker"
+    ],
+    "hook": "Kalter Hund<br>ganz in Weiß"
+   },
+   {
+    "key": "KalterHundKirsch",
+    "titel": "MIT KIRSCHEN",
+    "kcal": 120,
+    "vs": 340,
+    "portion": "Pro Scheibe",
+    "eiweiss": 5,
+    "menge": "14 Scheiben",
+    "video": "reels1812/KalterHundKirsch_untertitel.mp4",
+    "zutaten": [
+     "36 Löffelbiskuits",
+     "250 g Skyr",
+     "40 g Backkakao",
+     "100 g Zartbitterschokolade",
+     "200 g Sauerkirschen",
+     "50 ml Milch (1,5 %)",
+     "!60 g Erythrit oder 45 g Zucker"
+    ],
+    "hook": "Kalter Hund<br>mit Kirschen"
+   }
+  ]
+ }
+}
