@@ -18,7 +18,7 @@ B, C = 15.0, 30.0
 #   21 Brötchen (8,72) kurz anrösten. 24 Mit 25 Senfsoße, (10,64) 26 Salat, (11,50) Tomate und Gurke belegen. 31 Ein (13,90) Burger hat nur 35 410 Kalorien.
 #   37 Das (16,41) Rezept ist Tag 41 13 aus meinem 44 30-Tage-Plan. (Ende 19,39; die Buch-Karte liegt ab „Das“ über dem Schlussbild)
 TEILE = [s(0.05, 3.9, 8), s(4.55, 6.9, 14), s(7.5, 9.2, 17), s(11.62, 13.2, 21), s(B + 0.1, B + 2.88, 25), s(B + 3.05, B + 4.35, 26),
-         s(B + 5.6, B + 8.85, 31), s(B + 9.05, B + 11.85, 37), s(C + 0.1, C + 5.9, "ende")]
+         s(B + 5.6, B + 8.85, 31), s(B + 9.05, B + 11.85, 37), s(C + 0.1, C + 5.4, "ende", crop=[0.04, 0.0, 0.96, 0.92])]   # Schlussbild: unten 8 % weg, damit das Brötchen unter der Buch-Karte beginnt (Karte bis 39,5 % der Höhe)
 def jobs():
     T = json.load(open(HIER + "/tr3012r_texte.json", encoding="utf-8"))["KaeseBurger"]
     return [{"name": "KaeseBurger2", "titel": f"{T['titel']} · {T['kcal']} kcal {T['portion']}", "roh": [HF + f"reels3012/roh/BurgerNeu{i}.mp4" for i in (1, 2, 3)], "voice": None,
