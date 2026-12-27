@@ -3,6 +3,7 @@
 # 19:00 steht bis Di 5.1. schon in shorts_testreels.py; hier kommen 09:00 und 13:00 dazu (Do 31.12. auch 17:00 statt 19:00, Silvesterabend).
 # Auswahl: Instagram-Reels ab etwa 50.000 Aufrufen, die noch kein Short waren; Videos ohne Folgen-Karte, auf dem Sammelbogen geprüft (tools/testreels/sammelbogen.py).
 # Nicht genommen: Philadelphia-Torte (Stück schwebt), Kirsch-Streusel-Bowl und Birne-Helene (Finger am Rand), Lava Cake (Schrift auf der Form), Schokoküchlein („für Heiligabend“).
+# Quarkbällchen: Fassung A statt B (in B stapeln sich die Bällchen am Ende unnatürlich zu einem Turm).
 # Aufruf: python3 shorts_drei.py → shorts_drei.json, dazu Texte (env TXT)
 import json, os, re
 B = os.path.dirname(os.path.abspath(__file__)); HF = 'https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/'
@@ -17,7 +18,7 @@ PLAN = [
  ('KaesekuchenOhneBoden', R+'kaesekuchenohneboden_0912.json', None, 'reels0912/KaesekuchenOhneBoden_v4_untertitel.mp4', '2026-12-30T13:00:00', 110, 'Käsekuchen ohne Boden wie bei Oma – nur {k} kcal pro Stück', '#käsekuchen #ohneboden #backen', []),
  ('BerlinerOfen', T+'tr2312_texte.json', 'BerlinerOfen', 'testreels2312/BerlinerOfen_B.mp4', '2026-12-31T09:00:00', 160, 'Berliner für Silvester: aus dem Ofen statt aus dem Fett – nur {k} kcal pro Stück', '#berliner #krapfen #silvester', []),
  ('WeisserKalterHund', R+'weisserkalterhund_0912.json', None, 'reels0912/WeisserKalterHund_v4_untertitel.mp4', '2026-12-31T13:00:00', 135, 'Weißer Kalter Hund mit Himbeeren, ohne Backen – nur {k} kcal pro Scheibe', '#kalterhund #ohnebacken #dessert', []),
- ('QuarkbaellchenOfen', T+'tr2412_texte.json', 'Quarkbaellchen', 'testreels2412/Quarkbaellchen_B.mp4', '2026-12-31T17:00:00', 65, 'Quarkbällchen wie von der Kirmes, nur aus dem Ofen – {k} kcal pro Bällchen', '#quarkbällchen #silvester #backen', []),
+ ('QuarkbaellchenOfen', T+'tr2412_texte.json', 'Quarkbaellchen', 'testreels2412/Quarkbaellchen_A.mp4', '2026-12-31T17:00:00', 65, 'Quarkbällchen wie von der Kirmes, nur aus dem Ofen – {k} kcal pro Bällchen', '#quarkbällchen #silvester #backen', []),
  ('PuereeTaler', T+'tr2512_texte.json', 'PuereeTaler', 'testreels2512/PuereeTaler_D.mp4', '2027-01-01T09:00:00', 120, 'Püree übrig? Mach Käse-Taler draus! Nur {k} kcal pro Taler', '#kartoffelpüree #resteessen #käse', []),
  ('TiramisuKuchen', R+'reels_1312.json', 'TiramisuKuchenReel', 'reels1312/TiramisuKuchen_voiceover.mp4', '2027-01-01T13:00:00', 135, 'Tiramisu als Kuchen, ganz ohne Mascarpone – nur {k} kcal pro Stück', '#tiramisu #skyrkuchen #backen', [('statt 400 für die Tiramisu-Torte vom Konditor', 'statt 400 für eine klassische Tiramisu-Torte')]),
  ('MilchschnitteBowl', R+'reels_1212.json', 'MilchschnitteBowlReel', 'reels1212/MilchschnitteBowl_untertitel.mp4', '2027-01-02T09:00:00', 335, 'Milchschnitte als Bowl nur für dich – {k} kcal die ganze Bowl', '#milchschnitte #bowl #kindheit', []),
