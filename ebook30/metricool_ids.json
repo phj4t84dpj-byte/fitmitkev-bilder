@@ -14,6 +14,22 @@
   "zeit": "2026-12-29T14:00",
   "bild": "ebook30/B2-So-sieht-ein-Tag-aus.jpg"
  },
+ "B3": {
+  "facebook": 488302536,
+  "zeit": "2026-12-30T14:00",
+  "bild": "ebook30/B3-Eure-Fragen.jpg"
+ },
+ "M1": {
+  "facebook": 488305507,
+  "zeit": "2026-12-31T14:00",
+  "bild": "mehrwert/M1-5-Tausche.jpg"
+ },
+ "K1": {
+  "facebook": 488297083,
+  "zeit": "2026-12-28T18:15",
+  "bild": "boards140/G140-JuicyLucy-ohneBox.jpg"
+ },
  "hinweis": "Buch-Beiträge zum Start von „Satt durch den Januar“. Link zur Verkaufsseite nur im 1. Kommentar. Eingeplant am Sa 26.12., 21:36, nachdem Kev den Link als Text geschickt hat (21:30, das zählte als sein Go). Kopien bei Metricool gegen die Quelle geprüft (gleich). K1 Pizza-Nudelauflauf (Mo 28.12., 18:15) steht in tools/g138/metricool_ids.json, K2 Burger-Reel (Mi 30.12., 16:50) in tools/reels07/reels_3012_metricool_ids.json.",
- "hinweis_p1": "P1 „Es ist fertig“ ist Kevs persönlicher Beitrag. Kev am Sa 26.12., 21:54: er will, dass er eingeplant wird; 22:00 sein Ja dazu. Eingeplant 22:01, Text und 1. Kommentar gegen Metricool geprüft, Kopie des Bildes gleich."
+ "hinweis_p1": "P1 „Es ist fertig“ ist Kevs persönlicher Beitrag. Kev am Sa 26.12., 21:54: er will, dass er eingeplant wird; 22:00 sein Ja dazu. Eingeplant 22:01, Text und 1. Kommentar gegen Metricool geprüft, Kopie des Bildes gleich.",
+ "hinweis_2712": "B3, M1 und das Burger-Bild (K1, statt Pizza-Nudelauflauf) am So 27.12., 15:55 bis 16:02 eingeplant bzw. getauscht, nach Kevs Ja im Chat (15:53). K3 Crispy Chicken Burger steht in tools/g141/metricool_ids.json, K4 Bauernfrühstück in tools/g142/metricool_ids.json."
 }
