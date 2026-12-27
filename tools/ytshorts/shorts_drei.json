@@ -308,7 +308,7 @@
   }
  },
  {
-  "key": "WeisserKalterHund",
+  "key": "MozzarellaSticks",
   "date": "2026-12-31T13:00:00",
   "info": {
    "autoPublish": true,
@@ -317,7 +317,7 @@
    "firstCommentText": "",
    "hasNotReadNotes": false,
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels0912/WeisserKalterHund_v4_untertitel.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2612/MozzarellaSticks_F.mp4"
    ],
    "mediaAltText": [],
    "providers": [
@@ -333,9 +333,9 @@
    "smartLinkData": {
     "ids": []
    },
-   "text": "Weißer Kalter Hund mit Beeren 😍 135 kcal pro Scheibe statt 330 für eine Scheibe vom Original.\n\nKalter Hund mal ganz in Weiß: Butterkekse, eine cremige Schicht aus Skyr, Frischkäse und weißer Schokolade und dazwischen frische Himbeeren. Ohne Backen, ohne Kokosfett, einfach schichten und über Nacht kalt stellen: 135 kcal und 5 g Eiweiß pro Scheibe statt 330 für eine Scheibe vom Original!\n\nZutaten (14 Scheiben, Kastenform 25 cm):\n• 40 Stück Butterkekse (ca. 220 g)\n• 250 g Skyr\n• 150 g Frischkäse light\n• 80 g weiße Schokolade\n• 40 g Erythrit oder 30 g Zucker\n• 150 g Himbeeren (frisch oder TK)\n• 50 ml Milch (1,5 %)\n\nSo geht's:\n1. Die weiße Schokolade mit der Milch über dem Wasserbad schmelzen. Skyr, Frischkäse und Erythrit glatt rühren und die Schokomilch zügig unterrühren.\n2. Eine Kastenform (25 cm) mit Frischhaltefolie auslegen. Abwechselnd eine Lage Butterkekse, eine dünne Schicht Creme und ein paar Himbeeren einschichten, mit Creme abschließen und ein paar Himbeeren obendrauf setzen.\n3. Mindestens 4 Stunden, am besten über Nacht, kalt stellen, stürzen und in 14 Scheiben schneiden.\n\nNährwerte pro Scheibe: ca. 135 kcal | 5 g Eiweiß | 16 g Kohlenhydrate | 5 g Fett\nLieber mit Zucker? Dann drei Viertel der Erythrit-Menge nehmen (30 g): ca. 140 kcal und 19 g Kohlenhydrate pro Scheibe.\n\nKalter Hund: klassisch mit Schoko oder ganz in Weiß mit Beeren?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #kalterhund #ohnebacken #dessert",
+   "text": "Mozzarella-Sticks ohne Fritteuse 🧀 100 kcal pro Stick statt 160.\n\nMozzarella-Sticks gibt es sonst nur aus der Fritteuse. Mit zerdrückten Cornflakes werden sie im Ofen genauso knusprig, und beim Auseinanderziehen zieht der Käse lange Fäden. Der Snack für den Silvesterabend: 100 kcal und 7 g Eiweiß pro Stick mit Tomatendip statt 160 aus der Fritteuse!\n\nZutaten (12 Sticks):\n• 300 g Mozzarella light (am Stück)\n• 2 Stück Eier\n• 40 g Dinkelmehl\n• 80 g Cornflakes\n• 200 g Passierte Tomaten\n• 1 TL Öl\n• 1 TL Paprikapulver\n• 1 TL Oregano\n• Salz, Pfeffer\n\nSo geht's:\n1. Den Mozzarella trocken tupfen und in 12 Sticks schneiden. Die Cornflakes fein zerdrücken und mit Paprikapulver und Salz mischen.\n2. Die Sticks erst in Mehl, dann in verquirltem Ei und zum Schluss in den Cornflakes wälzen. Ei und Cornflakes wiederholen, damit kein Käse ausläuft.\n3. Mindestens 1 Stunde einfrieren. Das ist der wichtigste Schritt, sonst ist der Käse geschmolzen, bevor die Hülle knusprig ist.\n4. Mit Öl besprühen und bei 220 °C Ober-/Unterhitze 10 Minuten backen. Die passierten Tomaten mit Oregano, Salz und Pfeffer erwärmen und dazu servieren.\n\nNährwerte pro Stick: ca. 100 kcal | 7 g Eiweiß | 9 g Kohlenhydrate | 4 g Fett\n\nMozzarella-Sticks: mit Tomatendip oder Knoblauchsoße?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #mozzarellasticks #silvester #fingerfood",
    "youtubeData": {
-    "title": "Weißer Kalter Hund mit Himbeeren, ohne Backen – nur 135 kcal pro Scheibe #shorts",
+    "title": "Mozzarella-Sticks für Silvester: ohne Fritteuse, nur 100 kcal pro Stick #shorts",
     "type": "short",
     "privacy": "public",
     "madeForKids": false,
@@ -344,15 +344,15 @@
     "tags": [
      "rezept",
      "kalorienarm",
-     "kalterhund",
-     "ohnebacken",
-     "dessert"
+     "mozzarellasticks",
+     "silvester",
+     "fingerfood"
     ]
    }
   }
  },
  {
-  "key": "QuarkbaellchenOfen",
+  "key": "Butterkuchen",
   "date": "2026-12-31T17:00:00",
   "info": {
    "autoPublish": true,
@@ -361,7 +361,7 @@
    "firstCommentText": "",
    "hasNotReadNotes": false,
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2412/Quarkbaellchen_A.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1412/Butterkuchen_untertitel.mp4"
    ],
    "mediaAltText": [],
    "providers": [
@@ -377,9 +377,9 @@
    "smartLinkData": {
     "ids": []
    },
-   "text": "Quarkbällchen wie von der Kirmes, nur aus dem Ofen 😍 65 kcal pro Bällchen statt 150.\n\nQuarkbällchen wie von der Kirmes, nur aus dem Ofen statt aus dem Fett: innen fluffig, außen in Zimt gewälzt. Sechs Zutaten, eine Schüssel, und perfekt für den Silvesterabend: 65 kcal und 5 g Eiweiß pro Bällchen statt 150 für eins von der Kirmes!\n\nZutaten (12 Bällchen):\n• 250 g Magerquark\n• 1 Stück Ei\n• 150 g Dinkelmehl\n• 60 g Erythrit oder 45 g Zucker\n• 2 TL Backpulver\n• 1 TL Zimt\n\nSo geht's:\n1. Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und ein Backblech mit Backpapier auslegen.\n2. Quark, Ei, Mehl, 40 g Erythrit und Backpulver zu einem weichen Teig verrühren.\n3. Mit zwei Löffeln 12 Bällchen formen, auf das Blech setzen und 15–18 Minuten goldbraun backen (Airfryer: 170 °C, 12 Minuten).\n4. Noch warm in Zimt und 20 g gemahlenem Erythrit wälzen.\n\nNährwerte pro Bällchen: ca. 65 kcal | 5 g Eiweiß | 10 g Kohlenhydrate | 1 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 45 g), statt gemahlenem Erythrit Puderzucker: ca. 80 kcal und 13 g Kohlenhydrate pro Bällchen.\n\nQuarkbällchen: lieber mit Zimt oder mit Puderzucker?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #quarkbällchen #silvester #backen",
+   "text": "Butterkuchen wie vom Bäcker, nur ohne Hefe 😍 140 kcal pro Stück statt 280.\n\nButterkuchen wie vom Bäcker: weicher Boden mit kleinen Mulden, in denen die Butter schmilzt, und obendrauf knusprige Mandeln mit Zuckerkruste. Bei mir ohne Hefe, mit Skyr im Teig und nur 60 g Butter fürs ganze Blech: 140 kcal pro Stück statt 280 vom Bäcker!\n\nZutaten (20 Stücke, Backblech 30 × 40 cm):\n• 400 g Dinkelmehl\n• 250 g Skyr\n• 2 Stück Eier\n• 100 ml Milch (1,5 %)\n• 120 g Erythrit oder 90 g Zucker\n• 1 Päckchen Backpulver\n• 60 g Butter\n• 80 g Mandelblättchen\n• 2 EL neutrales Öl (Teig), 1 TL Vanilleextrakt\n• 1 Prise Salz\n\nSo geht's:\n1. Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Skyr, Eier, Milch, Öl, Vanille, 80 g Erythrit und Salz glatt rühren. Mehl und Backpulver mischen und unterkneten.\n2. Den Teig auf einem Blech mit Backpapier (30 × 40 cm) mit bemehlten Händen gleichmäßig verteilen. Mit dem Finger rundherum kleine Mulden hineindrücken.\n3. Die kalte Butter in kleine Flöckchen schneiden und in die Mulden setzen. Mandelblättchen und 40 g Erythrit darüber streuen.\n4. Auf mittlerer Schiene 20–25 Minuten goldbraun backen, abkühlen lassen und in 20 Stücke schneiden.\n\nNährwerte pro Stück: ca. 140 kcal | 6 g Eiweiß | 15 g Kohlenhydrate | 7 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 90 g): ca. 160 kcal und 20 g Kohlenhydrate pro Stück.\n\nButterkuchen: mit Mandeln oder ganz klassisch nur mit Zucker?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #butterkuchen #blechkuchen #backen",
    "youtubeData": {
-    "title": "Quarkbällchen wie von der Kirmes, nur aus dem Ofen – 65 kcal pro Bällchen #shorts",
+    "title": "Butterkuchen wie vom Bäcker, nur ohne Hefe – 140 kcal pro Stück #shorts",
     "type": "short",
     "privacy": "public",
     "madeForKids": false,
@@ -388,8 +388,8 @@
     "tags": [
      "rezept",
      "kalorienarm",
-     "quarkbällchen",
-     "silvester",
+     "butterkuchen",
+     "blechkuchen",
      "backen"
     ]
    }
@@ -528,7 +528,7 @@
   }
  },
  {
-  "key": "ButterChicken",
+  "key": "HaehnchenMilch",
   "date": "2027-01-02T13:00:00",
   "info": {
    "autoPublish": true,
@@ -537,7 +537,7 @@
    "firstCommentText": "",
    "hasNotReadNotes": false,
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2412/ButterChicken_A.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels_wd345/HaehnchenMilch_untertitel.mp4"
    ],
    "mediaAltText": [],
    "providers": [
@@ -553,9 +553,9 @@
    "smartLinkData": {
     "ids": []
    },
-   "text": "Butter Chicken wie vom Inder, nur viel leichter 🤤 445 kcal pro Portion statt 720.\n\nButter Chicken wie vom Inder, nur viel leichter: Mit einem Zehntel der Butter, dafür mit Skyr und leichter Kochcreme wird die Soße genauso cremig, und die Gewürze bleiben gleich. 445 kcal und 48 g Eiweiß pro Portion mit Reis statt 720 im Restaurant!\n\nZutaten (3 Portionen):\n• 500 g Hähnchenbrust\n• 150 g Skyr\n• 400 g Passierte Tomaten\n• 100 ml Kochcreme (7 % Fett)\n• 1 Stück Zwiebel\n• 3 Zehen Knoblauch\n• 2 TL Currypulver\n• 100 g Reis (roh)\n• 10 g Butter\n• 1 TL Paprikapulver, ½ TL Kreuzkümmel\n• Salz, Pfeffer, etwas Ingwer\n• etwas Koriander oder Petersilie, wer mag\n\nSo geht's:\n1. Den Reis nach Packung kochen. Das Hähnchen würfeln, mit Curry, Paprika, Kreuzkümmel, Salz und Pfeffer mischen, in der Butter scharf anbraten und herausnehmen.\n2. Zwiebel, Knoblauch und Ingwer in derselben Pfanne anschwitzen, passierte Tomaten zugeben und 5 Minuten köcheln.\n3. Die Pfanne vom Herd ziehen, Kochcreme und Skyr einrühren, das Hähnchen zurück in die Soße geben und bei kleiner Hitze 5 Minuten ziehen lassen. Mit dem Reis servieren.\n\nNährwerte pro Portion: ca. 445 kcal | 48 g Eiweiß | 37 g Kohlenhydrate | 11 g Fett\n\nButter Chicken: mit Reis oder mit Brot?\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #butterchicken #hähnchen #abendessen",
+   "text": "Wusstest du, dass Milch beim Schmoren zur goldenen Soße wird? 🤯 Hähnchen in Milch geschmort: 470 kcal pro Portion statt 850.\n\nDer Trick aus Italien: Hähnchen in Milch schmoren. Die Milch flockt beim Garen aus und wird zusammen mit Knoblauch, Zitrone und Salbei zu einer goldenen, nussigen Soße, das Fleisch wird butterzart. Ohne Butter, ohne Sahne, ohne Haut: 470 kcal und 48 g Eiweiß pro Portion mit Kartoffeln statt 850 für die Variante mit Haut, Butter und Vollmilch!\n\nZutaten (4 Portionen, Bräter oder ofenfester Topf):\n• 800 g Hähnchenoberkeulen (ohne Haut und Knochen)\n• 500 ml Milch (1,5 %)\n• 800 g Kartoffeln\n• 10 Zehen Knoblauch\n• 1 Stück Bio-Zitrone (Abrieb)\n• 8 Blätter Salbei\n• 1 TL Öl\n• Salz, Pfeffer\n\nSo geht's:\n1. Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Die Hähnchenkeulen salzen und pfeffern und in einem Bräter im Öl von beiden Seiten goldbraun anbraten.\n2. Die Knoblauchzehen ungeschält andrücken und mit dem Salbei und dem Zitronenabrieb dazugeben. Die Milch angießen, bis das Fleisch zur Hälfte bedeckt ist.\n3. Den Deckel schräg auflegen und 60 Minuten im Ofen schmoren, nach 30 Minuten einmal wenden. Die Milch wird dabei goldbraun und flockig – genau so soll es sein.\n4. In der Zwischenzeit die Kartoffeln in Salzwasser 20 Minuten kochen. Hähnchen mit der Soße und den Kartoffeln servieren.\n\nNährwerte pro Portion: ca. 470 kcal | 48 g Eiweiß | 38 g Kohlenhydrate | 13 g Fett\n\nTipp: Die Milch flockt beim Schmoren aus, das gehört so. Wer die Soße glatter mag, püriert sie kurz mit dem Stabmixer.\n\nHättest du gedacht, dass aus Milch so eine Soße wird? 😄\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept #hähnchen #schmorgericht #familienessen",
    "youtubeData": {
-    "title": "Butter Chicken wie vom Inder, nur leichter: 445 kcal und 48 g Eiweiß #shorts",
+    "title": "Hähnchen in Milch geschmort: So entsteht die goldene Soße – 470 kcal #shorts",
     "type": "short",
     "privacy": "public",
     "madeForKids": false,
@@ -564,9 +564,9 @@
     "tags": [
      "rezept",
      "kalorienarm",
-     "butterchicken",
      "hähnchen",
-     "abendessen"
+     "schmorgericht",
+     "familienessen"
     ]
    }
   }
