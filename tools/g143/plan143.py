@@ -45,6 +45,10 @@ for p in posts:
     assert 'Rezept im 1. Kommentar' in p['text'] and p['kcal']<=500, p['key']
     assert 4<=len(p['text'].split('\n')[-1].split())<=5, p['key']
     assert p['text'].count('\n\n')==(3 if GR.get(p['key'],'ohne')=='mit' else 2), p['key']      # Frage-Test: Hälfte ohne Frage im Beitragstext
+# Kev So 27.12., 17:02: ab und zu ein Rezept aus dem 3er-Bundle mit beiden Links. Moussaka steht auch in der „Wohlfühlküche in leicht“ (S. 13), dort mit 385 kcal; darum nicht „dieses Rezept ist aus“.
+BUNDLE="📖 36 herzhafte Klassiker wie Moussaka, Käsespätzle und Gulasch findest du in meinem Buch „Wohlfühlküche in leicht“.\n👉 Alle 3 Rezeptbücher im Bundle: https://fitmitkev.de/rezeptbuecher?v=2\n👉 Mein neuer 30-Tage-Plan „Satt durch den Januar“: https://fitmitkev.de/plan/\nBeides einmalig, kein Abo, sofort als PDF."
+for p in posts:
+    if p['key']=='Moussaka': p['fc']+="\n\n"+BUNDLE
 posts.sort(key=lambda p:p['date'])
 assert len(posts)==18 and len({p['date'] for p in posts})==18 and not any(p['date'][11:16] in ('08:25','14:00','16:50','07:00','19:00') for p in posts)
 json.dump(posts,open(f"{D}/out/g143_posts.json","w"),ensure_ascii=False,indent=1)
