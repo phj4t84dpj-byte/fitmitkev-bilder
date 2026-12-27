@@ -45,7 +45,7 @@ JOBS = json.loads(os.environ.get("JOBS", "[]"))
 if os.environ.get("SETS"):
     RAW = os.environ["RAW"].rstrip("/"); q = requests.get(f"{RAW}/tools/tiktok/sets.json", timeout=120); q.raise_for_status(); ALLE = q.json(); DS = f"https://huggingface.co/datasets/{REPO}/resolve/main/"
     for k, n in json.loads(os.environ["SETS"]).items():
-        JOBS.append({"name": n, "ziel": "tiktok", "teile": [{"video": DS + r["video"], "band": f"{RAW}/tiktokkarten/{k}_band{i}.png", "karte": f"{RAW}/tiktokkarten/{k}_karte{i}.png"} for i, r in enumerate(ALLE[k]["rezepte"], 1)]})
+        JOBS.append({"name": n, "ziel": "tiktok", "teile": [{"video": DS + r["video"], "band": f"{RAW}/tiktokkarten/{k}_band{i}.png", "karte": f"{RAW}/tiktokkarten/{k}_karte{i}.png", "stand": {"video": DS + r["stand"][0], "t": r["stand"][1]} if r.get("stand") else None} for i, r in enumerate(ALLE[k]["rezepte"], 1)]})
 for j in JOBS:
     n = j["name"]; T = j["teile"]; laengen = []
     for i, t in enumerate(T): lade(t["video"], f"v{i}.mp4"); lade(t["band"], f"b{i}.png"); lade(t["karte"], f"k{i}.png"); laengen.append(dauer(f"v{i}.mp4"))
@@ -58,7 +58,8 @@ for j in JOBS:
            f"[0:v]fps={FPS},scale={W}:{H}:flags=lanczos,setsar=1[v0];[1:v]scale={W}:{H}:flags=lanczos,format=rgba,fade=t=out:st={BAND - 0.3:.2f}:d=0.3:alpha=1[b];[v0][b]overlay=0:0:format=auto:eof_action=pass,format=yuv420p,trim=end_frame={NV},setpts=PTS-STARTPTS[v]",
            "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "15", f"p{i}a.mp4")
         # 2. Schlussbild halten, leichter Zoom, Zutaten-Karte blendet ein
-        ff("-sseof", "-0.15", "-i", f"v{i}.mp4", "-update", "1", "-vf", f"scale={W}:{H}:flags=lanczos", "-q:v", "1", "letztes.png")
+        if t.get("stand"): lade(t["stand"]["video"], "stand.mp4"); ff("-ss", f"{t['stand']['t']:.2f}", "-i", "stand.mp4", "-frames:v", "1", "-vf", f"scale={W}:{H}:flags=lanczos", "-q:v", "1", "letztes.png")   # anderes Standbild (z. B. aus dem Rohvideo), wenn das Gericht am Ende unter der Karte verschwindet
+        else: ff("-sseof", "-0.15", "-i", f"v{i}.mp4", "-update", "1", "-vf", f"scale={W}:{H}:flags=lanczos", "-q:v", "1", "letztes.png")
         ff("-loop", "1", "-framerate", str(FPS), "-i", "letztes.png", "-loop", "1", "-framerate", str(FPS), "-t", f"{K:.3f}", "-i", f"k{i}.png", "-filter_complex",
            f"[0:v]scale={W * 3}:{H * 3}:flags=lanczos,zoompan=z='1+0.03*on/{NK}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1[g];[1:v]scale={W}:{H}:flags=lanczos,format=rgba,fade=t=in:st=0:d=0.3:alpha=1[k];[g][k]overlay=0:0:format=auto,format=yuv420p,trim=end_frame={NK},setpts=PTS-STARTPTS[v]",
            "-map", "[v]", "-frames:v", str(NK), "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "15", f"p{i}b.mp4")
