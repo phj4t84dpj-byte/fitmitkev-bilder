@@ -83,11 +83,16 @@ S = {}; T = {}
 for k, n, thema, kopf, L, frage, tags in SETS:
     S[k] = dict(thema=thema, rezepte=[REZ[x] for x in L]); T[k] = (n, kopf, [TXT[x] for x in L], frage, tags)
 
+# Anderes Standbild unter der Zutaten-Karte (Rohvideo ohne Untertitel), wenn das letzte Bild des Reels einen Löffelberg zeigt, den die Karte halb verdeckt
+STAND = {'DonauwelleFuerDich': ['testreels2412/roh/DonauwelleFuerDich_2.mp4', 5.15], 'ZimtschneckenBowl': ['topreels/ZimtschneckenBowl_KevFood_voiceover.mp4', 17.10], 'MandarinenQuark': ['testreels2712/roh/MandarinenQuark.mp4', 9.80],
+         'TassenKuchen': ['testreels2612/roh/TassenKuchen.mp4', 10.30], 'Kirschenmichel': ['reels2712/roh/Kirschenmichel.mp4', 11.50]}
 VERBOTEN = ['abnehm', 'ohne Zucker', 'zuckerfrei', 'kein Zucker', 'USA', 'Konditor', 'xylit', 'kommentiere', 'im Glas', 'Weihnacht', 'Advent', 'Silvester', 'Neujahr', 'GTA', 'Protein']
 if __name__ == '__main__':
     A = json.load(open(f'{D}/sets.json', encoding='utf-8')); TX = json.load(open(f'{D}/texte.json', encoding='utf-8')); os.makedirs(D + '/senden', exist_ok=True)
     for k, v in S.items():
-        for r in v['rezepte']: assert r['zutaten'] and r['menge'] and r['eiweiss'] and r['vs'] > r['kcal'], (k, r['key'])
+        for r in v['rezepte']:
+            assert r['zutaten'] and r['menge'] and r['eiweiss'] and r['vs'] > r['kcal'], (k, r['key'])
+            if r['key'] in STAND: r['stand'] = STAND[r['key']]
         A[k] = v
     for k, (n, kopf, teile, frage, tags) in T.items():
         t = '\n\n'.join([kopf] + teile + [frage, tags]); assert len(t) <= 2200, (k, len(t)); assert k in S and len(teile) == len(S[k]['rezepte'])

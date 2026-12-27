@@ -1,0 +1,69 @@
+# /// script
+# dependencies = ["huggingface_hub>=0.30", "requests", "pillow", "numpy", "scipy", "opencv-python-headless", "playwright"]
+# ///
+# Rezept-Boards komplett als HF-Job bauen (seit So 27.12.2026, weil die Fotos nur im HF-Datensatz liegen und nicht mehr in die Session kopiert werden dürfen).
+# Weg: Repo (nur tools/) holen → Arbeitsordner /home/claude/ws wie in der Session → Fotos aus dem Datensatz nach raw/ → prep → render (OHNE_BOX) → Prüfungen → hochladen.
+# env SERIE = g140 · env COMMIT = voller Hash (Skripte und Rezepte müssen dort unter tools/<serie>/ liegen, order_best.json vorher lokal mit ordnen.py bestimmen)
+# env KEYS = "A,B" (leer: alle aus <serie>_data.ALLE) · env FOTOS = JSON {"Key": "ordner/datei.jpg"} (Standard <serie>/<Key>_s1.jpg)
+# env ZIEL = boards140 (Standard boards<Nummer>) · env BOGEN = JSON [["Mittwoch-Teil1", [["Mi 06:00", "Key"], …]], …] (Bögen für Kev) · env ORDNEN=1: Kachel-Reihenfolge im Job suchen
+# Ergebnis: <ZIEL>/<SERIE>-<Key>-ohneBox.jpg, <ZIEL>/_sicht_<n>.jpg (je 6 groß zum Prüfen), <ZIEL>/<Bogen>.jpg, <ZIEL>/_bau.json (Prüfwerte, Abstände zu alten Boards, Reihenfolge)
+import os, io, sys, json, subprocess, shutil, requests
+R = '/home/claude/fitmitkev-bilder'; W = '/home/claude/ws'; DRY = bool(os.environ.get('DRY')); DS = 'kevrsztorm/fitmitkev-bilder'
+SERIE = os.environ['SERIE']; NR = SERIE[1:]; COMMIT = os.environ.get('COMMIT', ''); ZIEL = os.environ.get('ZIEL') or f'boards{NR}'; D = f'{W}/{SERIE}'
+def lauf(*a, **k):
+    r = subprocess.run(a, capture_output=True, text=True, **k)
+    if r.returncode: print('FEHLER', a[:4], r.stdout[-1500:], r.stderr[-2500:], flush=True); raise SystemExit(1)
+    return r.stdout
+if not DRY:
+    os.makedirs(os.path.dirname(R), exist_ok=True)
+    lauf('git', 'clone', '-q', '--depth', '1', '--filter=blob:none', '--sparse', '--no-checkout', 'https://github.com/phj4t84dpj-byte/fitmitkev-bilder.git', R)
+    lauf('git', '-C', R, 'sparse-checkout', 'set', 'tools'); lauf('git', '-C', R, 'fetch', '-q', '--depth', '1', 'origin', COMMIT); lauf('git', '-C', R, 'checkout', '-q', COMMIT); print('Repo', COMMIT[:7], flush=True)
+    lauf(sys.executable, '-m', 'playwright', 'install', '--with-deps', 'chromium'); print('Browser da', flush=True)
+    print(lauf(sys.executable, f'{R}/tools/einrichten.py', W).strip()[-200:], flush=True)
+    for d in ('assets', 'raw', 'hero', 'hero_cut', 'hero_cut_m', 'out'): os.makedirs(f'{D}/{d}', exist_ok=True)
+    for f in ('vorher_nachher.jpg', 'ig_icon.png'): shutil.copy(f'{R}/tools/render/{f}', f'{D}/assets/{f}')
+from PIL import Image, ImageDraw, ImageFont
+PFAD = [D] + [f'{R}/tools/{d}' for d in sorted(os.listdir(f'{R}/tools')) if d[:1] == 'g' and os.path.isdir(f'{R}/tools/{d}')]; sys.path[:0] = PFAD
+os.chdir(D); G = __import__(f'{SERIE}_data'); ALLE = list(G.ALLE); KEYS = [k for k in (os.environ.get('KEYS') or '').split(',') if k] or ALLE
+F = json.loads(os.environ.get('FOTOS') or '{}'); aus = {}
+for k in KEYS:
+    n = F.get(k, f'{SERIE}/{k}_s1.jpg'); p = f'{D}/raw/{k}_s1.jpg'
+    if not DRY:
+        q = requests.get(f'https://huggingface.co/datasets/{DS}/resolve/main/{n}', timeout=180)
+        if q.status_code != 200: print('KEIN FOTO', k, n, q.status_code, flush=True); continue
+        im = Image.open(io.BytesIO(q.content)).convert('RGB'); w, h = im.size
+        if abs(w / h - 0.8) > 0.004:                      # auf 4:5 zuschneiden (freie Modelle liefern 3:4 oder 7:9)
+            if w / h > 0.8: nw = round(h * .8); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+            else: nh = round(w / .8); y = round((h - nh) * float(os.environ.get('OBEN_ANTEIL', '0.5'))); im = im.crop((0, y, w, y + nh))
+        im.resize((1024, 1280), Image.LANCZOS).save(p, 'JPEG', quality=95)
+    if os.path.exists(p): aus[k] = f'{k}_s1'
+KEYS = [k for k in KEYS if k in aus]; json.dump(aus, open(f'{D}/hero/_auswahl.json', 'w')); print('Fotos', len(KEYS), flush=True)
+env = dict(os.environ, OHNE_BOX='1', PYTHONPATH=':'.join(PFAD)); py = sys.executable
+print(lauf(py, 'prep.py', *KEYS, env=env)[-3000:], flush=True)
+if os.environ.get('ORDNEN'): print(lauf(py, 'ordnen.py', *KEYS, env=env)[-1500:], flush=True)
+print(lauf(py, 'render.py', *KEYS, env=env)[-6000:], flush=True)
+pg = lauf(py, 'pruef_gross.py', *KEYS, env=env); print(pg, flush=True)
+SER = G.SERIE; B = {k: f'{D}/out/{SER}-{k}-ohneBox.jpg' for k in KEYS}
+# Abstand zu allen alten Boards (Fingerabdrücke in tools/board_hashes.json, gleiche Rechnung wie bild_pruefen.py)
+import numpy as np
+from scipy.fft import dctn
+def ph(p, n=16, s=64):
+    im = Image.open(p); im.draft('L', (s * 4, s * 4)); im = im.convert('L').resize((s, s), Image.LANCZOS); d = dctn(np.asarray(im, dtype=float), norm='ortho')[:n, :n].flatten()[1:]; return d > np.median(d)
+H = json.load(open(f'{R}/tools/board_hashes.json')); HN = list(H); HB = np.array([[c == '1' for c in bin(int(H[x], 16))[2:].zfill(255)] for x in HN]); neu = {}; naehe = {}
+for k, p in B.items():
+    h = ph(p); neu[os.path.basename(p)] = f"{int(''.join('1' if b else '0' for b in h), 2):x}"; d = (HB != h).sum(axis=1); o = np.argsort(d)[:3]; naehe[k] = [[int(d[i]), HN[i]] for i in o]
+    print(('NEU ' if d[o[0]] > 40 else 'ZU NAH ') + k, naehe[k], flush=True)
+def bogen(L, ziel, sp, w, h, k=60, fs=34):
+    z = (len(L) + sp - 1) // sp; s = Image.new('RGB', (sp * w, z * (h + k)), 'white'); d = ImageDraw.Draw(s); f = ImageFont.truetype(f'{R}/tools/fonts/Poppins-Bold.ttf', fs)
+    for i, (t, key) in enumerate(L):
+        x, y = (i % sp) * w, (i // sp) * (h + k); d.text((x + 10, y + 6), t, font=f, fill=(0, 0, 0)); s.paste(Image.open(B[key]).convert('RGB').resize((w, h), Image.LANCZOS), (x, y + k))
+    s.save(ziel, quality=88)
+S = []
+for i in range(0, len(KEYS), 6): z = f'{D}/out/_sicht_{i // 6 + 1}.jpg'; bogen([(k, k) for k in KEYS[i:i + 6]], z, 3, 660, 825); S.append(z)
+for name, L in json.loads(os.environ.get('BOGEN') or '[]'): z = f'{D}/out/{name}.jpg'; bogen([x for x in L if x[1] in B], z, 4, 540, 675, fs=36); S.append(z)
+json.dump(dict(serie=SERIE, commit=COMMIT, keys=KEYS, pruef_gross=pg.splitlines(), naehe=naehe, hashes=neu, meta=json.load(open(f'{D}/hero/_meta.json')), order=(json.load(open(f'{D}/order_best.json')) if os.path.exists(f'{D}/order_best.json') else {})), open(f'{D}/out/_bau.json', 'w'), ensure_ascii=False, indent=1)
+if not DRY:
+    from huggingface_hub import HfApi, CommitOperationAdd
+    api = HfApi(token=os.environ['HF_TOKEN']); L = list(B.values()) + S + [f'{D}/out/_bau.json']
+    api.create_commit(repo_id=DS, repo_type='dataset', operations=[CommitOperationAdd(path_in_repo=f'{ZIEL}/{os.path.basename(p)}', path_or_fileobj=p) for p in L], commit_message=f'Boards {SERIE}')
+    print('HOCHGELADEN', ZIEL, len(L), 'Dateien', flush=True)
