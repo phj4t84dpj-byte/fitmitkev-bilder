@@ -100,7 +100,7 @@ P('KH',1,1,'KHNusskranz','Omas Nusskranz','Nusskranz',['Dicke Nussfüllung!','Ga
  'A homemade German Nusskranz (ring-shaped hazelnut pastry wreath) on a round vintage white ceramic platter with a thin blue rim: a golden brown baked dough ring with diagonal cuts all around the top that show the dark brown hazelnut filling, brushed with a shiny white sugar icing. A piece is cut out of the ring at the front and one thick slice lies on a small vintage plate in front, showing a spiral of pale dough and dark brown hazelnut filling.')
 
 # =============================== OMAS KOCHTOPF (So 3.1.) ===============================
-P('OK',1,0,'OKBrathaehnchen','Omas Brathähnchen aus dem Ofen','Brathähnchen aus dem Ofen',['Knusprige Haut!','Alles auf einem Blech!','Das Sonntagsessen!'],
+P('OK',1,0,'OKBrathaehnchen','Omas Brathähnchen aus dem Ofen','Brathähnchen aus dem Ofen',['Knusprige Haut!','Alles aus einem Bräter!','Das Sonntagsessen!'],
  ['1 Brathähnchen','800 g Kartoffeln','500 g Möhren','2 Zwiebeln','50 g Butter','250 ml Brühe','1 EL Paprikapulver','1 Bund Petersilie'],
  ['1 Brathähnchen (ca. 1,4 kg)','800 g kleine Kartoffeln','500 g Möhren','2 Zwiebeln','50 g Butter','250 ml Hühnerbrühe','1 EL Paprikapulver edelsüß','1 Bund Petersilie'],
  ['Salz, Pfeffer','2 EL Öl'],'4 Portionen','ca. 20 Minuten + 75 Minuten Garzeit',
