@@ -63,8 +63,8 @@ def board_html(r,hero,herocut):
 body{{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:P;background:#b69d82}}
 .hero{{position:absolute;left:0;top:0;width:1080px;height:1350px;object-fit:cover}}
 .fadeT{{position:absolute;left:0;top:0;width:1080px;height:820px;background:linear-gradient(to bottom,rgba(181,157,132,.82) 0%,rgba(181,157,132,.62) 38%,rgba(181,157,132,.25) 70%,rgba(181,157,132,0) 100%)}}
-.fadeL{{position:absolute;left:0;top:0;width:520px;height:1100px;background:linear-gradient(to right,rgba(181,157,132,.85) 0%,rgba(181,157,132,.7) 55%,rgba(181,157,132,0) 100%)}}
-.fadeB{{position:absolute;left:0;top:850px;width:420px;height:500px;background:linear-gradient(to right,rgba(181,157,132,.55) 0%,rgba(181,157,132,0) 100%)}}
+.fadeL{{position:absolute;left:0;top:0;width:520px;height:1100px;background:linear-gradient(to right,rgba(181,157,132,.85) 0%,rgba(181,157,132,.7) 55%,rgba(181,157,132,0) 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,transparent 100%)}}
+.fadeB{{position:absolute;left:0;top:850px;width:420px;height:500px;background:linear-gradient(to right,rgba(181,157,132,.55) 0%,rgba(181,157,132,0) 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 45%)}}
 .col{{position:absolute;left:40px;top:38px;width:380px;height:{colh}px;display:flex;flex-direction:column;justify-content:space-evenly}}
 .row{{display:flex;align-items:center;gap:14px}}
 .tb{{width:100px;flex:none;display:flex;justify-content:center;align-items:center}}
