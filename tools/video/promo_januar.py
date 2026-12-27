@@ -49,6 +49,12 @@ else:
           (13.03, 14.66, 14.35), (14.84, 16.50, 16.62), (16.61, 18.40, 19.25), (18.55, 21.04, 21.45), (21.24, 24.57, 24.05)]   # eigene Aufnahme für Reel 2, von Anfang an gesprochen
     GE = [("frau", .17, 3.80, 0, 1.3), ("frau", 4.00, 7.25, 3.65, 1.0), ("frau", 14.85, 15.88, 21.65, 1.6)]
     MUS = "0.10"
+FB = os.environ.get("FB") == "1"   # Facebook: Schlusskarte ohne „Start: 4. Januar“ (karte_fb.png), Knopf „Link im 1. Kommentar“ (knopf_fb.png), Schlusssatz aus env STIMME2
+if FB:   # env ALT = Sekunde in der alten Aufnahme, an der „Am 4. Januar …“ beginnt (Reel 1) · NEU = "von,bis" des neuen Schlusssatzes in STIMME2 · EIN = Anfang im Reel · ENDE = neue Länge · LANG = Tempo der letzten Szene
+    ENDE = float(os.environ["ENDE"]); q, s, t, c, v = SZ[-1]; SZ[-1] = (q, s, t, c, float(os.environ.get("LANG", "1")))
+    E = [(k + "_fb" if k in ("karte", "knopf") else k, *r) for k, *r in E]; NAME += "-Facebook"
+    ST = [(0, float(os.environ["ALT"]), .10)] if REEL == "1" else ST[:-1]
+    ST2 = (*map(float, os.environ["NEU"].split(",")), float(os.environ["EIN"]))
 N = f(ENDE)
 PUTZEN = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
 _UUID = bytes.fromhex("BE7ACFCB97A942E89C71999491E3AFAC")   # KI-Kennzeichnung wie in tools/video/ki_markieren.py
@@ -89,7 +95,7 @@ def klopf():
     sr = 44100; o = np.zeros(int(N / F * sr) + sr); g = np.random.default_rng(3); t = np.arange(int(.22 * sr)) / sr
     ton = np.sin(2 * np.pi * (70 * t + 1.5 * (1 - np.exp(-t * 40)))) * np.exp(-t * 26) * .75 + np.convolve(g.standard_normal(len(t)), np.ones(6) / 6, "same") * np.exp(-t * 85) * .5
     for k, a, *_ in E:
-        if k[0] == "b" or k == "karte": j = int((a + .05) * sr); o[j:j + len(t)] += ton * (.6 if k == "karte" else 1)
+        if k[0] == "b" or k[:5] == "karte": j = int((a + .05) * sr); o[j:j + len(t)] += ton * (.6 if k[:5] == "karte" else 1)
     w = wave.open("klopf.wav", "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(o * .5, -1, 1) * 32767).astype("<i2").tobytes()); w.close()
 for k, p in Q.items():
     if k not in {z[0] for z in SZ}: continue
@@ -113,14 +119,18 @@ if DRY: ff("-f", "lavfi", "-i", "sine=300:d=18", "s0.wav"); ff("-f", "lavfi", "-
 else: lade(os.environ["STIMME"], "s0.wav"); lade(HF + "fmkreels/Mutzen_musik.mp4", "m.wav")
 AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
 ff("-i", "s0.wav", "-af", PUTZEN, "s.wav")
+if FB: lade(os.environ["STIMME2"], "s1.wav"); ff("-i", "s1.wav", "-af", PUTZEN, "n.wav")
 ff("-stream_loop", "2", "-i", "m.wav", "-vn", "-af", AF, "-t", "40", "m2.wav")
 D = f"{N / F:.3f}"; ein, fc, mix = ["-i", "s.wav", "-i", "m2.wav", "-i", "klopf.wav"], [], []
 for i, (a, b, t) in enumerate(ST):
     aus = f"afade=t=out:st={b - a - .06:.3f}:d=0.06," if b < 29 else ""
     fc.append(f"[0:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,{aus}adelay={round(t * 1000)}:all=1,volume=1.6,apad=whole_dur={D}[s{i}]"); mix.append(f"[s{i}]")
+if FB:   # neuer Schlusssatz als eigener Eingang (Nummer 3), gleiche Lautstärke wie der Rest
+    ein += ["-i", "n.wav"]; a, b, t = ST2
+    fc.append(f"[3:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={b - a - .06:.3f}:d=0.06,adelay={round(t * 1000)}:all=1,volume=1.6,apad=whole_dur={D}[sn]"); mix.append("[sn]")
 fc.append(f"[1:a]{AF},atrim=0:{D},volume='{MUS}':eval=frame,afade=t=in:d=0.3,afade=t=out:st={N / F - 1:.2f}:d=1[m]"); fc.append(f"[2:a]{AF},volume=0.55,atrim=0:{D}[k]"); mix += ["[m]", "[k]"]
 for i, (q, a, b, t, p) in enumerate(GE):
-    ein += ["-i", f"{q}.mp4"]; fc.append(f"[{3 + i}:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={b - a - .15:.3f}:d=0.15,volume={p},adelay={round(t * 1000)}:all=1,apad=whole_dur={D}[g{i}]"); mix.append(f"[g{i}]")
+    ein += ["-i", f"{q}.mp4"]; fc.append(f"[{3 + FB + i}:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={b - a - .15:.3f}:d=0.15,volume={p},adelay={round(t * 1000)}:all=1,apad=whole_dur={D}[g{i}]"); mix.append(f"[g{i}]")
 fc.append("".join(mix) + f"amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95:level=false,apad=whole_dur={D}[o]")
 ff(*ein, "-filter_complex", ";".join(fc), "-map", "[o]", "-t", D, "mix.wav")
 r = subprocess.Popen([FF, "-loglevel", "error", "-i", "basis.mp4", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
