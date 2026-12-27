@@ -37,8 +37,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487953171,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T08:45:00",
+  "uuid": "-5794923369930798271"
  },
  {
   "id": "T172",
@@ -78,8 +80,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487953283,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T09:37:00",
+  "uuid": "5883130207325865975"
  },
  {
   "id": "T173",
@@ -119,8 +123,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487953395,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T10:30:00",
+  "uuid": "8053373406011541275"
  },
  {
   "id": "T174",
@@ -160,8 +166,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487953528,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T11:23:00",
+  "uuid": "665894495522145317"
  },
  {
   "id": "T175",
@@ -201,8 +209,96 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487953655,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T12:16:00",
+  "uuid": "2451579266442281707"
+ },
+ {
+  "id": "T177",
+  "rezept": "JagdwurstNudeln",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Zwei Reste-Fragen, zwei „ohne Fritteuse“, ein Neustart-Gericht, Würstchen im Schlafrock, „Klassiker in leicht“ 9 und 10 von 10, zwei süße",
+  "variante": "F Teller mit Jagdwurst-Nudeln zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 9 von 10: Jagdwurst-Nudeln“",
+  "tageszeit": "abends",
+  "video": "testreels0201/JagdwurstNudeln_F.mp4",
+  "zeit": "2027-01-02T13:10:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0201/JagdwurstNudeln_F.mp4"
+   ],
+   "mediaAltText": [
+    "Tiefer Teller mit Spiralnudeln in Tomatensoße und gebratenen Wurstwürfeln, bestreut mit Petersilie"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2027-01-02T13:10:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Klassiker in leicht, Teil 9 von 1O: Nudeln mit Tomatensoße und Jagdwurst 🍝 45O kcal pro Portion statt 7OO.\n\nRezept von Fitmitkev 💪\nNudeln mit Tomatensoße und Jagdwurst gab es in der Schulküche und zu Hause, wenn es schnell gehen musste. In leicht bleibt alles, was dazugehört: knusprig gebratene Wurstwürfel, eine leicht süße Tomatensoße und Makkaroni. Nur die Mehlschwitze mit Butter fällt weg, und die Jagdwurst ist aus Geflügel: 45O kcal und 23 g Eiweiß pro Portion statt 7OO wie damals!\n\nZutaten (3 Portionen):\n• 21O g Nudeln (Makkaroni oder Spirelli)\n• 24O g Geflügel-Jagdwurst (am Stück)\n• 4OO g passierte Tomaten\n• 1 Stück Zwiebel\n• 2 EL Ketchup\n• 1 EL Tomatenmark\n• 1 TL Öl\n• 1 TL Paprikapulver (edelsüß)\n• Salz, Pfeffer\n• etwas Petersilie\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Nudeln nach Packungsangabe bissfest kochen und abgießen.\n2. Die Jagdwurst in 1 cm große Würfel schneiden, die Zwiebel fein würfeln. Die Wurst im Öl rundherum knusprig anbraten und herausnehmen.\n3. Die Zwiebel im Bratfett glasig dünsten, das Tomatenmark kurz mitrösten. Passierte Tomaten, Ketchup und Paprikapulver dazugeben, 5 Minuten köcheln lassen und mit Salz und Pfeffer abschmecken.\n4. Nudeln und Wurst unter die Soße heben und mit Petersilie bestreuen.\n\nNährwerte pro Portion: ca. 45O kcal | 23 g Eiweiß | 62 g Kohlenhydrate | 11 g Fett\n\nBleib satt! 💪\n\nNudeln mit Jagdwurst: Wer kennt sie noch aus der Schulküche?\n\n#jagdwurst #nudelnmittomatensoße #schulküche #klassiker #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487953847,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T19:45:00",
+  "uuid": "5417472751694070578"
+ },
+ {
+  "id": "T178",
+  "rezept": "SpinatEi",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Zwei Reste-Fragen, zwei „ohne Fritteuse“, ein Neustart-Gericht, Würstchen im Schlafrock, „Klassiker in leicht“ 9 und 10 von 10, zwei süße",
+  "variante": "F Teller mit Spinat, Ei und Kartoffeln zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 10 von 10: Spinat mit Ei“",
+  "tageszeit": "abends",
+  "video": "testreels0201/SpinatEi_F.mp4",
+  "zeit": "2027-01-02T14:05:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0201/SpinatEi_F.mp4"
+   ],
+   "mediaAltText": [
+    "Teller mit Rahmspinat, Salzkartoffeln und zwei Spiegeleiern"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2027-01-02T14:05:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Klassiker in leicht, Teil 1O von 1O: Spinat mit Ei und Kartoffeln 🍳 485 kcal pro Portion statt 65O.\n\nRezept von Fitmitkev 💪\nSpinat mit Spiegelei und Kartoffeln: Mehr braucht es nicht für ein Mittagessen, das fast jeder aus der Kindheit kennt. In leicht wird der Spinat mit etwas Frischkäse cremig statt mit Sahne, und die Eier braten in wenig Öl. Auf dem Teller sieht es aus wie immer und macht genauso satt: 485 kcal und 29 g Eiweiß pro Portion statt 65O mit Rahmspinat und Butter!\n\nZutaten (2 Portionen):\n• 4OO g Kartoffeln (festkochend)\n• 45O g Blattspinat (TK, gehackt)\n• 4 Stück Eier\n• 6O g Frischkäse light\n• 1 Stück kleine Zwiebel\n• 2 TL Öl\n• 1 Knoblauchzehe\n• Salz, Pfeffer, Muskat\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Kartoffeln schälen, in Stücke schneiden und in Salzwasser etwa 2O Minuten gar kochen.\n2. Zwiebel und Knoblauch fein würfeln und in 1 TL Öl glasig dünsten. Den Spinat dazugeben und bei mittlerer Hitze auftauen lassen, dann 5 Minuten köcheln.\n3. Den Frischkäse einrühren und mit Salz, Pfeffer und Muskat abschmecken.\n4. Die Eier im restlichen Öl als Spiegeleier braten. Kartoffeln, Spinat und je 2 Spiegeleier auf Tellern anrichten.\n\nNährwerte pro Portion: ca. 485 kcal | 29 g Eiweiß | 41 g Kohlenhydrate | 22 g Fett\n\nBleib satt! 💪\n\nSpinat mit Ei: Spiegelei oder gekochtes Ei?\n\n#spinatmitei #kartoffeln #kindheitsessen #klassiker #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487953987,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T20:51:00",
+  "uuid": "7117106645022493036"
  },
  {
   "id": "T176",
@@ -242,90 +338,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
- },
- {
-  "id": "T177",
-  "rezept": "JagdwurstNudeln",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Zwei Reste-Fragen, zwei „ohne Fritteuse“, ein Neustart-Gericht, Würstchen im Schlafrock, „Klassiker in leicht“ 9 und 10 von 10, zwei süße",
-  "variante": "F Teller mit Jagdwurst-Nudeln zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 9 von 10: Jagdwurst-Nudeln“",
-  "tageszeit": "abends",
-  "video": "testreels0201/JagdwurstNudeln_F.mp4",
-  "zeit": "2027-01-02T19:45:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0201/JagdwurstNudeln_F.mp4"
-   ],
-   "mediaAltText": [
-    "Tiefer Teller mit Spiralnudeln in Tomatensoße und gebratenen Wurstwürfeln, bestreut mit Petersilie"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2027-01-02T19:45:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Klassiker in leicht, Teil 9 von 1O: Nudeln mit Tomatensoße und Jagdwurst 🍝 45O kcal pro Portion statt 7OO.\n\nRezept von Fitmitkev 💪\nNudeln mit Tomatensoße und Jagdwurst gab es in der Schulküche und zu Hause, wenn es schnell gehen musste. In leicht bleibt alles, was dazugehört: knusprig gebratene Wurstwürfel, eine leicht süße Tomatensoße und Makkaroni. Nur die Mehlschwitze mit Butter fällt weg, und die Jagdwurst ist aus Geflügel: 45O kcal und 23 g Eiweiß pro Portion statt 7OO wie damals!\n\nZutaten (3 Portionen):\n• 21O g Nudeln (Makkaroni oder Spirelli)\n• 24O g Geflügel-Jagdwurst (am Stück)\n• 4OO g passierte Tomaten\n• 1 Stück Zwiebel\n• 2 EL Ketchup\n• 1 EL Tomatenmark\n• 1 TL Öl\n• 1 TL Paprikapulver (edelsüß)\n• Salz, Pfeffer\n• etwas Petersilie\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Nudeln nach Packungsangabe bissfest kochen und abgießen.\n2. Die Jagdwurst in 1 cm große Würfel schneiden, die Zwiebel fein würfeln. Die Wurst im Öl rundherum knusprig anbraten und herausnehmen.\n3. Die Zwiebel im Bratfett glasig dünsten, das Tomatenmark kurz mitrösten. Passierte Tomaten, Ketchup und Paprikapulver dazugeben, 5 Minuten köcheln lassen und mit Salz und Pfeffer abschmecken.\n4. Nudeln und Wurst unter die Soße heben und mit Petersilie bestreuen.\n\nNährwerte pro Portion: ca. 45O kcal | 23 g Eiweiß | 62 g Kohlenhydrate | 11 g Fett\n\nBleib satt! 💪\n\nNudeln mit Jagdwurst: Wer kennt sie noch aus der Schulküche?\n\n#jagdwurst #nudelnmittomatensoße #schulküche #klassiker #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": null,
-  "status": "wartet auf Go"
- },
- {
-  "id": "T178",
-  "rezept": "SpinatEi",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Zwei Reste-Fragen, zwei „ohne Fritteuse“, ein Neustart-Gericht, Würstchen im Schlafrock, „Klassiker in leicht“ 9 und 10 von 10, zwei süße",
-  "variante": "F Teller mit Spinat, Ei und Kartoffeln zuerst, zwei Zeilen oben + Stimme „Klassiker in leicht / 10 von 10: Spinat mit Ei“",
-  "tageszeit": "abends",
-  "video": "testreels0201/SpinatEi_F.mp4",
-  "zeit": "2027-01-02T20:51:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0201/SpinatEi_F.mp4"
-   ],
-   "mediaAltText": [
-    "Teller mit Rahmspinat, Salzkartoffeln und zwei Spiegeleiern"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2027-01-02T20:51:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Klassiker in leicht, Teil 1O von 1O: Spinat mit Ei und Kartoffeln 🍳 485 kcal pro Portion statt 65O.\n\nRezept von Fitmitkev 💪\nSpinat mit Spiegelei und Kartoffeln: Mehr braucht es nicht für ein Mittagessen, das fast jeder aus der Kindheit kennt. In leicht wird der Spinat mit etwas Frischkäse cremig statt mit Sahne, und die Eier braten in wenig Öl. Auf dem Teller sieht es aus wie immer und macht genauso satt: 485 kcal und 29 g Eiweiß pro Portion statt 65O mit Rahmspinat und Butter!\n\nZutaten (2 Portionen):\n• 4OO g Kartoffeln (festkochend)\n• 45O g Blattspinat (TK, gehackt)\n• 4 Stück Eier\n• 6O g Frischkäse light\n• 1 Stück kleine Zwiebel\n• 2 TL Öl\n• 1 Knoblauchzehe\n• Salz, Pfeffer, Muskat\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Kartoffeln schälen, in Stücke schneiden und in Salzwasser etwa 2O Minuten gar kochen.\n2. Zwiebel und Knoblauch fein würfeln und in 1 TL Öl glasig dünsten. Den Spinat dazugeben und bei mittlerer Hitze auftauen lassen, dann 5 Minuten köcheln.\n3. Den Frischkäse einrühren und mit Salz, Pfeffer und Muskat abschmecken.\n4. Die Eier im restlichen Öl als Spiegeleier braten. Kartoffeln, Spinat und je 2 Spiegeleier auf Tellern anrichten.\n\nNährwerte pro Portion: ca. 485 kcal | 29 g Eiweiß | 41 g Kohlenhydrate | 22 g Fett\n\nBleib satt! 💪\n\nSpinat mit Ei: Spiegelei oder gekochtes Ei?\n\n#spinatmitei #kartoffeln #kindheitsessen #klassiker #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487954100,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T18:35:00",
+  "uuid": "4659700440882234858"
  },
  {
   "id": "T179",
@@ -334,7 +350,7 @@
   "variante": "F Teller mit Crossies zuerst, zwei Zeilen oben + Stimme „Schokolade übrig? / Mach Crossies daraus!“",
   "tageszeit": "abends",
   "video": "testreels0201/SchokoCrossies_F.mp4",
-  "zeit": "2027-01-02T21:40:00",
+  "zeit": "2027-01-02T19:45:00",
   "info": {
    "autoPublish": true,
    "draft": false,
@@ -352,7 +368,7 @@
     }
    ],
    "publicationDate": {
-    "dateTime": "2027-01-02T21:40:00",
+    "dateTime": "2027-01-02T19:45:00",
     "timezone": "Europe/Berlin"
    },
    "shortener": false,
@@ -365,8 +381,10 @@
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "wartet auf Go"
+  "metricool_id": 487954554,
+  "status": "PENDING",
+  "zeit_vorher": "2027-01-02T21:40:00",
+  "uuid": "-9008908315218655195"
  },
  {
   "id": "T180",
@@ -407,6 +425,6 @@
    }
   },
   "metricool_id": null,
-  "status": "wartet auf Go"
+  "status": "entfällt, dafür kommt ein neues Gericht (So 27.12.2026)"
  }
 ]

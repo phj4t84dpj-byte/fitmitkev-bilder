@@ -210,6 +210,135 @@
   "uuid": "-2292597857767765481"
  },
  {
+  "id": "T138",
+  "rezept": "Quesadilla",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
+  "variante": "D Wenden in der Pfanne zuerst, Frage oben + Stimme „Quesadilla aus der Pfanne? / Außen knusprig, innen Käse!“",
+  "tageszeit": "abends",
+  "video": "testreels2912/Quesadilla_D.mp4",
+  "zeit": "2026-12-29T13:10:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2912/Quesadilla_D.mp4"
+   ],
+   "mediaAltText": [
+    "Goldbraune Quesadilla-Ecken mit Käse, Mais und Bohnen"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-29T13:10:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Quesadilla aus der Pfanne: außen knusprig, innen Käse 🧀 36O kcal pro Stück statt 6OO.\n\nRezept von Fitmitkev 💪\nAußen knusprig, innen zieht der Käse Fäden: Eine Quesadilla ist in fünf Minuten gebraten und macht richtig satt. Die Tortilla wird zur Hälfte mit Käse, Mais, Bohnen und Paprika belegt, zugeklappt und ohne Fett in der Pfanne gebräunt. In Ecken geschnitten ist sie auch ein Snack für den Silvesterabend, dazu ein kühler Dip: 36O kcal und 22 g Eiweiß pro Stück mit Dip statt 6OO mit normalem Käse und Sour Cream!\n\nZutaten (4 Stück):\n• 4 Stück Weizen-Tortillas (à 6O g)\n• 12O g Reibekäse light\n• 15O g Mais (Dose, abgetropft)\n• 15O g Kidneybohnen (Dose, abgetropft)\n• 1 Stück Rote Paprika\n• 2 Stück Frühlingszwiebeln\n• 15O g Skyr\n• 1 TL Paprikapulver\n• ½ TL Kreuzkümmel\n• 1 TL Limettensaft\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Paprika klein würfeln, die Frühlingszwiebeln in Ringe schneiden. Mais und Bohnen abtropfen lassen und alles mit Paprikapulver, Kreuzkümmel, Salz und Pfeffer mischen.\n2. Eine Hälfte jeder Tortilla mit etwas Käse bestreuen, die Füllung darauf verteilen, den restlichen Käse darübergeben und die Tortilla zuklappen.\n3. In einer beschichteten Pfanne ohne Fett bei mittlerer Hitze von jeder Seite 2–3 Minuten braten, bis die Tortilla goldbraun und der Käse geschmolzen ist.\n4. Den Skyr mit Limettensaft, Salz und Pfeffer verrühren. Die Quesadillas in Ecken schneiden und mit dem Dip servieren.\n\nNährwerte pro Stück: ca. 36O kcal | 22 g Eiweiß | 44 g Kohlenhydrate | 1O g Fett\n\nBleib satt! 💪\n\nQuesadilla: mit Hähnchen oder mit Bohnen?\n\n#quesadilla #pfannengericht #schnellerezepte #silvestersnack #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487950638,
+  "status": "PENDING",
+  "uuid": "-8156286346547805326",
+  "zeit_vorher": "2026-12-29T20:51:00"
+ },
+ {
+  "id": "T139",
+  "rezept": "Neujahrsbrezel",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
+  "variante": "F fertige Brezel zuerst, Frage oben + Stimme „Neujahrsbrezel backen? / Geht ohne Hefe!“",
+  "tageszeit": "abends",
+  "video": "testreels2912/Neujahrsbrezel_F.mp4",
+  "zeit": "2026-12-29T14:05:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2912/Neujahrsbrezel_F.mp4"
+   ],
+   "mediaAltText": [
+    "Große goldbraune Neujahrsbrezel mit Mandelblättchen"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-29T14:05:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Neujahrsbrezel selber backen? Geht ohne Hefe 🥨 14O kcal pro Stück statt 27O.\n\nRezept von Fitmitkev 💪\nDie Neujahrsbrezel soll Glück für das neue Jahr bringen, und in vielen Familien wird sie am Neujahrsmorgen zum Frühstück angeschnitten. Beim Bäcker ist sie aus schwerem Hefeteig mit viel Butter. Diese hier gelingt mit Quark-Öl-Teig: kein Warten, kein Gehenlassen, der Teig ist in fünf Minuten verknetet und sofort fertig zum Formen: 14O kcal und 5 g Eiweiß pro Stück statt 27O für ein Stück vom Bäcker!\n\nZutaten (1 große Brezel (12 Stücke)):\n• 3OO g Dinkelmehl (Type 63O)\n• 15O g Magerquark\n• 6 EL Milch (1,5 %)\n• 4 EL Öl\n• 6O g Erythrit oder 45 g Zucker\n• 1 Stück Eigelb\n• 15 g Mandelblättchen\n• 1 Päckchen Backpulver\n• 1 TL Vanilleextrakt\n• 1 Prise Salz\n• 1 EL Milch zum Bestreichen\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Quark, Milch, Öl, Süße, Vanille und Salz verrühren. Mehl und Backpulver mischen, dazugeben und alles zu einem glatten Teig verkneten.\n2. Den Teig auf wenig Mehl zu einer etwa 1 Meter langen Rolle formen, die an den Enden dünner wird. Auf einem Blech mit Backpapier zu einer großen Brezel legen und die Enden leicht andrücken.\n3. Das Eigelb mit 1 EL Milch verquirlen, die Brezel damit bestreichen und mit den Mandelblättchen bestreuen.\n4. Etwa 25 Minuten goldbraun backen und auf einem Gitter abkühlen lassen. Schmeckt pur oder mit etwas Butter und Marmelade.\n\nNährwerte pro Stück: ca. 14O kcal | 5 g Eiweiß | 18 g Kohlenhydrate | 5 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 45 g): ca. 155 kcal und 22 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nGibt es bei euch an Neujahr eine Brezel?\n\n#neujahrsbrezel #neujahr #silvester #backenohnehefe #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487950648,
+  "status": "PENDING",
+  "uuid": "4683982046573907268",
+  "zeit_vorher": "2026-12-29T21:40:00"
+ },
+ {
+  "id": "T140",
+  "rezept": "RoteGruetze",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
+  "variante": "F Schale mit Grütze, Soße läuft darüber zuerst, Frage oben + Stimme „Lust auf Rote Grütze? / Mit Vanillesoße!“",
+  "tageszeit": "abends",
+  "video": "testreels2912/RoteGruetze_F.mp4",
+  "zeit": "2026-12-29T15:00:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2912/RoteGruetze_F.mp4"
+   ],
+   "mediaAltText": [
+    "Schale mit Roter Grütze und Vanillesoße"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-29T15:00:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Lust auf Rote Grütze? Mit Vanillesoße 😍 16O kcal pro Portion statt 26O.\n\nRezept von Fitmitkev 💪\nRote Grütze kennt jeder aus dem Becher im Kühlregal, dabei ist sie in zehn Minuten selbst gekocht und schmeckt dann nach echten Früchten. Beeren aus dem Tiefkühlfach und Sauerkirschen kochen kurz auf und werden mit etwas Stärke gebunden. Dazu gibt es eine helle Vanillesoße aus Milch. Ein Dessert, das du schon am Vortag in den Kühlschrank stellst: 16O kcal und 4 g Eiweiß pro Portion mit Soße statt 26O für Rote Grütze mit Sahnesoße!\n\nZutaten (6 Portionen):\n• 5OO g Beerenmischung (TK)\n• 1 Glas Sauerkirschen (35O g abgetropft)\n• 35 g Speisestärke\n• 6O g Erythrit oder 45 g Zucker\n• 4OO ml Milch (1,5 %)\n• ½ Päckchen Vanille-Puddingpulver\n• 25O ml Saft aus dem Kirschglas\n• 1 TL Vanilleextrakt\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Kirschen abtropfen lassen und den Saft auffangen. 25O ml Saft abmessen, 5 EL davon mit der Speisestärke glatt rühren.\n2. Den übrigen Saft mit zwei Dritteln der Süße und der Vanille aufkochen. Die gefrorenen Beeren und die Kirschen dazugeben und wieder zum Kochen bringen.\n3. Die angerührte Stärke einrühren und 1 Minute unter Rühren kochen, bis die Grütze dick und glänzend wird. In eine Schüssel füllen und kalt stellen.\n4. Für die Soße das Puddingpulver mit der restlichen Süße und 4 EL Milch glatt rühren. Die übrige Milch aufkochen, das Pulver einrühren, einmal aufkochen und abkühlen lassen. Zur Grütze servieren.\n\nNährwerte pro Portion: ca. 16O kcal | 4 g Eiweiß | 32 g Kohlenhydrate | 2 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 45 g): ca. 19O kcal und 39 g Kohlenhydrate pro Portion.\n\nBleib satt! 💪\n\nRote Grütze: mit Vanillesoße oder mit Eis?\n\n#rotegrütze #dessert #nachtisch #vanillesoße #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487950656,
+  "status": "PENDING",
+  "uuid": "-5437249241488603006",
+  "zeit_vorher": "2026-12-29T22:40:00"
+ },
+ {
   "id": "T136",
   "rezept": "OfenFeta",
   "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
@@ -292,131 +421,5 @@
   "metricool_id": "484194688",
   "status": "PENDING",
   "uuid": "5381846240171019956"
- },
- {
-  "id": "T138",
-  "rezept": "Quesadilla",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
-  "variante": "D Wenden in der Pfanne zuerst, Frage oben + Stimme „Quesadilla aus der Pfanne? / Außen knusprig, innen Käse!“",
-  "tageszeit": "abends",
-  "video": "testreels2912/Quesadilla_D.mp4",
-  "zeit": "2026-12-29T20:51:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2912/Quesadilla_D.mp4"
-   ],
-   "mediaAltText": [
-    "Goldbraune Quesadilla-Ecken mit Käse, Mais und Bohnen"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-29T20:51:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Quesadilla aus der Pfanne: außen knusprig, innen Käse 🧀 36O kcal pro Stück statt 6OO.\n\nRezept von Fitmitkev 💪\nAußen knusprig, innen zieht der Käse Fäden: Eine Quesadilla ist in fünf Minuten gebraten und macht richtig satt. Die Tortilla wird zur Hälfte mit Käse, Mais, Bohnen und Paprika belegt, zugeklappt und ohne Fett in der Pfanne gebräunt. In Ecken geschnitten ist sie auch ein Snack für den Silvesterabend, dazu ein kühler Dip: 36O kcal und 22 g Eiweiß pro Stück mit Dip statt 6OO mit normalem Käse und Sour Cream!\n\nZutaten (4 Stück):\n• 4 Stück Weizen-Tortillas (à 6O g)\n• 12O g Reibekäse light\n• 15O g Mais (Dose, abgetropft)\n• 15O g Kidneybohnen (Dose, abgetropft)\n• 1 Stück Rote Paprika\n• 2 Stück Frühlingszwiebeln\n• 15O g Skyr\n• 1 TL Paprikapulver\n• ½ TL Kreuzkümmel\n• 1 TL Limettensaft\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Paprika klein würfeln, die Frühlingszwiebeln in Ringe schneiden. Mais und Bohnen abtropfen lassen und alles mit Paprikapulver, Kreuzkümmel, Salz und Pfeffer mischen.\n2. Eine Hälfte jeder Tortilla mit etwas Käse bestreuen, die Füllung darauf verteilen, den restlichen Käse darübergeben und die Tortilla zuklappen.\n3. In einer beschichteten Pfanne ohne Fett bei mittlerer Hitze von jeder Seite 2–3 Minuten braten, bis die Tortilla goldbraun und der Käse geschmolzen ist.\n4. Den Skyr mit Limettensaft, Salz und Pfeffer verrühren. Die Quesadillas in Ecken schneiden und mit dem Dip servieren.\n\nNährwerte pro Stück: ca. 36O kcal | 22 g Eiweiß | 44 g Kohlenhydrate | 1O g Fett\n\nBleib satt! 💪\n\nQuesadilla: mit Hähnchen oder mit Bohnen?\n\n#quesadilla #pfannengericht #schnellerezepte #silvestersnack #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": "484194890",
-  "status": "PENDING",
-  "uuid": "-8156286346547805326"
- },
- {
-  "id": "T139",
-  "rezept": "Neujahrsbrezel",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
-  "variante": "F fertige Brezel zuerst, Frage oben + Stimme „Neujahrsbrezel backen? / Geht ohne Hefe!“",
-  "tageszeit": "abends",
-  "video": "testreels2912/Neujahrsbrezel_F.mp4",
-  "zeit": "2026-12-29T21:40:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2912/Neujahrsbrezel_F.mp4"
-   ],
-   "mediaAltText": [
-    "Große goldbraune Neujahrsbrezel mit Mandelblättchen"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-29T21:40:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Neujahrsbrezel selber backen? Geht ohne Hefe 🥨 14O kcal pro Stück statt 27O.\n\nRezept von Fitmitkev 💪\nDie Neujahrsbrezel soll Glück für das neue Jahr bringen, und in vielen Familien wird sie am Neujahrsmorgen zum Frühstück angeschnitten. Beim Bäcker ist sie aus schwerem Hefeteig mit viel Butter. Diese hier gelingt mit Quark-Öl-Teig: kein Warten, kein Gehenlassen, der Teig ist in fünf Minuten verknetet und sofort fertig zum Formen: 14O kcal und 5 g Eiweiß pro Stück statt 27O für ein Stück vom Bäcker!\n\nZutaten (1 große Brezel (12 Stücke)):\n• 3OO g Dinkelmehl (Type 63O)\n• 15O g Magerquark\n• 6 EL Milch (1,5 %)\n• 4 EL Öl\n• 6O g Erythrit oder 45 g Zucker\n• 1 Stück Eigelb\n• 15 g Mandelblättchen\n• 1 Päckchen Backpulver\n• 1 TL Vanilleextrakt\n• 1 Prise Salz\n• 1 EL Milch zum Bestreichen\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Den Ofen auf 18O °C Ober-/Unterhitze vorheizen. Quark, Milch, Öl, Süße, Vanille und Salz verrühren. Mehl und Backpulver mischen, dazugeben und alles zu einem glatten Teig verkneten.\n2. Den Teig auf wenig Mehl zu einer etwa 1 Meter langen Rolle formen, die an den Enden dünner wird. Auf einem Blech mit Backpapier zu einer großen Brezel legen und die Enden leicht andrücken.\n3. Das Eigelb mit 1 EL Milch verquirlen, die Brezel damit bestreichen und mit den Mandelblättchen bestreuen.\n4. Etwa 25 Minuten goldbraun backen und auf einem Gitter abkühlen lassen. Schmeckt pur oder mit etwas Butter und Marmelade.\n\nNährwerte pro Stück: ca. 14O kcal | 5 g Eiweiß | 18 g Kohlenhydrate | 5 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 45 g): ca. 155 kcal und 22 g Kohlenhydrate pro Stück.\n\nBleib satt! 💪\n\nGibt es bei euch an Neujahr eine Brezel?\n\n#neujahrsbrezel #neujahr #silvester #backenohnehefe #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": "484195142",
-  "status": "PENDING",
-  "uuid": "4683982046573907268"
- },
- {
-  "id": "T140",
-  "rezept": "RoteGruetze",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Fingerfood und Klassiker",
-  "variante": "F Schale mit Grütze, Soße läuft darüber zuerst, Frage oben + Stimme „Lust auf Rote Grütze? / Mit Vanillesoße!“",
-  "tageszeit": "abends",
-  "video": "testreels2912/RoteGruetze_F.mp4",
-  "zeit": "2026-12-29T22:40:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2912/RoteGruetze_F.mp4"
-   ],
-   "mediaAltText": [
-    "Schale mit Roter Grütze und Vanillesoße"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-29T22:40:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Lust auf Rote Grütze? Mit Vanillesoße 😍 16O kcal pro Portion statt 26O.\n\nRezept von Fitmitkev 💪\nRote Grütze kennt jeder aus dem Becher im Kühlregal, dabei ist sie in zehn Minuten selbst gekocht und schmeckt dann nach echten Früchten. Beeren aus dem Tiefkühlfach und Sauerkirschen kochen kurz auf und werden mit etwas Stärke gebunden. Dazu gibt es eine helle Vanillesoße aus Milch. Ein Dessert, das du schon am Vortag in den Kühlschrank stellst: 16O kcal und 4 g Eiweiß pro Portion mit Soße statt 26O für Rote Grütze mit Sahnesoße!\n\nZutaten (6 Portionen):\n• 5OO g Beerenmischung (TK)\n• 1 Glas Sauerkirschen (35O g abgetropft)\n• 35 g Speisestärke\n• 6O g Erythrit oder 45 g Zucker\n• 4OO ml Milch (1,5 %)\n• ½ Päckchen Vanille-Puddingpulver\n• 25O ml Saft aus dem Kirschglas\n• 1 TL Vanilleextrakt\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Kirschen abtropfen lassen und den Saft auffangen. 25O ml Saft abmessen, 5 EL davon mit der Speisestärke glatt rühren.\n2. Den übrigen Saft mit zwei Dritteln der Süße und der Vanille aufkochen. Die gefrorenen Beeren und die Kirschen dazugeben und wieder zum Kochen bringen.\n3. Die angerührte Stärke einrühren und 1 Minute unter Rühren kochen, bis die Grütze dick und glänzend wird. In eine Schüssel füllen und kalt stellen.\n4. Für die Soße das Puddingpulver mit der restlichen Süße und 4 EL Milch glatt rühren. Die übrige Milch aufkochen, das Pulver einrühren, einmal aufkochen und abkühlen lassen. Zur Grütze servieren.\n\nNährwerte pro Portion: ca. 16O kcal | 4 g Eiweiß | 32 g Kohlenhydrate | 2 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 45 g): ca. 19O kcal und 39 g Kohlenhydrate pro Portion.\n\nBleib satt! 💪\n\nRote Grütze: mit Vanillesoße oder mit Eis?\n\n#rotegrütze #dessert #nachtisch #vanillesoße #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": "484195356",
-  "status": "PENDING",
-  "uuid": "-5437249241488603006"
  }
 ]

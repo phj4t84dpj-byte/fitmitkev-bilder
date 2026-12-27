@@ -210,6 +210,135 @@
   "uuid": "3381829652910327960"
  },
  {
+  "id": "T148",
+  "rezept": "ChickenWings",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
+  "variante": "D Airfryer-Zeitraffer zuerst, Frage oben + Stimme „Chicken Wings ohne Fritteuse? / Ab in den Airfryer!“",
+  "tageszeit": "abends",
+  "video": "testreels3012/ChickenWings_D.mp4",
+  "zeit": "2026-12-30T13:10:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3012/ChickenWings_D.mp4"
+   ],
+   "mediaAltText": [
+    "Teller mit knusprigen Chicken Wings und Schnittlauch-Dip"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-30T13:10:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Chicken Wings ohne Fritteuse? Ab in den Airfryer 🍗 37O kcal pro Portion statt 62O.\n\nRezept von Fitmitkev 💪\nKnusprige Chicken Wings brauchen keine Fritteuse. Der Trick ist ein Teelöffel Backpulver in der Würzmischung: Er entzieht der Haut Feuchtigkeit, und im Airfryer wird sie so kross wie aus dem Imbiss. Zum Schluss kommt ein Hauch Honig darüber, dazu gibt es einen kühlen Schnittlauch-Dip. Das Fingerfood für den Silvesterabend, wenn es herzhaft sein soll: 37O kcal und 3O g Eiweiß pro Portion mit Dip statt 62O für frittierte Wings mit BBQ-Soße!\n\nZutaten (4 Portionen):\n• 1 kg Hähnchenflügel\n• 1 EL Öl\n• 1 EL Honig\n• 2OO g Joghurt (1,5 %)\n• 2 TL Paprikapulver (edelsüß)\n• 1 TL Knoblauchpulver\n• 1 TL Backpulver\n• ½ Bund Schnittlauch\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Hähnchenflügel trocken tupfen. Mit Öl, Paprikapulver, Knoblauchpulver, Backpulver, 1 TL Salz und Pfeffer in einer Schüssel gründlich mischen.\n2. Die Flügel nebeneinander in den Korb vom Airfryer legen und bei 19O °C 22–25 Minuten backen, nach der Hälfte der Zeit wenden. Im Ofen dauert es bei 22O °C Umluft auf dem Rost etwa 4O Minuten.\n3. Den Honig mit 1 TL Wasser verrühren, die Flügel damit bestreichen und weitere 2 Minuten backen.\n4. Den Joghurt mit Schnittlauch, Salz und Pfeffer verrühren und als Dip dazu reichen.\n\nNährwerte pro Portion: ca. 37O kcal | 3O g Eiweiß | 6 g Kohlenhydrate | 24 g Fett\n\nBleib satt! 💪\n\nWings: lieber scharf oder lieber mit Honig?\n\n#chickenwings #airfryer #silvester #fingerfood #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487951354,
+  "status": "PENDING",
+  "uuid": "5646197906780802270",
+  "zeit_vorher": "2026-12-30T20:51:00"
+ },
+ {
+  "id": "T149",
+  "rezept": "DattelDip",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
+  "variante": "F Schale mit fertigem Dip zuerst, Frage oben + Stimme „Der Dip für Silvester? / Datteln mit Curry!“",
+  "tageszeit": "abends",
+  "video": "testreels3012/DattelDip_F.mp4",
+  "zeit": "2026-12-30T14:05:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3012/DattelDip_F.mp4"
+   ],
+   "mediaAltText": [
+    "Schale mit Dattel-Curry-Dip, dazu Baguette und Gemüsesticks"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-30T14:05:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Der Dip für Silvester? Datteln mit Curry 😍 95 kcal pro Portion statt 19O.\n\nRezept von Fitmitkev 💪\nWer diesen Dip einmal auf einer Party probiert hat, fragt nach dem Rezept: süße Datteln, würziges Curry und ein Hauch Knoblauch in einer cremigen Basis. Er ist in fünf Minuten gerührt und schmeckt zu Baguette, Gemüse, Raclette und Fondue. Im Original stecken Schmand und Doppelrahm-Frischkäse, hier sorgen leichter Frischkäse und Joghurt für die Cremigkeit: 95 kcal und 4 g Eiweiß pro Portion statt 19O für den Dattel-Dip mit Schmand!\n\nZutaten (8 Portionen):\n• 2OO g Frischkäse light\n• 2OO g Joghurt (1,5 %)\n• 125 g Datteln (ohne Stein)\n• 2 TL Currypulver\n• 1 Knoblauchzehe\n• 1 Prise Chiliflocken\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Datteln in sehr kleine Würfel schneiden. Den Knoblauch schälen und pressen.\n2. Frischkäse und Joghurt glatt rühren. Datteln, Knoblauch, Currypulver und Chiliflocken unterrühren.\n3. Mit Salz und Pfeffer abschmecken und mindestens 1 Stunde im Kühlschrank durchziehen lassen, dann wird der Dip fester und aromatischer.\n4. Vor dem Servieren noch einmal umrühren und mit ein paar Dattelstücken und etwas Curry bestreuen. Dazu passen Baguette und Gemüsesticks.\n\nNährwerte pro Portion: ca. 95 kcal | 4 g Eiweiß | 13 g Kohlenhydrate | 3 g Fett\n\nBleib satt! 💪\n\nDip an Silvester: eher süß oder eher scharf?\n\n#datteldip #dattelcurrydip #silvester #partydip #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487951367,
+  "status": "PENDING",
+  "uuid": "-9011653749512122548",
+  "zeit_vorher": "2026-12-30T21:40:00"
+ },
+ {
+  "id": "T150",
+  "rezept": "Popcorn",
+  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
+  "variante": "D Mais poppt im Topf zuerst, Frage oben + Stimme „Popcorn wie im Kino? / Geht im Topf!“",
+  "tageszeit": "abends",
+  "video": "testreels3012/Popcorn_D.mp4",
+  "zeit": "2026-12-30T15:00:00",
+  "info": {
+   "autoPublish": true,
+   "draft": false,
+   "hasNotReadNotes": false,
+   "firstCommentText": "",
+   "media": [
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3012/Popcorn_D.mp4"
+   ],
+   "mediaAltText": [
+    "Schüssel mit Popcorn, bestäubt mit Zimt"
+   ],
+   "providers": [
+    {
+     "network": "instagram"
+    }
+   ],
+   "publicationDate": {
+    "dateTime": "2026-12-30T15:00:00",
+    "timezone": "Europe/Berlin"
+   },
+   "shortener": false,
+   "smartLinkData": {
+    "ids": []
+   },
+   "text": "Popcorn wie im Kino? Geht im Topf 🍿 16O kcal pro Portion statt 42O.\n\nRezept von Fitmitkev 💪\nPopcorn aus dem Topf ist in fünf Minuten fertig und schmeckt besser als jede Tüte. Du brauchst nur Popcornmais, einen Löffel Öl und einen Topf mit Deckel. Sobald es nicht mehr knallt, kommt die Süße mit etwas Zimt darüber, einmal kräftig schütteln, und der Filmabend kann beginnen. Eine große Schüssel für zwei: 16O kcal und 4 g Eiweiß pro Portion statt 42O für eine kleine Tüte süßes Kino-Popcorn!\n\nZutaten (2 große Portionen):\n• 6O g Popcornmais\n• 1 EL Öl\n• 3O g Puder-Erythrit oder Puderzucker\n• 1 TL Zimt\n• 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Das Öl in einem großen Topf mit Deckel erhitzen. Drei Maiskörner hineingeben: Sobald sie aufpoppen, ist das Öl heiß genug.\n2. Den restlichen Mais dazugeben, den Deckel auflegen und den Topf bei mittlerer Hitze immer wieder leicht rütteln.\n3. Wenn zwischen dem Knallen mehr als zwei Sekunden vergehen, den Topf vom Herd ziehen.\n4. Das heiße Popcorn sofort mit Puder-Süße, Zimt und Salz bestäuben, den Deckel auflegen und kräftig schütteln.\n\nNährwerte pro Portion: ca. 16O kcal | 4 g Eiweiß | 19 g Kohlenhydrate | 6 g Fett\nLieber mit Zucker? Dann statt Puder-Erythrit die gleiche Menge Puderzucker nehmen: ca. 22O kcal und 34 g Kohlenhydrate pro Portion.\n\nBleib satt! 💪\n\nPopcorn: süß oder salzig?\n\n#popcorn #popcornselbermachen #silvester #filmabend #fitmitkev",
+   "instagramData": {
+    "type": "TRIAL_REEL",
+    "isAiGenerated": true
+   }
+  },
+  "metricool_id": 487951377,
+  "status": "PENDING",
+  "uuid": "-3281060650713791363",
+  "zeit_vorher": "2026-12-30T22:40:00"
+ },
+ {
   "id": "T146",
   "rezept": "HalloumiPommes",
   "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
@@ -292,131 +421,5 @@
   "metricool_id": "486115201",
   "status": "PENDING",
   "uuid": "-7042225992602533594"
- },
- {
-  "id": "T148",
-  "rezept": "ChickenWings",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
-  "variante": "D Airfryer-Zeitraffer zuerst, Frage oben + Stimme „Chicken Wings ohne Fritteuse? / Ab in den Airfryer!“",
-  "tageszeit": "abends",
-  "video": "testreels3012/ChickenWings_D.mp4",
-  "zeit": "2026-12-30T20:51:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3012/ChickenWings_D.mp4"
-   ],
-   "mediaAltText": [
-    "Teller mit knusprigen Chicken Wings und Schnittlauch-Dip"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-30T20:51:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Chicken Wings ohne Fritteuse? Ab in den Airfryer 🍗 37O kcal pro Portion statt 62O.\n\nRezept von Fitmitkev 💪\nKnusprige Chicken Wings brauchen keine Fritteuse. Der Trick ist ein Teelöffel Backpulver in der Würzmischung: Er entzieht der Haut Feuchtigkeit, und im Airfryer wird sie so kross wie aus dem Imbiss. Zum Schluss kommt ein Hauch Honig darüber, dazu gibt es einen kühlen Schnittlauch-Dip. Das Fingerfood für den Silvesterabend, wenn es herzhaft sein soll: 37O kcal und 3O g Eiweiß pro Portion mit Dip statt 62O für frittierte Wings mit BBQ-Soße!\n\nZutaten (4 Portionen):\n• 1 kg Hähnchenflügel\n• 1 EL Öl\n• 1 EL Honig\n• 2OO g Joghurt (1,5 %)\n• 2 TL Paprikapulver (edelsüß)\n• 1 TL Knoblauchpulver\n• 1 TL Backpulver\n• ½ Bund Schnittlauch\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Hähnchenflügel trocken tupfen. Mit Öl, Paprikapulver, Knoblauchpulver, Backpulver, 1 TL Salz und Pfeffer in einer Schüssel gründlich mischen.\n2. Die Flügel nebeneinander in den Korb vom Airfryer legen und bei 19O °C 22–25 Minuten backen, nach der Hälfte der Zeit wenden. Im Ofen dauert es bei 22O °C Umluft auf dem Rost etwa 4O Minuten.\n3. Den Honig mit 1 TL Wasser verrühren, die Flügel damit bestreichen und weitere 2 Minuten backen.\n4. Den Joghurt mit Schnittlauch, Salz und Pfeffer verrühren und als Dip dazu reichen.\n\nNährwerte pro Portion: ca. 37O kcal | 3O g Eiweiß | 6 g Kohlenhydrate | 24 g Fett\n\nBleib satt! 💪\n\nWings: lieber scharf oder lieber mit Honig?\n\n#chickenwings #airfryer #silvester #fingerfood #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": "486115369",
-  "status": "PENDING",
-  "uuid": "5646197906780802270"
- },
- {
-  "id": "T149",
-  "rezept": "DattelDip",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
-  "variante": "F Schale mit fertigem Dip zuerst, Frage oben + Stimme „Der Dip für Silvester? / Datteln mit Curry!“",
-  "tageszeit": "abends",
-  "video": "testreels3012/DattelDip_F.mp4",
-  "zeit": "2026-12-30T21:40:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3012/DattelDip_F.mp4"
-   ],
-   "mediaAltText": [
-    "Schale mit Dattel-Curry-Dip, dazu Baguette und Gemüsesticks"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-30T21:40:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Der Dip für Silvester? Datteln mit Curry 😍 95 kcal pro Portion statt 19O.\n\nRezept von Fitmitkev 💪\nWer diesen Dip einmal auf einer Party probiert hat, fragt nach dem Rezept: süße Datteln, würziges Curry und ein Hauch Knoblauch in einer cremigen Basis. Er ist in fünf Minuten gerührt und schmeckt zu Baguette, Gemüse, Raclette und Fondue. Im Original stecken Schmand und Doppelrahm-Frischkäse, hier sorgen leichter Frischkäse und Joghurt für die Cremigkeit: 95 kcal und 4 g Eiweiß pro Portion statt 19O für den Dattel-Dip mit Schmand!\n\nZutaten (8 Portionen):\n• 2OO g Frischkäse light\n• 2OO g Joghurt (1,5 %)\n• 125 g Datteln (ohne Stein)\n• 2 TL Currypulver\n• 1 Knoblauchzehe\n• 1 Prise Chiliflocken\n• Salz, Pfeffer\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Datteln in sehr kleine Würfel schneiden. Den Knoblauch schälen und pressen.\n2. Frischkäse und Joghurt glatt rühren. Datteln, Knoblauch, Currypulver und Chiliflocken unterrühren.\n3. Mit Salz und Pfeffer abschmecken und mindestens 1 Stunde im Kühlschrank durchziehen lassen, dann wird der Dip fester und aromatischer.\n4. Vor dem Servieren noch einmal umrühren und mit ein paar Dattelstücken und etwas Curry bestreuen. Dazu passen Baguette und Gemüsesticks.\n\nNährwerte pro Portion: ca. 95 kcal | 4 g Eiweiß | 13 g Kohlenhydrate | 3 g Fett\n\nBleib satt! 💪\n\nDip an Silvester: eher süß oder eher scharf?\n\n#datteldip #dattelcurrydip #silvester #partydip #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": "486115488",
-  "status": "PENDING",
-  "uuid": "-9011653749512122548"
- },
- {
-  "id": "T150",
-  "rezept": "Popcorn",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst) oder F (fertiges Gericht zuerst), je fünf; fünf morgens, fünf abends. Nudelsalat, Silvester-Snacks und Klassiker",
-  "variante": "D Mais poppt im Topf zuerst, Frage oben + Stimme „Popcorn wie im Kino? / Geht im Topf!“",
-  "tageszeit": "abends",
-  "video": "testreels3012/Popcorn_D.mp4",
-  "zeit": "2026-12-30T22:40:00",
-  "info": {
-   "autoPublish": true,
-   "draft": false,
-   "hasNotReadNotes": false,
-   "firstCommentText": "",
-   "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3012/Popcorn_D.mp4"
-   ],
-   "mediaAltText": [
-    "Schüssel mit Popcorn, bestäubt mit Zimt"
-   ],
-   "providers": [
-    {
-     "network": "instagram"
-    }
-   ],
-   "publicationDate": {
-    "dateTime": "2026-12-30T22:40:00",
-    "timezone": "Europe/Berlin"
-   },
-   "shortener": false,
-   "smartLinkData": {
-    "ids": []
-   },
-   "text": "Popcorn wie im Kino? Geht im Topf 🍿 16O kcal pro Portion statt 42O.\n\nRezept von Fitmitkev 💪\nPopcorn aus dem Topf ist in fünf Minuten fertig und schmeckt besser als jede Tüte. Du brauchst nur Popcornmais, einen Löffel Öl und einen Topf mit Deckel. Sobald es nicht mehr knallt, kommt die Süße mit etwas Zimt darüber, einmal kräftig schütteln, und der Filmabend kann beginnen. Eine große Schüssel für zwei: 16O kcal und 4 g Eiweiß pro Portion statt 42O für eine kleine Tüte süßes Kino-Popcorn!\n\nZutaten (2 große Portionen):\n• 6O g Popcornmais\n• 1 EL Öl\n• 3O g Puder-Erythrit oder Puderzucker\n• 1 TL Zimt\n• 1 Prise Salz\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Das Öl in einem großen Topf mit Deckel erhitzen. Drei Maiskörner hineingeben: Sobald sie aufpoppen, ist das Öl heiß genug.\n2. Den restlichen Mais dazugeben, den Deckel auflegen und den Topf bei mittlerer Hitze immer wieder leicht rütteln.\n3. Wenn zwischen dem Knallen mehr als zwei Sekunden vergehen, den Topf vom Herd ziehen.\n4. Das heiße Popcorn sofort mit Puder-Süße, Zimt und Salz bestäuben, den Deckel auflegen und kräftig schütteln.\n\nNährwerte pro Portion: ca. 16O kcal | 4 g Eiweiß | 19 g Kohlenhydrate | 6 g Fett\nLieber mit Zucker? Dann statt Puder-Erythrit die gleiche Menge Puderzucker nehmen: ca. 22O kcal und 34 g Kohlenhydrate pro Portion.\n\nBleib satt! 💪\n\nPopcorn: süß oder salzig?\n\n#popcorn #popcornselbermachen #silvester #filmabend #fitmitkev",
-   "instagramData": {
-    "type": "TRIAL_REEL",
-    "isAiGenerated": true
-   }
-  },
-  "metricool_id": "486115611",
-  "status": "PENDING",
-  "uuid": "-3281060650713791363"
  }
 ]
