@@ -26,7 +26,7 @@ if REEL == "1":
           ("pizza", 6.35, 6.30, VOLL, 1), ("pizza", 8.95, 7.00, VOLL, 1), ("pizza", 3.45, 7.55, VOLL, 3), ("pizza", 1.12, 8.20, VOLL, 1),
           ("schoko", .75, 9.60, VOLL, 1), ("schoko", 7.38, 10.85, VOLL, 1), ("nacho", .55, 12.0, VOLL, 1), ("bauern", .10, 13.25, (.10, .17, .93, 1.0), 1),
           ("schinken", 5.62, 13.90, VOLL, 1), ("cann", 13.42, 14.70, VOLL, 1), ("ende", 2.35, 15.45, VOLL, 1)]
-    E = [("hook", 0, 1.60, 540, 330, 1.0, 0, "steht"),
+    E = [("hook_r", 0, 1.70, 540, 960, 1, 0, "reel"),
          ("b4", 1.72, 3.35, 895, 300, .72, 5, "knall"), ("n4", 2.05, 3.35, 500, 1455, .88, 0, "hoch"),
          ("b5", 3.45, 6.30, 215, 330, .8, 5, "knall"), ("n5", 4.15, 6.30, 500, 1455, .88, 0, "hoch"),
          ("b17", 6.40, 9.60, 895, 300, .72, -4, "knall"), ("n17", 7.05, 9.60, 500, 1455, .88, 0, "hoch"),
@@ -91,6 +91,7 @@ def drauf(c, i):
         al = 1
         if art == "knall": s *= [1.55, 1.28, 1.08, .95, .98, 1.0][min(n, 5)]; al = [.45, .85, 1, 1, 1, 1][min(n, 5)]
         elif art == "hoch": p = 1 - (1 - min(1, (n + 1) / 6)) ** 3; y += 60 * (1 - p); al = p
+        elif art == "reel": al = min(1, (f(e) - i) / 6)   # Text in der normalen Reel-Schrift (Bild über die volle Fläche, blendet am Ende weich aus)
         elif art == "karte": p = 1 - (1 - min(1, (n + 1) / 9)) ** 3; y -= 260 * (1 - p); al = min(1, (n + 1) / 4)
         elif art == "pop":
             s *= [.6, .85, 1.06, 1.03, 1.0][min(n, 4)]; al = min(1, (n + 1) / 3)
