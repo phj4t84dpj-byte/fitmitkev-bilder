@@ -38,21 +38,22 @@ if REEL == "1":
     GE = []   # Essensgeräusche ganz weg (Kev So 27.12., 16:50: „zu fake also zu laut“)
     MUS = "0.10"
 else:
-    NAME = "Promo-Was-koche-ich-heute"; ENDE = 28.0
-    SZ = [("frau", .17, 0, VOLL, 1), ("frau", 4.00, 3.65, VOLL, 1), ("frau", 7.95, 6.95, (.24, .0, .98, .74), 1), ("tablet", 0, 9.55, VOLL, 1),
-          ("promo", .30, 11.70, VOLL, 1), ("haelften", .75, 14.25, VOLL, 1), ("burger2", 10.9, 15.75, VOLL, 1), ("promo", 3.95, 16.55, VOLL, 1), ("promo", 5.80, 17.95, (.06, .14, .86, .94), 1),
-          ("frau", 10.95, 19.15, VOLL, 1), ("frau", 14.85, 21.65, VOLL, 1), ("frau", 16.72, 22.70, VOLL, 1), ("promo", 10.66, 23.85, VOLL, 1)]
-    E = [("f1", 0, 3.65, 540, 1330, 1.0, 0, "steht"), ("f2", 3.75, 5.20, 540, 200, .84, 0, "steht"), ("f3", 5.20, 6.95, 540, 257, .84, 0, "steht"),
-         ("f4", 7.15, 9.55, 500, 1455, .88, 0, "hoch"),
-         ("b5", 11.85, 14.25, 250, 430, 1.0, 5, "knall"), ("n5", 12.5, 14.25, 500, 1455, .88, 0, "hoch"),
-         ("b13", 14.35, 16.55, 250, 400, .9, 5, "knall"), ("n13", 14.85, 16.55, 500, 1455, .88, 0, "hoch"),
-         ("n14", 16.75, 19.15, 500, 1455, .88, 0, "hoch"), ("b14", 17.95, 19.15, 822, 430, 1.0, -4, "knall"),
-         ("f5", 19.40, 21.65, 400, 1165, .85, 0, "hoch"),
-         ("f6", 21.80, 23.85, 500, 1455, .82, 0, "hoch"),
-         ("karte", 23.95, 99, 540, 545, .9, 0, "karte"), ("knopf", 25.60, 99, 540, 1490, .82, 0, "pop")]
-    ST = [(0, 3.30, .12), (3.42, 4.71, 3.72), (4.73, 5.97, 5.18), (6.06, 7.34, 6.50), (7.44, 8.66, 7.88), (8.77, 11.06, 9.58), (11.15, 12.94, 11.90),
-          (13.03, 14.66, 14.35), (14.84, 16.50, 16.62), (16.61, 18.40, 19.25), (18.55, 21.04, 21.45), (21.24, 24.57, 24.05)]   # eigene Aufnahme für Reel 2, von Anfang an gesprochen
-    GE = [("frau", .17, 3.80, 0, 1.3), ("frau", 4.00, 7.25, 3.65, 1.0), ("frau", 14.85, 15.88, 21.65, 1.6)]
+    # Fassung 4 (Kev So 27.12., 17:06: „ja auch umbauen und alles starre raus“): neue Essens-Szenen, kein Burger, Ende ohne Datum, keine Geräusche, Text in der normalen Reel-Schrift, Kühlschrank und Salat mit Bildwechsel
+    NAME = "Promo-Was-koche-ich-heute"; ENDE = 24.6
+    SZ = [("frau", .17, 0, VOLL, 1), ("frau", 1.92, 1.75, (.10, .06, .90, .86), 1), ("frau", 4.55, 3.45, VOLL, 1), ("frau", 5.90, 4.80, (.10, 0, .90, .80), 1),
+          ("frau", 7.95, 6.10, (.24, .0, .98, .74), 1), ("tablet", 0, 8.65, VOLL, 1),
+          ("cann", .72, 10.80, VOLL, 1), ("curry", .06, 12.55, VOLL, 1), ("curry", 13.0, 13.65, VOLL, 1), ("schoko", .75, 14.50, VOLL, 1), ("schoko", 7.38, 15.35, VOLL, 1),
+          ("frau", 10.95, 16.45, VOLL, 1), ("frau", 14.85, 18.35, VOLL, 1), ("frau", 16.72, 19.40, VOLL, 1), ("ende", 2.35, 20.70, VOLL, 1)]
+    E = [("f1_r", 0, 3.45, 540, 1938, 1, 0, "reel"), ("f2_r", 3.50, 4.80, 540, 870, 1, 0, "steht"), ("f3_r", 4.80, 6.10, 540, 870, 1, 0, "reel"),
+         ("f4", 6.30, 8.65, 500, 1455, .88, 0, "hoch"),
+         ("b4", 10.95, 12.55, 895, 300, .72, 5, "knall"), ("n4", 11.40, 12.55, 500, 1455, .88, 0, "hoch"),
+         ("b5", 12.65, 14.50, 215, 330, .8, 5, "knall"), ("n5", 13.05, 14.50, 500, 1455, .88, 0, "hoch"),
+         ("n14", 14.65, 16.45, 500, 1455, .88, 0, "hoch"), ("b14", 15.40, 16.45, 215, 300, .72, -4, "knall"),
+         ("f5", 16.65, 18.35, 400, 1165, .85, 0, "hoch"), ("f6", 18.50, 20.70, 500, 1455, .82, 0, "hoch"),
+         ("karte2", 20.76, 99, 540, 545, .9, 0, "karte"), ("knopf", 22.75, 99, 540, 1490, .82, 0, "pop")]
+    ST = [(0, 3.30, .10), (3.52, 4.72, 3.52), (4.76, 5.92, 4.78), (6.20, 7.34, 6.18), (7.58, 8.68, 7.42), (8.86, 11.08, 8.70), (11.32, 12.82, 10.98), (13.02, 14.55, 12.62),
+          (14.80, 16.42, 14.50), (16.68, 18.38, 16.50), (18.55, 20.85, 18.40), (21.14, 24.31, 20.80)]
+    GE = []
     MUS = "0.10"
 FB = os.environ.get("FB") == "1"   # Facebook: Schlusskarte ohne „Start: 4. Januar“ (karte_fb.png), Knopf „Link im 1. Kommentar“ (knopf_fb.png), Schlusssatz aus env STIMME2
 if FB:   # env ALT = Sekunde in der alten Aufnahme, an der „Am 4. Januar …“ beginnt (Reel 1) · NEU = "von,bis" des neuen Schlusssatzes in STIMME2 · EIN = Anfang im Reel · ENDE = neue Länge · LANG = Tempo der letzten Szene
