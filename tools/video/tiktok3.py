@@ -12,7 +12,7 @@ import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont
 FF = imageio_ffmpeg.get_ffmpeg_exe(); DRY = bool(os.environ.get("DRY")); REPO = "kevrsztorm/fitmitkev-bilder"; W, H, FPS = 1080, 1920, 24
 MUSIK = os.environ.get("MUSIK", "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/fmkreels/Mutzen_musik.mp4")
-KMIN = float(os.environ.get("KARTE_MIN", "5.0")); LANG = float(os.environ.get("ZIEL_LAENGE", "62.0")); BAND = float(os.environ.get("BAND_SEK", "3.0")); PEGEL = float(os.environ.get("KARTEN_PEGEL", "0.16"))
+KMIN = float(os.environ.get("KARTE_MIN", "5.0")); LANG = float(os.environ.get("ZIEL_LAENGE", "62.0")); BAND = float(os.environ.get("BAND_SEK", "3.0")); PEGEL = float(os.environ.get("KARTEN_PEGEL", "0.32"))
 api = None
 if not DRY:
     from huggingface_hub import HfApi
@@ -39,7 +39,7 @@ def dauer(p, spur=None):
     e = subprocess.run([FF, "-i", p], capture_output=True, text=True).stderr
     h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", e).groups(); return int(h) * 3600 + int(m) * 60 + float(s)
 AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
-lade(MUSIK, "m.audio")
+lade(MUSIK, "m.audio"); LM = dauer("m.audio")
 for j in json.loads(os.environ["JOBS"]):
     n = j["name"]; T = j["teile"]; laengen = []
     for i, t in enumerate(T): lade(t["video"], f"v{i}.mp4"); lade(t["band"], f"b{i}.png"); lade(t["karte"], f"k{i}.png"); laengen.append(dauer(f"v{i}.mp4"))
@@ -57,9 +57,11 @@ for j in json.loads(os.environ["JOBS"]):
            f"[0:v]scale={W * 3}:{H * 3}:flags=lanczos,zoompan=z='1+0.03*on/{NK}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1[g];[1:v]scale={W}:{H}:flags=lanczos,format=rgba,fade=t=in:st=0:d=0.3:alpha=1[k];[g][k]overlay=0:0:format=auto,format=yuv420p,trim=end_frame={NK},setpts=PTS-STARTPTS[v]",
            "-map", "[v]", "-frames:v", str(NK), "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "15", f"p{i}b.mp4")
         # 3. Ton: Reel unverändert, unter der Karte leise Musik (weicher Ein- und Ausstieg)
-        ff("-i", f"v{i}.mp4", "-ss", f"{6 + 9 * i}", "-i", "m.audio", "-filter_complex",
+        ff("-i", f"v{i}.mp4", "-stream_loop", "-1", "-ss", f"{(1.0 + 2.5 * i) % max(0.5, LM - K):.2f}", "-i", "m.audio", "-filter_complex",
            f"[0:a]{AF},atrim=0:{dv:.4f},asetpts=N/SR/TB,apad,atrim=0:{dv:.4f}[a];[1:a]{AF},atrim=0:{K:.4f},asetpts=N/SR/TB,volume={PEGEL},afade=t=in:d=0.5,afade=t=out:st={K - 0.6:.3f}:d=0.6,apad,atrim=0:{K:.4f}[m];[a][m]concat=n=2:v=0:a=1[o]",
            "-map", "[o]", "-ar", "44100", "-ac", "2", f"t{i}.wav")
+        lv = subprocess.run([FF, "-ss", f"{dv + 1:.2f}", "-t", f"{K - 2:.2f}", "-i", f"t{i}.wav", "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+        lv = float(re.search(r"mean_volume: (-?[\d.]+) dB", lv).group(1)); print(f"  Karte {i + 1}: Musik {lv} dB", flush=True); assert lv > -45, "unter der Karte ist es still"
     N = len(T); ein = []; kette = ""
     for i in range(N): ein += ["-i", f"p{i}a.mp4", "-i", f"p{i}b.mp4", "-i", f"t{i}.wav"]
     for i in range(N): kette += f"[{3 * i}:v][{3 * i + 1}:v]concat=n=2:v=1:a=0[v{i}];"
