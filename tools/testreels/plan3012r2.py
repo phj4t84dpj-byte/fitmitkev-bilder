@@ -7,7 +7,8 @@
 import json, os
 HF = "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/"
 HIER = os.path.dirname(os.path.abspath(__file__))
-def s(a, b, bis=None, halt="ganz", crop=None, d=None):
+# halt="anfang": jede Szene läuft in Originalgeschwindigkeit (mit „ganz“ fielen bei der Kamerafahrt am Schluss einzelne Bilder weg, das ruckelte bei 17,38 und 18,29 s).
+def s(a, b, bis=None, halt="anfang", crop=None, d=None):
     p = {"q": [round(a, 3), round(b, 3)]}
     for k, v in (("bis", bis), ("d", d), ("halt", halt), ("crop", crop)):
         if v is not None: p[k] = v
