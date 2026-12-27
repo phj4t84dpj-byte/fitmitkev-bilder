@@ -9,6 +9,8 @@ import n36_data as _N; KEYS=[r['key'] for r in _N.R]
 T={k:dict(s=(0.86 if k.startswith('HH') else 1.0)) for k in KEYS}   # HH: Gericht rechts, links Platz für die Kacheln
 
 
+T['HHGefuelltePaprika']=dict(s=0.74,refw=190,soft=False)   # Gerät ganz unter der Schrift, Tisch links gespiegelt statt Streifen
+T['HHMarmorkuchen']=dict(s=0.78,dy=20,refw=190,soft=False)
 # T.update({'HH…':dict(s=0.8,pad='ref')})   # Lichterkette am linken Rand gespiegelt statt als Streifen verlängert
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
