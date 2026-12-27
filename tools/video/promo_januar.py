@@ -45,9 +45,10 @@ else:
          ("f5", 19.40, 21.65, 400, 1165, .85, 0, "hoch"),
          ("f6", 21.80, 23.85, 500, 1455, .82, 0, "hoch"),
          ("karte", 23.95, 99, 540, 545, .9, 0, "karte"), ("knopf", 25.60, 99, 540, 1490, .82, 0, "pop")]
-    ST = [(11.20, 13.11, 9.65), (5.97, 8.42, 11.85), (1.93, 3.14, 14.40), (8.45, 11.12, 16.60), (13.12, 14.82, 19.45), (14.85, 18.40, 24.05)]
-    GE = [("frau", .17, 3.80, 0, 3.2), ("frau", 4.00, 7.25, 3.65, 2.4), ("frau", 14.85, 15.88, 21.65, 3.5)]
-    MUS = "if(lt(t,9.4),0.24,if(between(t,21.3,23.9),0.24,0.10))"
+    ST = [(0, 3.30, .12), (3.42, 4.71, 3.72), (4.73, 5.97, 5.18), (6.06, 7.34, 6.50), (7.44, 8.66, 7.88), (8.77, 11.06, 9.58), (11.15, 12.94, 11.90),
+          (13.03, 14.66, 14.35), (14.84, 16.50, 16.62), (16.61, 18.40, 19.25), (18.55, 21.04, 21.45), (21.24, 24.57, 24.05)]   # eigene Aufnahme für Reel 2, von Anfang an gesprochen
+    GE = [("frau", .17, 3.80, 0, 1.3), ("frau", 4.00, 7.25, 3.65, 1.0), ("frau", 14.85, 15.88, 21.65, 1.6)]
+    MUS = "0.10"
 N = f(ENDE)
 PUTZEN = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
 _UUID = bytes.fromhex("BE7ACFCB97A942E89C71999491E3AFAC")   # KI-Kennzeichnung wie in tools/video/ki_markieren.py
