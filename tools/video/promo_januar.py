@@ -13,25 +13,30 @@ W, H, F = 1080, 1920, 24; f = lambda t: round(t * F)
 REEL = os.environ.get("REEL", "1")   # 1 = „Das ist kein Ausrutscher“ (Fassung 3, Anfang nach dem Muster der viralen Reels) · 2 = „Was koche ich heute nur?“ (Frau, 28 s)
 Q = {"burger": "reels3012/roh/BurgerNeu1.mp4", "burger2": "reels3012/roh/BurgerNeu2.mp4", "haelften": "promo_januar/roh/BurgerHaelften.mp4", "frau": "promo_januar/roh/FrauPlan.mp4", "tablet": "repo:buchkarten/promo/tablet.mp4",
      "nudel1": "reel_nudel/roh/NudelNeu1.mp4", "nudel2": "reel_nudel/roh/NudelNeu2.mp4", "promo": "promo_januar/roh/PromoEssen.mp4",
+     **{k: f"promo_januar/roh4/{v}.mp4" for k, v in {"cann": "Cannelloni_1", "curry": "Currywurst_1", "pizza": "PizzaNudel_1", "nacho": "Nachos_2", "schoko": "Schokokuchen_1", "ende": "Ende_2"}.items()},   # neu gedreht So 27.12., 16:32
      "bauern": "testreels3012/roh/Bauernfruehstueck.mp4", "schinken": "testreels3112/roh/Schinkennudeln.mp4"}
 VOLL = (0, 0, 1, 1)
 # Szene: Quelle, Start in der Quelle, Anfang im Reel, Ausschnitt (x0, y0, x1, y1), Tempo · Einblendung: Bild, Start, Ende, Mitte x, Mitte y, Größe, Drehung, Art
 # Stimme: (von, bis) in der geputzten Aufnahme, Anfang im Reel · Geräusche: (Quelle, von, bis, Anfang im Reel, Pegel)
 if REEL == "1":
     NAME = "Promo-Satt-durch-den-Januar"; ENDE = 19.0
-    SZ = [("haelften", .62, 0, VOLL, 1), ("burger", 12.10, 1.62, VOLL, 1), ("burger2", 10.90, 2.44, VOLL, 1),
-          ("nudel1", 9.20, 3.24, VOLL, 1), ("nudel1", 12.30, 3.78, VOLL, 1), ("nudel2", .30, 4.28, VOLL, 5), ("nudel1", 1.45, 4.96, (.13, .0, 1.0, .87), 1),
-          ("promo", .30, 5.97, VOLL, 1), ("promo", 3.95, 8.52, VOLL, 1), ("promo", 5.80, 9.84, (.06, .14, .86, .94), 1), ("promo", 7.80, 11.04, VOLL, 1),
-          ("bauern", .10, 12.10, (.10, .17, .93, 1.0), 1), ("schinken", 5.62, 12.97, VOLL, 1), ("schinken", 9.90, 13.85, VOLL, 1), ("promo", 10.66, 14.74, VOLL, 1)]
-    E = [("hook", 0, 1.62, 540, 365, 1.0, 0, "steht"),
-         ("b13", 1.80, 3.24, 250, 430, 1.0, 5, "knall"), ("n13", 2.30, 3.24, 500, 1455, .88, 0, "hoch"),
-         ("b17", 3.32, 5.97, 880, 345, .85, -4, "knall"), ("n17", 4.10, 5.97, 500, 1455, .88, 0, "hoch"),
-         ("b5", 6.05, 8.52, 250, 430, 1.0, 5, "knall"), ("n5", 6.85, 8.52, 500, 1455, .88, 0, "hoch"),
-         ("n14", 8.72, 11.04, 500, 1455, .88, 0, "hoch"), ("b14", 9.84, 11.04, 822, 430, 1.0, -4, "knall"),
-         ("b16", 11.04, 12.10, 250, 430, 1.0, 5, "knall"), ("b12", 12.10, 12.97, 822, 430, 1.0, -4, "knall"), ("b24", 12.97, 14.74, 822, 430, 1.0, 4, "knall"),
-         ("u1", 11.10, 12.97, 500, 1455, .88, 0, "hoch"), ("u2", 13.0, 14.74, 500, 1455, .88, 0, "hoch"),
-         ("karte", 14.80, 99, 540, 545, .9, 0, "karte"), ("knopf", 16.45, 99, 540, 1490, .82, 0, "pop")]
-    ST = [(0, 30, .10)]; GE = []; MUS = "0.10"
+    # Fassung 4 (Kev 16:29/16:30: starre Stellen neu, Burger raus, „so lecker wie vom Buch + wie unsere viralen reels“): jede Szene hat eine Handlung
+    ENDE = 19.8
+    SZ = [("cann", .72, 0, VOLL, 1), ("cann", 3.95, 2.60, VOLL, 2.2), ("curry", 3.68, 3.35, VOLL, 1), ("curry", .06, 4.00, VOLL, 1), ("curry", 13.0, 5.35, VOLL, 1),
+          ("pizza", 6.35, 6.30, VOLL, 1), ("pizza", 8.95, 7.00, VOLL, 1), ("pizza", 3.45, 7.55, VOLL, 3), ("pizza", 1.12, 8.20, VOLL, 1),
+          ("schoko", .75, 9.60, VOLL, 1), ("schoko", 7.38, 10.85, VOLL, 1), ("nacho", .55, 12.0, VOLL, 1), ("bauern", .10, 13.25, (.10, .17, .93, 1.0), 1),
+          ("schinken", 5.62, 13.90, VOLL, 1), ("cann", 13.42, 14.70, VOLL, 1), ("ende", 2.35, 15.45, VOLL, 1)]
+    E = [("hook", 0, 1.60, 540, 330, 1.0, 0, "steht"),
+         ("b4", 1.72, 3.35, 895, 300, .72, 5, "knall"), ("n4", 2.05, 3.35, 500, 1455, .88, 0, "hoch"),
+         ("b5", 3.45, 6.30, 215, 330, .8, 5, "knall"), ("n5", 4.15, 6.30, 500, 1455, .88, 0, "hoch"),
+         ("b17", 6.40, 9.60, 895, 300, .72, -4, "knall"), ("n17", 7.05, 9.60, 500, 1455, .88, 0, "hoch"),
+         ("n14", 9.75, 12.0, 500, 1455, .88, 0, "hoch"), ("b14", 10.95, 12.0, 215, 300, .72, -4, "knall"),
+         ("b16", 12.08, 13.25, 215, 300, .72, 5, "knall"), ("b12", 13.25, 13.90, 870, 330, .8, -4, "knall"), ("b24", 13.90, 14.70, 870, 330, .8, 4, "knall"),
+         ("u1", 12.10, 13.90, 500, 1455, .88, 0, "hoch"), ("u2", 13.95, 15.45, 500, 1455, .88, 0, "hoch"),
+         ("karte", 15.51, 99, 540, 545, .9, 0, "karte"), ("knopf", 17.25, 99, 540, 1490, .82, 0, "pop")]
+    ST = [(0, 1.48, .10), (1.62, 2.72, 1.74), (3.04, 5.50, 3.45), (5.66, 8.20, 6.38), (8.36, 10.62, 9.68), (10.84, 12.60, 12.05), (12.66, 14.20, 13.92), (14.40, 17.76, 15.58)]
+    GE = [("cann", .72, 3.30, 0, 2.2), ("curry", 3.68, 4.30, 3.35, 2.2), ("curry", .06, 1.40, 4.0, 2.2), ("pizza", 6.35, 7.0, 6.30, 2.6), ("pizza", 1.12, 2.5, 8.2, 2.6), ("schoko", .75, 2.0, 9.6, 3), ("nacho", .55, 1.8, 12.0, 2)]
+    MUS = "0.10"
 else:
     NAME = "Promo-Was-koche-ich-heute"; ENDE = 28.0
     SZ = [("frau", .17, 0, VOLL, 1), ("frau", 4.00, 3.65, VOLL, 1), ("frau", 7.95, 6.95, (.24, .0, .98, .74), 1), ("tablet", 0, 9.55, VOLL, 1),
