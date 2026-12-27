@@ -388,22 +388,22 @@
  },
  {
   "id": "T180",
-  "rezept": "Wackelpudding",
-  "test": "Jedes Gericht nur einmal. Anfang D (Handlung/Hitze zuerst, 5×) oder F (fertiges Gericht zuerst, 5×). Zwei Reste-Fragen, zwei „ohne Fritteuse“, ein Neustart-Gericht, Würstchen im Schlafrock, „Klassiker in leicht“ 9 und 10 von 10, zwei süße",
-  "variante": "F Wackelpudding in Vanillesoße zuerst, zwei Zeilen oben + Stimme „Wackelpudding wie früher? / Nur in leicht!“",
-  "tageszeit": "abends",
-  "video": "testreels0201/Wackelpudding_F.mp4",
-  "zeit": "2027-01-02T22:40:00",
+  "rezept": "KaesespaetzleWaffeln",
+  "test": "Neues Gericht statt Wackelpudding (Kev So 27.12.2026: „gern da ein komplett neues“, „Spätzle zuerst“; Ja zum Einplanen 11:43). Jedes Gericht nur einmal.",
+  "variante": "D Waffeleisen geht auf, zwei Zeilen oben + Stimme „Käsespätzle übrig? / Ab ins Waffeleisen!“",
+  "tageszeit": "mittags",
+  "video": "testreels0201/KaesespaetzleWaffeln_D.mp4",
+  "zeit": "2027-01-02T15:00:00",
   "info": {
    "autoPublish": true,
    "draft": false,
    "hasNotReadNotes": false,
    "firstCommentText": "",
    "media": [
-    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0201/Wackelpudding_F.mp4"
+    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0201/KaesespaetzleWaffeln_D.mp4"
    ],
    "mediaAltText": [
-    "Dessertteller mit grünem Wackelpudding in Vanillesoße"
+    "Zwei knusprige Käsespätzle-Waffeln mit Röstzwiebeln und Schnittlauch auf einem Teller"
    ],
    "providers": [
     {
@@ -411,20 +411,21 @@
     }
    ],
    "publicationDate": {
-    "dateTime": "2027-01-02T22:40:00",
+    "dateTime": "2027-01-02T15:00:00",
     "timezone": "Europe/Berlin"
    },
    "shortener": false,
    "smartLinkData": {
     "ids": []
    },
-   "text": "Wackelpudding mit Vanillesoße wie früher, nur in leicht 💚 6O kcal pro Portion statt 2OO.\n\nRezept von Fitmitkev 💪\nGrüner Wackelpudding mit Vanillesoße: Den gab es früher zum Nachtisch, und alle haben erst einmal am Teller gewackelt. In leicht wird die Götterspeise selbst gesüßt, und die Vanillesoße ist aus Milch und Puddingpulver statt aus Sahne. Gestürzt auf den Teller, Soße darüber, fertig: 6O kcal pro Portion statt 2OO!\n\nZutaten (4 Portionen):\n• 1 Beutel Götterspeise Waldmeister (Pulver zum Selbersüßen, für 5OO ml)\n• 45 g Erythrit oder 35 g Zucker\n• 3OO ml Milch (1,5 %)\n• ½ Päckchen Vanillepudding-Pulver\n• 5OO ml Wasser\n• 1 TL Vanilleextrakt\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Das Götterspeise-Pulver mit zwei Dritteln der Süße mischen, mit 5OO ml Wasser nach Packungsangabe anrühren und erhitzen, aber nicht kochen.\n2. In 4 kalt ausgespülte Förmchen füllen und mindestens 4 Stunden kalt stellen, bis die Götterspeise fest ist.\n3. Für die Soße 25O ml Milch aufkochen. Das Puddingpulver mit der restlichen Süße und 5O ml kalter Milch glatt rühren, in die heiße Milch rühren und 1 Minute köcheln lassen. Vanille einrühren und abkühlen lassen, dabei ab und zu rühren.\n4. Die Förmchen kurz in heißes Wasser tauchen, auf Teller stürzen und die Vanillesoße darübergießen.\n\nNährwerte pro Portion: ca. 6O kcal | 5 g Eiweiß | 8 g Kohlenhydrate | 1 g Fett\nLieber mit Zucker? Dann überall drei Viertel der Erythrit-Menge nehmen (insgesamt 35 g): ca. 95 kcal und 16 g Kohlenhydrate pro Portion.\n\nBleib satt! 💪\n\nWackelpudding: Waldmeister oder Kirsche?\n\n#wackelpudding #götterspeise #vanillesoße #kindheit #fitmitkev",
+   "text": "Käsespätzle übrig? Ab ins Waffeleisen 🧇 29O kcal pro Waffel statt 46O.\n\nRezept von Fitmitkev 💪\nKäsespätzle vom Vortag werden in der Pfanne schnell trocken. Im Waffeleisen passiert das Gegenteil: Außen werden die Spätzle rundherum knusprig, innen schmilzt der Käse und zieht Fäden. Zwei Eier halten alles zusammen, obendrauf kommen selbst gebratene Röstzwiebeln: 29O kcal und 18 g Eiweiß pro Waffel statt 46O mit Butter, Bergkäse und fertigen Röstzwiebeln!\n\nZutaten (4 Waffeln):\n• 4OO g gekochte Spätzle (Reste oder Kühlregal)\n• 2 Stück Eier\n• 1OO g geriebener Käse light\n• 1 Stück Zwiebel\n• 1 TL Öl\n• 2 EL Schnittlauch (in Röllchen)\n• Salz, Pfeffer, Muskat\n\n📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\nSo geht's:\n1. Die Zwiebel in feine Ringe schneiden und in der Hälfte vom Öl bei mittlerer Hitze goldbraun braten.\n2. Die Eier mit Salz, Pfeffer und Muskat verquirlen. Spätzle und Käse dazugeben und alles gut vermengen.\n3. Das Waffeleisen vorheizen und dünn mit dem restlichen Öl einfetten. Ein Viertel der Masse hineingeben, den Deckel fest zudrücken und 5–6 Minuten backen, bis die Waffel goldbraun und knusprig ist. So alle 4 Waffeln backen.\n4. Mit Röstzwiebeln und Schnittlauch bestreuen. Dazu passt ein grüner Salat.\n\nSind deine Käsespätzle schon fertig mit Käse? Dann reichen 5O g Käse extra.\n\nNährwerte pro Waffel: ca. 29O kcal | 18 g Eiweiß | 32 g Kohlenhydrate | 1O g Fett\n\nBleib satt! 💪\n\nKäsespätzle: mit Röstzwiebeln oder ohne?\n\n#käsespätzle #waffeleisen #resteessen #spätzle #fitmitkev",
    "instagramData": {
     "type": "TRIAL_REEL",
     "isAiGenerated": true
    }
   },
-  "metricool_id": null,
-  "status": "entfällt, dafür kommt ein neues Gericht (So 27.12.2026)"
+  "metricool_id": 488005687,
+  "status": "PENDING",
+  "uuid": "-4473590719639106428"
  }
 ]
