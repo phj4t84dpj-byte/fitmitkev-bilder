@@ -401,7 +401,7 @@
   ]
  },
  "ohnefritteuse1": {
-  "thema": "3 Snacks ohne Fritteuse",
+  "thema": "4 Snacks ohne Fritteuse",
   "rezepte": [
    {
     "key": "MozzarellaSticks",
@@ -466,11 +466,32 @@
      "!1 Knoblauchzehe, Pfeffer",
      "!dazu: süß-saure Chilisoße"
     ]
+   },
+   {
+    "key": "Churros",
+    "titel": "CHURROS",
+    "kcal": 80,
+    "vs": 140,
+    "portion": "Pro Stück",
+    "eiweiss": 2,
+    "menge": "16 Stück",
+    "video": "testreels0201/Churros_D.mp4",
+    "zutaten": [
+     "250 ml Wasser",
+     "40 g Butter",
+     "150 g Dinkelmehl",
+     "2 Eier",
+     "50 g Zartbitterschokolade",
+     "75 ml Milch (1,5 %)",
+     "2 TL Zimt",
+     "1 Prise Salz",
+     "!45 g Erythrit oder 35 g Zucker"
+    ]
    }
   ]
  },
  "klassiker1": {
-  "thema": "3 Klassiker in einem Video",
+  "thema": "4 Klassiker in einem Video",
   "rezepte": [
    {
     "key": "Gefluegelsalat",
@@ -532,11 +553,32 @@
      "4 EL Saure Sahne",
      "!1 TL Öl, Knoblauch, Paprikapulver, Majoran"
     ]
+   },
+   {
+    "key": "Schinkennudeln",
+    "titel": "SCHINKENNUDELN",
+    "kcal": 475,
+    "vs": 700,
+    "portion": "Pro Portion",
+    "eiweiss": 32,
+    "menge": "3 Portionen",
+    "video": "testreels3112/Schinkennudeln_D.mp4",
+    "zutaten": [
+     "210 g Nudeln",
+     "200 g Kochschinken",
+     "4 Eier",
+     "1 Zwiebel",
+     "50 ml Milch (1,5 %)",
+     "1 TL Öl",
+     "2 EL Schnittlauch",
+     "1 TL Paprikapulver",
+     "!Salz, Pfeffer, Muskat"
+    ]
    }
   ]
  },
  "dessert1": {
-  "thema": "3 Desserts in leicht",
+  "thema": "4 Desserts in leicht",
   "rezepte": [
    {
     "key": "SchokoMousse",
@@ -590,33 +632,33 @@
      "!60 g Erythrit oder 45 g Zucker",
      "!1 TL Vanilleextrakt"
     ]
+   },
+   {
+    "key": "TassenKuchen",
+    "titel": "TASSENKUCHEN",
+    "kcal": 335,
+    "vs": 560,
+    "portion": "Pro Tasse",
+    "eiweiss": 20,
+    "menge": "1 große Tasse",
+    "video": "testreels2612/TassenKuchen_D.mp4",
+    "zutaten": [
+     "25 g Dinkelmehl",
+     "10 g Backkakao",
+     "1 Ei",
+     "50 g Skyr",
+     "15 g Zartbitterschokolade",
+     "½ TL Backpulver",
+     "2 EL Milch",
+     "etwas Puder-Erythrit",
+     "!15 g Erythrit oder 10 g Zucker"
+    ]
    }
   ]
  },
  "klassiker2": {
-  "thema": "3 Klassiker in einem Video",
+  "thema": "4 Klassiker in einem Video",
   "rezepte": [
-   {
-    "key": "Schinkennudeln",
-    "titel": "SCHINKENNUDELN",
-    "kcal": 475,
-    "vs": 700,
-    "portion": "Pro Portion",
-    "eiweiss": 32,
-    "menge": "3 Portionen",
-    "video": "testreels3112/Schinkennudeln_D.mp4",
-    "zutaten": [
-     "210 g Nudeln",
-     "200 g Kochschinken",
-     "4 Eier",
-     "1 Zwiebel",
-     "50 ml Milch (1,5 %)",
-     "1 TL Öl",
-     "2 EL Schnittlauch",
-     "1 TL Paprikapulver",
-     "!Salz, Pfeffer, Muskat"
-    ]
-   },
    {
     "key": "FalscherHase",
     "titel": "FALSCHER HASE",
@@ -658,11 +700,49 @@
      "!40 g Zartbitterschokolade",
      "!40 g Puder-Erythrit für den hellen Guss"
     ]
+   },
+   {
+    "key": "Reisfleisch",
+    "titel": "REISFLEISCH",
+    "kcal": 370,
+    "vs": 560,
+    "portion": "Pro Portion",
+    "eiweiss": 27,
+    "menge": "4 Portionen",
+    "video": "testreels0101/Reisfleisch_F.mp4",
+    "zutaten": [
+     "200 g Reis",
+     "2 Paprika, 1 Zwiebel",
+     "400 g stückige Tomaten",
+     "500 ml Gemüsebrühe",
+     "2 EL Ajvar",
+     "2 EL Tomatenmark",
+     "!400 g Schweinefilet oder Putenbrust",
+     "!1 TL Öl, Knoblauch, 2 TL Paprikapulver, Petersilie"
+    ]
+   },
+   {
+    "key": "MaultaschenPfanne",
+    "titel": "MAULTASCHEN MIT EI",
+    "kcal": 440,
+    "vs": 640,
+    "portion": "Pro Portion",
+    "eiweiss": 22,
+    "menge": "2 Portionen",
+    "video": "testreels0101/MaultaschenPfanne_F.mp4",
+    "zutaten": [
+     "300 g Maultaschen",
+     "2 Eier",
+     "2 Zwiebeln",
+     "1 TL Öl",
+     "2 EL Schnittlauch",
+     "Salz, Pfeffer, Muskat"
+    ]
    }
   ]
  },
  "kartoffel1": {
-  "thema": "3-mal Kartoffeln aus dem Ofen",
+  "thema": "4-mal Kartoffeln aus dem Ofen",
   "rezepte": [
    {
     "key": "DoenerBlech",
@@ -724,50 +804,32 @@
      "1 TL Gemüsebrühe",
      "Muskat, Salz, Pfeffer"
     ]
+   },
+   {
+    "key": "KartoffelsalatAuflauf",
+    "titel": "KARTOFFEL-AUFLAUF",
+    "kcal": 445,
+    "vs": 780,
+    "portion": "Pro Portion",
+    "eiweiss": 32,
+    "menge": "4 Portionen",
+    "video": "testreels2612/KartoffelsalatAuflauf_A.mp4",
+    "zutaten": [
+     "4 Geflügelwürstchen",
+     "4 Eier",
+     "150 g Skyr",
+     "100 g Reibekäse light",
+     "½ Bund Schnittlauch",
+     "1 TL Paprikapulver",
+     "!800 g übriger Kartoffelsalat (ohne Mayo)",
+     "!Salz, Pfeffer"
+    ]
    }
   ]
  },
  "klassiker3": {
   "thema": "4 Klassiker in einem Video",
   "rezepte": [
-   {
-    "key": "Reisfleisch",
-    "titel": "REISFLEISCH",
-    "kcal": 370,
-    "vs": 560,
-    "portion": "Pro Portion",
-    "eiweiss": 27,
-    "menge": "4 Portionen",
-    "video": "testreels0101/Reisfleisch_F.mp4",
-    "zutaten": [
-     "200 g Reis",
-     "2 Paprika, 1 Zwiebel",
-     "400 g stückige Tomaten",
-     "500 ml Gemüsebrühe",
-     "2 EL Ajvar",
-     "2 EL Tomatenmark",
-     "!400 g Schweinefilet oder Putenbrust",
-     "!1 TL Öl, Knoblauch, 2 TL Paprikapulver, Petersilie"
-    ]
-   },
-   {
-    "key": "MaultaschenPfanne",
-    "titel": "MAULTASCHEN MIT EI",
-    "kcal": 440,
-    "vs": 640,
-    "portion": "Pro Portion",
-    "eiweiss": 22,
-    "menge": "2 Portionen",
-    "video": "testreels0101/MaultaschenPfanne_F.mp4",
-    "zutaten": [
-     "300 g Maultaschen",
-     "2 Eier",
-     "2 Zwiebeln",
-     "1 TL Öl",
-     "2 EL Schnittlauch",
-     "Salz, Pfeffer, Muskat"
-    ]
-   },
    {
     "key": "JagdwurstNudeln",
     "titel": "JAGDWURST-NUDELN",
@@ -808,11 +870,53 @@
      "1 Knoblauchzehe",
      "Muskat, Salz, Pfeffer"
     ]
+   },
+   {
+    "key": "Senfeier",
+    "titel": "SENFEIER",
+    "kcal": 425,
+    "vs": 600,
+    "portion": "Pro Portion",
+    "eiweiss": 23,
+    "menge": "4 Portionen",
+    "video": "testreels2812/Senfeier_F.mp4",
+    "zutaten": [
+     "8 Eier",
+     "800 g Kartoffeln",
+     "15 g Butter",
+     "25 g Dinkelmehl",
+     "300 ml Milch (1,5 %)",
+     "200 ml Gemüsebrühe",
+     "3 EL Senf",
+     "½ Bund Schnittlauch",
+     "!1 TL Zitronensaft, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "WuerstchenSchlafrock",
+    "titel": "WÜRSTCHEN IM TEIG",
+    "kcal": 220,
+    "vs": 300,
+    "portion": "Pro Stück",
+    "eiweiss": 12,
+    "menge": "8 Stück",
+    "video": "testreels0201/WuerstchenSchlafrock_F.mp4",
+    "zutaten": [
+     "8 Geflügel-Wiener",
+     "200 g Dinkelmehl",
+     "150 g Magerquark",
+     "2 EL Öl",
+     "3 EL Milch",
+     "2 TL Backpulver",
+     "1 TL Sesam",
+     "½ TL Salz",
+     "!dazu: Senf oder Ketchup"
+    ]
    }
   ]
  },
  "nurfuerdich1": {
-  "thema": "3 Kuchen nur für dich",
+  "thema": "4 Kuchen nur für dich",
   "rezepte": [
    {
     "key": "DonauwelleFuerDich",
@@ -833,6 +937,26 @@
      "8 g Zartbitterschokolade",
      "5 g Backkakao",
      "!20 g Erythrit oder 15 g Zucker, ½ TL Backpulver"
+    ]
+   },
+   {
+    "key": "ZimtschneckenBowl",
+    "titel": "ZIMTSCHNECKE",
+    "kcal": 435,
+    "vs": 550,
+    "portion": "Die ganze Bowl",
+    "eiweiss": 32,
+    "menge": "1 Form (15 × 10 cm)",
+    "video": "topreels/ZimtschneckenBowl_KevFood_voiceover.mp4",
+    "zutaten": [
+     "40 g zarte Haferflocken",
+     "150 g Skyr",
+     "1 Ei",
+     "8 g Butter",
+     "30 g Frischkäse light",
+     "2 TL Zimt",
+     "½ TL Backpulver",
+     "!20 g Erythrit oder 15 g Zucker"
     ]
    },
    {
@@ -876,8 +1000,30 @@
   ]
  },
  "suesseauflaeufe1": {
-  "thema": "3 süße Aufläufe",
+  "thema": "4-mal süß aus dem Ofen",
   "rezepte": [
+   {
+    "key": "KaiserschmarrnBlech",
+    "titel": "KAISERSCHMARRN",
+    "kcal": 395,
+    "vs": 650,
+    "portion": "Pro Portion",
+    "eiweiss": 24,
+    "menge": "4 Portionen",
+    "video": "testreels0101/KaiserschmarrnBlech_D.mp4",
+    "zutaten": [
+     "200 g Dinkelmehl",
+     "300 g Skyr",
+     "4 Eier",
+     "200 ml Milch (1,5 %)",
+     "40 g Rosinen",
+     "200 g Apfelmus",
+     "1 TL Vanilleextrakt",
+     "1 TL Backpulver",
+     "!50 g Erythrit oder 35 g Zucker",
+     "!1 TL Öl, Salz, Puder-Erythrit"
+    ]
+   },
    {
     "key": "Kirschenmichel",
     "titel": "KIRSCHENMICHEL",
