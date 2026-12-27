@@ -370,7 +370,7 @@
  {
   "key": "BananenPancakes",
   "date": "2027-01-03T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 487871452,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -410,12 +410,13 @@
      "frühstück"
     ]
    }
-  }
+  },
+  "uuid": "-3990789794342089243"
  },
  {
   "key": "ToastMuffins",
   "date": "2027-01-04T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 487871613,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -455,12 +456,13 @@
      "resteessen"
     ]
    }
-  }
+  },
+  "uuid": "-7501360145186927575"
  },
  {
   "key": "NudelPizza",
   "date": "2027-01-05T19:00:00",
-  "metricool_id": null,
+  "metricool_id": 487871786,
   "info": {
    "autoPublish": true,
    "descendants": [],
@@ -500,6 +502,7 @@
      "pfannengericht"
     ]
    }
-  }
+  },
+  "uuid": "-6293764831433375012"
  }
 ]

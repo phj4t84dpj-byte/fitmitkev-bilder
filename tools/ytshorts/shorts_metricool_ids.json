@@ -56,5 +56,21 @@
   "uuid": "500692728600218816",
   "date": "2027-01-02T19:00"
  },
- "stand_2612": "Stand Sa 26.12.2026, 16:52 – Short-Plätze 19:00 (höchstens 1 am Tag): Sa 26.12. Zimtschnecken · So 27.12. Käsespätzle im Raclette-Pfännchen · Mo 28.12. Käse-Puffs · Di 29.12. Glücksschweinchen · Mi 30.12. Käsefondue im Brot · Do 31.12. frei (Silvesterabend) · Fr 1.1. Milchreiskuchen · Sa 2.1. Cordon-Bleu-Auflauf. Nächster freier Platz: So 3.1."
+ "BananenPancakes 03.01. 19:00 (aus Probe-Reel, neu geschnitten)": {
+  "id": 487871452,
+  "uuid": "-3990789794342089243",
+  "date": "2027-01-03T19:00"
+ },
+ "ToastMuffins 04.01. 19:00 (aus Probe-Reel, neu geschnitten)": {
+  "id": 487871613,
+  "uuid": "-7501360145186927575",
+  "date": "2027-01-04T19:00"
+ },
+ "NudelPizza 05.01. 19:00 (aus Probe-Reel, neu geschnitten)": {
+  "id": 487871786,
+  "uuid": "-6293764831433375012",
+  "date": "2027-01-05T19:00"
+ },
+ "stand_2612": "Stand Sa 26.12.2026, 16:52 – Short-Plätze 19:00 (höchstens 1 am Tag): Sa 26.12. Zimtschnecken · So 27.12. Käsespätzle im Raclette-Pfännchen · Mo 28.12. Käse-Puffs · Di 29.12. Glücksschweinchen · Mi 30.12. Käsefondue im Brot · Do 31.12. frei (Silvesterabend) · Fr 1.1. Milchreiskuchen · Sa 2.1. Cordon-Bleu-Auflauf. Nächster freier Platz: So 3.1.",
+ "stand_2712": "Stand So 27.12.2026 – neue Short-Plätze 19:00 (höchstens 1 am Tag): So 3.1. Bananen-Pancakes · Mo 4.1. Toast-Muffins · Di 5.1. Spaghetti-Pizza. Nächster freier Platz: Mi 6.1."
 }

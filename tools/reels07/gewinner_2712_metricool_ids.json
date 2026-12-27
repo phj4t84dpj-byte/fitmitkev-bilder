@@ -1,0 +1,21 @@
+{
+ "BananenPancakesFB": {
+  "facebook": 487870855,
+  "instagram": null,
+  "uuid": "-5223164118619764859",
+  "zeit": "2027-01-01T07:00"
+ },
+ "ToastMuffinsFB": {
+  "facebook": 487870997,
+  "instagram": null,
+  "uuid": "-4160107812301617187",
+  "zeit": "2027-01-02T07:00"
+ },
+ "NudelPizzaFB": {
+  "facebook": 487871180,
+  "instagram": null,
+  "uuid": "-4574481433772864122",
+  "zeit": "2027-01-03T07:00"
+ },
+ "hinweis": "Gewinner der Probe-Reels, nur Facebook; eingeplant So 27.12.2026 nach der Dauerregel (Kev 26.12., 01:25: „Ja kannst du“). Videos neu geschnitten (tools/testreels/plan2712_gewinner.py), Fassung mit „Rezept im 1. Kommentar“."
+}
