@@ -17,7 +17,7 @@ XMP='''<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="
 HEART='<svg viewBox="0 0 32 29" width="40" height="36"><path d="M16 28 C 6 20, 0 14, 0 8 C 0 3.5, 3.5 0, 8 0 C 11.5 0, 14.5 2, 16 5 C 17.5 2, 20.5 0, 24 0 C 28.5 0, 32 3.5, 32 8 C 32 14, 26 20, 16 28 Z" fill="#d32f2f"/></svg>'
 LINE=42   # Linienabstand des Blocks (px)
 # Foto: unten bündig, zentriert, verkleinert (s) und nach unten geschoben (dy, schneidet unten ab), damit das Gericht unter dem Zettel liegt
-GEO={'KHGluecksschweinchen':dict(s=1.0,dy=30),'KHEissplittertorte':dict(s=0.9,dy=60),'OKWuerzfleisch':dict(s=1.0,dy=110)}   # Z-Image-Fotos (So 27.12.): Gericht liegt ab 36–44 % Bildhöhe
+GEO={'KHSpritzkuchen':dict(s=1.0,dy=40),'KHNeujahrshoernchen':dict(s=1.0,dy=40),'OKRussischeEier':dict(s=1.0,dy=40),'KHGoldtroepfchen':dict(s=0.9,dy=50),'KHAmerikaner':dict(s=1.0,dy=60),'OKStrammerMax':dict(s=1.0,dy=10)}   # Z-Image-Fotos: Gericht soll unter der Zettel-Unterkante (y 596) anfangen
 def geo(key):
     g=dict(s=0.92,dy=40,dx=0); g.update(GEO.get(key,{})); w=1080*g['s']; h=1350*g['s']
     return w,h,(1080-w)/2+g['dx'],1350-h+g['dy']
