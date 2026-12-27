@@ -26,11 +26,7 @@ def gross(key,sel):
     g=SK.get(key,GS); z=ZK.get(key,ZIEL)
     return dict(s=g,glatt=True,decken=True,dx=round(z[0]-(1024*(1-g)+g*cx)/_f),dy=round(z[1]-(1280*(1-g)+g*cy)/_f))
 # G143 nach dem ersten Kontaktbogen: ergänzt oder ersetzt Werte der Regel „gross“. weg = [(Mitte x, Mitte y, Radius x, Radius y), …] in Rohbild-Pixeln: Gegenstand herausrechnen (Schälchen/Möhren hinter Kachelspalte und Foto)
-ZUSATZ={   # s=1.0 und nach rechts unten gerückt: Kuchen, Törtchen und Brötchen liegen frei neben den untersten Etiketten; links wird bis zu 85 px Tisch/Wand gespiegelt
- 'HimbeerSkyr':dict(s=1.0,decken=False,pad='ref',dx=60,dy=45),
- 'KleeBroetchen':dict(s=1.0,decken=False,pad='ref',dx=57,dy=55),
- 'SnickersKuchen':dict(s=1.0,decken=False,pad='ref',dx=72,dy=55),
- 'StachelbeerBaiser':dict(s=1.0,decken=False,pad='ref',dx=85,dy=60)}
+ZUSATZ={}
 def weg(im,L):
     h,w=im.shape[:2]; k=4; kl=cv2.resize(im,(w//k,h//k),interpolation=cv2.INTER_AREA); m=np.zeros(kl.shape[:2],np.uint8); M=np.zeros((h,w),np.float32)
     for x,y,a,b in L:
