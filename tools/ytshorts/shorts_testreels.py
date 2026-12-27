@@ -14,6 +14,10 @@ PLAN=[
  # Reel-Plan bis Di 5.1. (Kev Sa 26.12.2026, 16:44 „Ja go“): Fr 1.1. der Milchreiskuchen (öffentliches Reel vom 25.12., Instagram-Fassung ohne Folgen-Karte), Sa 2.1. der Cordon-Bleu-Auflauf (Probe-Reel T055, Fassung D). Do 31.12. bleibt frei (Silvesterabend).
  ('MilchreisKuchen','../reels07/reels_2512.json','testreels2512/MilchreisKuchen_A.mp4','2027-01-01T19:00:00','Milchreis als Kuchen? Ja, das geht! Nur {k} kcal pro Stück','#milchreis #milchreiskuchen #kindheit'),
  ('CordonBleuAuflauf','tr2412_texte.json','testreels2412/CordonBleuAuflauf_D.mp4','2027-01-02T19:00:00','Cordon bleu als Auflauf: ohne Panieren, ohne Fritteuse – nur {k} kcal pro Portion','#cordonbleu #auflauf #abendessen'),
+ # Morgen-Check So 27.12.2026 (Dauerregel): neue Gewinner der Probe-Reels, das Stärkste zuerst, jeweils zwei Tage nach dem Facebook-Reel um 07:00. Videos neu geschnitten (tools/testreels/plan2712_gewinner.py, Ordner gewinner2712).
+ ('BananenPancakes','tr2612_texte.json','gewinner2712/BananenPancakes_D.mp4','2027-01-03T19:00:00','Bananen zu braun? Ab in die Pfanne! Pancakes aus 3 Zutaten – nur {k} kcal pro Stück','#bananenpancakes #pancakes #frühstück'),
+ ('ToastMuffins','tr2612_texte.json','gewinner2712/ToastMuffins_F.mp4','2027-01-04T19:00:00','Toast übrig? Ab ins Muffinblech! Mit Ei und Schinken – nur {k} kcal pro Stück','#toastmuffins #frühstück #resteessen'),
+ ('NudelPizza','tr2512_texte.json','gewinner2712/NudelPizza_D.mp4','2027-01-05T19:00:00','Nudeln übrig? Mach Pizza daraus! Spaghetti-Pizza aus der Pfanne – nur {k} kcal pro Stück','#resteessen #spaghetti #pfannengericht'),
 ]
 null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
 out=[]; txt=[]
