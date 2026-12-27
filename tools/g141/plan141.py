@@ -89,6 +89,8 @@ for p in posts:
 lowb=(B['text']+B['fc']).lower()
 for w in ('€','euro','kilo','verboten','sündigen','durchhalten','brav','statt 4','statt 5','statt 6','statt 7','statt 8','statt 9'): assert w not in lowb,(BK,w)
 assert B['fc'].count('📖')==1 and B['fc'].count('http')==1 and B['fc'].rstrip().endswith('https://fitmitkev.de/plan/')
+for p in posts:                                            # im Rezept steht die Zahl der Scheiben, auf der Kachel reicht das Gewicht
+    if p['key']=='Schinkenroellchen': assert '2OO g Kochschinken (mager)' in p['fc']; p['fc']=p['fc'].replace('2OO g Kochschinken (mager)','2OO g Kochschinken (mager, 8 Scheiben)')
 posts.sort(key=lambda p:p['date'])
 assert len(posts)==19 and len({p['date'] for p in posts})==19 and not any(p['date'][11:16] in ('14:00','16:50','07:00','19:00') for p in posts)
 json.dump(posts,open(f"{D}/out/g141_posts.json","w"),ensure_ascii=False,indent=1)

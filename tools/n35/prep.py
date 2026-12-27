@@ -7,7 +7,8 @@ import cv2, numpy as np, json, os, sys
 D=os.path.dirname(os.path.abspath(__file__))
 import n35_data as _N; KEYS=[r['key'] for r in _N.R]
 T={k:dict(s=(0.86 if k.startswith('HH') else 1.0)) for k in KEYS}   # HH: Gericht rechts, links Platz für die Kacheln
-T['HHKaesebaellchen']=dict(s=0.86,dy=-70)   # Teller frei über dem Seitennamen
+T['HHKaesebaellchen']=dict(s=0.80,dy=-40,refw=150,soft=False)   # Gerät unter der Schrift, Teller über dem Seitennamen
+T['HHPizzatoast']=dict(s=0.86,refw=260,soft=False)
 # T.update({'HH…':dict(s=0.8,pad='ref')})   # Lichterkette am linken Rand gespiegelt statt als Streifen verlängert
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
@@ -20,7 +21,9 @@ def prep(key):
     rs=im if s==1.0 else cv2.resize(im,(rw,rh),interpolation=cv2.INTER_AREA if s<1 else cv2.INTER_LANCZOS4)
     x0=w-rw+round(t.get('dx',0)*f); y0=h-rh+round(t.get('dy',0)*f)
     xi=np.arange(w)-x0; yi=np.arange(h)-y0
-    if t.get('pad','rep')=='ref':        # seitlich spiegeln statt die Randspalte zu wiederholen: Lichter bleiben rund, Formen/Tischkanten laufen weiter (keine Streifen)
+    if t.get('refw'):                    # nur einen schmalen Streifen vom linken Bildrand hin und her spiegeln (Holzmaserung statt Streifen, ohne dass der Teller doppelt erscheint)
+        n=t['refw']; k=(-xi-1)%(2*n); xr=np.clip(np.where(xi<0,np.where(k<n,k,2*n-1-k),xi),0,rw-1)
+    elif t.get('pad','rep')=='ref':        # seitlich spiegeln statt die Randspalte zu wiederholen: Lichter bleiben rund, Formen/Tischkanten laufen weiter (keine Streifen)
         xr=np.where(xi<0,-xi-1,xi); xr=np.where(xr>=rw,2*rw-xr-1,xr); xr=np.clip(xr,0,rw-1)
     else: xr=np.clip(xi,0,rw-1)          # pad='rep': Randspalte wiederholen (besser, wenn ein runder Teller am Rand angeschnitten ist)
     out=rs[np.clip(yi,0,rh-1)][:,xr]

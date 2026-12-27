@@ -65,7 +65,7 @@ H(0,0,'HHKaesebaellchen','Käsebällchen aus dem Airfryer','Perfekt für heute A
  '24 Stück','ca. 25 Minuten + 20 Minuten Kühlzeit',
  'Käsebällchen aus dem Airfryer: außen knusprig paniert, innen zerlaufener Gouda, der beim Auseinanderziehen lange Fäden zieht. Sie lassen sich am Nachmittag vorbereiten und sind in acht Minuten heiß auf dem Tisch. Genau richtig, wenn heute Abend alle in der Küche stehen.',
  ['Gouda, Frischkäse, Mehl, Backpulver, 1 Ei, die Hälfte vom Schnittlauch, Salz und Pfeffer zu einer festen Masse verkneten.',
-  'Etwa 24 walnussgroße Kugeln formen. Das zweite Ei verquirlen, das Paniermehl mit dem Paprikapulver mischen. Die Kugeln erst im Ei, dann im Paniermehl wenden. Doppelt paniert läuft der Käse nicht aus.',
+  'Etwa 24 walnussgroße Kugeln formen. Das zweite Ei verquirlen, das Paniermehl mit dem Paprikapulver mischen. Die Kugeln erst im Ei, dann im Paniermehl wenden und die Panade gut andrücken, dann läuft der Käse nicht aus.',
   '20 Minuten in den Kühlschrank stellen. Den Airfryer auf 190 °C vorheizen.',
   'Die Bällchen mit etwas Abstand in den Korb legen (in zwei Durchgängen), mit Öl besprühen und 7–8 Minuten goldbraun backen. Heiß mit dem Kräuterquark und dem restlichen Schnittlauch servieren.'],
  'Welcher Dip gehört für euch dazu?','#käsebällchen #silvester #airfryer #heißluftfritteuse',

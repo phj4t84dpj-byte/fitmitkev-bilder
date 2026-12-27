@@ -4,6 +4,7 @@
 # Bilder für Kuchenherz, Omas Kochtopf und Heißluftheld komplett als HF-Job bauen (Gegenstück zu board_job.py, seit So 27.12.2026).
 # Weg: Repo (nur tools/) holen → Arbeitsordner wie in der Session → Fotos aus dem Datensatz → prep → renderP (Zettel: KH, OK) und renderH (Board mit Airfryer: HH) → hochladen.
 # env SERIE = n34 · env COMMIT = voller Hash · env KEYS = "A,B" (leer: alle) · env FOTOS = JSON {"Key": "ordner/datei.jpg"} (Standard <serie>/<Key>_s1.jpg) · env ZIEL = boards140
+# env BOGEN = JSON-Bögen für Kev (wie in board_job.py)
 # Ergebnis: <ZIEL>/N34-<Key>.jpg und <ZIEL>/_sicht_n34.jpg (alle nebeneinander zum Prüfen)
 import os, io, sys, json, glob, shutil, subprocess, requests
 R = '/home/claude/fitmitkev-bilder'; W = '/home/claude/ws'; DS = 'kevrsztorm/fitmitkev-bilder'; SP = '/tmp/claude-0/-home-claude/62a14d94-6bfc-5e5c-b2da-15988fbe030e/scratchpad'
@@ -43,6 +44,12 @@ for skript, art in (('renderP.py', 'zettel'), ('renderH.py', 'board')):
 B = [f'{D}/out/{PRE}-{k}.jpg' for k in KEYS]; w, h = 720, 900; s = Image.new('RGB', (len(B) * w, h + 60), 'white'); d = ImageDraw.Draw(s); f = ImageFont.truetype(f'{R}/tools/fonts/Poppins-Bold.ttf', 34)
 for i, p in enumerate(B): d.text((i * w + 10, 6), KEYS[i], font=f, fill=(0, 0, 0)); s.paste(Image.open(p).convert('RGB').resize((w, h), Image.LANCZOS), (i * w, 60))
 s.save(f'{D}/out/_sicht_{SERIE}.jpg', quality=88)
+BB = []
+for name, L in json.loads(os.environ.get('BOGEN') or '[]'):        # Bögen für Kev: [["Nischen-Donnerstag", [["Kuchenherz 12:00", "KHSpritzkuchen"], …]]], 4 nebeneinander
+    L = [x for x in L if x[1] in KEYS]; z = (len(L) + 3) // 4; w2, h2 = 660, 825; q = Image.new('RGB', (4 * w2, z * (h2 + 60)), 'white'); d = ImageDraw.Draw(q)
+    for i, (txt, k) in enumerate(L):
+        x, y = (i % 4) * w2, (i // 4) * (h2 + 60); d.text((x + 10, y + 6), txt, font=f, fill=(0, 0, 0)); q.paste(Image.open(f'{D}/out/{PRE}-{k}.jpg').convert('RGB').resize((w2, h2), Image.LANCZOS), (x, y + 60))
+    q.save(f'{D}/out/{name}.jpg', quality=88); BB.append(f'{D}/out/{name}.jpg')
 if not DRY:
     from huggingface_hub import HfApi, CommitOperationAdd
-    HfApi(token=os.environ['HF_TOKEN']).create_commit(repo_id=DS, repo_type='dataset', operations=[CommitOperationAdd(path_in_repo=f'{ZIEL}/{os.path.basename(p)}', path_or_fileobj=p) for p in B + [f'{D}/out/_sicht_{SERIE}.jpg']], commit_message=f'Boards {SERIE}'); print('HOCHGELADEN', ZIEL, len(B) + 1, flush=True)
+    HfApi(token=os.environ['HF_TOKEN']).create_commit(repo_id=DS, repo_type='dataset', operations=[CommitOperationAdd(path_in_repo=f'{ZIEL}/{os.path.basename(p)}', path_or_fileobj=p) for p in B + BB + [f'{D}/out/_sicht_{SERIE}.jpg']], commit_message=f'Boards {SERIE}'); print('HOCHGELADEN', ZIEL, len(B) + len(BB) + 1, flush=True)
