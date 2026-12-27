@@ -8,25 +8,47 @@
 import os, re, subprocess, io, wave, struct, requests, numpy as np, imageio_ffmpeg
 from PIL import Image
 FF = imageio_ffmpeg.get_ffmpeg_exe(); DRY = bool(os.environ.get("DRY")); REPO = "kevrsztorm/fitmitkev-bilder"
-HF = f"https://huggingface.co/datasets/{REPO}/resolve/main/"; ZIEL = os.environ.get("ZIEL", "promo_januar"); NAME = "Promo-Satt-durch-den-Januar"
+HF = f"https://huggingface.co/datasets/{REPO}/resolve/main/"; ZIEL = os.environ.get("ZIEL", "promo_januar")
 W, H, F = 1080, 1920, 24; f = lambda t: round(t * F)
-Q = {"burger": "reels3012/roh/BurgerNeu1.mp4", "nudel1": "reel_nudel/roh/NudelNeu1.mp4", "nudel2": "reel_nudel/roh/NudelNeu2.mp4", "promo": "promo_januar/roh/PromoEssen.mp4",
+REEL = os.environ.get("REEL", "1")   # 1 = „Das ist kein Ausrutscher“ (Fassung 3, Anfang nach dem Muster der viralen Reels) · 2 = „Was koche ich heute nur?“ (Frau, 28 s)
+Q = {"burger": "reels3012/roh/BurgerNeu1.mp4", "burger2": "reels3012/roh/BurgerNeu2.mp4", "haelften": "promo_januar/roh/BurgerHaelften.mp4", "frau": "promo_januar/roh/FrauPlan.mp4", "tablet": "repo:buchkarten/promo/tablet.mp4",
+     "nudel1": "reel_nudel/roh/NudelNeu1.mp4", "nudel2": "reel_nudel/roh/NudelNeu2.mp4", "promo": "promo_januar/roh/PromoEssen.mp4",
      "bauern": "testreels3012/roh/Bauernfruehstueck.mp4", "schinken": "testreels3112/roh/Schinkennudeln.mp4"}
 VOLL = (0, 0, 1, 1)
-# Quelle, Start in der Quelle, Anfang im Reel, Ausschnitt (x0, y0, x1, y1)
-SZ = [("burger", .05, 0, VOLL), ("burger", 2.25, 1.62, (.10, .12, .90, .92)), ("nudel1", .75, 3.24, (.13, .0, 1.0, .87)), ("nudel2", 4.35, 5.15, VOLL),
-      ("promo", .30, 5.97, VOLL), ("promo", 3.95, 8.52, VOLL), ("promo", 5.80, 9.84, (.06, .14, .86, .94)), ("promo", 7.80, 11.04, VOLL),
-      ("bauern", .10, 12.10, (.10, .17, .93, 1.0)), ("schinken", 9.90, 12.97, VOLL), ("promo", 10.66, 14.74, VOLL)]
-ENDE = 19.0; N = f(ENDE)
-# Bild, Start, Ende, Mitte x, Mitte y, Größe, Drehung, Art
-E = [("hook", 0, 1.62, 540, 365, 1.0, 0, "steht"),
-     ("b13", 1.80, 3.24, 250, 430, 1.0, 5, "knall"), ("n13", 2.30, 3.24, 500, 1455, .88, 0, "hoch"),
-     ("b17", 3.32, 5.97, 880, 345, .85, -4, "knall"), ("n17", 4.10, 5.97, 500, 1455, .88, 0, "hoch"),
-     ("b5", 6.05, 8.52, 250, 430, 1.0, 5, "knall"), ("n5", 6.85, 8.52, 500, 1455, .88, 0, "hoch"),
-     ("n14", 8.72, 11.04, 500, 1455, .88, 0, "hoch"), ("b14", 9.84, 11.04, 822, 430, 1.0, -4, "knall"),
-     ("b16", 11.04, 12.10, 250, 430, 1.0, 5, "knall"), ("b12", 12.10, 12.97, 822, 430, 1.0, -4, "knall"), ("b24", 12.97, 14.74, 822, 430, 1.0, 4, "knall"),
-     ("u1", 11.10, 12.97, 500, 1455, .88, 0, "hoch"), ("u2", 13.0, 14.74, 500, 1455, .88, 0, "hoch"),
-     ("karte", 14.80, 99, 540, 545, .9, 0, "karte"), ("knopf", 16.45, 99, 540, 1490, .82, 0, "pop")]
+# Szene: Quelle, Start in der Quelle, Anfang im Reel, Ausschnitt (x0, y0, x1, y1), Tempo · Einblendung: Bild, Start, Ende, Mitte x, Mitte y, Größe, Drehung, Art
+# Stimme: (von, bis) in der geputzten Aufnahme, Anfang im Reel · Geräusche: (Quelle, von, bis, Anfang im Reel, Pegel)
+if REEL == "1":
+    NAME = "Promo-Satt-durch-den-Januar"; ENDE = 19.0
+    SZ = [("haelften", .62, 0, VOLL, 1), ("burger", 12.10, 1.62, VOLL, 1), ("burger2", 10.90, 2.44, VOLL, 1),
+          ("nudel1", 9.20, 3.24, VOLL, 1), ("nudel1", 12.30, 3.78, VOLL, 1), ("nudel2", .30, 4.28, VOLL, 5), ("nudel1", 1.45, 4.96, (.13, .0, 1.0, .87), 1),
+          ("promo", .30, 5.97, VOLL, 1), ("promo", 3.95, 8.52, VOLL, 1), ("promo", 5.80, 9.84, (.06, .14, .86, .94), 1), ("promo", 7.80, 11.04, VOLL, 1),
+          ("bauern", .10, 12.10, (.10, .17, .93, 1.0), 1), ("schinken", 5.62, 12.97, VOLL, 1), ("schinken", 9.90, 13.85, VOLL, 1), ("promo", 10.66, 14.74, VOLL, 1)]
+    E = [("hook", 0, 1.62, 540, 365, 1.0, 0, "steht"),
+         ("b13", 1.80, 3.24, 250, 430, 1.0, 5, "knall"), ("n13", 2.30, 3.24, 500, 1455, .88, 0, "hoch"),
+         ("b17", 3.32, 5.97, 880, 345, .85, -4, "knall"), ("n17", 4.10, 5.97, 500, 1455, .88, 0, "hoch"),
+         ("b5", 6.05, 8.52, 250, 430, 1.0, 5, "knall"), ("n5", 6.85, 8.52, 500, 1455, .88, 0, "hoch"),
+         ("n14", 8.72, 11.04, 500, 1455, .88, 0, "hoch"), ("b14", 9.84, 11.04, 822, 430, 1.0, -4, "knall"),
+         ("b16", 11.04, 12.10, 250, 430, 1.0, 5, "knall"), ("b12", 12.10, 12.97, 822, 430, 1.0, -4, "knall"), ("b24", 12.97, 14.74, 822, 430, 1.0, 4, "knall"),
+         ("u1", 11.10, 12.97, 500, 1455, .88, 0, "hoch"), ("u2", 13.0, 14.74, 500, 1455, .88, 0, "hoch"),
+         ("karte", 14.80, 99, 540, 545, .9, 0, "karte"), ("knopf", 16.45, 99, 540, 1490, .82, 0, "pop")]
+    ST = [(0, 30, .10)]; GE = []; MUS = "0.10"
+else:
+    NAME = "Promo-Was-koche-ich-heute"; ENDE = 28.0
+    SZ = [("frau", .17, 0, VOLL, 1), ("frau", 4.00, 3.65, VOLL, 1), ("frau", 7.95, 6.95, (.24, .0, .98, .74), 1), ("tablet", 0, 9.55, VOLL, 1),
+          ("promo", .30, 11.70, VOLL, 1), ("haelften", .75, 14.25, VOLL, 1), ("burger2", 10.9, 15.75, VOLL, 1), ("promo", 3.95, 16.55, VOLL, 1), ("promo", 5.80, 17.95, (.06, .14, .86, .94), 1),
+          ("frau", 10.95, 19.15, VOLL, 1), ("frau", 14.85, 21.65, VOLL, 1), ("frau", 16.72, 22.70, VOLL, 1), ("promo", 10.66, 23.85, VOLL, 1)]
+    E = [("f1", 0, 3.65, 540, 1330, 1.0, 0, "steht"), ("f2", 3.75, 5.20, 540, 262, 1.0, 0, "steht"), ("f3", 5.20, 6.95, 540, 330, 1.0, 0, "steht"),
+         ("f4", 7.15, 9.55, 500, 1455, .88, 0, "hoch"),
+         ("b5", 11.85, 14.25, 250, 430, 1.0, 5, "knall"), ("n5", 12.5, 14.25, 500, 1455, .88, 0, "hoch"),
+         ("b13", 14.35, 16.55, 250, 400, .9, 5, "knall"), ("n13", 14.85, 16.55, 500, 1455, .88, 0, "hoch"),
+         ("n14", 16.75, 19.15, 500, 1455, .88, 0, "hoch"), ("b14", 17.95, 19.15, 822, 430, 1.0, -4, "knall"),
+         ("b17", 19.25, 21.65, 205, 330, .78, 5, "knall"), ("f5", 19.45, 21.65, 500, 1490, .8, 0, "hoch"),
+         ("f6", 21.80, 23.85, 500, 1455, .82, 0, "hoch"),
+         ("karte", 23.95, 99, 540, 545, .9, 0, "karte"), ("knopf", 25.60, 99, 540, 1490, .82, 0, "pop")]
+    ST = [(11.20, 13.11, 9.65), (5.97, 8.42, 11.85), (1.93, 3.14, 14.40), (8.45, 11.12, 16.60), (13.12, 14.82, 19.45), (14.85, 18.40, 24.05)]
+    GE = [("frau", .17, 3.80, 0, .8), ("frau", 4.00, 7.25, 3.65, .8), ("frau", 14.85, 15.88, 21.65, .6)]
+    MUS = "if(lt(t,9.4),0.24,if(between(t,21.3,23.9),0.24,0.10))"
+N = f(ENDE)
 PUTZEN = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
 _UUID = bytes.fromhex("BE7ACFCB97A942E89C71999491E3AFAC")   # KI-Kennzeichnung wie in tools/video/ki_markieren.py
 def ff(*a):
@@ -69,18 +91,21 @@ def klopf():
         if k[0] == "b" or k == "karte": j = int((a + .05) * sr); o[j:j + len(t)] += ton * (.6 if k == "karte" else 1)
     w = wave.open("klopf.wav", "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(o * .5, -1, 1) * 32767).astype("<i2").tobytes()); w.close()
 for k, p in Q.items():
-    if DRY: ff("-f", "lavfi", "-i", f"testsrc2=s=720x1280:r=24:d=15", f"{k}.mp4")
+    if k not in {z[0] for z in SZ}: continue
+    if DRY: ff("-f", "lavfi", "-i", "testsrc2=s=720x1280:r=24:d=18", "-f", "lavfi", "-i", "sine=200:d=18", "-shortest", f"{k}.mp4")
+    elif p.startswith("repo:"): lade(os.environ["RAW"] + "/" + p[5:], f"{k}.mp4")
     else: lade(HF + p, f"{k}.mp4")
     e = subprocess.run([FF, "-i", f"{k}.mp4", "-vf", "select='gt(scene,0.25)',showinfo", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
     cuts = [float(x) for x in re.findall(r"pts_time:([\d.]+)", e)]; print(k, "Schnitte", cuts, flush=True)
-    for n, (q, s, t, c) in enumerate(SZ):
+    for n, (q, s, t, c, v) in enumerate(SZ):
         if q == k:
-            d = (SZ[n + 1][2] if n + 1 < len(SZ) else ENDE) - t; drin = [x for x in cuts if s < x < s + d]
+            d = ((SZ[n + 1][2] if n + 1 < len(SZ) else ENDE) - t) * v; drin = [x for x in cuts if s < x < s + d]
             print("  Szene", n, f"{s:.2f}-{s + d:.2f}", "!! SCHNITT IN DER SZENE" if drin else "ok", drin or "", flush=True)
-for n, (q, s, t, c) in enumerate(SZ):
+for n, (q, s, t, c, v) in enumerate(SZ):
     nf = (f(SZ[n + 1][2]) if n + 1 < len(SZ) else N) - f(t); x0, y0, x1, y1 = c
-    ff("-ss", f"{s:.3f}", "-i", f"{q}.mp4", "-an", "-vf", f"fps={F},crop=iw*{x1 - x0:.4f}:ih*{y1 - y0:.4f}:iw*{x0}:ih*{y0},scale={W}:{H}:flags=lanczos,unsharp=5:5:0.4:5:5:0,setsar=1,format=yuv420p",
+    ff("-ss", f"{s:.3f}", "-i", f"{q}.mp4", "-an", "-vf", f"setpts=(PTS-STARTPTS)/{v},fps={F},crop=iw*{x1 - x0:.4f}:ih*{y1 - y0:.4f}:iw*{x0}:ih*{y0},scale={W}:{H}:flags=lanczos,unsharp=5:5:0.4:5:5:0,setsar=1,format=yuv420p",
        "-frames:v", str(nf), "-c:v", "libx264", "-preset", "veryfast", "-crf", "10", f"t{n:02d}.mp4")
+    e = subprocess.run([FF, "-i", f"t{n:02d}.mp4", "-f", "null", "-"], capture_output=True, text=True).stderr; ist = int(re.findall(r"frame= *(\d+)", e)[-1]); assert ist == nf, (n, q, ist, nf)
 open("l.txt", "w").write("".join(f"file t{n:02d}.mp4\n" for n in range(len(SZ)))); ff("-f", "concat", "-i", "l.txt", "-c", "copy", "basis.mp4")
 klopf()
 if DRY: ff("-f", "lavfi", "-i", "sine=300:d=18", "s0.wav"); ff("-f", "lavfi", "-i", "sine=500:d=15", "m.wav")
@@ -88,9 +113,15 @@ else: lade(os.environ["STIMME"], "s0.wav"); lade(HF + "fmkreels/Mutzen_musik.mp4
 AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
 ff("-i", "s0.wav", "-af", PUTZEN, "s.wav")
 ff("-stream_loop", "2", "-i", "m.wav", "-vn", "-af", AF, "-t", "40", "m2.wav")
-ff("-i", "s.wav", "-i", "m2.wav", "-i", "klopf.wav", "-filter_complex",
-   f"[0:a]{AF},adelay=100:all=1,volume=1.6,apad,atrim=0:{N / F:.3f}[a];[1:a]{AF},atrim=0:{N / F:.3f},volume=0.10,afade=t=in:d=0.3,afade=t=out:st={N / F - 1:.2f}:d=1[b];[2:a]{AF},volume=0.55,atrim=0:{N / F:.3f}[c];"
-   "[a][b][c]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95:level=false[m]", "-map", "[m]", "mix.wav")
+D = f"{N / F:.3f}"; ein, fc, mix = ["-i", "s.wav", "-i", "m2.wav", "-i", "klopf.wav"], [], []
+for i, (a, b, t) in enumerate(ST):
+    aus = f"afade=t=out:st={b - a - .06:.3f}:d=0.06," if b < 29 else ""
+    fc.append(f"[0:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,{aus}adelay={round(t * 1000)}:all=1,volume=1.6,apad=whole_dur={D}[s{i}]"); mix.append(f"[s{i}]")
+fc.append(f"[1:a]{AF},atrim=0:{D},volume='{MUS}':eval=frame,afade=t=in:d=0.3,afade=t=out:st={N / F - 1:.2f}:d=1[m]"); fc.append(f"[2:a]{AF},volume=0.55,atrim=0:{D}[k]"); mix += ["[m]", "[k]"]
+for i, (q, a, b, t, p) in enumerate(GE):
+    ein += ["-i", f"{q}.mp4"]; fc.append(f"[{3 + i}:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={b - a - .15:.3f}:d=0.15,volume={p},adelay={round(t * 1000)}:all=1,apad=whole_dur={D}[g{i}]"); mix.append(f"[g{i}]")
+fc.append("".join(mix) + f"amix=inputs={len(mix)}:duration=longest:normalize=0,alimiter=limit=0.95:level=false,apad=whole_dur={D}[o]")
+ff(*ein, "-filter_complex", ";".join(fc), "-map", "[o]", "-t", D, "mix.wav")
 r = subprocess.Popen([FF, "-loglevel", "error", "-i", "basis.mp4", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
 w = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(F), "-i", "-", "-i", "mix.wav", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
     "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "14M", "-bufsize", "20M", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", "out.mp4"], stdin=subprocess.PIPE)
@@ -113,4 +144,4 @@ for n in range(0, len(TH), 27):
 if DRY: print("DRY fertig", B); raise SystemExit
 from huggingface_hub import HfApi
 api = HfApi(token=os.environ["HF_TOKEN"])
-for a, b in [("out.mp4", f"{NAME}.mp4")] + [(x, f"promo_gross_{n}.jpg") for n, x in enumerate(B)]: api.upload_file(path_or_fileobj=a, path_in_repo=f"{ZIEL}/{b}", repo_id=REPO, repo_type="dataset"); print("OK", b, flush=True)
+for a, b in [("out.mp4", f"{NAME}.mp4")] + [(x, f"{NAME}_gross_{n}.jpg") for n, x in enumerate(B)]: api.upload_file(path_or_fileobj=a, path_in_repo=f"{ZIEL}/{b}", repo_id=REPO, repo_type="dataset"); print("OK", b, flush=True)
