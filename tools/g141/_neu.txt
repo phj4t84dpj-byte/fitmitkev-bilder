@@ -184,6 +184,9 @@ NEU=dict(
   frage='Frühstück nach einer langen Nacht: süß oder herzhaft?', tags='#birchermüsli #frühstück #overnightoats #haferflocken #fitmitkev', name='Bircher Müsli über Nacht', menge='2 Portionen', emo='🍎',
   z="Two round white bowls filled with creamy Bircher muesli made of soaked oats, topped with freshly grated apple with a little red peel, chopped roasted hazelnuts, a few raisins and a little cinnamon. A spoon rests in the front bowl. Half a red apple lies beside the bowls."+_HE),
  BamiGoreng=_rep('g93','BamiGoreng', hook='Besser als die Box:', tags='#bamigoreng #asiatisch #nudeln #abendessen #fitmitkev',
+  schritte=['Die Mie-Nudeln nach Packung garen und abgießen. Hähnchen in dünne Streifen, Karotten in feine Stifte, Lauch und Paprika in Streifen schneiden.',
+            'Das Hähnchen im heißen Öl 4–5 Minuten scharf anbraten, Gemüse und gepressten Knoblauch dazugeben und 4 Minuten mitbraten. Alles an den Rand schieben, die Eier in der Mitte verquirlen und stocken lassen.',
+            'Nudeln, Sojasauce und Currypulver dazugeben, alles 2 Minuten kräftig durchschwenken und sofort servieren.'],
   z="A round deep white plate filled with Indonesian fried noodles (bami goreng): thin glossy light brown fried egg noodles mixed evenly with many browned chicken strips, thin matchstick carrots, finely sliced green leek strips, red bell pepper strips and small pieces of scrambled egg. Two light wooden chopsticks lie side by side on the edge of the plate."+_HE),
 )
 for _r in NEU.values():
