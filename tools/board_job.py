@@ -23,6 +23,12 @@ if not DRY:
     print(lauf(sys.executable, f'{R}/tools/einrichten.py', W).strip()[-200:], flush=True)
     for d in ('assets', 'raw', 'hero', 'hero_cut', 'hero_cut_m', 'out'): os.makedirs(f'{D}/{d}', exist_ok=True)
     for f in ('vorher_nachher.jpg', 'ig_icon.png'): shutil.copy(f'{R}/tools/render/{f}', f'{D}/assets/{f}')
+    # neue Zutaten-Kacheln, die nur im Datensatz liegen (tools/kachel_job.py), in die Kachel-Bibliothek holen
+    try: neu_k = [x['path'] for x in requests.get(f'https://huggingface.co/api/datasets/{DS}/tree/main/kacheln', timeout=60).json() if isinstance(x, dict) and str(x.get('path', '')).endswith('.png')]
+    except Exception as e: neu_k = []; print('Kacheln nicht gelesen', repr(e)[:200], flush=True)
+    for x in neu_k:
+        q = requests.get(f'https://huggingface.co/datasets/{DS}/resolve/main/{x}', timeout=60); q.raise_for_status(); open(f'{W}/tilex/tiles_orig/{os.path.basename(x)}', 'wb').write(q.content)
+    print('Neue Kacheln', [os.path.basename(x)[:-4] for x in neu_k], flush=True)
 from PIL import Image, ImageDraw, ImageFont
 PFAD = [D] + [f'{R}/tools/{d}' for d in sorted(os.listdir(f'{R}/tools')) if d[:1] == 'g' and os.path.isdir(f'{R}/tools/{d}')]; sys.path[:0] = PFAD
 os.chdir(D); G = __import__(f'{SERIE}_data'); ALLE = list(G.ALLE); KEYS = [k for k in (os.environ.get('KEYS') or '').split(',') if k] or ALLE
