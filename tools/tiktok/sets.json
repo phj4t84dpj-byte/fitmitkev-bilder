@@ -399,5 +399,545 @@
     "hook": "Kalter Hund<br>mit Kirschen"
    }
   ]
+ },
+ "ohnefritteuse1": {
+  "thema": "3 Snacks ohne Fritteuse",
+  "rezepte": [
+   {
+    "key": "MozzarellaSticks",
+    "titel": "MOZZARELLA-STICKS",
+    "kcal": 100,
+    "vs": 160,
+    "portion": "Pro Stick",
+    "eiweiss": 7,
+    "menge": "12 Sticks",
+    "video": "testreels2612/MozzarellaSticks_G.mp4",
+    "zutaten": [
+     "300 g Mozzarella light",
+     "2 Eier",
+     "40 g Dinkelmehl",
+     "80 g Cornflakes",
+     "200 g passierte Tomaten",
+     "1 TL Öl",
+     "1 TL Paprikapulver",
+     "1 TL Oregano",
+     "!Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "Zwiebelringe",
+    "titel": "ZWIEBELRINGE",
+    "kcal": 225,
+    "vs": 480,
+    "portion": "Pro Portion",
+    "eiweiss": 13,
+    "menge": "4 Portionen",
+    "video": "testreels2712/Zwiebelringe_F.mp4",
+    "zutaten": [
+     "2 große Zwiebeln (400 g)",
+     "2 Eier",
+     "40 g Dinkelmehl",
+     "80 g Cornflakes",
+     "200 g Skyr (Dip)",
+     "1 TL Öl",
+     "1 TL Paprikapulver",
+     "½ Bund Schnittlauch",
+     "!1 Knoblauchzehe, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "Fruehlingsrollen",
+    "titel": "FRÜHLINGSROLLEN",
+    "kcal": 130,
+    "vs": 210,
+    "portion": "Pro Stück",
+    "eiweiss": 3,
+    "menge": "8 Stück",
+    "video": "testreels0201/Fruehlingsrollen_D.mp4",
+    "zutaten": [
+     "8 Blätter Filoteig (200 g)",
+     "200 g Spitzkohl",
+     "2 Karotten",
+     "1 Stange Lauch",
+     "50 g Glasnudeln",
+     "2 EL Sojasoße",
+     "1 EL Öl",
+     "1 TL Ingwer",
+     "!1 Knoblauchzehe, Pfeffer",
+     "!dazu: süß-saure Chilisoße"
+    ]
+   }
+  ]
+ },
+ "klassiker1": {
+  "thema": "3 Klassiker in einem Video",
+  "rezepte": [
+   {
+    "key": "Gefluegelsalat",
+    "titel": "GEFLÜGELSALAT",
+    "kcal": 235,
+    "vs": 480,
+    "portion": "Pro Portion",
+    "eiweiss": 29,
+    "menge": "4 Portionen",
+    "video": "testreels3112/Gefluegelsalat_F.mp4",
+    "zutaten": [
+     "400 g Hähnchenbrust",
+     "175 g Mandarinen (Dose)",
+     "150 g Ananas (Dose)",
+     "150 g Joghurt (1,5 %)",
+     "100 g Magerquark",
+     "20 g Mandelblättchen",
+     "1 TL Senf, 1 TL Honig",
+     "1 TL Öl, 1 TL Curry",
+     "!1 EL Zitronensaft, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "Milchnudeln",
+    "titel": "MILCHNUDELN",
+    "kcal": 355,
+    "vs": 530,
+    "portion": "Pro Portion",
+    "eiweiss": 16,
+    "menge": "2 Portionen",
+    "video": "testreels3112/Milchnudeln_F.mp4",
+    "zutaten": [
+     "500 ml Milch (1,5 %)",
+     "120 g Fadennudeln",
+     "100 g Apfelmark",
+     "1 TL Zimt",
+     "1 TL Vanilleextrakt",
+     "1 Prise Salz",
+     "!20 g Erythrit oder 15 g Zucker"
+    ]
+   },
+   {
+    "key": "Bauerntopf",
+    "titel": "BAUERNTOPF",
+    "kcal": 335,
+    "vs": 520,
+    "portion": "Pro Portion",
+    "eiweiss": 27,
+    "menge": "4 Portionen",
+    "video": "testreels3112/Bauerntopf_D.mp4",
+    "zutaten": [
+     "400 g Rinderhack (mager)",
+     "600 g Kartoffeln",
+     "2 Paprika",
+     "1 Zwiebel",
+     "2 EL Tomatenmark",
+     "400 g stückige Tomaten",
+     "400 ml Gemüsebrühe",
+     "4 EL Saure Sahne",
+     "!1 TL Öl, Knoblauch, Paprikapulver, Majoran"
+    ]
+   }
+  ]
+ },
+ "dessert1": {
+  "thema": "3 Desserts in leicht",
+  "rezepte": [
+   {
+    "key": "SchokoMousse",
+    "titel": "MOUSSE AU CHOCOLAT",
+    "kcal": 200,
+    "vs": 380,
+    "portion": "Pro Schälchen",
+    "eiweiss": 14,
+    "menge": "4 Schälchen",
+    "video": "testreels0101/SchokoMousse_F.mp4",
+    "zutaten": [
+     "100 g Zartbitterschokolade",
+     "!400 g Magerquark oder Skyr",
+     "!30 g Erythrit oder 20 g Zucker"
+    ]
+   },
+   {
+    "key": "MandarinenQuark",
+    "titel": "QUARKSPEISE",
+    "kcal": 115,
+    "vs": 280,
+    "portion": "Pro Portion",
+    "eiweiss": 15,
+    "menge": "4 Portionen",
+    "video": "testreels2712/MandarinenQuark_F.mp4",
+    "zutaten": [
+     "500 g Magerquark",
+     "175 g Mandarinen (Dose)",
+     "1 TL Vanilleextrakt",
+     "1 Spritzer Zitronensaft",
+     "!100 ml Mineralwasser mit viel Kohlensäure",
+     "!30 g Erythrit oder 20 g Zucker"
+    ]
+   },
+   {
+    "key": "RoteGruetze",
+    "titel": "ROTE GRÜTZE",
+    "kcal": 160,
+    "vs": 260,
+    "portion": "Pro Portion",
+    "eiweiss": 4,
+    "menge": "6 Portionen",
+    "video": "testreels2912/RoteGruetze_F.mp4",
+    "zutaten": [
+     "500 g Beeren (TK)",
+     "350 g Sauerkirschen",
+     "250 ml Saft (Glas)",
+     "35 g Speisestärke",
+     "400 ml Milch (1,5 %)",
+     "½ Pck. Vanillepudding",
+     "!60 g Erythrit oder 45 g Zucker",
+     "!1 TL Vanilleextrakt"
+    ]
+   }
+  ]
+ },
+ "klassiker2": {
+  "thema": "3 Klassiker in einem Video",
+  "rezepte": [
+   {
+    "key": "Schinkennudeln",
+    "titel": "SCHINKENNUDELN",
+    "kcal": 475,
+    "vs": 700,
+    "portion": "Pro Portion",
+    "eiweiss": 32,
+    "menge": "3 Portionen",
+    "video": "testreels3112/Schinkennudeln_D.mp4",
+    "zutaten": [
+     "210 g Nudeln",
+     "200 g Kochschinken",
+     "4 Eier",
+     "1 Zwiebel",
+     "50 ml Milch (1,5 %)",
+     "1 TL Öl",
+     "2 EL Schnittlauch",
+     "1 TL Paprikapulver",
+     "!Salz, Pfeffer, Muskat"
+    ]
+   },
+   {
+    "key": "FalscherHase",
+    "titel": "FALSCHER HASE",
+    "kcal": 315,
+    "vs": 520,
+    "portion": "Pro Portion",
+    "eiweiss": 38,
+    "menge": "4 Portionen",
+    "video": "testreels3112/FalscherHase_F.mp4",
+    "zutaten": [
+     "500 g Rinderhack (mager)",
+     "4 Eier (3 davon gekocht)",
+     "100 g Magerquark",
+     "1 Brötchen vom Vortag",
+     "1 Zwiebel",
+     "1 EL Senf",
+     "1 EL Tomatenmark",
+     "200 ml Gemüsebrühe",
+     "!Paprikapulver, Majoran, Petersilie, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "Amerikaner",
+    "titel": "AMERIKANER",
+    "kcal": 155,
+    "vs": 290,
+    "portion": "Pro Stück",
+    "eiweiss": 7,
+    "menge": "12 Stück",
+    "video": "testreels0101/Amerikaner_F.mp4",
+    "zutaten": [
+     "250 g Magerquark",
+     "250 g Dinkelmehl",
+     "2 Eier",
+     "1 Pck. Vanillepudding",
+     "1 Pck. Backpulver",
+     "50 ml Milch, 30 ml Öl",
+     "!80 g Erythrit oder 60 g Zucker",
+     "!40 g Zartbitterschokolade",
+     "!40 g Puder-Erythrit für den hellen Guss"
+    ]
+   }
+  ]
+ },
+ "kartoffel1": {
+  "thema": "3-mal Kartoffeln aus dem Ofen",
+  "rezepte": [
+   {
+    "key": "DoenerBlech",
+    "titel": "DÖNER-KARTOFFELN",
+    "kcal": 355,
+    "vs": 900,
+    "portion": "Pro Portion",
+    "eiweiss": 39,
+    "menge": "4 Portionen",
+    "video": "testreels2612/DoenerBlech_H.mp4",
+    "zutaten": [
+     "800 g Kartoffeln",
+     "500 g Hähnchenbrust",
+     "200 g Skyr",
+     "150 g Eisbergsalat",
+     "2 Tomaten",
+     "1 rote Zwiebel",
+     "2 EL Dönergewürz",
+     "1 EL Öl",
+     "!1 TL Paprikapulver, 1 Knoblauchzehe, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "QuetschKartoffeln",
+    "titel": "QUETSCHKARTOFFELN",
+    "kcal": 265,
+    "vs": 450,
+    "portion": "Pro Portion",
+    "eiweiss": 16,
+    "menge": "4 Portionen",
+    "video": "testreels2712/QuetschKartoffeln_D.mp4",
+    "zutaten": [
+     "800 g gekochte Kartoffeln",
+     "60 g Reibekäse light",
+     "1 EL Olivenöl",
+     "250 g Magerquark",
+     "2 EL Milch",
+     "2 EL gehackte Kräuter",
+     "1 Knoblauchzehe",
+     "Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "BrokkoliGratin",
+    "titel": "BROKKOLI-GRATIN",
+    "kcal": 300,
+    "vs": 520,
+    "portion": "Pro Portion",
+    "eiweiss": 18,
+    "menge": "4 Portionen",
+    "video": "testreels2812/BrokkoliGratin_D.mp4",
+    "zutaten": [
+     "800 g Kartoffeln",
+     "400 g Brokkoli",
+     "250 ml Milch (1,5 %)",
+     "100 g Frischkäse light",
+     "80 g Reibekäse light",
+     "1 Knoblauchzehe",
+     "1 TL Gemüsebrühe",
+     "Muskat, Salz, Pfeffer"
+    ]
+   }
+  ]
+ },
+ "klassiker3": {
+  "thema": "4 Klassiker in einem Video",
+  "rezepte": [
+   {
+    "key": "Reisfleisch",
+    "titel": "REISFLEISCH",
+    "kcal": 370,
+    "vs": 560,
+    "portion": "Pro Portion",
+    "eiweiss": 27,
+    "menge": "4 Portionen",
+    "video": "testreels0101/Reisfleisch_F.mp4",
+    "zutaten": [
+     "200 g Reis",
+     "2 Paprika, 1 Zwiebel",
+     "400 g stückige Tomaten",
+     "500 ml Gemüsebrühe",
+     "2 EL Ajvar",
+     "2 EL Tomatenmark",
+     "!400 g Schweinefilet oder Putenbrust",
+     "!1 TL Öl, Knoblauch, 2 TL Paprikapulver, Petersilie"
+    ]
+   },
+   {
+    "key": "MaultaschenPfanne",
+    "titel": "MAULTASCHEN MIT EI",
+    "kcal": 440,
+    "vs": 640,
+    "portion": "Pro Portion",
+    "eiweiss": 22,
+    "menge": "2 Portionen",
+    "video": "testreels0101/MaultaschenPfanne_F.mp4",
+    "zutaten": [
+     "300 g Maultaschen",
+     "2 Eier",
+     "2 Zwiebeln",
+     "1 TL Öl",
+     "2 EL Schnittlauch",
+     "Salz, Pfeffer, Muskat"
+    ]
+   },
+   {
+    "key": "JagdwurstNudeln",
+    "titel": "JAGDWURST-NUDELN",
+    "kcal": 450,
+    "vs": 700,
+    "portion": "Pro Portion",
+    "eiweiss": 23,
+    "menge": "3 Portionen",
+    "video": "testreels0201/JagdwurstNudeln_F.mp4",
+    "zutaten": [
+     "210 g Nudeln",
+     "240 g Geflügel-Jagdwurst",
+     "400 g passierte Tomaten",
+     "1 Zwiebel",
+     "2 EL Ketchup",
+     "1 EL Tomatenmark",
+     "1 TL Öl",
+     "1 TL Paprikapulver",
+     "!Petersilie, Salz, Pfeffer"
+    ]
+   },
+   {
+    "key": "SpinatEi",
+    "titel": "SPINAT MIT EI",
+    "kcal": 485,
+    "vs": 650,
+    "portion": "Pro Portion",
+    "eiweiss": 29,
+    "menge": "2 Portionen",
+    "video": "testreels0201/SpinatEi_F.mp4",
+    "zutaten": [
+     "400 g Kartoffeln",
+     "450 g Blattspinat (TK)",
+     "4 Eier",
+     "60 g Frischkäse light",
+     "1 kleine Zwiebel",
+     "2 TL Öl",
+     "1 Knoblauchzehe",
+     "Muskat, Salz, Pfeffer"
+    ]
+   }
+  ]
+ },
+ "nurfuerdich1": {
+  "thema": "3 Kuchen nur für dich",
+  "rezepte": [
+   {
+    "key": "DonauwelleFuerDich",
+    "titel": "DONAUWELLE",
+    "kcal": 450,
+    "vs": 760,
+    "portion": "Die ganze Form",
+    "eiweiss": 31,
+    "menge": "1 Form (15 × 10 cm)",
+    "video": "testreels2412/DonauwelleFuerDich_E.mp4",
+    "zutaten": [
+     "30 g Dinkelmehl",
+     "1 Ei",
+     "130 g Skyr",
+     "50 g Sauerkirschen",
+     "95 ml Milch (1,5 %)",
+     "10 g Vanillepudding-Pulver",
+     "8 g Zartbitterschokolade",
+     "5 g Backkakao",
+     "!20 g Erythrit oder 15 g Zucker, ½ TL Backpulver"
+    ]
+   },
+   {
+    "key": "KaesekuchenFuerDich",
+    "titel": "KÄSEKUCHEN",
+    "kcal": 340,
+    "vs": 700,
+    "portion": "Der ganze Kuchen",
+    "eiweiss": 38,
+    "menge": "1 Form (14 cm)",
+    "video": "testreels2312/KaesekuchenFuerDich_A.mp4",
+    "zutaten": [
+     "250 g Magerquark",
+     "1 Ei",
+     "15 g Vanillepudding-Pulver",
+     "50 g Blaubeeren",
+     "1 TL Zitronensaft",
+     "etwas Puder-Erythrit",
+     "!20 g Erythrit oder 15 g Zucker"
+    ]
+   },
+   {
+    "key": "MiniMarmor",
+    "titel": "MARMORKUCHEN",
+    "kcal": 330,
+    "vs": 650,
+    "portion": "Der ganze Kuchen",
+    "eiweiss": 25,
+    "menge": "1 Form (15 × 10 cm)",
+    "video": "fmkreels/MiniMarmorkuchen_Kev_untertitel.mp4",
+    "zutaten": [
+     "40 g zarte Haferflocken",
+     "100 g Skyr",
+     "1 Ei",
+     "8 g Backkakao",
+     "½ TL Backpulver",
+     "1 TL Vanilleextrakt",
+     "!15 g Erythrit oder 10 g Zucker"
+    ]
+   }
+  ]
+ },
+ "suesseauflaeufe1": {
+  "thema": "3 süße Aufläufe",
+  "rezepte": [
+   {
+    "key": "Kirschenmichel",
+    "titel": "KIRSCHENMICHEL",
+    "kcal": 335,
+    "vs": 520,
+    "portion": "Pro Portion",
+    "eiweiss": 19,
+    "menge": "4 Portionen",
+    "video": "reels2712/Kirschenmichel_E.mp4",
+    "zutaten": [
+     "4 Brötchen vom Vortag",
+     "350 g Sauerkirschen",
+     "3 Eier",
+     "300 ml Milch (1,5 %)",
+     "200 g Skyr",
+     "15 g Mandelblättchen",
+     "!40 g Erythrit oder 30 g Zucker",
+     "!1 TL Zimt, 1 TL Vanille, 1 TL Butter, Salz"
+    ]
+   },
+   {
+    "key": "MandarinenQuarkauflauf",
+    "titel": "QUARKAUFLAUF",
+    "kcal": 315,
+    "vs": 480,
+    "portion": "Pro Portion",
+    "eiweiss": 24,
+    "menge": "4 Portionen",
+    "video": "reels0101/MandarinenQuarkauflauf_D.mp4",
+    "zutaten": [
+     "500 g Magerquark",
+     "350 g Mandarinen (Dose)",
+     "3 Eier",
+     "60 g Weichweizengrieß",
+     "1 Pck. Vanillepudding",
+     "100 ml Milch (1,5 %)",
+     "!60 g Erythrit oder 45 g Zucker",
+     "!1 TL Backpulver, 1 TL Öl, Zitronenabrieb, Salz"
+    ]
+   },
+   {
+    "key": "BerlinerAuflauf",
+    "titel": "BERLINER-AUFLAUF",
+    "kcal": 325,
+    "vs": 600,
+    "portion": "Pro Portion",
+    "eiweiss": 14,
+    "menge": "4 Portionen",
+    "video": "testreels0201/BerlinerAuflauf_D.mp4",
+    "zutaten": [
+     "3 Berliner vom Vortag",
+     "2 Eier",
+     "250 ml Milch (1,5 %)",
+     "150 g Magerquark",
+     "150 g Himbeeren (TK)",
+     "½ Pck. Vanillepudding",
+     "!20 g Erythrit oder 15 g Zucker",
+     "!1 TL Vanille, 1 TL Öl, Zimt, Puder-Erythrit"
+    ]
+   }
+  ]
  }
 }

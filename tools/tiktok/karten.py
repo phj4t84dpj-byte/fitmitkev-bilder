@@ -34,16 +34,16 @@ li.breit{{grid-column:1/3}}
 .fuss{{margin-top:11px;font-size:18px;color:#5b6475}}
 </style></head><body>'''
 def band(t, hook=''): return KOPF + f'<div class="band"><div>{t}</div></div>' + (f'<div class="hook">{hook}</div>' if hook else '') + '</body></html>'   # hook = Titelzeile für Reels, in deren Bild oben noch kein Text steht
-def karte(i, r):
+def karte(i, r, n=3):
     li = ''.join(f'<li{" class=breit" if z.startswith("!") else ""}>{z.lstrip("!")}</li>' for z in r['zutaten'])
-    return KOPF + (f'<div class="karte"><div class="oben"><div class="nr">Rezept {i} von 3</div><div class="tit">{r["titel"]}</div><div class="kcal">{r["kcal"]} kcal<small>statt {r["vs"]}</small></div></div>'
+    return KOPF + (f'<div class="karte"><div class="oben"><div class="nr">Rezept {i} von {n}</div><div class="tit">{r["titel"]}</div><div class="kcal">{r["kcal"]} kcal<small>statt {r["vs"]}</small></div></div>'
                    f'<div class="in"><div class="z1">{r["portion"]} · {r["eiweiss"]} g Eiweiß</div><div class="z2">Zutaten für {r["menge"]}</div><ul>{li}</ul><div class="fuss">Die Schritte stehen unten im Text.</div></div></div></body></html>')
 if __name__ == '__main__':
     name = sys.argv[1]; S = json.load(open(f'{D}/sets.json', encoding='utf-8'))[name]
-    os.makedirs(D + '/karten', exist_ok=True); aus = []
+    os.makedirs(D + '/karten', exist_ok=True); aus = []; N = len(S['rezepte'])
     with sync_playwright() as pw:
         b = pw.chromium.launch(); pg = b.new_page(viewport={'width': 720, 'height': 1280}, device_scale_factor=2)
-        seiten = [(f'band{i}', band(S['thema'] if i == 1 else f'Rezept {i} von 3', r.get('hook', ''))) for i, r in enumerate(S['rezepte'], 1)] + [(f'karte{i}', karte(i, r)) for i, r in enumerate(S['rezepte'], 1)]
+        seiten = [(f'band{i}', band(S['thema'] if i == 1 else f'Rezept {i} von {N}', r.get('hook', ''))) for i, r in enumerate(S['rezepte'], 1)] + [(f'karte{i}', karte(i, r, N)) for i, r in enumerate(S['rezepte'], 1)]
         for n, h in seiten:
             hp = f'{D}/karten/_{n}.html'; open(hp, 'w', encoding='utf-8').write(h); pg.goto('file://' + hp); pg.wait_for_load_state('networkidle'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(200)
             assert pg.evaluate("document.fonts.check('50px A') && document.fonts.check('34px K') && document.fonts.check('700 25px P')") or 'band' in n, 'Schrift fehlt'
@@ -52,6 +52,6 @@ if __name__ == '__main__':
                 assert m[0] <= 590, (n, 'Karte reicht zu tief', m); assert m[1] < m[2] - 6, (n, 'Titel stößt an die Zahl', m); print(n, 'Karte bis', round(m[0]), 'px, Titel bis', round(m[1]), 'Zahl ab', round(m[2]))
             z = f'{D}/karten/{name}_{n}.png'; pg.screenshot(path=z, omit_background=True); im = Image.open(z); assert im.size == (1440, 2560) and im.mode == 'RGBA'; aus.append(z); os.remove(hp)
         b.close()
-    g = Image.new('RGB', (6 * 370, 640), (120, 120, 120))
+    g = Image.new('RGB', (len(aus) * 370, 640), (120, 120, 120))
     for i, z in enumerate(aus): t = Image.open(z).resize((360, 640), Image.LANCZOS); g.paste(t, (i * 370 + 5, 0), t)
     g.save(f'{D}/karten/{name}_vorschau.jpg', quality=90)
