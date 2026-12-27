@@ -6,7 +6,7 @@ Danach wird der Freisteller neu berechnet (Text-Maske liegt dann in den richtige
 import cv2, numpy as np, json, os, sys
 D=os.path.dirname(os.path.abspath(__file__))
 import n34_data as _N; KEYS=[r['key'] for r in _N.R]
-T={k:dict(s=(0.8 if k.startswith('HH') else 1.0)) for k in KEYS}
+T={k:dict(s=(0.86 if k.startswith('HH') else 1.0)) for k in KEYS}   # HH: Gericht rechts, links Platz für die Kacheln
 # T.update({'HH…':dict(s=0.8,pad='ref')})   # Lichterkette am linken Rand gespiegelt statt als Streifen verlängert
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
