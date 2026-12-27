@@ -1,0 +1,48 @@
+ALLE=dict(NEU)
+for _v in ALLE.values(): _v.setdefault('kurz',['–','–','–'])      # Kurzschritte zeigt nur die alte Board-Fassung mit Box
+import suesse; suesse.wahl({k:v for k,v in ALLE.items() if not v.get('fix')})
+import json as _j, re as _re
+def _alt(mod,key):
+    import glob as _g
+    for f in [f'/home/claude/fitmitkev-bilder/tools/{mod}/{mod}_posts.json']+sorted(_g.glob(f'/home/claude/fitmitkev-bilder/tools/{mod}/*posts*.json')):
+        if not os.path.exists(f): continue
+        for p in _j.load(open(f)):
+            if isinstance(p,dict) and p.get('key')==key:
+                m=_re.search(r'Zutaten \((.*?)\):',p.get('fc','')); z=p.get('text','').split('\n')[0]
+                e=[t for t in z.split() if not _re.search(r'[0-9A-Za-zÄÖÜäöüß]',t) and t not in ('⤵️','–','-')]
+                return dict(NAME=p.get('alt'),MENGE=(m.group(1).replace('Glasform','Auflaufform') if m else None),EMO=(e[0] if e else None))
+    return {}
+for _k,_r in ALLE.items():
+    if _r.get('rep') and not all(_META.get(_k,{}).get(a) for a in ('NAME','MENGE','EMO')):
+        _a=_alt(_r['rep'],_k)
+        for a in ('NAME','MENGE','EMO'):
+            if not _META.setdefault(_k,{}).get(a) and _a.get(a): _META[_k][a]=_a[a]
+R=list(ALLE.values())
+PLURAL={'SkyrBagels','Haferkekse','PizzaBroetchen','PfirsichMelba','KaesekuchenOats','Bifteki'}
+NAME={k:(_META.get(k,{}).get('NAME') or v.get('name') or k) for k,v in ALLE.items()}
+EMO={k:(_META.get(k,{}).get('EMO') or v.get('emo') or '😍') for k,v in ALLE.items()}
+MENGE={k:(_META.get(k,{}).get('MENGE') or v.get('menge') or '').replace('Glasform','Auflaufform') for k,v in ALLE.items()}
+ORDER={}
+_ob=os.path.join(_D,'order_best.json')
+if os.path.exists(_ob): ORDER.update({k:v for k,v in _j.load(open(_ob)).items() if v})
+for _k in NAME: ALLE[_k]['name']=NAME[_k]
+for _r in ALLE.values():
+    _w=[t for t in _r["tags"].split() if t!="#fitmitkev"][:4]
+    if "#abnehmen" in _w: _w.remove("#abnehmen")
+    _r["tags"]=" ".join(_w+["#fitmitkev"])
+    assert 4<=len(_r["tags"].split())<=5, (_r["key"],_r["tags"])
+for _r in ALLE.values():
+    _t=(_r['intro']+' '.join(_r['schritte'])+_r['tags']+_r['hook']).lower()
+    assert 'ohne zucker' not in _t, _r['key']
+    assert 'zuckerfrei' not in _t and 'abnehm' not in _t and 'usa' not in _t.split() and 'gta' not in _t and 'konditor' not in _t, _r['key']
+    assert 'weihnachtsmarkt' not in _t and 'advent' not in _t, _r['key']        # nach den Feiertagen nicht mehr
+for _k,_r in ALLE.items():
+    assert _r.get('z'),_k; _r['prompt']=_r['z']
+    _w=_r['prompt'].lower(); assert 'glass' not in _w and ' no ' not in _w and 'without' not in _w,(_k,'Prompt nur positiv beschreiben')
+if __name__=='__main__':
+    for k,r in ALLE.items():
+        m=macros4(r); t=(r['intro']+' '.join(r['schritte'])).lower()
+        fl=[w for w in ('ohne zucker','zuckerfrei','kein zucker','abnehm','glasform','im glas','xylit','usa','amerika','gta','konditor','esn') if w in t]
+        print(f"{k:20s} {str(m):22s} vs={r['vs']} {r['portion']:14s} n={r['anzahl']:3} tiles={len(r['zutaten'])} | {NAME[k]} | {MENGE[k]} | {EMO[k]} | hook={r['hook']} | tags={len(r['tags'].split())} {fl or ''}")
+        assert len(r['zutaten'])<=8 and (r['vs'] is None or m[0]<r['vs']), k
+        assert m[0]<=500, k
