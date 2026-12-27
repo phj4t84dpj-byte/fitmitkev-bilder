@@ -58,7 +58,7 @@ else:
 FB = os.environ.get("FB") == "1"   # Facebook: Schlusskarte ohne „Start: 4. Januar“ (karte_fb.png), Knopf „Link im 1. Kommentar“ (knopf_fb.png), Schlusssatz aus env STIMME2
 if FB:   # env ALT = Sekunde in der alten Aufnahme, an der „Am 4. Januar …“ beginnt (Reel 1) · NEU = "von,bis" des neuen Schlusssatzes in STIMME2 · EIN = Anfang im Reel · ENDE = neue Länge · LANG = Tempo der letzten Szene
     ENDE = float(os.environ["ENDE"]); q, s, t, c, v = SZ[-1]; SZ[-1] = (q, s, t, c, float(os.environ.get("LANG", "1")))
-    E = [({"karte": "karte_fb", "karte2": "karte_fb", "knopf": "knopf_fb"}.get(k, k), *r) for k, *r in E]; NAME += "-Facebook"
+    E = [({"karte": "karte_fb", "karte2": "karte_fb", "knopf": "knopf_plan"}.get(k, k), *r) for k, *r in E]; NAME += "-Facebook"
     ST = [(0, float(os.environ["ALT"]), .10)] if REEL == "1" else ST[:-1]
     ST2 = (*map(float, os.environ["NEU"].split(",")), float(os.environ["EIN"]))
 N = f(ENDE)

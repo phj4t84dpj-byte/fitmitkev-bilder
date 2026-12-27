@@ -2,7 +2,7 @@
 # dependencies = ["huggingface_hub>=0.30", "requests", "imageio-ffmpeg", "pillow", "numpy"]
 # ///
 # Facebook-Schluss für ein fertiges Promo-Reel (Kev So 27.12.2026, 16:23: heute auf Facebook, Link im 1. Kommentar, „nicht den start am 4.1. erwähnen“).
-# Nimmt das fertige Reel bis zur letzten Szene unverändert und baut nur den Schluss neu: gleiche Szene, Karte „Jetzt erhältlich“ (karte_fb.png), Knopf „Link im 1. Kommentar“ (knopf_fb.png), neuer Schlusssatz, gleiche Musik.
+# Nimmt das fertige Reel bis zur letzten Szene unverändert und baut nur den Schluss neu: gleiche Szene, Karte „Jetzt erhältlich“ (karte_fb.png), Knopf „Plan im 1. Kommentar“ (knopf_plan.png, Kev 27.12., 21:36), neuer Schlusssatz, gleiche Musik.
 # env FERTIG = fertiges Reel im Datensatz · AB = Anfang der letzten Szene · SZENE = "Rohvideo im Datensatz,Start" · KARTE, KNOPF = Einsatz der Bilder · STIMME2 = Link zum Schlusssatz (nur über env) · NEU = "von,bis" darin · EIN = Einsatz im Reel · ENDE · RAW · ZIEL
 import os, re, subprocess, io, wave, struct, requests, numpy as np, imageio_ffmpeg
 from PIL import Image
@@ -29,7 +29,7 @@ fc = [f"[0:a]{AF},atrim=0:{TA:.3f},asetpts=PTS-STARTPTS,afade=t=out:st={TA - .03
       f"[2:a]{AF},volume=0.55,atrim=0:{D}[k]", f"[3:a]{AF},atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={b - a - .06:.3f}:d=0.06,adelay={round(EIN * 1000)}:all=1,volume=1.6,apad=whole_dur={D}[s]",
       f"[x][m][k][s]amix=inputs=4:duration=longest:normalize=0,alimiter=limit=0.95:level=false,apad=whole_dur={D}[o]"]
 ff("-i", "alt.mp4", "-i", "m2.wav", "-i", "k.wav", "-i", "n.wav", "-filter_complex", ";".join(fc), "-map", "[o]", "-t", D, "mix.wav")
-ka, kn = bild("karte_fb"), bild("knopf_fb"); ka = ka.resize((round(ka.width * .9), round(ka.height * .9)), Image.LANCZOS)
+ka, kn = bild("karte_fb"), bild("knopf_plan"); ka = ka.resize((round(ka.width * .9), round(ka.height * .9)), Image.LANCZOS)
 def drauf(c, i):
     n = i - f(KARTE)
     if n >= 0:
