@@ -9,7 +9,7 @@ SEITEN={'KH':dict(name='Kuchenherz',blog='7766090',tag='#kuchenherz'),'HH':dict(
 # Bildaufträge: nur beschreiben, was zu sehen ist (nie „no …“)
 ST=(" The photo is taken from about one and a half meters away at eye level above the table: the platter and the food fill only the lower half of the picture, the complete upper half of the picture shows nothing but a softly blurred dark brown kitchen wall. "
     "Rustic dark brown wooden table, a folded beige linen cloth with a thin red stripe, cozy German country kitchen, warm soft natural window light, shallow depth of field, professional food photography, realistic, appetizing, homemade look.")
-AF1=" next to an air fryer on a light wooden kitchen table in front of a plain warm beige wall. A compact matte black air fryer with a completely smooth plain front and one round silver dial stands at the right edge of the picture, its square drawer basket is pulled out and "
+AF1=" next to an air fryer on a light wooden kitchen table in front of a plain warm beige wall. A compact matte black air fryer with a completely smooth plain black front and two plain round silver knobs stands at the right edge of the picture, its square drawer basket is pulled out and "
 AF2=(" The left third of the picture shows only the empty light wooden table and the plain warm beige wall. The upper third of the picture shows only the plain warm beige wall with a few soft golden light spots. "
      "Warm natural evening light, shallow depth of field, professional food photography, realistic, appetizing, homemade look.")
 R=[]
@@ -32,11 +32,11 @@ P('KH',0,0,'KHSpritzkuchen','Omas Spritzkuchen','Spritzkuchen',['Innen ganz luft
   'Puderzucker und Zitronensaft zu einem dicken Guss verrühren, die lauwarmen Spritzkuchen damit bestreichen und trocknen lassen.'],
  'Spritzkuchen: lieber mit Zuckerguss oder mit Puderzucker?','#spritzkuchen #silvester #brandteig #backen #omasrezepte',
  'Eight homemade German Spritzkuchen (ring-shaped fried choux pastry crullers) lying side by side on a vintage white ceramic platter with a thin blue rim: every ring is golden brown with deep twisted ridges from a star piping nozzle, and its top is covered with a shiny white sugar icing. In front of the platter one ring is broken in half and shows its airy pale yellow inside.')
-P('KH',0,1,'KHNeujahrshoernchen','Omas Neujahrshörnchen','Neujahrshörnchen',['Hauchdünn und knusprig!','Mit Sahne gefüllt!','Für den Neujahrskaffee!'],
+P('KH',0,1,'KHNeujahrshoernchen','Omas Neujahrshörnchen','Neujahrshörnchen',['Knusprig gerollt!','Mit Sahne gefüllt!','Für den Neujahrskaffee!'],
  ['250 g Mehl','250 g Zucker','125 g Butter','2 Eier','400 ml Wasser','1 TL Zimt','1 Prise Salz','400 ml Sahne'],
  ['250 g Mehl','250 g Zucker','125 g Butter','2 Eier','400 ml Wasser','1 TL Zimt','1 Prise Salz','400 ml Sahne zum Füllen'],
  ['1 Pck. Vanillezucker','etwas Öl für das Eisen'],'ca. 40 Stück','ca. 90 Minuten + 1 Stunde Ruhezeit',
- 'Omas Neujahrshörnchen: hauchdünn, knusprig und mit einem Hauch Zimt. Sie werden im Eisen gebacken, noch heiß zur Tüte gerollt und erst kurz vor dem Essen mit Sahne gefüllt. Im Norden steht am Neujahrstag auf jedem Kaffeetisch eine große Dose davon.',
+ 'Omas Neujahrshörnchen: knusprige Waffeltüten mit einem Hauch Zimt. Sie werden im Eisen gebacken, noch heiß zur Tüte gerollt und erst kurz vor dem Essen mit Sahne gefüllt. Im Norden steht am Neujahrstag auf jedem Kaffeetisch eine große Dose davon.',
  ['Die Butter schmelzen. Wasser, Zucker, Vanillezucker und Salz erwärmen, bis sich der Zucker gelöst hat, dann abkühlen lassen.',
   'Eier, Mehl, Zimt und die flüssige Butter dazugeben und zu einem dünnen, glatten Teig rühren. 1 Stunde ruhen lassen.',
   'Ein Hörncheneisen (oder ein flaches Waffeleisen) heiß werden lassen und dünn einfetten. Je 1 EL Teig in die Mitte geben, schließen und in 1–2 Minuten goldbraun backen.',
@@ -84,17 +84,17 @@ P('KH',1,0,'KHGoldtroepfchen','Omas Goldtröpfchentorte','Goldtröpfchentorte',[
   'Die Eiweiße mit 1 Prise Salz steif schlagen und die restlichen 50 g Zucker einrieseln lassen. Das Baiser locker auf dem Kuchen verstreichen und weitere 12–15 Minuten hellbraun backen.',
   'Den Ofen ausschalten, die Tür einen Spalt öffnen und den Kuchen darin auskühlen lassen. Nach ein paar Stunden im Kühlschrank erscheinen die goldenen Tröpfchen.'],
  'Goldtröpfchentorte oder Tränenkuchen: Wie heißt er bei euch?','#goldtröpfchentorte #tränenkuchen #käsekuchen #backen #omasrezepte',
- 'A homemade round German cheesecake with meringue (Goldtroepfchentorte) on a low vintage white cake stand with a thin blue rim: a golden shortcrust base and side, a very thick smooth pale yellow curd cheese layer and on top a soft wavy light golden brown baked meringue layer covered with many tiny shiny amber-colored syrup drops. One wedge-shaped slice stands on a small vintage plate in front and shows the three layers from the side, a cake fork lies on the plate.')
-P('KH',1,1,'KHAmerikaner','Omas Amerikaner','Amerikaner',['Wie beim Bäcker!','Innen ganz weich!','Halb hell, halb dunkel!'],
+ 'A homemade round German cheesecake with a baked meringue top (Traenenkuchen) on a low vintage white cake stand with a thin blue rim. The top is one flat soft light golden brown meringue layer, and its whole surface is densely covered with hundreds of tiny glistening amber-colored droplets like golden dew. Below it a very thick smooth pale yellow curd cheese layer and a golden shortcrust base and side. One wedge-shaped slice stands on a small vintage plate in front and shows the layers from the side: shortcrust, thick pale yellow curd cheese and light meringue with amber droplets on top, a cake fork lies on the plate.')
+P('KH',1,1,'KHAmerikaner','Omas Amerikaner','Amerikaner',['Wie beim Bäcker!','Innen ganz weich!','Mit Zuckerguss oder Schoko!'],
  ['250 g Mehl','100 g Zucker','100 g Butter','2 Eier','100 ml Milch','1 Pck. Vanillepudding','200 g Puderzucker','100 g Schokolade'],
  ['250 g Mehl','100 g Zucker','100 g weiche Butter','2 Eier','100 ml Milch','1 Pck. Vanillepudding-Pulver','200 g Puderzucker','100 g Zartbitterschokolade'],
  ['3 TL Backpulver, 1 Prise Salz','3 EL Zitronensaft'],'12 Stück','ca. 40 Minuten',
- 'Omas Amerikaner: weicher Rührteig, die flache Seite dick bestrichen, eine Hälfte mit Zuckerguss und eine Hälfte mit Schokolade. Beim Bäcker haben wir als Kinder immer zuerst auf sie gezeigt. Selbst gebacken sind sie in einer guten halben Stunde fertig und noch viel weicher.',
+ 'Omas Amerikaner: weicher Rührteig, die flache Seite dick bestrichen, die einen mit Zuckerguss und die anderen mit Schokolade. Beim Bäcker haben wir als Kinder immer zuerst auf sie gezeigt. Selbst gebacken sind sie in einer guten halben Stunde fertig und noch viel weicher.',
  ['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und zwei Bleche mit Backpapier auslegen. Butter, Zucker und Salz cremig rühren, dann die Eier einzeln unterrühren.',
   'Mehl, Puddingpulver und Backpulver mischen und abwechselnd mit der Milch unterrühren. Der Teig soll schwer vom Löffel fallen.',
   'Mit zwei Löffeln 12 runde Häufchen mit viel Abstand auf die Bleche setzen und 15–18 Minuten hellgelb backen. Auskühlen lassen und umdrehen.',
-  'Puderzucker und Zitronensaft zu einem dicken Guss rühren und eine Hälfte der flachen Seite damit bestreichen. Die Schokolade schmelzen und die andere Hälfte damit überziehen. Fest werden lassen.'],
- 'Amerikaner: Esst ihr zuerst die helle oder die dunkle Seite?','#amerikaner #bäckerei #backen #nostalgie #omasrezepte',
+  'Puderzucker und Zitronensaft zu einem dicken Guss rühren und die flache Seite von 6 Amerikanern damit bestreichen. Die Schokolade schmelzen und die anderen 6 damit überziehen. Fest werden lassen.'],
+ 'Amerikaner: lieber mit Zuckerguss oder mit Schokolade?','#amerikaner #bäckerei #backen #nostalgie #omasrezepte',
  'Eight homemade German Amerikaner pastries (soft round flat cake cookies about ten centimeters wide) lying close together on a vintage white ceramic platter with a thin blue rim: the flat round top of each one is iced exactly half with shiny white sugar icing and half with shiny dark chocolate icing, a straight line runs through the middle. In front of the platter one Amerikaner is broken in half and shows its soft pale yellow crumb.')
 
 # =============================== OMAS KOCHTOPF (Fr 1.1.) ===============================
@@ -108,7 +108,7 @@ P('OK',1,0,'OKStrammerMax','Omas Strammer Max','Strammer Max',['In 15 Minuten fe
   'Die restliche Butter in die Pfanne geben, die Eier hineinschlagen und 3–4 Minuten bei mittlerer Hitze braten, bis das Eiweiß fest und das Eigelb noch weich ist.',
   'Je zwei Spiegeleier auf jedes Brot setzen und mit wenig Salz, Pfeffer und Schnittlauch bestreuen. Mit Gewürzgurken und Tomaten servieren.'],
  'Strammer Max: mit rohem oder mit gekochtem Schinken?','#strammermax #neujahr #spiegelei #frühstück #omasrezepte',
- 'A vintage white plate with a thin blue rim with one big German Strammer Max: a thick slice of toasted brown farmhouse bread covered with several folded slices of dark pink cured ham and two fried eggs side by side on top with shiny golden yolks and lightly browned white edges, sprinkled with chopped green chives and black pepper. On the plate beside the bread lie two sliced pickled gherkins and two tomato wedges.')
+ 'A vintage white plate with a thin blue rim with one big German Strammer Max: a thick slice of evenly toasted golden light brown farmhouse bread covered with several folded slices of dark pink cured ham and two fried eggs side by side on top with shiny golden yolks and clean white edges, sprinkled with chopped green chives and black pepper. On the plate beside the bread lie two sliced pickled gherkins and two tomato wedges.')
 
 # =============================== HEISSLUFTHELD (Fr 1.1.) ===============================
 H(1,0,'HHPizzatoast','Pizza-Toast aus dem Airfryer','Für den Neujahrstag:',['KNUSPRIGER','PIZZA-TOAST'],

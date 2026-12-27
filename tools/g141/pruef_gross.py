@@ -10,9 +10,10 @@ def pruef(keys):
         for k in keys:
             pg.goto('file://'+f'{D}/out/{k}.html'); pg.wait_for_timeout(300)
             box=pg.evaluate('''()=>{const r=e=>{const b=e.getBoundingClientRect();return [b.left,b.top,b.right,b.bottom]};
-              return {title:[...document.querySelectorAll('.title > *')].map(r), rows:[...document.querySelector('.col').children].map(r),
+              return {title:[...document.querySelectorAll('.t-fi,.hook,.sub,.kc')].map(e=>{const g=document.createRange();g.selectNodeContents(e);const L=[...g.getClientRects()];return [Math.min(...L.map(b=>b.left)),Math.min(...L.map(b=>b.top)),Math.max(...L.map(b=>b.right)),Math.max(...L.map(b=>b.bottom))]}), rows:[...document.querySelector('.col').children].map(e=>{const L=[e.querySelector('.tb img').getBoundingClientRect()];e.querySelectorAll('.amt,.nm').forEach(t=>{const g=document.createRange();g.selectNodeContents(t);L.push(...g.getClientRects());});return [Math.min(...L.map(b=>b.left)),Math.min(...L.map(b=>b.top)),Math.max(...L.map(b=>b.right)),Math.max(...L.map(b=>b.bottom))]}),
                       badge:r(document.querySelector('.badge')), photo:r(document.querySelector('.photo'))}}''')
-            m=np.array(Image.open(f'{D}/hero_cut_m/{k}.png').resize((1080,1350)))[:,:,3]>128
+            mp=f'{D}/hero_cut_m/{k}_z.png'; mp=mp if os.path.exists(mp) else f'{D}/hero_cut_m/{k}.png'
+            m=np.array(Image.open(mp).resize((1080,1350)))[:,:,3]>128
             def hit(bx,pad=6):
                 x0,y0,x1,y1=[int(round(v)) for v in bx]; return int(m[max(0,y0-pad):y1+pad, max(0,x0-pad):x1+pad].sum())
             t=sum(hit(bx) for bx in box['title']); rows=[hit(bx,0) for bx in box['rows']]

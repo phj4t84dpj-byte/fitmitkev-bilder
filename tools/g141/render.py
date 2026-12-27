@@ -115,6 +115,11 @@ body{{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:P
 </body></html>"""
 
 BOX={}
+ZONEN='''()=>{const R=e=>{const r=document.createRange();r.selectNodeContents(e);return [...r.getClientRects()]};const Z=[];
+  document.querySelectorAll('.row').forEach(e=>{const L=[e.querySelector('.tb img').getBoundingClientRect(),...R(e.querySelector('.amt')),...R(e.querySelector('.nm'))];
+    Z.push([0,Math.min(...L.map(b=>b.top))-8,Math.max(...L.map(b=>b.right))+14,Math.max(...L.map(b=>b.bottom))+8]);});
+  const T=[];document.querySelectorAll('.t-fi,.hook,.sub,.kc').forEach(e=>T.push(...R(e)));
+  Z.push([Math.min(...T.map(b=>b.left))-14,0,1080,Math.max(...T.map(b=>b.bottom))+14]);return Z;}'''
 OHNE=os.environ.get('OHNE_BOX')=='1'   # Box-Test: gleiches Board ohne „So geht's“-Box, Datei G103-<Key>-ohneBox.jpg
 def render(keys):
     by=dict(G.ALLE)
@@ -124,16 +129,18 @@ def render(keys):
             r=by[key]; hero=f"{D}/hero/{key}.jpg"
             if not os.path.exists(hero): print("kein Hero:",key); continue
             from foodcut import food_cut
-            h=board_html(r,hero,food_cut(key)); open(f"{D}/out/{key}.html","w").write(h)
-            pg.goto('file://'+f"{D}/out/{key}.html"); pg.wait_for_timeout(350)
-            pg.evaluate('''()=>{const ds=[...document.querySelectorAll('.tw div')];let fs=parseFloat(getComputedStyle(ds[0]).fontSize);
+            FIT='''()=>{const ds=[...document.querySelectorAll('.tw div')];let fs=parseFloat(getComputedStyle(ds[0]).fontSize);
               const w=()=>{const r=document.createRange();r.selectNodeContents(ds[2]);return r.getBoundingClientRect().width;};
               while(w()>640&&fs>60){fs-=2;ds.forEach(d=>d.style.fontSize=fs+'px');}
               const hk=[document.querySelector('.hook'),document.querySelector('.hookb')];let hs=parseFloat(getComputedStyle(hk[0]).fontSize);
               while(hk[0].offsetWidth>600&&hs>34){hs-=2;hk.forEach(d=>d.style.fontSize=hs+'px');}
               const kc=document.querySelector('.kc');let ks=parseFloat(getComputedStyle(kc).fontSize);
-              while(kc.scrollWidth>650&&ks>26){ks-=1;kc.style.fontSize=ks+'px';}}''')
-            pg.wait_for_timeout(200)
+              while(kc.scrollWidth>650&&ks>26){ks-=1;kc.style.fontSize=ks+'px';}}'''
+            schnitt=food_cut(key)
+            for lauf in (0,1):
+                h=board_html(r,hero,schnitt); open(f"{D}/out/{key}.html","w").write(h)
+                pg.goto('file://'+f"{D}/out/{key}.html"); pg.wait_for_timeout(350); pg.evaluate(FIT); pg.wait_for_timeout(200)
+                if lauf==0: schnitt=food_cut(key,pg.evaluate(ZONEN))      # Gericht nur dort hinter den Schleier legen, wo wirklich Beschriftung steht
             bb=pg.evaluate('''()=>{const kc=document.querySelector('.kc').getBoundingClientRect();const b=document.querySelector('.rib');b.style.top=(Math.round(kc.bottom)+16)+'px';const r=b.getBoundingClientRect();return [Math.round(r.top),Math.round(r.bottom)];}''')
             BOX[key]=bb
             hits=pg.evaluate('''()=>{const A=document.querySelector('.arrow').getBoundingClientRect();const P=[[6,14],[50,2],[100,20],[118,78]];const pts=[];

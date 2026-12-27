@@ -3,7 +3,7 @@
 import cv2, numpy as np, os, sys
 from PIL import Image
 D=os.path.dirname(os.path.abspath(__file__)); os.makedirs(f'{D}/hero_cut',exist_ok=True)
-def text_zone_mask(w,h):
+def text_zone_mask(w,h,zonen=None):
     """Alpha-Maske (0..1): dort, wo Kachelspalte und Titelblock liegen, bleibt das Essen hinter dem Verlauf
     (sonst läuft es in den Text). CSS-px (1080x1350) -> Bildpixel; weiche Kante 40 px."""
     sx,sy=w/1080,h/1350
@@ -13,6 +13,9 @@ def text_zone_mask(w,h):
     def box(x0,x1,y0,y1,f=40):
         dx=np.maximum(np.maximum(x0-X,X-x1),0); dy=np.maximum(np.maximum(y0-Y,Y-y1),0)
         d=np.hypot(dx,dy); return np.clip(d/f,0,1)        # 0 innen, 1 ab f px außerhalb
+    if zonen:                             # seit So 27.12.: genau dort, wo Beschriftung steht (gemessen in render.py); sonst bleibt das Gericht klar statt im Schleier zu verschwimmen
+        for x0,y0,x1,y1 in zonen: m=np.minimum(m,box(x0,x1,y0,y1,30))
+        return cv2.GaussianBlur(m,(0,0),8*sx)
     m=np.minimum(m,box(0,430,0,765))      # Kachelspalte
     m=np.minimum(m,box(380,1080,0,612))   # Hook/Titel/kcal
     return m
@@ -41,10 +44,11 @@ def table_mask(rgb,a,zone_px=(75,300,805,888)):
 import json as _json
 RECT={k:tuple(v) for k,v in _json.load(open(f'{D}/rect.json')).items()} if os.path.exists(f'{D}/rect.json') else {}   # enger Rahmen je Motiv aus enger.py (rect.json)
 RECT.update({})   # von Hand je Motiv, wenn der Rahmen aus enger.py etwas abschneidet
-def food_cut(key):
+def food_cut(key,zonen=None):
     dst=f'{D}/hero_cut_m/{key}.png'
     os.makedirs(f'{D}/hero_cut_m',exist_ok=True)
-    if os.path.exists(dst): return dst
+    if os.path.exists(dst) and not zonen: return dst
+    if zonen: dst=f'{D}/hero_cut_m/{key}_z.png'
     raw=f'{D}/hero_cut/{key}.png'
     if os.path.exists(raw):
         rgba=np.asarray(Image.open(raw).convert('RGBA')).copy(); h,w=rgba.shape[:2]
@@ -58,7 +62,7 @@ def food_cut(key):
             if m:
                 X=(np.arange(w)/(w/1080))[None,:]; Y=(np.arange(h)/(h/1350))[:,None]
                 a=a*np.clip((X-m['x0'])/30,0,1)*np.clip((m['x1']-X)/30+ (1 if m['x1']>=1079 else 0),0,1)*np.clip((Y-m['y0'])/30+(1 if m['y0']<=1 else 0),0,1)*np.clip((m['y1']-Y)/30+(1 if m['y1']>=1349 else 0),0,1)
-        rgba[:,:,3]=(a*text_zone_mask(w,h)).astype(np.uint8)
+        rgba[:,:,3]=(a*text_zone_mask(w,h,zonen)).astype(np.uint8)
         Image.fromarray(rgba).save(dst); return dst
     im=cv2.imread(f'{D}/hero/{key}.jpg'); h,w=im.shape[:2]
     mask=np.zeros((h,w),np.uint8)
