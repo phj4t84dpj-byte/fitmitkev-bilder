@@ -1,0 +1,142 @@
+{
+ "requests": [
+  {
+   "index": 1,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe reference image shows only what the finished dish looks like: copy the food, its colours, its browned melted cheese and its appetising look. Do not copy the background, the table or the lighting of the reference image.\n\nThe dish is baked cannelloni: thick pasta rolls filled with browned minced beef and dark green spinach, in red tomato sauce in a rectangular white ceramic baking dish, covered with melted white mozzarella with golden brown spots.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the hot baked cannelloni in the white dish on the wooden table. A wide metal serving spatula whose handle leaves the frame at the left edge lifts one cannelloni roll out of the dish, very long stretchy melted mozzarella strings stretch between the roll and the dish, the open end shows the juicy minced beef and spinach filling, red sauce drips, light steam.\n\nShot 2 (3.5-6 s): Close-up through the oven window: the dish with the pasta rolls in tomato sauce; in time-lapse the mozzarella on top melts, bubbles strongly and turns golden brown, the red sauce bubbles at the edges, warm orange oven light.\n\nShot 3 (6-8.5 s): Close-up into a hot black frying pan: minced beef and dark green spinach sizzle, a wooden spatula whose handle leaves the frame at the right edge stirs them, steam rising.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle of the white dish with the unbaked pasta rolls: thick red tomato sauce pours in a wide stream from a white jug at the top edge of the frame over the rolls and runs between them.\n\nShot 5 (11-15 s): Extreme close-up of one cannelloni roll on a white plate: a fork whose handle leaves the frame at the right edge cuts through the soft roll and pulls a bite away, long mozzarella strings, juicy minced beef and spinach filling, red sauce runs onto the plate.",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "medias": [
+     {
+      "value": "2f18e433-53e8-421c-a178-d79f2b9a8858",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe dish is baked cannelloni: thick pasta rolls filled with browned minced beef and dark green spinach, in red tomato sauce in a rectangular white ceramic baking dish, covered with melted white mozzarella with golden brown spots.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the hot baked cannelloni in the white dish on the wooden table. A wide metal serving spatula whose handle leaves the frame at the left edge lifts one cannelloni roll out of the dish, very long stretchy melted mozzarella strings stretch between the roll and the dish, the open end shows the juicy minced beef and spinach filling, red sauce drips, light steam.\n\nShot 2 (3.5-6 s): Close-up through the oven window: the dish with the pasta rolls in tomato sauce; in time-lapse the mozzarella on top melts, bubbles strongly and turns golden brown, the red sauce bubbles at the edges, warm orange oven light.\n\nShot 3 (6-8.5 s): Close-up into a hot black frying pan: minced beef and dark green spinach sizzle, a wooden spatula whose handle leaves the frame at the right edge stirs them, steam rising.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle of the white dish with the unbaked pasta rolls: thick red tomato sauce pours in a wide stream from a white jug at the top edge of the frame over the rolls and runs between them.\n\nShot 5 (11-15 s): Extreme close-up of one cannelloni roll on a white plate: a fork whose handle leaves the frame at the right edge cuts through the soft roll and pulls a bite away, long mozzarella strings, juicy minced beef and spinach filling, red sauce runs onto the plate.",
+    "aspect_ratio": "9:16",
+    "duration": 15
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe reference image shows only what the finished dish looks like: copy the food, its colours, its browned melted cheese and its appetising look. Do not copy the background, the table or the lighting of the reference image.\n\nThe dish is German Currywurst: a browned grilled sausage cut into thick bite-sized slices, covered in thick red curry tomato sauce and dusted with yellow curry powder, next to crispy golden homemade French fries on a white plate.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the browned sausage slices next to golden fries on a white plate on the wooden table: thick red curry sauce pours in a wide stream from a small white jug at the top edge of the frame over the sausage slices, covers them and runs slowly down between them, light steam.\n\nShot 2 (3.5-6 s): Close-up into a hot black frying pan: two whole sausages sizzle in a little oil and roll over, their skin turns deep golden brown, small bubbles, metal tongs whose handles leave the frame at the right edge turn one sausage.\n\nShot 3 (6-8.5 s): Close-up of the open dark basket of an air fryer without any markings: golden crispy French fries are shaken and tumble over each other.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle of the plate: yellow curry powder falls from a small fine metal sieve at the top edge of the frame like fine dust onto the red sauce on the sausage slices.\n\nShot 5 (11-15 s): Extreme close-up: a fork whose handle leaves the frame at the right edge spears one thick sausage slice covered in red curry sauce, drags it through the sauce and lifts it up, sauce drips back onto the plate, golden fries behind it.",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "medias": [
+     {
+      "value": "122f963d-6716-4ae7-bb98-addf0b7939a8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe dish is German Currywurst: a browned grilled sausage cut into thick bite-sized slices, covered in thick red curry tomato sauce and dusted with yellow curry powder, next to crispy golden homemade French fries on a white plate.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the browned sausage slices next to golden fries on a white plate on the wooden table: thick red curry sauce pours in a wide stream from a small white jug at the top edge of the frame over the sausage slices, covers them and runs slowly down between them, light steam.\n\nShot 2 (3.5-6 s): Close-up into a hot black frying pan: two whole sausages sizzle in a little oil and roll over, their skin turns deep golden brown, small bubbles, metal tongs whose handles leave the frame at the right edge turn one sausage.\n\nShot 3 (6-8.5 s): Close-up of the open dark basket of an air fryer without any markings: golden crispy French fries are shaken and tumble over each other.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle of the plate: yellow curry powder falls from a small fine metal sieve at the top edge of the frame like fine dust onto the red sauce on the sausage slices.\n\nShot 5 (11-15 s): Extreme close-up: a fork whose handle leaves the frame at the right edge spears one thick sausage slice covered in red curry sauce, drags it through the sauce and lifts it up, sauce drips back onto the plate, golden fries behind it.",
+    "aspect_ratio": "9:16",
+    "duration": 15
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe reference image shows only what the finished dish looks like: copy the food, its colours, its browned melted cheese and its appetising look. Do not copy the background, the table or the lighting of the reference image.\n\nThe dish is a baked pizza pasta casserole: penne pasta, small pink ham cubes, mushroom slices and red bell pepper strips in red tomato sauce, under a thick layer of melted cheese with golden brown spots, in a rectangular white ceramic baking dish.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the hot casserole in the white dish on the wooden table. A large serving spoon whose handle leaves the frame at the right edge lifts out a big portion of penne with ham and mushrooms, very long stretchy cheese strings stretch between the spoon and the dish, light steam.\n\nShot 2 (3.5-6 s): Close-up through the oven window: the casserole covered in grated cheese; in time-lapse the cheese melts, bubbles strongly and turns golden brown, red sauce bubbles at the edges, warm orange oven light.\n\nShot 3 (6-8.5 s): Close-up at a 45-degree angle of the white dish with penne, ham cubes, mushroom slices and red pepper strips: thick red tomato sauce pours in a wide stream from a white jug at the top edge of the frame over the pasta.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle: finely grated pale yellow cheese falls from above onto the casserole like snow until it is covered.\n\nShot 5 (11-15 s): Extreme close-up of the golden brown bubbling cheese crust: a serving spoon whose handle leaves the frame at the right edge breaks through the crust, pasta and red sauce well up, long cheese strings, light steam.",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "medias": [
+     {
+      "value": "c27387f0-a0f3-4d8e-9a23-b84354011aaa",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe dish is a baked pizza pasta casserole: penne pasta, small pink ham cubes, mushroom slices and red bell pepper strips in red tomato sauce, under a thick layer of melted cheese with golden brown spots, in a rectangular white ceramic baking dish.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the hot casserole in the white dish on the wooden table. A large serving spoon whose handle leaves the frame at the right edge lifts out a big portion of penne with ham and mushrooms, very long stretchy cheese strings stretch between the spoon and the dish, light steam.\n\nShot 2 (3.5-6 s): Close-up through the oven window: the casserole covered in grated cheese; in time-lapse the cheese melts, bubbles strongly and turns golden brown, red sauce bubbles at the edges, warm orange oven light.\n\nShot 3 (6-8.5 s): Close-up at a 45-degree angle of the white dish with penne, ham cubes, mushroom slices and red pepper strips: thick red tomato sauce pours in a wide stream from a white jug at the top edge of the frame over the pasta.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle: finely grated pale yellow cheese falls from above onto the casserole like snow until it is covered.\n\nShot 5 (11-15 s): Extreme close-up of the golden brown bubbling cheese crust: a serving spoon whose handle leaves the frame at the right edge breaks through the crust, pasta and red sauce well up, long cheese strings, light steam.",
+    "aspect_ratio": "9:16",
+    "duration": 15
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe reference image shows only what the finished dish looks like: copy the food, its colours, its browned melted cheese and its appetising look. Do not copy the background, the table or the lighting of the reference image.\n\nThe dish is loaded nachos: crispy golden tortilla triangles topped with browned minced beef, dark red kidney beans, yellow corn, melted pale yellow cheese, fresh chopped tomato salsa, small dollops of white yoghurt and sliced green spring onions.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the hot loaded nachos on a baking tray with baking paper on the wooden table: one big loaded tortilla triangle is pulled away from the pile by small metal tongs whose handles leave the frame at the right edge, very long stretchy cheese strings stretch between the chip and the pile, minced beef and corn on top.\n\nShot 2 (3.5-6 s): Close-up through the oven window: tortilla triangles with minced beef, beans, corn and grated cheese on a baking tray; in time-lapse the cheese melts, bubbles and turns golden, warm orange oven light.\n\nShot 3 (6-8.5 s): Close-up into a hot black frying pan: minced beef, kidney beans and corn sizzle, a wooden spatula whose handle leaves the frame at the right edge stirs them, steam rising.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle of the baked nachos: chunky fresh red tomato salsa slides from a spoon whose handle leaves the frame at the right edge onto the melted cheese.\n\nShot 5 (11-15 s): Close-up at a 45-degree angle of the finished nachos: white creamy yoghurt runs in a thick ribbon from a spoon whose handle leaves the frame at the right edge over the salsa and cheese, green spring onion rings lie on top, the camera glides closer.",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "medias": [
+     {
+      "value": "f7ee5740-f0cc-474c-ae54-bf7349c759f8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe dish is loaded nachos: crispy golden tortilla triangles topped with browned minced beef, dark red kidney beans, yellow corn, melted pale yellow cheese, fresh chopped tomato salsa, small dollops of white yoghurt and sliced green spring onions.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the hot loaded nachos on a baking tray with baking paper on the wooden table: one big loaded tortilla triangle is pulled away from the pile by small metal tongs whose handles leave the frame at the right edge, very long stretchy cheese strings stretch between the chip and the pile, minced beef and corn on top.\n\nShot 2 (3.5-6 s): Close-up through the oven window: tortilla triangles with minced beef, beans, corn and grated cheese on a baking tray; in time-lapse the cheese melts, bubbles and turns golden, warm orange oven light.\n\nShot 3 (6-8.5 s): Close-up into a hot black frying pan: minced beef, kidney beans and corn sizzle, a wooden spatula whose handle leaves the frame at the right edge stirs them, steam rising.\n\nShot 4 (8.5-11 s): Close-up at a 45-degree angle of the baked nachos: chunky fresh red tomato salsa slides from a spoon whose handle leaves the frame at the right edge onto the melted cheese.\n\nShot 5 (11-15 s): Close-up at a 45-degree angle of the finished nachos: white creamy yoghurt runs in a thick ribbon from a spoon whose handle leaves the frame at the right edge over the salsa and cheese, green spring onion rings lie on top, the camera glides closer.",
+    "aspect_ratio": "9:16",
+    "duration": 15
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe reference image shows only what the finished dish looks like: copy the food, its colours, its browned melted cheese and its appetising look. Do not copy the background, the table or the lighting of the reference image.\n\nThe dish is a moist dark chocolate sheet cake, about four centimetres high, with a soft airy crumb and a thin shiny dark chocolate glaze, cut into squares.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the whole freshly baked dark chocolate sheet cake on baking paper on the wooden table: melted dark chocolate pours in a wide stream from a small white jug at the top edge of the frame onto the cake and spreads slowly in a thick smooth wave.\n\nShot 2 (3.5-6 s): Close-up at a 45-degree angle: a wide palette knife whose handle leaves the frame at the right edge spreads the shiny melted chocolate over the cake in soft waves.\n\nShot 3 (6-8.5 s): Close-up of the glazed cake cut into squares: a wide flat cake server whose handle leaves the frame at the right edge lifts one square out of the middle, the moist airy dark crumb becomes visible, a few crumbs fall.\n\nShot 4 (8.5-11 s): Close-up through the oven window: the chocolate cake batter in a dark baking tray; in time-lapse it rises and becomes an airy cake, warm orange oven light.\n\nShot 5 (11-15 s): Extreme close-up of one square of the cake on a small white plate on the wooden table: a dessert fork whose handle leaves the frame at the right edge presses slowly through the glaze and the soft moist crumb, breaks off a bite and lifts it up.",
+    "aspect_ratio": "9:16",
+    "duration": 15,
+    "medias": [
+     {
+      "value": "cf2c1e7b-6267-405d-82ae-c37a5c4781e8",
+      "role": "image_references"
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 15 seconds, photorealistic, shot like a handheld smartphone video in a real home kitchen: bright natural daylight from a window, light wooden table, close-ups, shallow depth of field, softly blurred normal kitchen in the background. The food looks homemade, hot, juicy and irresistibly delicious. Every shot shows real movement from its first frame to its last. No people. No hands or fingers anywhere: tools enter from the edge of the frame, the hand always stays outside the frame. Nothing appears or disappears within a shot. No marble, no grey wall, no studio light. No text, letters, logos, labels, packaging or watermark.\n\nThe dish is a moist dark chocolate sheet cake, about four centimetres high, with a soft airy crumb and a thin shiny dark chocolate glaze, cut into squares.\n\nShot 1 (0-3.5 s): Close-up at a 45-degree angle of the whole freshly baked dark chocolate sheet cake on baking paper on the wooden table: melted dark chocolate pours in a wide stream from a small white jug at the top edge of the frame onto the cake and spreads slowly in a thick smooth wave.\n\nShot 2 (3.5-6 s): Close-up at a 45-degree angle: a wide palette knife whose handle leaves the frame at the right edge spreads the shiny melted chocolate over the cake in soft waves.\n\nShot 3 (6-8.5 s): Close-up of the glazed cake cut into squares: a wide flat cake server whose handle leaves the frame at the right edge lifts one square out of the middle, the moist airy dark crumb becomes visible, a few crumbs fall.\n\nShot 4 (8.5-11 s): Close-up through the oven window: the chocolate cake batter in a dark baking tray; in time-lapse it rises and becomes an airy cake, warm orange oven light.\n\nShot 5 (11-15 s): Extreme close-up of one square of the cake on a small white plate on the wooden table: a dessert fork whose handle leaves the frame at the right edge presses slowly through the glaze and the soft moist crumb, breaks off a bite and lifts it up.",
+    "aspect_ratio": "9:16",
+    "duration": 15
+   }
+  },
+  {
+   "index": 11,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 8 seconds, photorealistic, one single continuous shot without cuts, handheld smartphone video in a real home kitchen, bright natural daylight from a window, light wooden table. No people, no hands or fingers, no text, letters, logos or watermark, no marble, no grey wall.\n\nThe upper half of the frame shows only the softly blurred normal kitchen in the background. In the lower half of the frame a rectangular white ceramic baking dish with a hot pasta casserole with a golden brown bubbling cheese crust, red tomato sauce at the edges, stands on the wooden table. A large serving spoon whose handle leaves the frame at the right edge slowly lifts a portion a little out of the dish and very long stretchy cheese strings form; the spoon stays in the lower half of the frame until the end. The cheese still bubbles, light steam rises, the camera moves slowly closer.",
+    "aspect_ratio": "9:16",
+    "duration": 8
+   }
+  },
+  {
+   "index": 12,
+   "params": {
+    "model": "muse_video_2_0",
+    "prompt": "Vertical 9:16 food video, 8 seconds, photorealistic, one single continuous shot without cuts, handheld smartphone video in a real home kitchen, bright natural daylight from a window, light wooden table. No people, no hands or fingers, no text, letters, logos or watermark, no marble, no grey wall.\n\nThe upper half of the frame shows only the softly blurred normal kitchen in the background. In the lower half of the frame a rectangular white ceramic baking dish with a hot pasta casserole with a golden brown bubbling cheese crust, red tomato sauce at the edges, stands on the wooden table. A large serving spoon whose handle leaves the frame at the right edge slowly lifts a portion a little out of the dish and very long stretchy cheese strings form; the spoon stays in the lower half of the frame until the end. The cheese still bubbles, light steam rises, the camera moves slowly closer.",
+    "aspect_ratio": "9:16",
+    "duration": 8
+   }
+  }
+ ]
+}
