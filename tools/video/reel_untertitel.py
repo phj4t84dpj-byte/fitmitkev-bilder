@@ -175,14 +175,14 @@ def gelbe(toks, modus):
     return out
 
 
-def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None, groesse=0.088, hoehe_anteil=0.60, gelb="zahlen", check=None):
+def untertitel(video, text, aus, words=None, fontpfad="font.ttf", stimme=None, groesse=0.088, hoehe_anteil=0.60, gelb="zahlen", check=None, ab=0):
     info = subprocess.run([FF, "-i", video], capture_output=True, text=True).stderr
     h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", info).groups(); dauer = int(h) * 3600 + int(m) * 60 + float(s)
     W, H = map(int, re.search(r", (\d{3,4})x(\d{3,4})", info).groups())
     if words is None:
         words = ausrichten(text, stimme or video, dauer if stimme else None)
     print("Wörter:", " ".join(f"{w['w']}@{w['s']:.2f}" for w in words), flush=True)
-    toks, teile = stuecke(text)
+    toks, teile = stuecke(text); teile = [x for x in teile if x[0] >= ab]      # ab = erst ab diesem Wort zeigen (Airfryer-Reihe: davor steht der Titel)
     st, letzt = zeiten(toks, words, dauer)
     font = ImageFont.truetype(fontpfad, int(W * groesse)); farben = gelbe(toks, gelb)
     print(f"Stil: Schrift {font.size} px, Mitte bei {hoehe_anteil:.0%}, gelb = {gelb}", flush=True)

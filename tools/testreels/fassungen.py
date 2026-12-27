@@ -37,6 +37,9 @@
 #   Jede Szene wird vorher gemessen (bewegung). Fehlt einer schnellen Szene Material, bekommt die Nachbarszene bis zu 0,45 s ab; was dann noch fehlt, wird ohne Zwischenbilder gedehnt (Hinweis im Log → längeren Ausschnitt wählen).
 #   Im Teil geht auch "flink": true/false, um die Messung zu überstimmen. AUSGLEICH=0 (env) schaltet das Verschieben ab.
 #   Texttafeln (Sammel-Reels) wandern mit dem verschobenen Schnitt mit.
+# Seit So 27.12.2026 (Airfryer-Reihe): Fassung mit "reihe": {"titel": {"zeilen": [["100","Sattmacher"],…]}, "schild": {"text": "Rezept 1 von 100", "bis": Wort}, "liste": {"kopf": …, "bis": Wort, "zeilen": [["2 EL Pesto", Wort], …]}, "untertitel_ab": Wort}
+#   (Einblendungen aus tools/video/reihe_text.py; der Titel ersetzt die Untertitel bis zum Wort "untertitel_ab"). Im Job: "gesprochen" = Text in Worten zum Ausrichten („Hundert … eins“), "text" = Anzeige mit Ziffern (gleich viele Wörter);
+#   "tempo": 1.08 = Stimme etwas schneller (ohne Tonhöhe zu ändern).
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
 import os, re, json, subprocess, requests, sys, time
 from PIL import Image, ImageDraw, ImageFont
@@ -52,12 +55,13 @@ def lade(u, p):
         if r.ok: open(p, "wb").write(r.content); return
         time.sleep(5)
     r.raise_for_status()
-for mod in ("tools/video/reel_untertitel.py", "tools/video/text_hook.py"):
+for mod in ("tools/video/reel_untertitel.py", "tools/video/text_hook.py", "tools/video/reihe_text.py"):
     if not os.path.exists(os.path.basename(mod)): lade(f"{RAW}/{mod}", os.path.basename(mod))
 if not os.path.exists("font.ttf"): lade(f"{RAW}/tools/fonts/Poppins-Bold.ttf", "font.ttf")
 sys.path.insert(0, os.getcwd())
 from reel_untertitel import ausrichten, untertitel, ki_markieren, norm
 from text_hook import hook, tafeln
+from reihe_text import reihe
 AF = "aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo"
 PUTZEN = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,highpass=f=100:poles=2,adeclick,acompressor=threshold=-18dB:ratio=3:attack=2:release=60,afade=t=in:st=0:d=0.08"
 def ff(*a):
@@ -228,9 +232,14 @@ if __name__ == "__main__":
         dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
         fertig = j.get("ton_aus"); lade(fertig or j["voice"], "s.audio"); vs = 0.0 if fertig else 0.3      # fertiger Ton hat die 0,3 s Vorlauf schon
         if fertig and (j.get("ton_teile") or j.get("ton_tempo")): ton_schneiden("s.audio", j.get("ton_teile") or [[0.0, round(info("s.audio")[0] - 0.02, 2)]], float(j.get("ton_tempo", 1.0)), "s.wav")
-        else: ff("-i", "s.audio", "-vn", "-af", AF if fertig else f"{AF},{PUTZEN}", "-ar", "44100", "-ac", "2", "s.wav")
+        else: ff("-i", "s.audio", "-vn", "-af", AF if fertig else f"{AF},{PUTZEN}" + (f",atempo={float(j['tempo']):.4f}" if j.get("tempo") else ""), "-ar", "44100", "-ac", "2", "s.wav")
         TON_LAENGE = info("s.wav")[0]
-        w = j.get("worte") or ausrichten(j["text"], "s.wav"); worte = [{"w": x["w"], "s": vs + x["s"], "e": vs + x["e"]} for x in w]; ende = worte[-1]["e"]
+        w = j.get("worte") or ausrichten(j.get("gesprochen") or j["text"], "s.wav")
+        if j.get("gesprochen") and not j.get("worte"):
+            zeige = [x for x in j["text"].split() if norm(x)]
+            if len(zeige) != len(w): print("FEHLER: text und gesprochen haben verschieden viele Wörter", len(zeige), len(w)); raise SystemExit(1)
+            w = [dict(x, w=y) for x, y in zip(w, zeige)]
+        worte = [{"w": x["w"], "s": vs + x["s"], "e": vs + x["e"]} for x in w]; ende = worte[-1]["e"]
         print("Wörter:", " ".join(f"{i}:{x['w']}@{x['s']:.2f}" for i, x in enumerate(worte)), f"| Stimme endet {ende:.2f}", flush=True)
         if ende > 13.0: print("  WARNUNG: Stimme endet nach 13,0 s")
         kev, pruef = [], []
@@ -247,9 +256,10 @@ if __name__ == "__main__":
             else:
                 if fertig: ff("-i", "schnitt.mp4", "-i", "s.wav", "-map", "0:v", "-map", "1:a", "-af", "apad", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "ton.mp4")
                 else: ton_stimme(dv, "ton.mp4")
-                untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien")
+                untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien", ab=int((spez.get("reihe") or {}).get("untertitel_ab", 0)))
                 hd = min(dv, float(spez.get("hook_dauer", 2.8)))
-                if spez.get("tafeln"):
+                if spez.get("reihe"): R = spez["reihe"]; reihe("ut.mp4", aus, "font.ttf", R["titel"], R["schild"], worte, R.get("liste"), ki=ki_markieren)
+                elif spez.get("tafeln"):
                     L = [dict(text=spez["hook"], von=0, bis=hd, gelb=spez.get("hook_gelb"))] if spez.get("hook") else []
                     for x in spez["tafeln"]:
                         a = am_schnitt(worte[x["von"]]["s"] - VOR); b = dv if x.get("bis") is None else am_schnitt(worte[x["bis"]]["s"] - VOR) - 0.02
