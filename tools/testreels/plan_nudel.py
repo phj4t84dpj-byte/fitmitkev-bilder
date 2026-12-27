@@ -18,9 +18,10 @@ SPRECHER = ("Pizza trifft Auflauf. Nudeln kurz vorkochen, mit Schinken, Champign
             "Eine Portion hat nur 410 Kalorien. Das Rezept ist Tag 17 aus meinem 30-Tage-Plan.")
 # Wörter: 0 Pizza trifft Auflauf. 3 Nudeln 4 kurz vorkochen, 6 mit Schinken, Champignons, Paprika 10 und Tomatensoße mischen. 13 Ab in die Form, 17 Käse 18 darauf und überbacken, bis er 23 Fäden zieht.
 #   25 Eine Portion hat nur 29 410 Kalorien. 31 Das Rezept ist Tag 17 aus meinem 30-Tage-Plan.
+# Soße erst ab 9,62 s: davor wirkt das Kännchen rechts unter dem Rand leicht durchsichtig.
 # Szenen: Löffel hebt eine Portion mit Käsefäden · Nudeln kochen · Zutaten auf dem Brett · Soße läuft · Käse fällt auf die Form · Ofen-Zeitraffer (erst ab 1,15 s: davor taucht der Thymianzweig plötzlich auf) ·
 #   Käsefäden nah · Oberfläche ganz nah · Teller · ganze Form (Buch-Karte darüber)
-TEILE = [s(0.05, 3.4, 4), s(3.6, 5.8, 6), s(6.05, 8.35, 10), s(8.6, 11.3, 13), s(11.6, 13.6, 18), s(B + 1.15, B + 3.85, 23, "ganz"), s(1.7, 3.4, 25, crop=NAH),
+TEILE = [s(0.05, 3.4, 4), s(3.6, 5.8, 6), s(6.05, 8.35, 10), s(9.62, 11.4, 13), s(11.6, 13.6, 18), s(B + 1.15, B + 3.85, 23, "ganz"), s(1.7, 3.4, 25, crop=NAH),
          s(B + 4.1, B + 6.35, 29), s(B + 7.9, B + 9.6, 31), s(B + 10.3, B + 14.95, "ende", crop=UNTEN)]
 def jobs():
     return [{"name": "PizzaNudelauflauf", "titel": "Pizza-Nudelauflauf · 410 kcal pro Portion", "roh": [HF + f"reel_nudel/roh/NudelNeu{i}.mp4" for i in (1, 2)], "voice": None, "text": SPRECHER, "ziel": "reel_nudel",
