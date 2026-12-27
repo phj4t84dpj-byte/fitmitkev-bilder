@@ -5,19 +5,19 @@
   "bild": "nicht im Repo (privates Foto von Kev)"
  },
  "B1": {
-  "facebook": 487949345,
+  "facebook": 488786428,
   "zeit": "2026-12-28T14:00",
-  "bild": "ebook30/B1-Dein-Neustart-neues-Foto.jpg"
+  "bild": "ebook30/B1-Dein-Neustart-Plan-im-Kommentar.jpg"
  },
  "B2": {
-  "facebook": 487281400,
+  "facebook": 488786480,
   "zeit": "2026-12-29T14:00",
-  "bild": "ebook30/B2-So-sieht-ein-Tag-aus.jpg"
+  "bild": "ebook30/B2-So-sieht-ein-Tag-aus-Plan-im-Kommentar.jpg"
  },
  "B3": {
-  "facebook": 488302536,
+  "facebook": 488786558,
   "zeit": "2026-12-30T14:00",
-  "bild": "ebook30/B3-Eure-Fragen.jpg"
+  "bild": "ebook30/B3-Eure-Fragen-Plan-im-Kommentar.jpg"
  },
  "M1": {
   "facebook": 488305507,
@@ -68,5 +68,21 @@
   "zeit": "2026-12-29T16:50",
   "video": "HF promo_januar/facebook7/Promo-Was-koche-ich-heute-Facebook.mp4",
   "hinweis": "Knusper-Tortellini-Reel dafür auf 20:00 (488421873)"
- }
+ },
+ "B4": {
+  "facebook": 488787510,
+  "zeit": "2027-01-02T08:25",
+  "bild": "ebook30/B4-Deine-erste-Woche.jpg"
+ },
+ "Promo2": {
+  "facebook": 488788983,
+  "zeit": "2026-12-29T16:50",
+  "bild": "HF promo_januar/facebook8"
+ },
+ "Apfel-Reel": {
+  "facebook": 488443736,
+  "instagram": 488443876,
+  "zeit": "2027-01-01T16:50"
+ },
+ "hinweis_plan": "Kev So 27.12., 21:36: statt „Link“ steht überall „Plan im 1. Kommentar“. B1 bis B3 und Promo-Reel 2 umgestellt, Nummern neu."
 }
