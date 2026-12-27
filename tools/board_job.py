@@ -1,11 +1,12 @@
 # /// script
-# dependencies = ["huggingface_hub>=0.30", "requests", "pillow", "numpy", "scipy", "opencv-python-headless", "playwright"]
+# dependencies = ["huggingface_hub>=0.30", "requests", "pillow", "numpy", "scipy", "opencv-python-headless", "playwright", "rembg[cpu]>=2.0.60"]
 # ///
 # Rezept-Boards komplett als HF-Job bauen (seit So 27.12.2026, weil die Fotos nur im HF-Datensatz liegen und nicht mehr in die Session kopiert werden dürfen).
 # Weg: Repo (nur tools/) holen → Arbeitsordner /home/claude/ws wie in der Session → Fotos aus dem Datensatz nach raw/ → prep → render (OHNE_BOX) → Prüfungen → hochladen.
 # env SERIE = g140 · env COMMIT = voller Hash (Skripte und Rezepte müssen dort unter tools/<serie>/ liegen, order_best.json vorher lokal mit ordnen.py bestimmen)
 # env KEYS = "A,B" (leer: alle aus <serie>_data.ALLE) · env FOTOS = JSON {"Key": "ordner/datei.jpg"} (Standard <serie>/<Key>_s1.jpg)
 # env TEIL = b (Kennung für _sicht_b_1.jpg und _bau_b.json, wenn mehrere Aufträge gleichzeitig laufen) · env ZIEL = boards140 (Standard boards<Nummer>) · env BOGEN = JSON [["Mittwoch-Teil1", [["Mi 06:00", "Key"], …]], …] (Bögen für Kev) · env ORDNEN=1: Kachel-Reihenfolge im Job suchen
+# env SCHNITT = isnet-general-use (Standard: Gericht mit Teller über ein Freistell-Modell ausschneiden; die Tischplatte bleibt blass, kein Holz-Kasten links) · birefnet-general (genauer, langsam) · grabcut (alter Weg)
 # Ergebnis: <ZIEL>/<SERIE>-<Key>-ohneBox.jpg, <ZIEL>/_sicht_<n>.jpg (je 6 groß zum Prüfen), <ZIEL>/<Bogen>.jpg, <ZIEL>/_bau.json (Prüfwerte, Abstände zu alten Boards, Reihenfolge)
 import os, io, sys, json, subprocess, shutil, requests
 R = '/home/claude/fitmitkev-bilder'; W = '/home/claude/ws'; DRY = bool(os.environ.get('DRY')); DS = 'kevrsztorm/fitmitkev-bilder'
@@ -41,6 +42,16 @@ KEYS = [k for k in KEYS if k in aus]; json.dump(aus, open(f'{D}/hero/_auswahl.js
 env = dict(os.environ, OHNE_BOX='1', PYTHONPATH=':'.join(PFAD)); py = sys.executable
 print(lauf(py, 'prep.py', *KEYS, env=env)[-3000:], flush=True)
 if os.environ.get('ORDNEN'): print(lauf(py, 'ordnen.py', *KEYS, env=env)[-1500:], flush=True)
+SCHNITT = os.environ.get('SCHNITT') or 'isnet-general-use'
+if SCHNITT != 'grabcut' and not DRY:
+    import cv2, numpy as np
+    from rembg import new_session, remove
+    ses = new_session(SCHNITT)
+    for k in KEYS:
+        im = Image.open(f'{D}/hero/{k}.jpg').convert('RGB'); m = np.asarray(remove(im, session=ses, only_mask=True).convert('L').resize(im.size)); h, w = m.shape
+        fest = (m > 110).astype(np.uint8); n, lab, st, _ = cv2.connectedComponentsWithStats(fest); gross = [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] > 0.004 * h * w]
+        a = np.where(cv2.dilate(np.isin(lab, gross).astype(np.uint8), np.ones((9, 9), np.uint8)) > 0, m, 0).astype(np.uint8); a = cv2.GaussianBlur(a, (0, 0), 1.6)
+        im.putalpha(Image.fromarray(a)); im.save(f'{D}/hero_cut/{k}.png'); print('Schnitt', k, SCHNITT, f'{(a > 128).mean() * 100:.0f} % der Fläche', flush=True)
 print(lauf(py, 'render.py', *KEYS, env=env)[-6000:], flush=True)
 pg = lauf(py, 'pruef_gross.py', *KEYS, env=env); print(pg, flush=True)
 SER = G.SERIE; B = {k: f'{D}/out/{SER}-{k}-ohneBox.jpg' for k in KEYS}
