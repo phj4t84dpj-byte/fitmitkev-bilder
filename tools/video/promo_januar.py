@@ -21,7 +21,7 @@ VOLL = (0, 0, 1, 1)
 if REEL == "1":
     NAME = "Promo-Satt-durch-den-Januar"; ENDE = 19.0
     # Fassung 4 (Kev 16:29/16:30: starre Stellen neu, Burger raus, „so lecker wie vom Buch + wie unsere viralen reels“): jede Szene hat eine Handlung
-    ENDE = 19.8
+    ENDE = 19.4
     SZ = [("cann", .72, 0, VOLL, 1), ("cann", 3.95, 2.60, VOLL, 2.2), ("curry", 3.68, 3.35, VOLL, 1), ("curry", .06, 4.00, VOLL, 1), ("curry", 13.0, 5.35, VOLL, 1),
           ("pizza", 6.35, 6.30, VOLL, 1), ("pizza", 8.95, 7.00, VOLL, 1), ("pizza", 3.45, 7.55, VOLL, 3), ("pizza", 1.12, 8.20, VOLL, 1),
           ("schoko", .75, 9.60, VOLL, 1), ("schoko", 7.38, 10.85, VOLL, 1), ("nacho", .55, 12.0, VOLL, 1), ("bauern", .10, 13.25, (.10, .17, .93, 1.0), 1),
@@ -33,8 +33,8 @@ if REEL == "1":
          ("n14", 9.75, 12.0, 500, 1455, .88, 0, "hoch"), ("b14", 10.95, 12.0, 215, 300, .72, -4, "knall"),
          ("b16", 12.08, 13.25, 215, 300, .72, 5, "knall"), ("b12", 13.25, 13.90, 870, 330, .8, -4, "knall"), ("b24", 13.90, 14.70, 870, 330, .8, 4, "knall"),
          ("u1", 12.10, 13.90, 500, 1455, .88, 0, "hoch"), ("u2", 13.95, 15.45, 500, 1455, .88, 0, "hoch"),
-         ("karte", 15.51, 99, 540, 545, .9, 0, "karte"), ("knopf", 17.25, 99, 540, 1490, .82, 0, "pop")]
-    ST = [(0, 1.48, .10), (1.62, 2.72, 1.74), (3.04, 5.50, 3.45), (5.66, 8.20, 6.38), (8.36, 10.62, 9.68), (10.84, 12.60, 12.05), (12.66, 14.20, 13.92), (14.40, 17.76, 15.58)]
+         ("karte2", 15.51, 99, 540, 545, .9, 0, "karte"), ("knopf", 17.55, 99, 540, 1490, .82, 0, "pop")]
+    ST = [(0, 1.46, .10), (1.60, 2.70, 1.74), (2.97, 5.42, 3.45), (5.60, 8.15, 6.38), (8.31, 10.62, 9.68), (10.85, 12.60, 12.05), (12.68, 14.25, 13.92), (14.50, 17.76, 15.58)]   # Ende neu (Kev 16:52): „Den 30-Tage-Plan findest du jetzt als Link im Profil.“
     GE = []   # Essensgeräusche ganz weg (Kev So 27.12., 16:50: „zu fake also zu laut“)
     MUS = "0.10"
 else:
@@ -57,7 +57,7 @@ else:
 FB = os.environ.get("FB") == "1"   # Facebook: Schlusskarte ohne „Start: 4. Januar“ (karte_fb.png), Knopf „Link im 1. Kommentar“ (knopf_fb.png), Schlusssatz aus env STIMME2
 if FB:   # env ALT = Sekunde in der alten Aufnahme, an der „Am 4. Januar …“ beginnt (Reel 1) · NEU = "von,bis" des neuen Schlusssatzes in STIMME2 · EIN = Anfang im Reel · ENDE = neue Länge · LANG = Tempo der letzten Szene
     ENDE = float(os.environ["ENDE"]); q, s, t, c, v = SZ[-1]; SZ[-1] = (q, s, t, c, float(os.environ.get("LANG", "1")))
-    E = [(k + "_fb" if k in ("karte", "knopf") else k, *r) for k, *r in E]; NAME += "-Facebook"
+    E = [({"karte": "karte_fb", "karte2": "karte_fb", "knopf": "knopf_fb"}.get(k, k), *r) for k, *r in E]; NAME += "-Facebook"
     ST = [(0, float(os.environ["ALT"]), .10)] if REEL == "1" else ST[:-1]
     ST2 = (*map(float, os.environ["NEU"].split(",")), float(os.environ["EIN"]))
 N = f(ENDE)
