@@ -1,0 +1,34 @@
+import sys, os, importlib.util
+sys.dont_write_bytecode=True
+_D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,_D)
+from g112_data import NUT, PIECE, nut, Z, P_END, macros4
+SERIE="G141"
+NUT.setdefault('camembert_light',(215,23,0.5,13)); NUT.setdefault('lebkuchen',(390,6,68,10)); NUT.setdefault('sekt',(75,0.2,1.5,0)); NUT.setdefault('raclette',(345,24,0.5,27.5))
+NUT.setdefault('rinderhuefte',(115,22,0,3))
+NUT.setdefault('schinkenwuerfel',(125,21,1,4))      # magere Schinkenwürfel
+PIECE.setdefault('goetterspeise_beutel',(12,(40,9,0.5,0)))
+NUT.setdefault('schweineschnitzel',(106,22.5,0,1.9)); NUT.setdefault('pfirsiche_dose',(55,0.5,12.5,0.1))
+_META={}
+# Bildaufträge für Z-Image (tools/hfbild/hf_bild.py): nur beschreiben, was zu sehen ist, nie „no …“
+_HE=(" The food stands in the lower right part of the picture and fills only the lower half of the picture. The whole upper half of the picture shows only a plain warm beige wall with a few very soft golden light spots. The left third of the picture shows only the empty light wooden table and the plain wall. "
+ "Photographed from slightly above from about one and a half meters away, light natural wooden table, warm natural daylight, shallow depth of field, professional food photography, realistic, appetizing, homemade look.")
+_ZB="One single portion dessert in a small rectangular white ceramic baking dish with two small handles, the white rim is clean and intact all around. A plain teaspoon has taken one scoop out of the front corner and rests in the dish, the opening shows the layers inside: "
+def _rep(mod,key,hook=None,prompt=None,datei=None,**kw):
+    f=datei or f'/home/claude/fitmitkev-bilder/tools/{mod}/{mod}_data.py'
+    sp=importlib.util.spec_from_file_location(f'{mod}_data_rep_{key}',f); m=importlib.util.module_from_spec(sp)
+    sys.path.insert(0,os.path.dirname(f)); sp.loader.exec_module(m)
+    src=list(m.ALLE.values()) if hasattr(m,'ALLE') else (m.R if hasattr(m,'R') else list(m.NEU.values()))
+    if datei and hasattr(m,'NEU'): src=list(m.NEU.values())+list(src)
+    r=dict([x for x in src if x['key']==key][0]); r['zutaten']=[dict(z) for z in r['zutaten']]; r['ex']=list(r['ex'])
+    for z in r['zutaten']: z.pop('_wahl',None)
+    if hook: r['hook']=hook
+    r['rep']=mod
+    if prompt: r['prompt']=prompt+P_END
+    r.update(kw); r.setdefault('kurz',['–','–','–'])
+    for x in ('fb','n','hinweis'): r.pop(x,None)
+    _META[key]={a:(getattr(m,a,{}) or {}).get(key) for a in ('NAME','MENGE','EMO')}
+    for a,b in (('name','NAME'),('menge','MENGE'),('emo','EMO')):
+        if r.get(a): _META[key][b]=r[a]
+    return r
+FORM=" seen from above at a 45 degree angle, the whole dish fully visible, standing slightly right of the center with empty table space on the left and on the right, "
+_BOWL="A single portion in a small rectangular white ceramic baking dish with two small handles, seen from above at a 45 degree angle, the whole dish with both handles fully visible, standing slightly right of the center with empty table space on the left and on the right, "
