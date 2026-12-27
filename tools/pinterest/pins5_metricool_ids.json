@@ -1,0 +1,86 @@
+{
+ "n193": {
+  "id": 488262014,
+  "uuid": "-2700888274191168551",
+  "date": "2026-12-31T07:05:00",
+  "name": "Berliner-Bowl"
+ },
+ "n194": {
+  "id": 488262088,
+  "uuid": "6158713888610863516",
+  "date": "2026-12-31T09:10:00",
+  "name": "Laugenkonfekt mit Käse"
+ },
+ "n195": {
+  "id": 488262212,
+  "uuid": "-3788822201847496660",
+  "date": "2026-12-31T11:15:00",
+  "name": "Pfirsich-Hähnchen überbacken"
+ },
+ "n196": {
+  "id": 488262317,
+  "uuid": "4327328119256925011",
+  "date": "2026-12-31T12:40:00",
+  "name": "Maulwurfkuchen in leicht"
+ },
+ "n197": {
+  "id": 488262443,
+  "uuid": "4482729568837910900",
+  "date": "2026-12-31T14:05:00",
+  "name": "Yogurette-Bowl"
+ },
+ "n198": {
+  "id": 488262546,
+  "uuid": "4891756047720466074",
+  "date": "2026-12-31T15:30:00",
+  "name": "Daim-Torte in leicht"
+ },
+ "n199": {
+  "id": 488262624,
+  "uuid": "6265881038860012231",
+  "date": "2026-12-31T17:05:00",
+  "name": "Frühstücks-Auflauf mit Brötchen, Schinken und Ei"
+ },
+ "n200": {
+  "id": 488262798,
+  "uuid": "1628506185792179445",
+  "date": "2026-12-31T18:20:00",
+  "name": "Schnitzel mit Kartoffelsalat"
+ },
+ "n201": {
+  "id": 488262882,
+  "uuid": "7701175792716238063",
+  "date": "2026-12-31T19:35:00",
+  "name": "Butterkekskuchen vom Blech"
+ },
+ "n202": {
+  "id": 488262960,
+  "uuid": "-8746210578694714749",
+  "date": "2026-12-31T20:30:00",
+  "name": "Grießbrei-Bowl mit heißen Kirschen"
+ },
+ "n203": {
+  "id": 488263051,
+  "uuid": "7113113383732201381",
+  "date": "2026-12-31T21:25:00",
+  "name": "Karamellpudding aus 4 Zutaten"
+ },
+ "n204": {
+  "id": 488263128,
+  "uuid": "6910275938743435937",
+  "date": "2026-12-31T22:15:00",
+  "name": "Ofenkartoffel wie vom Imbiss mit Kräuterquark"
+ },
+ "v33": {
+  "id": 488263221,
+  "uuid": "3592500620120376478",
+  "date": "2026-12-31T10:05:00",
+  "name": "Butterkuchen vom Blech in leicht"
+ },
+ "v34": {
+  "id": 488263324,
+  "uuid": "-7872695926003971500",
+  "date": "2026-12-31T16:15:00",
+  "name": "Bienenstich in leicht"
+ }
+}
