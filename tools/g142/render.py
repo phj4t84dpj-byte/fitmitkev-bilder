@@ -28,7 +28,7 @@ def tile_img(tile, scale):
 
 def board_html(r,hero,herocut):
     k,p,c,f=G.macros4(r)
-    n=len(r['zutaten']); scale=1.2 if n<=7 else 1.1
+    n=len(r['zutaten']); scale=1.0 if n<=6 else (1.2 if n==7 else 1.1)      # wenige Kacheln: kleiner, sonst berührt das Schälchen die Mengenangabe
     od=list(ORDER.get(r['key'],range(n))); assert sorted(od)==list(range(n)),r['key']
     zs=[r['zutaten'][i] for i in od]
     colh=704 if n>=8 else 690
