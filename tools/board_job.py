@@ -5,7 +5,7 @@
 # Weg: Repo (nur tools/) holen → Arbeitsordner /home/claude/ws wie in der Session → Fotos aus dem Datensatz nach raw/ → prep → render (OHNE_BOX) → Prüfungen → hochladen.
 # env SERIE = g140 · env COMMIT = voller Hash (Skripte und Rezepte müssen dort unter tools/<serie>/ liegen, order_best.json vorher lokal mit ordnen.py bestimmen)
 # env KEYS = "A,B" (leer: alle aus <serie>_data.ALLE) · env FOTOS = JSON {"Key": "ordner/datei.jpg"} (Standard <serie>/<Key>_s1.jpg)
-# env ZIEL = boards140 (Standard boards<Nummer>) · env BOGEN = JSON [["Mittwoch-Teil1", [["Mi 06:00", "Key"], …]], …] (Bögen für Kev) · env ORDNEN=1: Kachel-Reihenfolge im Job suchen
+# env TEIL = b (Kennung für _sicht_b_1.jpg und _bau_b.json, wenn mehrere Aufträge gleichzeitig laufen) · env ZIEL = boards140 (Standard boards<Nummer>) · env BOGEN = JSON [["Mittwoch-Teil1", [["Mi 06:00", "Key"], …]], …] (Bögen für Kev) · env ORDNEN=1: Kachel-Reihenfolge im Job suchen
 # Ergebnis: <ZIEL>/<SERIE>-<Key>-ohneBox.jpg, <ZIEL>/_sicht_<n>.jpg (je 6 groß zum Prüfen), <ZIEL>/<Bogen>.jpg, <ZIEL>/_bau.json (Prüfwerte, Abstände zu alten Boards, Reihenfolge)
 import os, io, sys, json, subprocess, shutil, requests
 R = '/home/claude/fitmitkev-bilder'; W = '/home/claude/ws'; DRY = bool(os.environ.get('DRY')); DS = 'kevrsztorm/fitmitkev-bilder'
@@ -59,11 +59,12 @@ def bogen(L, ziel, sp, w, h, k=60, fs=34):
         x, y = (i % sp) * w, (i // sp) * (h + k); d.text((x + 10, y + 6), t, font=f, fill=(0, 0, 0)); s.paste(Image.open(B[key]).convert('RGB').resize((w, h), Image.LANCZOS), (x, y + k))
     s.save(ziel, quality=88)
 S = []
-for i in range(0, len(KEYS), 6): z = f'{D}/out/_sicht_{i // 6 + 1}.jpg'; bogen([(k, k) for k in KEYS[i:i + 6]], z, 3, 660, 825); S.append(z)
+TEIL = ('_' + os.environ['TEIL']) if os.environ.get('TEIL') else ''      # Kennung, damit zwei Aufträge in denselben Ordner schreiben können
+for i in range(0, len(KEYS), 6): z = f'{D}/out/_sicht{TEIL}_{i // 6 + 1}.jpg'; bogen([(k, k) for k in KEYS[i:i + 6]], z, 3, 660, 825); S.append(z)
 for name, L in json.loads(os.environ.get('BOGEN') or '[]'): z = f'{D}/out/{name}.jpg'; bogen([x for x in L if x[1] in B], z, 4, 540, 675, fs=36); S.append(z)
-json.dump(dict(serie=SERIE, commit=COMMIT, keys=KEYS, pruef_gross=pg.splitlines(), naehe=naehe, hashes=neu, meta=json.load(open(f'{D}/hero/_meta.json')), order=(json.load(open(f'{D}/order_best.json')) if os.path.exists(f'{D}/order_best.json') else {})), open(f'{D}/out/_bau.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(dict(serie=SERIE, commit=COMMIT, keys=KEYS, pruef_gross=pg.splitlines(), naehe=naehe, hashes=neu, meta=json.load(open(f'{D}/hero/_meta.json')), order=(json.load(open(f'{D}/order_best.json')) if os.path.exists(f'{D}/order_best.json') else {})), open(f'{D}/out/_bau{TEIL}.json', 'w'), ensure_ascii=False, indent=1)
 if not DRY:
     from huggingface_hub import HfApi, CommitOperationAdd
-    api = HfApi(token=os.environ['HF_TOKEN']); L = list(B.values()) + S + [f'{D}/out/_bau.json']
+    api = HfApi(token=os.environ['HF_TOKEN']); L = list(B.values()) + S + [f'{D}/out/_bau{TEIL}.json']
     api.create_commit(repo_id=DS, repo_type='dataset', operations=[CommitOperationAdd(path_in_repo=f'{ZIEL}/{os.path.basename(p)}', path_or_fileobj=p) for p in L], commit_message=f'Boards {SERIE}')
     print('HOCHGELADEN', ZIEL, len(L), 'Dateien', flush=True)
