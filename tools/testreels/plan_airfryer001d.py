@@ -11,8 +11,10 @@ GESPROCHEN = "Hundert Sattmacher Airfryer Rezepte ohne viel Schnickschnack. Reze
 # Wörter: 0 100 1 Sattmacher 2 Airfryer 3 Rezepte 4 ohne 5 viel 6 Schnickschnack. 7 Rezept 8 1 9 von 10 100: 11 Pesto-Hähnchen 12 mit 13 Tomate 14 und 15 Mozzarella, 16 nur 17 370 18 Kalorien.
 #   19 Hähnchen 20 würzen, 21 Pesto 22 drauf, 23 Tomate 24 und 25 Mozzarella, 26 und 27 16 28 Minuten 29 in 30 den 31 Airfryer. 32 Folge 33 mir, …
 def d(a, b, dauer): return dict(s(a, b), d=dauer)
-TEILE = [d(0.15, 1.55, 1.85), s(3.3, 5.2, 7), s(5.6, 7.1, 11), s(8.1, 10.1, 14), d(11.25, 12.6, 1.35), s(6.95, 7.9, 19), s(B + 0.05, B + 1.25, 21), s(B + 2.6, B + 4.6, 23), s(B + 5.6, B + 6.8, 25), s(B + 8.8, B + 9.75, 26),
-         s(B + 10.3, B + 12.0, 28), s(B + 12.35, B + 14.4, 32), d(0.55, 2.10, 1.5), s(12.95, 14.95, "ende")]
+OHNE_KOPF = [0.10, 0.14, 0.96, 1.00]   # ohne die Silberleiste oben: sonst läuft der Aufkleber hinter der Kopfzeile durch
+# Essen sofort sichtbar: die erste Szene beginnt erst, wenn der Korb schon offen steht (0,60). Korb-Szene nur bis 11,85, danach fährt die Kamera so nah, dass der Aufkleber hinter die Kopfzeile wandert.
+TEILE = [d(0.60, 1.90, 1.3), d(3.3, 5.2, 1.9), s(5.55, 7.2, 11), s(8.1, 10.1, 14), d(10.95, 11.85, 0.9), dict(d(13.7, 14.8, 0.95), crop=OHNE_KOPF), s(6.95, 7.9, 19), s(B + 0.05, B + 1.25, 21), s(B + 2.6, B + 4.6, 23), s(B + 5.6, B + 6.8, 25), s(B + 8.8, B + 9.75, 26),
+         s(B + 10.3, B + 12.0, 28), s(B + 12.35, B + 14.4, 32), d(0.60, 2.10, 1.5), dict(s(12.95, 14.95, "ende"), crop=OHNE_KOPF)]
 GRUEN, ORANGE, ROT, GELB = [150, 225, 70], [255, 170, 90], [255, 92, 72], [255, 214, 48]
 SHOW = {"farbe": GRUEN, "titel": [["100", "Sattmacher"], ["Airfryer", "Rezepte"], ["ohne", "viel", "Schnickschnack"]], "zahl": "Rezept 1 von 100", "titel_bis": 11, "ut_ab": 11,
         "kcal": {"von": 16, "bis": 19, "zahl": 370, "statt": 640},
