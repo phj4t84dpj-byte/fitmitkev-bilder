@@ -41,7 +41,7 @@ NEU=dict(
   z=_ZB+"a thin moist dark chocolate cake base, above it a row of fresh yellow banana slices, then a thick white cream layer shaped like a small round hill, completely covered with fine dark brown chocolate cake crumbs."+_HE),
  Kaesebroetchen=_rep('g89','Kaesebroetchen', hook='Ohne Hefe und Gehzeit:', tags='#käsebrötchen #brötchen #ohnehefe #frühstück #fitmitkev', name='Käsebrötchen aus Skyr-Teig', menge='8 Stück', emo='🧀',
   z="Six round homemade bread rolls with a golden brown crispy melted cheese crust on top lie close together on a light wooden board in the right two thirds of the picture. One roll in front is cut in half and shows the soft white crumb."+_HE),
- Orangenkuchen=_rep('g130','Orangenkuchen', hook='Saftig und fruchtig:', tags='#orangenkuchen #ohnemehl #backen #kuchen #fitmitkev',
+ Orangenkuchen=_rep('g130','Orangenkuchen', hook='Saftig und fruchtig:', tags='#orangenkuchen #ohnemehl #backen #kuchen #fitmitkev', ex=['1 EL Mandelblättchen zum Bestreuen'],
   z="A round flat moist golden orange almond cake with a thin shiny white icing and thin fresh orange slices on top stands on a white plate. One piece is cut out and lies in front on a small white plate and shows the moist yellow crumb."+_HE),
  KaeseSahne=_rep('g130','KaeseSahne', hook='Leicht und cremig:', tags='#käsesahnetorte #torte #backen #kuchen #fitmitkev',
   z="A tall round cream cake on a white cake plate: a thin light yellow sponge base, a very thick smooth white cream layer with bright orange mandarin segments inside, a thin light yellow sponge lid dusted with white powdered sugar. One big piece is cut out and stands in front on a small white plate and shows the three clean layers."+_HE),
@@ -120,8 +120,10 @@ NEU=dict(
  OfenTacos=_rep('g98','OfenTacos', hook='Einfach in die Mitte stellen:', tags='#tacos #hackfleisch #familienessen #ofengericht #fitmitkev', name='Ofen-Tacos mit Hack', menge='4 Portionen, 8 kleine Tacos', emo='🌮',
   z="A rectangular white ceramic baking dish"+_RZ+", filled with one row of small folded soft tortilla tacos standing upright side by side with crispy golden edges, filled with browned minced beef in tomato sauce, yellow corn and golden melted cheese, topped with fresh green lettuce strips and small dollops of white cream."+_HE),
 )
+NEU['Orangenkuchen']['exnut']=list(NEU['Orangenkuchen'].get('exnut') or [])+[(48,1.7,0.4,4.2)]      # 8 g Mandelblättchen
+NEU['Orangenkuchen']['schritte'][-1]=NEU['Orangenkuchen']['schritte'][-1].replace('über den Kuchen streichen.','über den Kuchen streichen. Mit den Mandelblättchen bestreuen.')
 # Texte der Wiederholungen an die Regeln anpassen („wie früher/wie bei Oma“ nur mit „in leicht“)
-for _k,_a,_b in (('Orangenkuchen','jetzt kommt die Winter-Version','hier ist die Winter-Version'),('KaeseSahne','wie bei Oma, nur ohne einen Tropfen Sahne','wie bei Oma, nur in leicht und ohne einen Tropfen Sahne'),('KaeseSahne','vom Konditor','aus dem Café'),
+for _k,_a,_b in (('Orangenkuchen','jetzt kommt die Winter-Version','hier ist die Winter-Version'),('Orangenkuchen','Sechs Zutaten, eine Schüssel:','Alles aus einer Schüssel:'),('KaeseSahne','wie bei Oma, nur ohne einen Tropfen Sahne','wie bei Oma, nur in leicht und ohne einen Tropfen Sahne'),('KaeseSahne','vom Konditor','aus dem Café'),
     ('SchinkenPilzPizza','wie früher beim Italiener','wie beim Italiener um die Ecke'),('Spaghettieis','Schmeckt wie früher in der Eisdiele','Schmeckt wie in der Eisdiele')):
     assert _a in NEU[_k]['intro'],(_k,_a); NEU[_k]['intro']=NEU[_k]['intro'].replace(_a,_b)
 ALLE=dict(NEU)
