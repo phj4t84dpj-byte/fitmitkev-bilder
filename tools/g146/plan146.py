@@ -10,7 +10,7 @@ SO=[('2026-12-29T06:30','QuarkGugelhupf'),('2026-12-29T11:32','Enchiladas'),('20
  ('2027-01-02T06:30','Hefezopf'),('2027-01-02T11:32','GefuellteZucchini'),('2027-01-02T17:12','PrinzenrolleBowl'),
  ('2027-01-03T06:30','Eiweissbroetchen'),('2027-01-03T10:50','Schuettkuchen'),('2027-01-03T17:12','BiscoffBowl'),('2027-01-03T18:38','Cevapcici')]
 WT={'29':'Di','30':'Mi','31':'Do','01':'Fr','02':'Sa','03':'So'}
-URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/boards145/G146-{}-ohneBox.jpg"
+URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/boards146/G146-{}-ohneBox.jpg"
 posts=[]
 for zeit,key in SO:
     r=G.ALLE[key]; k,p,c,f=G.macros4(r); lab=r['portion']
