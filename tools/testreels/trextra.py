@@ -7,7 +7,7 @@ T='/home/claude/fitmitkev-bilder/tools/'
 sys.path[:0]=[T+'einplanen',T+'g112']+sorted(glob.glob(T+'g*'))
 import schutz, suesse, tausch
 from g112_data import macros4, NUT, PIECE, Z
-for k,v in {'passiert':(30,1.5,5,0.3),'baguette':(260,8.5,54,1.5),'lachsschinken':(115,22,1,3),'mienudeln':(350,12,70,1.5),'thunfisch':(105,24,0,1),'blumenkohl':(25,2,3,0.3),'kohlrabi':(25,2,4,0.1),'laugen':(275,9,52,3)}.items(): NUT.setdefault(k,v)
+for k,v in {'passiert':(30,1.5,5,0.3),'baguette':(260,8.5,54,1.5),'lachsschinken':(115,22,1,3),'mienudeln':(350,12,70,1.5),'thunfisch':(105,24,0,1),'blumenkohl':(25,2,3,0.3),'kohlrabi':(25,2,4,0.1),'laugen':(275,9,52,3),'kasseler':(120,21,1,4)}.items(): NUT.setdefault(k,v)
 R={}
 R['KartoffelFladen']=dict(key='KartoffelFladen',titel='Kartoffel-Käse-Fladen aus der Pfanne',portion='pro Fladen',anzahl=4,vs=520,menge='4 Fladen',
   zutaten=[Z('600 g','Kartoffeln (mehligkochend)','','kartoffeln',600),Z('120 g','Dinkelmehl','','dinkelmehl',120),Z('1 Stück','Eigelb','','eigelb',st=1),Z('160 g','Mozzarella light (gerieben)','','mozzarella',160),Z('1 EL','Öl','','oel',12)],
@@ -370,6 +370,65 @@ R['Kartoffelbroetchen']=dict(key='Kartoffelbroetchen',titel='Kartoffelbrötchen 
   schluss='',hook='Brötchen ohne Hefe? Nimm Kartoffeln 🥖',frage='Kartoffelbrötchen: mit Käse oder mit Marmelade?',tags='#kartoffelbrötchen #ohnehefe #brötchenbacken #frühstück #fitmitkev',
   oben=['Brötchen ohne Hefe?','Nimm Kartoffeln!'],anfang='D',
   sprecher='Brötchen ohne Hefe? Nimm Kartoffeln. Zerdrücken, mit Mehl und Quark verkneten, acht Kugeln formen und goldbraun backen. Ein Brötchen hat nur {k} Kalorien.')
+R['ZebraKuchen']=dict(key='ZebraKuchen',titel='Zebrakuchen in leicht',portion='pro Stück',anzahl=12,vs=360,menge='12 Stücke, Springform 26 cm',
+  zutaten=[Z('4 Stück','Eier','','ei',st=4),Z('140 g','Erythrit','','erythrit',140),Z('250 g','Magerquark','','quark',250),Z('60 ml','Öl','','oel',55),Z('100 ml','Milch (1,5 %)','','milch',100),Z('280 g','Dinkelmehl','','dinkelmehl',280),Z('20 g','Backkakao','','kakao',20)],
+  ex=['1 Päckchen Backpulver','1 TL Vanilleextrakt','1 Prise Salz','2 EL Milch für den dunklen Teig'],exnut=[],
+  intro='Von außen sieht er aus wie ein ganz normaler Kuchen, erst beim Anschneiden kommen die Streifen. Dafür brauchst du keine Übung: Heller und dunkler Teig kommen einfach immer abwechselnd in die Mitte der Form und laufen von allein auseinander. Mit Magerquark und wenig Öl statt viel Butter: {k} kcal und {p} g Eiweiß pro Stück statt 360 nach dem alten Rezept!',
+  schritte=['Den Ofen auf 175 °C Ober-/Unterhitze vorheizen und eine Springform (26 cm) mit Backpapier auslegen.',
+            'Die Eier mit der Süße 4 Minuten schaumig schlagen. Quark, Öl, 100 ml Milch und Vanille unterrühren.',
+            'Mehl, Backpulver und Salz mischen und kurz unterrühren. Den Teig halbieren und unter eine Hälfte Kakao und 2 EL Milch rühren.',
+            'Immer abwechselnd 2 EL hellen und 2 EL dunklen Teig genau in die Mitte der Form geben, bis alles verbraucht ist. Nicht verrühren.',
+            '40–45 Minuten backen (Stäbchenprobe) und auskühlen lassen.'],
+  schluss='',hook='Kuchen mit Streifen? Der macht das ganz von allein 🦓',frage='Zebrakuchen: zuerst den hellen oder den dunklen Streifen?',tags='#zebrakuchen #kuchenbacken #kaffeezeit #backen #fitmitkev',
+  oben=['Streifen im Kuchen?','Ganz von allein!'],anfang='D',
+  sprecher='Streifen im Kuchen? Das geht von allein. Hellen und dunklen Teig immer abwechselnd in die Mitte geben, dann backen. Ein Stück hat nur {k} Kalorien.')
+R['KasselerAuflauf']=dict(key='KasselerAuflauf',titel='Kasseler-Kartoffel-Auflauf mit Käse',portion='pro Portion',anzahl=4,vs=720,menge='4 Portionen, Auflaufform',
+  zutaten=[Z('800 g','Kartoffeln (festkochend)','','kartoffeln',800),Z('400 g','Kasseler ohne Knochen (gegart, mager)','','kasseler',400),Z('300 ml','Milch (1,5 %)','','milch',300),Z('150 g','Frischkäse light','','frischkaese',150),Z('1 EL','Speisestärke','','speisestaerke',10),Z('80 g','geriebener Käse light','','reibekaese',80)],
+  ex=['1 TL Senf','Pfeffer, 1 Prise Muskat, wenig Salz'],exnut=[],
+  intro='Von den Feiertagen ist noch Kasseler da? Mit Kartoffeln und einer cremigen Soße wird daraus ein Auflauf, der allen schmeckt. Das Fleisch bleibt darin saftig, und obendrauf kommt eine goldbraune Käsekruste. Milch und leichter Frischkäse ersetzen die Sahne: {k} kcal und {p} g Eiweiß pro Portion statt 720 mit Sahne und Gouda!',
+  schritte=['Die Kartoffeln schälen, in Scheiben schneiden und in Salzwasser 8 Minuten vorkochen. Den Ofen auf 200 °C Ober-/Unterhitze vorheizen.',
+            'Das Kasseler würfeln und mit den abgetropften Kartoffeln in eine Auflaufform geben.',
+            'Die Stärke in etwas kalter Milch glatt rühren. Die restliche Milch mit Frischkäse und Senf erhitzen, die Stärke einrühren und kurz aufkochen, bis die Soße dicker wird. Mit Pfeffer, Muskat und wenig Salz würzen.',
+            'Die Soße darübergießen, den Käse darüberstreuen und 25 Minuten goldbraun backen.'],
+  schluss='Dazu passt ein grüner Salat.',hook='Kasseler übrig? Ab in den Auflauf 🧀',frage='Kasseler: mit Sauerkraut oder überbacken mit Käse?',tags='#kasseler #auflauf #resteverwertung #kartoffeln #fitmitkev',
+  oben=['Kasseler übrig?','Ab in den Auflauf!'],anfang='D',
+  sprecher='Kasseler übrig? Ab in den Auflauf. Würfeln, mit Kartoffelscheiben mischen, cremige Soße darüber gießen, Käse darauf und goldbraun backen. Eine Portion hat nur {k} Kalorien.')
+R['SchokopuddingKuchen']=dict(key='SchokopuddingKuchen',titel='Schokopudding-Kuchen vom Blech',portion='pro Stück',anzahl=12,vs=370,menge='12 Stücke, Auflaufform 20 × 30 cm',
+  zutaten=[Z('3 Stück','Eier','','ei',st=3),Z('130 g','Erythrit','','erythrit',130),Z('120 g','Dinkelmehl','','dinkelmehl',120),Z('800 ml','Milch (1,5 %)','','milch',800),Z('2 Päckchen','Schokopudding-Pulver','','puddingpulver',74),Z('25 g','Backkakao','','kakao',25),Z('200 g','Skyr','','skyr',200),Z('100 g','Frischkäse light','','frischkaese',100)],
+  ex=['1 TL Backpulver','1 TL Vanilleextrakt','1 Prise Salz'],exnut=[],
+  intro='Schokopudding gab es früher nach dem Mittagessen, hier liegt er zwischen einem lockeren Boden und einer dünnen weißen Creme. Der Pudding wird fest genug zum Schneiden und bleibt trotzdem cremig. Ohne Sahne und ohne Butter: {k} kcal und {p} g Eiweiß pro Stück statt 370 für ein Stück Schoko-Sahne-Schnitte!',
+  schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und eine Form (20 × 30 cm) mit Backpapier auslegen.',
+            'Die Eier mit 50 g der Süße und Salz 5 Minuten schaumig schlagen. Mehl und Backpulver unterheben, in die Form streichen, 12–15 Minuten backen und auskühlen lassen.',
+            'Puddingpulver, 20 g Kakao und 60 g der Süße mit etwas kalter Milch glatt rühren. Die restliche Milch aufkochen, das Pulver einrühren und 1 Minute köcheln lassen.',
+            'Den heißen Pudding auf den Boden gießen, glatt streichen und mindestens 3 Stunden kalt stellen.',
+            'Skyr, Frischkäse, Vanille und die restliche Süße verrühren, dünn daraufstreichen und mit dem restlichen Kakao bestäuben. In 12 Stücke schneiden.'],
+  schluss='',hook='Schokopudding von früher, jetzt als Kuchen 🍫',frage='Schokopudding: mit Haut oder ohne?',tags='#schokopudding #blechkuchen #kindheit #backen #fitmitkev',
+  oben=['Pudding von früher?','Jetzt als Kuchen!'],anfang='F',
+  sprecher='Schokopudding von früher, jetzt als Kuchen. Hellen Boden backen, heißen Pudding darüber gießen, kalt stellen, weiße Creme und Kakao darauf. Ein Stück hat nur {k} Kalorien.')
+R['KartoffelHackAuflauf']=dict(key='KartoffelHackAuflauf',titel='Kartoffel-Hack-Auflauf ohne Vorkochen',portion='pro Portion',anzahl=4,vs=760,menge='4 Portionen, Auflaufform',
+  zutaten=[Z('800 g','Kartoffeln (festkochend)','','kartoffeln',800),Z('500 g','Rinderhack (mager)','','hack',500),Z('1 Stück','Zwiebel','','zwiebel',st=1),Z('350 ml','Milch (1,5 %)','','milch',350),Z('100 g','Frischkäse light','','frischkaese',100),Z('80 g','geriebener Käse light','','reibekaese',80)],
+  ex=['1 Zehe Knoblauch','1 TL Paprikapulver (edelsüß)','1 TL Salz, Pfeffer, 1 Prise Muskat'],exnut=[],
+  intro='Kartoffeln schälen, hobeln, in die Form, fertig: Hier musst du nichts vorkochen. Die dünnen Scheiben garen in der cremigen Soße und saugen sie dabei auf, dazwischen liegt würziges Hack, und obendrauf schmilzt der Käse. Milch und leichter Frischkäse ersetzen die Sahne: {k} kcal und {p} g Eiweiß pro Portion statt 760 mit Sahne und gemischtem Hack!',
+  schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und eine Auflaufform dünn fetten.',
+            'Die Zwiebel und den Knoblauch würfeln und mit dem Hack ohne extra Fett krümelig braten. Mit Paprikapulver, Salz und Pfeffer würzen.',
+            'Die Kartoffeln schälen und in 2 mm dünne Scheiben hobeln. Milch und Frischkäse erwärmen, glatt rühren und mit Salz und Muskat würzen.',
+            'Kartoffeln und Hack abwechselnd in die Form schichten, die Soße darübergießen und abgedeckt 40 Minuten backen.',
+            'Den Käse darüberstreuen und offen weitere 20 Minuten backen, bis die Kartoffeln weich sind und der Käse goldbraun ist.'],
+  schluss='',hook='Kartoffeln vorkochen? Brauchst du hier nicht 🥔',frage='Kartoffelauflauf: mit Hack oder mit Schinken?',tags='#kartoffelauflauf #hackfleisch #auflauf #familienessen #fitmitkev',
+  oben=['Kartoffeln vorkochen?','Brauchst du nicht!'],anfang='D',
+  sprecher='Kartoffeln vorkochen? Brauchst du nicht. Hack anbraten, mit rohen Kartoffelscheiben schichten, Soße und Käse darüber, goldbraun backen. Eine Portion hat nur {k} Kalorien.')
+R['HackStrudel']=dict(key='HackStrudel',titel='Hack-Strudel mit Käse aus Quark-Teig',portion='pro Scheibe',anzahl=10,vs=330,menge='10 Scheiben, Backblech',
+  zutaten=[Z('250 g','Dinkelmehl','','dinkelmehl',250),Z('200 g','Magerquark','','quark',200),Z('1 Stück','Ei','','ei',st=1),Z('2 EL','Öl','','oel',20),Z('400 g','Rinderhack (mager)','','hack',400),Z('1 Stück','Zwiebel','','zwiebel',st=1),Z('1 Stück','rote Paprika','','paprika_st',st=1),Z('120 g','geriebener Käse light','','reibekaese',120)],
+  ex=['2 TL Backpulver','2 EL Milch','1 EL Sesam','1½ TL Salz, Pfeffer, 1 TL Paprikapulver'],exnut=[(57,1.8,2.3,4.9)],
+  intro='Außen goldbraun mit Sesam, innen saftiges Hack und geschmolzener Käse: Dieser Strudel schmeckt warm zum Abendessen und kalt am nächsten Tag. Der Teig ist in 5 Minuten geknetet und braucht keine Hefe: {k} kcal und {p} g Eiweiß pro Scheibe statt 330 mit Blätterteig und gemischtem Hack!',
+  schritte=['Hack mit gewürfelter Zwiebel und Paprika ohne extra Fett krümelig braten, kräftig würzen und abkühlen lassen.',
+            'Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und ein Blech mit Backpapier auslegen. Quark, Ei, Öl und ½ TL Salz verrühren, Mehl und Backpulver unterkneten.',
+            'Den Teig auf dem Backpapier zu einem Rechteck (30 × 40 cm) ausrollen. Hack und Käse darauf verteilen, ringsum 2 cm Rand frei lassen.',
+            'Von der langen Seite aufrollen, die Enden gut verschließen und mit der Naht nach unten legen. Mit Milch benetzen und mit Sesam bestreuen.',
+            '25–30 Minuten goldbraun backen, 10 Minuten ruhen lassen und in 10 Scheiben schneiden.'],
+  schluss='',hook='Hackfleisch übrig? Ab in den Teig 😍',frage='Hack-Strudel: warm mit Salat oder kalt auf die Hand?',tags='#hackstrudel #hackfleisch #ohnehefe #abendessen #fitmitkev',
+  oben=['Hackfleisch da?','Ab in den Teig!'],anfang='D',
+  sprecher='Hackfleisch da? Ab in den Teig. Mit Zwiebel und Paprika anbraten, Käse darüber, einrollen, Sesam darauf und goldbraun backen. Eine Scheibe hat nur {k} Kalorien.')
 sys.path.insert(0,T+'testreels'); import tr0301r
 _p=dict(tr0301r.R['PizzaBaguettes']); _p.update(tags=_p['igtags'],anfang='D'); R['PizzaBaguettes']=_p   # Video fertig: HF reels0301/PizzaBaguettes_D.mp4
 VERBOTEN=('abnehm','ohne zucker','zuckerfrei','kein zucker','zugesetzter zucker','xylit','kommentiere','konditor','im glas','höfliche menschen','weihnacht','advent','plätzchen','silvester')
