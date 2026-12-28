@@ -87,6 +87,8 @@ _t('RocherKuchen','Nach dem Bounty-Kuchen kommt die nächste Praline als Blechku
 _t('Schichtsalat','Am Abend vorher schichten, über Nacht durchziehen lassen und am nächsten Tag nur noch auf den Tisch stellen','Am Abend vorher schichten, über Nacht durchziehen lassen, und das Mittagessen für morgen ist fertig')
 NEU['Quarkbroetchen'].update(name='Quarkbrötchen ohne Hefe',menge='8 Brötchen',emo='🥯'); _META['Quarkbroetchen'].update(NAME='Quarkbrötchen ohne Hefe',MENGE='8 Brötchen',EMO='🥯')
 _t('KoenigsbergerKlopse','Königsberger Klopse wie bei Oma: zarte','Königsberger Klopse in leicht: zarte')
+for _z in NEU['SchokokussTorte']['zutaten']:
+    if 'Schokok' in _z['name']: assert _z['st']==8; _z.update(menge='10 Stück',st=10)      # so viele zeigt das Foto
 ALLE=dict(NEU)
 for _v in ALLE.values(): _v.setdefault('kurz',['–','–','–'])      # Kurzschritte zeigt nur die alte Board-Fassung mit Box
 import suesse; suesse.wahl({k:v for k,v in ALLE.items() if not v.get('fix')})
