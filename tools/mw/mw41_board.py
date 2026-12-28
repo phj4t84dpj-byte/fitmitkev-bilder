@@ -27,12 +27,12 @@ H=f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:P;src:url('{F}/Poppins-SemiBold.ttf');font-weight:600}}
 body{{margin:0;width:1080px;height:1350px;overflow:hidden;position:relative;font-family:P;background:radial-gradient(ellipse at 70% 30%,#d9c3a5 0%,#c7ab89 45%,#b0926f 100%)}}
 .b{{position:absolute;border-radius:50%;background:radial-gradient(circle,#fff3c9 0%,#ffd98a 55%,rgba(255,210,120,0) 72%)}}
-.top{{position:absolute;left:0;top:14px;width:1080px;text-align:center}}
+.top{{position:absolute;left:0;top:28px;width:1080px;text-align:center}}
 .hookw{{display:inline-block;position:relative;transform:rotate(-4deg)}}
 .hook,.hookb{{font-family:K;font-size:58px;line-height:1.15;white-space:nowrap}}
 .hook{{color:#fff;position:relative;z-index:2}}
 .hookb{{position:absolute;left:0;top:0;color:{NAVY};-webkit-text-stroke:9px {NAVY};text-shadow:3px 4px 0 {NAVY};z-index:1}}
-.tw{{position:relative;font-family:A;line-height:1.04;letter-spacing:1px;margin-top:36px}}
+.tw{{position:relative;font-family:A;line-height:1.04;letter-spacing:1px;margin-top:32px}}
 .t-fi{{position:relative;color:#fff;z-index:3}}
 .t-ol{{position:absolute;left:0;top:0;width:100%;color:{BLUE};-webkit-text-stroke:11px {BLUE};z-index:2}}
 .t-sh{{position:absolute;left:6px;top:7px;width:100%;color:{DARK};-webkit-text-stroke:11px {DARK};z-index:1}}
@@ -58,7 +58,7 @@ body{{margin:0;width:1080px;height:1350px;overflow:hidden;position:relative;font
 .msg{{flex:1;background:{NAVY};color:#fff;border-radius:22px;height:120px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:29px;font-weight:700;line-height:1.2;padding:0 20px}}
 .msg span{{color:#ffd98a}}
 </style></head><body>{bok}
-<div class="top"><div class="hookw"><div class="hookb">Um elf schon wieder Hunger?</div><div class="hook">Um elf schon wieder Hunger?</div></div>
+<div class="top"><div class="hookw"><div class="hookb">Um 11 schon wieder Hunger?</div><div class="hook">Um 11 schon wieder Hunger?</div></div>
 {T(['5 FRÜHSTÜCKS-FEHLER'],92)}<div class="sub">und wie du bis mittags satt bleibst</div></div>
 <div class="head"><div style="color:{RED};width:370px">FEHLER</div><div style="color:{GREEN};width:610px">BESSER SO</div></div>
 <div class="list">{rows}</div>
