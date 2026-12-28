@@ -53,12 +53,12 @@ Bleib satt! 💪
 📖 Dieses Rezept ist Tag 20 in meinem 30-Tage-Plan ‚Satt durch den Januar‘. Den ganzen Plan findest du hier: https://fitmitkev.de/plan/"""
 B=dict(tag='So',key=BK,date=f'{TAG}T19:45:00',media=URL.format(f'G144-{BK}-ohneBox'),alt=G.NAME[BK],kcal=k,suess=False,
   text=f"410 kcal pro Portion 🍍\n\nRezept im 1. Kommentar ⤵️\n\n{r['tags']}",fc=FC_BUCH)
-B['text']=schutz.beitrag(B['text']); B['fc']=schutz.kommentar(B['fc']).replace('3O-Tage-Plan','30-Tage-Plan'); posts.append(B)
+B['text']=schutz.beitrag(B['text']); B['fc']=schutz.kommentar(B['fc']).replace('3O-Tage-Plan','30-Tage-Plan').replace('ist Tag 2O in','ist Tag 20 in'); posts.append(B)
 
 OB=[p for p in posts if p['key']!=BK]; GR=frage_test.anwenden(OB,TAG); frage_test.pruefen(OB,TAG)
 VERBOTEN=('esn','abnehm','höflich','melly','miracel','youtube','ohne zucker','zugesetzter zucker','zuckerfrei','kein zucker','gta','xylit','glasform','im glas','konditor','kommentiere','weihnachtsmarkt','advent','weihnacht','plätzchen','silvester')
 for p in posts:
-    assert '0' not in re.sub(r'https?://\S+|#\w+|30-Tage-Plan','',p['text']+p['fc']), p['key']
+    assert '0' not in re.sub(r'https?://\S+|#\w+|30-Tage-Plan|ist Tag 20 in','',p['text']+p['fc']), p['key']
     assert schutz.NAME in p['fc'] and schutz.SPEICHERN in p['fc'], p['key']
     low=(p['text']+p['fc']).lower()
     for w in VERBOTEN: assert w not in low,(p['key'],w)
