@@ -93,6 +93,15 @@ def sieben(h1, h2, o):
     i, u = leer(), leer(); e7b(i, u); gut = pruefen("7b Titel", i) and pruefen("7b Untertitel", u); B2 = []
     for h, l, n in ((h1, i, "Titel"), (h2, u, "Untertitel")): a = h.convert("RGBA"); a.alpha_composite(l); a = a.convert("RGB"); a.save(f"{o}/Nummer-7-neu-{n}.jpg", quality=93); B2.append(a)
     s = Image.new("RGB", (2 * 810 + 72, 1440 + 48), WEISS); [s.paste(b.resize((810, 1440), Image.LANCZOS), (24 + k * 834, 24)) for k, b in enumerate(B2)]; s.save(f"{o}/Nummer-7-neu.jpg", quality=92); return gut
+def hoehe(h1, h2, o):     # Kev Mo 28.12., 12:14: Untertitel „etwas passender nach unten aber … nicht in der no go zone“ → A = so tief, wie die strenge Vorgabe (untere 35 % frei) erlaubt, B = 70 % der Höhe (bei normalen Reels frei)
+    B2 = []
+    for name, y in (("A", 1196), ("B", 1344)):
+        l = leer(); text(l, "Hähnchen würzen,", M, y, DY, 76, WEISS, SCHWARZ, 9, maxb=800); b = l.getbbox(); print(name, "Text y", b[1], "bis", b[3]); z = leer(); d = ImageDraw.Draw(z)
+        d.rectangle((0, 1248, W, 1600), fill=(255, 170, 0, 70)); d.rectangle((0, 1600, W, H), fill=(230, 30, 30, 120)); d.text((W / 2, 1530), "nur bei Werbung verdeckt", font=F(SO, 50), fill=(255, 255, 255, 230), anchor="mm"); d.text((W / 2, 1760), "Name, Text, Musik", font=F(SO, 50), fill=(255, 255, 255, 240), anchor="mm")
+        a = h2.convert("RGBA"); a.alpha_composite(l); a.convert("RGB").save(f"{o}/Untertitel-Hoehe-{name}.jpg", quality=92); c = h2.convert("RGBA"); c.alpha_composite(z); c.alpha_composite(l); B2 += [(name + ": so sieht es aus", a), (name + ": mit den Zonen", c)]
+    s = Image.new("RGB", (4 * 564 + 24, 960 + 110), WEISS); d = ImageDraw.Draw(s)
+    for k, (n, b) in enumerate(B2): s.paste(b.convert("RGB").resize((540, 960), Image.LANCZOS), (24 + k * 564, 90)); d.text((24 + k * 564 + 270, 48), n, font=F(SO, 46), fill=SCHWARZ, anchor="mm")
+    s.save(f"{o}/Untertitel-Hoehe.jpg", quality=91); return True
 def pruefen(name, im):
     b = im.getchannel("A").point(lambda v: 255 if v > 110 else 0).getbbox(); ok = b[0] >= X0 and b[2] <= X1 and b[1] >= Y0 and b[3] <= Y1; print(f"{name}: Text liegt in x {b[0]}–{b[2]}, y {b[1]}–{b[3]}", "OK" if ok else "FEHLER"); return ok
 def bogen(paare, datei):
@@ -113,7 +122,7 @@ def alle(h1, h2, o):
     bogen(P[:5], f"{o}/Schriften-1-bis-5.jpg"); bogen(P[5:], f"{o}/Schriften-6-bis-10.jpg"); return gut
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "lokal":
-        ORT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts"); g = Image.open(sys.argv[2]).convert("RGB").resize((W, H)); print("alles frei:", (sieben if "7b" in sys.argv else alle)(g, g, sys.argv[3]))
+        ORT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts"); g = Image.open(sys.argv[2]).convert("RGB").resize((W, H)); print("alles frei:", (sieben if "7b" in sys.argv else hoehe if "hoehe" in sys.argv else alle)(g, g, sys.argv[3]))
     else:
         import subprocess, requests, imageio_ffmpeg
         from huggingface_hub import HfApi
@@ -121,5 +130,5 @@ if __name__ == "__main__":
         for n in FN: lade(f"{os.environ['RAW']}/tools/fonts/{n}.ttf", n + ".ttf")
         lade(os.environ["VIDEO"], "v.mp4"); hg = []
         for t in ("T1", "T2"): subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-ss", os.environ[t], "-i", "v.mp4", "-frames:v", "1", "-vf", f"scale={W}:{H}:flags=lanczos", t + ".png"], check=True); hg.append(Image.open(t + ".png").convert("RGB"))
-        os.makedirs("o", exist_ok=True); assert (sieben if os.environ.get("NUR") == "7b" else alle)(hg[0], hg[1], "o"), "Text außerhalb der freien Fläche"
+        os.makedirs("o", exist_ok=True); assert {"7b": sieben, "hoehe": hoehe}.get(os.environ.get("NUR"), alle)(hg[0], hg[1], "o"), "Text außerhalb der freien Fläche"
         HfApi(token=os.environ["HF_TOKEN"]).upload_folder(folder_path="o", path_in_repo=os.environ["ZIEL"], repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset"); print("FERTIG")
