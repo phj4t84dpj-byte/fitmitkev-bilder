@@ -6,15 +6,15 @@ import os, subprocess, shutil, sys
 from PIL import Image, ImageDraw, ImageFont
 HIER = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HIER, "..", ".."))
 FONT = os.path.join(ROOT, "tools/fonts/Poppins-Bold.ttf"); GELB, WEISS = (255, 212, 0), (255, 255, 255)
-def zeile(W, H, teile=(("Rezept im ", WEISS), ("1. Kommentar", GELB)), groesse=0.068, hoehe=0.75):
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(FONT, int(W * groesse))
+def zeile(W, H, teile=(("Rezept im ", WEISS), ("1. Kommentar", GELB)), groesse=0.068, hoehe=0.75, schrift=FONT):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(schrift, int(W * groesse))
     b = sum(d.textlength(t, font=f) for t, _ in teile); x = (W - b) / 2; y = H * hoehe
     for t, c in teile: d.text((x, y), t, font=f, fill=c, anchor="lm", stroke_width=max(4, f.size // 9), stroke_fill=(0, 0, 0)); x += d.textlength(t, font=f)
     return im
-def baue(quelle, ziel, start=1.35, fps=30):
+def baue(quelle, ziel, start=1.35, fps=30, **stil):
     tmp = ziel + "_tmp"; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", quelle, "-pix_fmt", "rgba", os.path.join(tmp, "f%03d.png")], check=True)
-    n = sorted(os.listdir(tmp)); W, H = Image.open(os.path.join(tmp, n[0])).size; z = zeile(W, H)
+    n = sorted(os.listdir(tmp)); W, H = Image.open(os.path.join(tmp, n[0])).size; z = zeile(W, H, **stil)
     for i, f in enumerate(n):
         t = i / fps
         if t < start: continue
@@ -24,3 +24,5 @@ def baue(quelle, ziel, start=1.35, fps=30):
     shutil.rmtree(tmp); print("OK", os.path.basename(ziel), len(n), "Bilder")
 if __name__ == "__main__":
     for s in ("", "_hoch"): baue(os.path.join(ROOT, f"folgen/Fitmitkev{s}_folgen.mov"), os.path.join(ROOT, f"folgen/FitmitkevFB{s}_folgen.mov"))
+    # Airfryer-Reihe (Kev Mo 28.12.2026, 11:55 und 12:02): Schrift Nr. 7 (DynaPuff) und oberhalb der No-Go-Zone (untere 35 %), an der Stelle der Untertitel (60,8 %)
+    baue(os.path.join(ROOT, "folgen/Fitmitkev_folgen.mov"), os.path.join(ROOT, "folgen/FitmitkevFBair_folgen.mov"), schrift=os.path.join(ROOT, "tools/fonts/DynaPuff-Bold.ttf"), hoehe=1168 / 1920, groesse=0.070, teile=(("Rezept im ", WEISS), ("1. Kommentar", (255, 214, 48))))

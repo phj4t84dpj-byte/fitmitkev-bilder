@@ -48,6 +48,17 @@ def setz(bild, im, cx, cy, s=1.0, dreh=0.0, a=1.0):
     if dreh: im = im.rotate(dreh, Image.BICUBIC, expand=True)
     if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     bild.alpha_composite(im, (max(0, int(cx - im.width / 2)), max(0, int(cy - im.height / 2))))
+def titel7(zahl):
+    """Schrift Nr. 7 (Kev 28.12., 12:02 und 12:05): DynaPuff wie der Aufkleber am Gerät; zwei gelbe Zeilen mit schwarzem und weißem Rand, „ohne viel Schnickschnack“ nur mit schwarzem Rand, darunter weiß „1 von 100“.
+    Alles liegt in der freien Fläche (oben 14 %, unten 35 %, seitlich 6 % frei). Maße wie tools/airfryer/schrift_proben.py (e7b)."""
+    from PIL import ImageFilter
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); Z = (("100 Sattmacher", 345, 94), ("Airfryer Rezepte", 455, 90))
+    for t, y, g in Z: d.text((W / 2, y), t, font=F(RUND, g), fill=WEISS + (255,), stroke_width=22, stroke_fill=WEISS + (255,), anchor="mm")
+    s = Image.new("L", (W, H), 0); s.paste(im.getchannel("A"), (0, 5)); s = s.filter(ImageFilter.GaussianBlur(10)).point(lambda v: int(v * 0.6)); o = Image.new("RGBA", (W, H), (0, 0, 0, 0)); o.putalpha(s); o.alpha_composite(im); d = ImageDraw.Draw(o)
+    for t, y, g, c in ((*Z[0], GELB), (*Z[1], GELB), ("ohne viel Schnickschnack", 555, 60, GELB), (zahl, 640, 63, WEISS)):
+        d.text((W / 2, y), t, font=F(RUND, g), fill=SCHWARZ + (255,), stroke_width=8, stroke_fill=SCHWARZ + (255,), anchor="mm"); d.text((W / 2, y), t, font=F(RUND, g), fill=c + (255,), anchor="mm")
+    return o
+UT_Y = 1168 / 1920     # Mitte der Untertitel: über den unteren 35 %, die Instagram und Facebook verdecken
 def bloecke(worte, ab):
     """Untertitel in Stücken zu höchstens 4 Wörtern und 19 Zeichen; Schnitt nach Satzzeichen."""
     out, cur = [], []
@@ -74,13 +85,13 @@ def zeichner(S, worte, dauer):
     d.text((30, 128), S["zahl"], font=fo, fill=farbe + (255,), anchor="ls")
     kb = start(S["kopf_bis"]) if S.get("kopf_bis") is not None else 9e9
     K = [(start(k["von"]), start(k["bis"]) if k.get("bis") is not None else dauer, schein(zeile([(t, tuple(k.get("farbe", farbe)) if i == 0 else WEISS) for i, t in enumerate(k["text"].split("|"))], 104))) for k in S.get("karten", [])]
-    einfach = S.get("einfach"); te = float(S.get("titel_ende", 3.9)); B = bloecke(worte, S.get("ut_ab", S["titel_bis"])); UT = {}
+    einfach = S.get("einfach"); t7 = titel7(S["zahl"]) if einfach else None; te = float(S.get("titel_ende", 3.9)); B = bloecke(worte, S.get("ut_ab", S["titel_bis"])); UT = {}
     def ut(n, akt):
         if (n, akt) not in UT:
             def c(i):
                 if re.search(r"\d", worte[i]["w"]) and i + 1 < len(worte) and worte[i + 1]["w"].lower().startswith("kalorien"): return GELB
                 return farbe if i == akt and not einfach else WEISS
-            UT[(n, akt)] = schein(zeile([(worte[i]["w"], c(i)) for i in B[n]], 94))
+            UT[(n, akt)] = zeile([(worte[i]["w"], c(i)) for i in B[n]], 76, RUND, dick=0.12, maxb=0.74) if einfach else schein(zeile([(worte[i]["w"], c(i)) for i in B[n]], 94))
         return UT[(n, akt)]
     kc, zae, sl = S.get("kcal"), S.get("zaehler"), S.get("schluss"); KB = {}
     def zahlbild(t):
@@ -92,12 +103,11 @@ def zeichner(S, worte, dauer):
         if einfach:          # Kev 28.12., 11:49: oben nur Reihe + Nummer, nach 3 bis 4 Sekunden weg, dann nur noch der Untertitel
             if t < te:
                 a = min(1.0, (te - t) / 0.15)
-                for z in range(3): setz(im, titel(z, -1), W / 2, H * YT[z], a=a)
-                setz(im, badge, W * 0.66, H * 0.284, min(0.86, W * 0.62 / badge.width), 3, a)
+                setz(im, t7, W / 2, H / 2, a=a)
             for n, b in enumerate(B):
                 A = start(b[0]) if n else max(start(b[0]), te); E = start(B[n + 1][0]) if n + 1 < len(B) else worte[b[-1]]["e"] + 0.25
                 if worte[b[-1]]["e"] + 0.55 < E: E = worte[b[-1]]["e"] + 0.45
-                if A <= t < E: setz(im, ut(n, -1), W / 2, H * 0.757); break
+                if A <= t < E: setz(im, ut(n, -1), W / 2, H * UT_Y); break
             return im
         x = (t - tb) / 0.35; x = 0.0 if x < 0 else 1.0 if x > 1 else 1 - (1 - x) ** 3          # 0 = großer Titel, 1 = Kopfzeile
         if x < 1:
