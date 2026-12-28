@@ -7,7 +7,7 @@ T='/home/claude/fitmitkev-bilder/tools/'
 sys.path[:0]=[T+'einplanen',T+'g112']+sorted(glob.glob(T+'g*'))
 import schutz, suesse, tausch
 from g112_data import macros4, NUT, PIECE, Z
-for k,v in {'passiert':(30,1.5,5,0.3),'baguette':(260,8.5,54,1.5),'lachsschinken':(115,22,1,3),'mienudeln':(350,12,70,1.5),'thunfisch':(105,24,0,1),'blumenkohl':(25,2,3,0.3),'kohlrabi':(25,2,4,0.1),'laugen':(275,9,52,3),'kasseler':(120,21,1,4)}.items(): NUT.setdefault(k,v)
+for k,v in {'passiert':(30,1.5,5,0.3),'baguette':(260,8.5,54,1.5),'lachsschinken':(115,22,1,3),'mienudeln':(350,12,70,1.5),'thunfisch':(105,24,0,1),'blumenkohl':(25,2,3,0.3),'kohlrabi':(25,2,4,0.1),'laugen':(275,9,52,3),'kasseler':(120,21,1,4),'blaubeeren':(45,0.7,8,0.5)}.items(): NUT.setdefault(k,v)
 R={}
 R['KartoffelFladen']=dict(key='KartoffelFladen',titel='Kartoffel-Käse-Fladen aus der Pfanne',portion='pro Fladen',anzahl=4,vs=520,menge='4 Fladen',
   zutaten=[Z('600 g','Kartoffeln (mehligkochend)','','kartoffeln',600),Z('120 g','Dinkelmehl','','dinkelmehl',120),Z('1 Stück','Eigelb','','eigelb',st=1),Z('160 g','Mozzarella light (gerieben)','','mozzarella',160),Z('1 EL','Öl','','oel',12)],
@@ -429,6 +429,17 @@ R['HackStrudel']=dict(key='HackStrudel',titel='Hack-Strudel mit Käse aus Quark-
   schluss='',hook='Hackfleisch übrig? Ab in den Teig 😍',frage='Hack-Strudel: warm mit Salat oder kalt auf die Hand?',tags='#hackstrudel #hackfleisch #ohnehefe #abendessen #fitmitkev',
   oben=['Hackfleisch da?','Ab in den Teig!'],anfang='F',
   sprecher='Hackfleisch da? Ab in den Teig. Mit Zwiebel und Paprika anbraten, Käse darüber, einrollen, Sesam darauf und goldbraun backen. Eine Scheibe hat nur {k} Kalorien.')
+R['OfenHafer']=dict(key='OfenHafer',titel='Ofen-Haferflocken mit Blaubeeren',portion='pro Portion',anzahl=4,vs=430,menge='4 Portionen, Auflaufform',
+  zutaten=[Z('200 g','zarte Haferflocken','','haferflocken',200),Z('400 ml','Milch (1,5 %)','','milch',400),Z('250 g','Magerquark','','quark',250),Z('1 Stück','Ei','','ei',st=1),Z('200 g','Blaubeeren (frisch oder TK)','','blaubeeren',200),Z('40 g','Erythrit','','erythrit',40)],
+  ex=['1 TL Backpulver','1 TL Vanilleextrakt','1 Prise Salz'],exnut=[],
+  intro='Morgens muss es schnell gehen? Dann steht dieses Frühstück schon fertig im Kühlschrank. Haferflocken, Milch und Quark verrühren, Blaubeeren darauf, backen, fertig. Es schmeckt warm wie Kuchen, hält 3 Tage und lässt sich in Stücken mitnehmen: {k} kcal und {p} g Eiweiß pro Portion statt 430 für Müsli mit Joghurt und Honig!',
+  schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und eine Auflaufform (ca. 20 × 25 cm) dünn fetten.',
+            'Haferflocken, Milch, Quark, Ei, Süße, Backpulver, Vanille und Salz verrühren und 10 Minuten quellen lassen.',
+            'Die Masse in die Form geben und die Blaubeeren darauf verteilen.',
+            '30–35 Minuten goldbraun backen. Warm essen oder abkühlen lassen und in 4 Stücke schneiden.'],
+  schluss='',hook='Keine Zeit fürs Frühstück? Back es vor 🫐',frage='Haferflocken: warm aus dem Ofen oder kalt aus dem Kühlschrank?',tags='#haferflocken #frühstück #blaubeeren #mealprep #fitmitkev',
+  oben=['Morgens keine Zeit?','Back es einfach vor!'],anfang='D',
+  sprecher='Morgens keine Zeit? Back es einfach vor. Haferflocken mit Milch und Quark verrühren, Blaubeeren darauf und goldbraun backen. Eine Portion hat nur {k} Kalorien.')
 sys.path.insert(0,T+'testreels'); import tr0301r
 _p=dict(tr0301r.R['PizzaBaguettes']); _p.update(tags=_p['igtags'],anfang='D'); R['PizzaBaguettes']=_p   # Video fertig: HF reels0301/PizzaBaguettes_D.mp4
 VERBOTEN=('abnehm','ohne zucker','zuckerfrei','kein zucker','zugesetzter zucker','xylit','kommentiere','konditor','im glas','höfliche menschen','weihnacht','advent','plätzchen','silvester')
