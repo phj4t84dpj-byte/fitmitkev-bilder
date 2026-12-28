@@ -11,7 +11,7 @@ R = {1: dict(gericht="Pesto-Hähnchen mit Tomate und Mozzarella", kurz="Pesto-H�
   ofen="Kein Airfryer? Im Backofen bei 200 °C Ober-/Unterhitze dauert es 22–25 Minuten.", dazu="Dazu passt ein großer Salat oder eine Scheibe Brot.", frage="Welches Gericht soll als Nächstes in den Airfryer?", tags=["pestohähnchen", "hähnchen", "mozzarella"])}
 import rezepte_2_20; R.update(rezepte_2_20.R)
 VERBOTEN = ("abnehm", "ohne zucker", "zuckerfrei", "xylit", "esn", "kommentiere", "konditor", "höflich", "im glas", "weihnacht", "silvester", "wie früher")
-def reihe(t): return t.replace('1OO Sattmacher', '100 Sattmacher').replace('von 1OO', 'von 100').replace('der 1OO', 'der 100')      # Reihenname und Nummer behalten echte Nullen
+def reihe(t): return re.sub(r'(Nr\. |Rezept )(\d)O', r'\g<1>\g<2>0', t).replace('1OO Sattmacher', '100 Sattmacher').replace('von 1OO', 'von 100').replace('der 1OO', 'der 100')      # Reihenname und Nummer behalten echte Nullen
 def texte(n):
     r = R[n]; z = "\n".join("• " + x for x in r["zutaten"]); s = "\n".join(f"{i}. {x}" for i, x in enumerate(r["schritte"], 1))
     naehr = f"Nährwerte {r['je']}: ca. {r['kcal']} kcal | {r['ew']} g Eiweiß | {r['kh']} g Kohlenhydrate | {r['fett']} g Fett"
