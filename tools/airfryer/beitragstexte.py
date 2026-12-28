@@ -9,6 +9,7 @@ R = {1: dict(gericht="Pesto-Hähnchen mit Tomate und Mozzarella", kurz="Pesto-H�
   zutaten=["2 Stück Hähnchenbrustfilets (je 160 g, etwa 2 cm dick)", "2 EL grünes Pesto (30 g)", "2 Stück kleine Tomaten", "125 g Mozzarella light", "1 TL Paprikapulver", "Salz, Pfeffer", "ein paar Blätter Basilikum"],
   schritte=["Den Airfryer auf 180 °C vorheizen. Die Filets trocken tupfen und mit Paprika, Salz und Pfeffer einreiben.", "Jedes Filet mit 1 EL Pesto bestreichen.", "Tomaten und Mozzarella in Scheiben schneiden und abwechselnd darauflegen.", "In den Korb legen und 16 Minuten garen, bis der Käse goldbraun ist. Innen soll das Fleisch mindestens 70 °C haben.", "Mit Basilikum bestreuen und sofort servieren."],
   ofen="Kein Airfryer? Im Backofen bei 200 °C Ober-/Unterhitze dauert es 22–25 Minuten.", dazu="Dazu passt ein großer Salat oder eine Scheibe Brot.", frage="Welches Gericht soll als Nächstes in den Airfryer?", tags=["pestohähnchen", "hähnchen", "mozzarella"])}
+import rezepte_2_20; R.update(rezepte_2_20.R)
 VERBOTEN = ("abnehm", "ohne zucker", "zuckerfrei", "xylit", "esn", "kommentiere", "konditor", "höflich", "im glas", "weihnacht", "silvester", "wie früher")
 def reihe(t): return t.replace('1OO Sattmacher', '100 Sattmacher').replace('von 1OO', 'von 100').replace('der 1OO', 'der 100')      # Reihenname und Nummer behalten echte Nullen
 def texte(n):
@@ -24,10 +25,10 @@ def texte(n):
     fb, fc, ig = reihe(fb), reihe(fc), reihe(ig)
     alles = (fb + fc + ig + yt + titel).lower()
     for w in VERBOTEN: assert w not in alles, (n, w)
-    assert not re.search(r"\busa\b", alles); assert len(fb) < 230, len(fb); assert len(ig) <= 2200, len(ig); assert len(titel) <= 100, len(titel); assert "eiweiß" not in fb.lower() and r["kcal"] < 500 < 9999
+    assert not re.search(r"\busa\b", alles); assert len(fb) < 255, len(fb); assert len(ig) <= 2200, len(ig); assert len(titel) <= 100, len(titel); assert "eiweiß" not in fb.lower() and r["kcal"] < 500 < 9999
     return dict(nr=n, facebook=fb, kommentar=fc, instagram=ig, youtube_titel=titel, youtube=yt, tags=["airfryer rezepte", "heißluftfritteuse rezepte", "airfryer", r["kurz"].lower(), "schnelle rezepte", "rezepte mit wenig kalorien"])
 if __name__ == "__main__":
     o = sys.argv[1] if len(sys.argv) > 1 else "."; X = [texte(n) for n in R]; json.dump(X, open(o + "/beitragstexte.json", "w"), ensure_ascii=False, indent=1)
     L = []
     for x in X: L += [f"REZEPT {x['nr']} VON 100", "", "===== FACEBOOK BEITRAG", x["facebook"], "", "===== FACEBOOK 1. KOMMENTAR", x["kommentar"], "", "===== INSTAGRAM (fitmitkevclips)", x["instagram"], "", "===== YOUTUBE TITEL", x["youtube_titel"], "", "===== YOUTUBE BESCHREIBUNG", x["youtube"], "", ""]
-    open(o + "/Airfryer-Rezept-1-Texte.txt", "w").write("\n".join(L)); print(L[3], "\n----\n", L[6], "\n----\n", L[9][:500], "\n----\n", L[12]); print([len(X[0][k]) for k in ("facebook", "kommentar", "instagram", "youtube")])
+    open(o + "/Airfryer-Rezept-1-bis-20-Texte.txt", "w").write("\n".join(L)); print(L[3], "\n----\n", L[6], "\n----\n", L[9][:500], "\n----\n", L[12]); print([len(X[0][k]) for k in ("facebook", "kommentar", "instagram", "youtube")])

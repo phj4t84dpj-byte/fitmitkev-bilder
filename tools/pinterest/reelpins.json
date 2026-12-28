@@ -418,6 +418,42 @@
   "title": "Frankfurter Kranz in leicht",
   "desc": "Frankfurter Kranz in leicht. Zutaten (16 Stücke, Kranzform 24 cm): 4 Stück Eier, 120 g Erythrit oder 90 g Zucker, 200 g Dinkelmehl, 1 Päckchen Vanillepudding-Pulver, 500 ml Milch (1,5 %), 250 g Skyr, 150 g Kirschkonfitüre, 50 g Gehackte Haselnüsse, 50 ml neutrales Öl, 1 Päckchen Backpulver, 3 Sauerkirschen aus dem Glas zum Garnieren. Nährwerte pro Stück: ca. 160 kcal | 7 g Eiweiß | 17 g Kohlenhydrate | 7 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
   "link": "https://www.youtube.com/@fitmitkev",
-  "date": "2026-12-30T16:15:00"
+  "date": "2027-01-01T10:05:00"
+ },
+ {
+  "n": 36,
+  "key": "KirschenmichelReel",
+  "name": "Omas Kirschenmichel in leicht",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2712/Kirschenmichel_E.mp4",
+  "board": "Leichte Kuchen",
+  "boardId": "620863567320330673",
+  "title": "Omas Kirschenmichel in leicht",
+  "desc": "Omas Kirschenmichel in leicht. Zutaten (4 Portionen, Auflaufform 20 × 30 cm): 4 Stück Brötchen vom Vortag (oder ½ Baguette, ca. 200 g), 350 g Sauerkirschen (Glas, abgetropft), 3 Stück Eier, 300 ml Milch (1,5 %), 200 g Skyr, 40 g Erythrit oder 30 g Zucker, 15 g Mandelblättchen, 1 TL Zimt, 1 TL Vanilleextrakt, 1 Prise Salz, 1 TL Butter für die Form. Nährwerte pro Portion: ca. 335 kcal | 19 g Eiweiß | 39 g Kohlenhydrate | 11 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-01T16:15:00"
+ },
+ {
+  "n": 37,
+  "key": "FaecherKartoffelnReel",
+  "name": "Fächerkartoffeln mit Käse vom Blech",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2912/FaecherKartoffeln_D.mp4",
+  "board": "Herzhaft unter 500 kcal",
+  "boardId": "620863567320330675",
+  "title": "Fächerkartoffeln mit Käse vom Blech",
+  "desc": "Fächerkartoffeln mit Käse vom Blech. Zutaten (8 Stück, 1 Backblech): 1 kg Kartoffeln (8 mittelgroße, festkochend), 1 EL Olivenöl, 2 Zehen Knoblauch, 80 g Reibekäse light, 250 g Magerquark, 1 TL Paprikapulver (edelsüß), ½ Bund Schnittlauch, 1 TL Salz, Pfeffer. Nährwerte pro Stück: ca. 155 kcal | 9 g Eiweiß | 21 g Kohlenhydrate | 3 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-02T10:05:00"
+ },
+ {
+  "n": 38,
+  "key": "HackMuffinsReel",
+  "name": "Hack-Muffins mit Käsekern",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2812/HackMuffins_E.mp4",
+  "board": "Herzhaft unter 500 kcal",
+  "boardId": "620863567320330675",
+  "title": "Hack-Muffins mit Käsekern",
+  "desc": "Hack-Muffins mit Käsekern. Zutaten (12 Stück, Muffinblech): 500 g Rinderhack (mager), 120 g Mozzarella light (in 12 Würfeln), 100 g Magerquark, 40 g Zarte Haferflocken, 1 Stück Ei, 1 Stück Zwiebel, 2 EL Ketchup, 1 EL Senf, 1 TL Paprikapulver, 2 EL gehackte Petersilie, 1 TL Salz, Pfeffer, 1 TL Öl für die Form. Nährwerte pro Stück: ca. 105 kcal | 13 g Eiweiß | 4 g Kohlenhydrate | 4 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-02T16:15:00"
  }
 ]

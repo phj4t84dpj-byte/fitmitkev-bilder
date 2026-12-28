@@ -82,5 +82,137 @@
   "uuid": "-7872695926003971500",
   "date": "2026-12-31T16:15:00",
   "name": "Bienenstich in leicht"
+ },
+ "n205": {
+  "id": 489839533,
+  "uuid": "3825859814934792816",
+  "date": "2027-01-01T07:05:00",
+  "name": "After-Eight-Kuchen"
+ },
+ "n206": {
+  "id": 489839565,
+  "uuid": "-884806675135774237",
+  "date": "2027-01-01T09:10:00",
+  "name": "Tiramisu-Bowl"
+ },
+ "n207": {
+  "id": 489839592,
+  "uuid": "3974475908224270879",
+  "date": "2027-01-01T11:15:00",
+  "name": "Mandelkuchen ohne Mehl und Butter"
+ },
+ "n208": {
+  "id": 489839627,
+  "uuid": "-4144895533408891619",
+  "date": "2027-01-01T12:40:00",
+  "name": "Kroketten-Auflauf mit Hackfleisch"
+ },
+ "n209": {
+  "id": 489839669,
+  "uuid": "-5707205171723287433",
+  "date": "2027-01-01T14:05:00",
+  "name": "Pfannkuchen-Torte mit Himbeeren"
+ },
+ "n210": {
+  "id": 489839701,
+  "uuid": "-3712461645812841362",
+  "date": "2027-01-01T15:30:00",
+  "name": "Monte-Bowl"
+ },
+ "n211": {
+  "id": 489839742,
+  "uuid": "8362540137343110486",
+  "date": "2027-01-01T17:05:00",
+  "name": "Eisbombe in leicht mit drei Schichten"
+ },
+ "n212": {
+  "id": 489839804,
+  "uuid": "7746231333732106514",
+  "date": "2027-01-01T18:20:00",
+  "name": "Skyr-Spätzle mit Champignon-Rahmsoße"
+ },
+ "n213": {
+  "id": 489839890,
+  "uuid": "682306227692062469",
+  "date": "2027-01-01T19:35:00",
+  "name": "Windbeutel-Torte ohne Backen"
+ },
+ "n214": {
+  "id": 489839962,
+  "uuid": "-7333815809169603550",
+  "date": "2027-01-01T20:30:00",
+  "name": "Raffaello-Bowl"
+ },
+ "n215": {
+  "id": 489840017,
+  "uuid": "6532011564978162898",
+  "date": "2027-01-01T21:25:00",
+  "name": "Bananenschnitten mit Vanillecreme"
+ },
+ "n216": {
+  "id": 489840084,
+  "uuid": "-8404653336957860763",
+  "date": "2027-01-01T22:15:00",
+  "name": "Gefüllte-Paprika-Auflauf"
+ },
+ "n217": {
+  "id": 489840963,
+  "uuid": "-608812556578372563",
+  "date": "2027-01-02T07:05:00",
+  "name": "Omas Obstboden mit Pudding und Tortenguss"
+ },
+ "n218": {
+  "id": 489841108,
+  "uuid": "3622186487377119105",
+  "date": "2027-01-02T09:10:00",
+  "name": "Pingui-Bowl"
+ },
+ "n219": {
+  "id": 489841222,
+  "uuid": "-1870611705646856941",
+  "date": "2027-01-02T11:15:00",
+  "name": "Nusszopf ohne Hefe"
+ },
+ "n220": {
+  "id": 489841377,
+  "uuid": "5775833860384508510",
+  "date": "2027-01-02T12:40:00",
+  "name": "Käse-Lauch-Auflauf mit Hack"
+ },
+ "n221": {
+  "id": 489841522,
+  "uuid": "-2551544354377740371",
+  "date": "2027-01-02T14:05:00",
+  "name": "Skyr-Käsekuchen aus 4 Zutaten"
+ },
+ "n222": {
+  "id": 489842050,
+  "uuid": "5982407864595337068",
+  "date": "2027-01-02T15:30:00",
+  "name": "Hot-Dog-Auflauf"
+ },
+ "v35": {
+  "id": 489840437,
+  "uuid": "-3808394152348595846",
+  "date": "2027-01-01T10:05:00",
+  "name": "Frankfurter Kranz in leicht"
+ },
+ "v36": {
+  "id": 489840575,
+  "uuid": "1013567256506550202",
+  "date": "2027-01-01T16:15:00",
+  "name": "Omas Kirschenmichel in leicht"
+ },
+ "v37": {
+  "id": 489840696,
+  "uuid": "898192481000637042",
+  "date": "2027-01-02T10:05:00",
+  "name": "Fächerkartoffeln mit Käse vom Blech"
+ },
+ "v38": {
+  "id": 489840835,
+  "uuid": "-7203153328943644468",
+  "date": "2027-01-02T16:15:00",
+  "name": "Hack-Muffins mit Käsekern"
  }
 }
