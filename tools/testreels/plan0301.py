@@ -20,7 +20,7 @@ P = {
  # D: Waffeleisen öffnet sich · Croissants · Deckel geht zu · Waffeleisen näher · Creme · Beeren fallen · Teller näher · Teller
  "CroissantWaffeln": {"D": [s(1.0, 3.85, 3), s(4.05, 6.4, 6, AN), s(6.52, 7.72, 8, AN), s(1.4, 3.85, 15, "ganz", NAH), s(8.6, 10.35, 17, AN), s(10.6, 12.8, 20, AN), s(13.05, 14.95, 24, AN, NAH), s(13.05, 14.95, ENDE, E)]},
  # F: Eigelb läuft · Eischnee · Schinken und Käse fallen · rohe Wolken · Ofen-Zeitraffer · Eigelb näher · Teller
- "Eierwolken": {"F": [s(0.05, 3.85, 5, AN), s(4.15, 6.1, 8, AN), s(6.3, 8.35, 12, AN), s(8.55, 10.8, 19, AN), s(11.0, 12.85, 21), s(1.2, 3.85, 25, E, NAH), s(13.05, 14.95, ENDE, AN)]},
+ "Eierwolken": {"F": [s(0.05, 3.85, 5, AN), s(4.15, 6.1, 8, AN), s(6.3, 8.35, 12, AN), s(8.55, 10.8, 15, AN), s(11.0, 12.85, 21), s(1.2, 3.85, 25, E, NAH), s(13.05, 14.95, ENDE, AN)]},
  # F: Wraps im Anschnitt · Hüttenkäse und Eier · näher · Teig läuft aufs Blech · Ofen · belegt · Anschnitt näher · Teller
  "HuettenkaeseWrap": {"F": [s(0.05, 2.85, 3, AN), s(3.1, 5.2, 8, AN), s(3.6, 5.2, 12, E, NAH), s(5.4, 7.6, 16, AN), s(7.9, 10.3, 18), s(10.5, 12.6, 21, AN), s(0.6, 2.85, 25, AN, NAH), s(12.85, 14.95, ENDE, AN)]},
  # D: Rösti in der Pfanne · Teller · geriebene Kartoffeln · Zwiebeln fallen · Bräunen (Zeitraffer) · Pfanne näher · Spiegelei · Teller näher · Teller
@@ -32,7 +32,7 @@ P = {
  # D: Ofen-Zeitraffer · Anschnitt · Äpfel in der Pfanne · Äpfel näher · Äpfel auf dem Wrap · rohe Rollen · Ofen näher · Anschnitt näher · Teller
  "WrapStrudel": {"D": [s(0.05, 2.4, 2), s(9.85, 11.7, 5, AN), s(2.58, 3.42, 8, AN), s(3.75, 4.65, 10, AN, NAH), s(4.9, 7.1, 15, AN), s(7.3, 9.6, 17, AN), s(0.4, 2.4, 19, "ganz", NAH), s(10.0, 11.7, 24, AN, NAH), s(11.95, 14.95, ENDE, AN)]},
  # F: Stück mit Beeren und Saft · Zwieback · Pudding läuft · Schicht · Beeren fallen · Stück näher · Teller
- "ZwiebackKuchen": {"F": [s(0.05, 2.9, 6, AN), s(3.1, 4.9, 8, AN), s(5.1, 7.4, 11, AN), s(7.6, 9.85, 13, AN), s(10.1, 12.35, 18, AN), s(0.5, 2.9, 22, AN, NAH), s(12.6, 14.95, ENDE, AN)]},
+ "ZwiebackKuchen": {"F": [s(0.05, 2.9, 6, AN), s(3.1, 4.85, 8, AN), s(5.1, 7.3, 11, AN), s(7.6, 9.35, 13, AN), s(9.6, 11.2, 18, AN), s(0.5, 2.9, 22, AN, NAH), s(11.85, 14.95, ENDE, AN)]},
  # D: Ofen-Zeitraffer · auseinandergezogen · Teig · Käse fällt · verdrehte rohe Stangen · Ofen näher · auseinandergezogen näher · Teller
  "Kaesestangen": {"D": [s(0.05, 3.9, 4), s(10.95, 12.7, 7, AN), s(4.1, 6.15, 9, AN), s(6.4, 8.35, 12, AN), s(8.6, 10.65, 16, AN), s(1.6, 3.9, 21, "ganz", NAH), s(11.1, 12.7, 25, AN, NAH), s(12.95, 14.95, ENDE, AN)]},
  # F: Löffel knackt die Kruste (ohne oberes Fünftel) · Eigelb und Frischkäse · Creme läuft in die Förmchen · Zucker rieselt · Kruste wird braun · Förmchen näher · Förmchen
@@ -41,7 +41,8 @@ P = {
 ERST = {"CroissantWaffeln": {"D": "Waffeleisen geht auf"}, "Eierwolken": {"F": "Eigelb läuft"}, "HuettenkaeseWrap": {"F": "Wraps im Anschnitt"}, "RoestiEi": {"D": "Rösti in der Pfanne"},
         "ThunfischPizza": {"D": "Ofen-Zeitraffer"}, "KohlrabiPommes": {"F": "Pommes im Dip"}, "WrapStrudel": {"D": "Ofen-Zeitraffer"}, "ZwiebackKuchen": {"F": "Kuchenstück mit Beeren"},
         "Kaesestangen": {"D": "Ofen-Zeitraffer"}, "CremeBrulee": {"F": "Löffel knackt die Kruste"}}
-def roh(n): return HF + f"testreels0301/roh/{n}.mp4"
+ROH = {"ZwiebackKuchen": "ZwiebackKuchen2"}   # zweites Rohvideo: im ersten sah eine halbierte Blaubeere wie ein Gesicht aus
+def roh(n): return HF + f"testreels0301/roh/{ROH.get(n, n)}.mp4"
 def jobs(namen=None):
     T = json.load(open(HIER + "/tr0301_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": roh(n), "voice": None, "text": T[n]["sprecher"], "ziel": "testreels0301",
