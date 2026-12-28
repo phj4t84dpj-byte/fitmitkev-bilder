@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 # Textshow für die Airfryer-Reihe (Kev Mo 28.12.2026, 11:25 und 11:31: normale Instagram-Schrift, Titel mittig, Zahl darunter, Untertitel im unteren Viertel;
 #   „Es muss nicht rot sein … selber perfekte Kombinationen … damit das Video am Ende Spaß macht“, „Texte sind für alle, die ohne Ton schauen“).
-# Alles steht im Bild, auch ohne Ton: Titel + Schicht-Zahl → Gericht (Untertitel, gesprochenes Wort in der Farbe des Gerichts) → Mengen, sobald die Zutat zu sehen ist → Grad und Minuten als laufender Zähler → Schluss.
+# Alles steht im Bild, auch ohne Ton: Titel + Zahl → Gericht (Untertitel, gesprochenes Wort in der Farbe des Gerichts) → Mengen, sobald die Zutat zu sehen ist → Grad und Minuten als laufender Zähler → Schluss.
 # Farbe: jedes Rezept hat eine eigene Farbe (Pesto grün, Lachs orange …); Kalorien immer im Gelb des Aufklebers.
 # Wird von tools/testreels/fassungen.py benutzt (Fassung mit "show": {...}). Einzelne Bilder testen: python3 textshow.py probe <ordner>
-#   show = {"farbe": [r,g,b], "titel": [["Mein","Airfryer"],["hat","heute","Dienst"]], "betont": ["Dienst"], "zahl": "Schicht 1/100", "titel_bis": Wort,
+#   show = {"farbe": [r,g,b], "titel": [["100","Sattmacher"],["Airfryer","Rezepte"],["ohne","viel","Schnickschnack"]], "zahl": "Rezept 1 von 100", "titel_bis": Wort, "kopf_bis": Wort oder leer,
 #           "karten": [{"von": Wort, "bis": Wort, "text": "2 EL Pesto", "farbe": [..]}], "kcal": {"von": Wort, "bis": Wort, "zahl": 370, "statt": 640},
-#           "zaehler": {"von": Wort, "bis": Wort, "grad": 180, "min": 16}, "schluss": {"von": Wort, "dauer": 1.5, "text": "Feierabend!"}, "ut_ab": Wort}
+#           "zaehler": {"von": Wort, "bis": Wort, "grad": 180, "min": 16}, "schluss": {"von": Wort, "dauer": 1.5, "text": "Fertig!"}, "ut_ab": Wort}
 import subprocess, re, math, os
 from PIL import Image, ImageDraw, ImageFont
 import imageio_ffmpeg
@@ -58,12 +58,20 @@ def bloecke(worte, ab):
     if cur: out.append(cur)
     return out
 def zeichner(S, worte, dauer):
-    farbe = tuple(S["farbe"]); start = lambda i: worte[i]["s"] - 0.05; tb = start(S["titel_bis"])
-    Z = [schein(zeile([(w, farbe if w.strip(".,:!?") in S.get("betont", []) else WEISS) for w in z], 106)) for z in S["titel"]]
-    fo = F(RUND, 100)
-    b2 = Image.new("RGBA", (int(fo.getlength(S["zahl"])) + 60, 190), (0, 0, 0, 0)); d = ImageDraw.Draw(b2)
+    farbe = tuple(S["farbe"]); start = lambda i: worte[i]["s"] - 0.05; tb = start(S["titel_bis"]); fo = F(RUND, 100)
+    # Titel der Reihe: immer derselbe Wortlaut (Kev 28.12., 11:33). Groß, solange er gesprochen wird (gesprochenes Wort in der Farbe des Gerichts), danach klein als Kopfzeile, die stehen bleibt.
+    GR = [118, 118, 92]; YT = [0.128, 0.180, 0.228]; nr = []; n0 = 0
+    for z in S["titel"]: nr.append(list(range(n0, n0 + len(z)))); n0 += len(z)
+    TI = {}
+    def titel(z, akt):
+        k = (z, akt if akt in nr[z] else None)
+        if k not in TI: TI[k] = schein(zeile([(w, farbe if i == k[1] else WEISS) for w, i in zip(S["titel"][z], nr[z])], GR[z]))
+        return TI[k]
+    kopf = [schein(zeile([(" ".join(S["titel"][0] + S["titel"][1]), WEISS)], 58)), schein(zeile([(" ".join(S["titel"][2]), WEISS)], 50))]
+    badge = Image.new("RGBA", (int(fo.getlength(S["zahl"])) + 60, 190), (0, 0, 0, 0)); d = ImageDraw.Draw(badge)
     for br, c in ((17, SCHWARZ), (10, WEISS)): d.text((30, 128), S["zahl"], font=fo, fill=c + (255,), stroke_width=br, stroke_fill=c + (255,), anchor="ls")
-    d.text((30, 128), S["zahl"], font=fo, fill=farbe + (255,), anchor="ls"); badge = b2
+    d.text((30, 128), S["zahl"], font=fo, fill=farbe + (255,), anchor="ls")
+    kb = start(S["kopf_bis"]) if S.get("kopf_bis") is not None else 9e9
     K = [(start(k["von"]), start(k["bis"]) if k.get("bis") is not None else dauer, schein(zeile([(t, tuple(k.get("farbe", farbe)) if i == 0 else WEISS) for i, t in enumerate(k["text"].split("|"))], 104))) for k in S.get("karten", [])]
     B = bloecke(worte, S.get("ut_ab", S["titel_bis"])); UT = {}
     def ut(n, akt):
@@ -80,23 +88,26 @@ def zeichner(S, worte, dauer):
     slb = schein(zeile([(sl["text"], farbe)], 124)) if sl else None
     def bild(t):
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        if t < tb:
-            a = min(1.0, (tb - t) / 0.10)
-            for i, z in enumerate(Z): setz(im, z, W / 2, H * (0.200 + 0.054 * i), 1.0, a=a)
-            dr = 4 + 3.0 * math.exp(-3.0 * t) * math.sin(14 * t); bx = min(W * 0.72, W * 0.97 - badge.width / 2)
-            setz(im, badge, bx, H * 0.326, 1.0 + 0.12 * math.exp(-5 * t) * math.cos(12 * t), dr, a)
+        x = (t - tb) / 0.35; x = 0.0 if x < 0 else 1.0 if x > 1 else 1 - (1 - x) ** 3          # 0 = großer Titel, 1 = Kopfzeile
+        if x < 1:
+            akt = max([i for i in range(n0) if worte[i]["s"] - 0.04 <= t] or [0]) if t < worte[n0 - 1]["e"] + 0.1 else -1
+            for z in range(3): setz(im, titel(z, akt), W / 2, H * (YT[z] + (0.095 - YT[z]) * x), 1 - 0.5 * x, a=1 - x)
+        if x > 0 and t < kb: setz(im, kopf[0], W / 2, H * 0.082, a=x); setz(im, kopf[1], W / 2, H * 0.110, a=x)
+        if t < kb:
+            ab = worte[n0]["s"]; q = max(0.0, t - ab) if t >= ab else 9.0          # die Zahl wippt, wenn sie gesprochen wird
+            wipp = math.exp(-4 * q) * math.sin(15 * q); g0 = min(0.86, W * 0.62 / badge.width); setz(im, badge, W * (0.5 + 0.16 * (1 - x)), H * (0.284 + (0.146 - 0.284) * x), g0 * (1 - 0.32 * x) * (1 + 0.10 * wipp), 3 * (1 - x) + 4 * wipp)
         for von, bis, k in K:
-            if von <= t < bis: setz(im, k, W / 2, H * 0.225, auf(t - von) * (1.0 + 0.012 * min(1.5, t - von)))
+            if von <= t < bis: setz(im, k, W / 2, H * 0.232, auf(t - von) * (1.0 + 0.012 * min(1.5, t - von)))
         if kc and start(kc["von"]) <= t < start(kc["bis"]):
             x = t - start(kc["von"]); z = kc["zahl"] + round((kc["statt"] - kc["zahl"]) * max(0.0, 1 - x / 0.55) ** 2)      # zählt vom üblichen Wert herunter
-            setz(im, zahlbild(((f"{z} kcal", GELB),)), W / 2, H * 0.225, 1.0 + (0.10 * math.exp(-9 * (x - 0.55)) if x > 0.55 else 0))
-            if x > 0.35: setz(im, zahlbild((("statt", WEISS), (str(kc["statt"]), WEISS), (" ", WEISS))), W / 2, H * 0.292, 0.50 * auf(x - 0.35))
+            setz(im, zahlbild(((f"{z} kcal", GELB),)), W / 2, H * 0.232, 1.0 + (0.10 * math.exp(-9 * (x - 0.55)) if x > 0.55 else 0))
+            if x > 0.35: setz(im, zahlbild((("statt", WEISS), (str(kc["statt"]), WEISS), (" ", WEISS))), W / 2, H * 0.298, 0.50 * auf(x - 0.35))
         if zae and start(zae["von"]) <= t < start(zae["bis"]):
             A, E = start(zae["von"]), start(zae["bis"]); x = min(1.0, (t - A) / max(0.3, (E - A) * 0.80)); s = round(zae["min"] * 60 * (1 - x) ** 1.15 / 5) * 5
-            setz(im, zahlbild(((f"{zae['grad']} °C", WEISS), (f"{zae['min']} Min.", farbe))), W / 2, H * 0.205, 0.84 * auf(t - A))
-            setz(im, zahlbild(((f"{s // 60:02d}:{s % 60:02d}", GELB),)), W / 2, H * 0.283, auf(t - A) * (1.0 + (0.18 * math.exp(-7 * (t - A - (E - A) * 0.8)) if x >= 1 else 0)))
+            setz(im, zahlbild(((f"{zae['grad']} °C", WEISS), (f"{zae['min']} Min.", farbe))), W / 2, H * 0.216, 0.84 * auf(t - A))
+            setz(im, zahlbild(((f"{s // 60:02d}:{s % 60:02d}", GELB),)), W / 2, H * 0.290, auf(t - A) * (1.0 + (0.18 * math.exp(-7 * (t - A - (E - A) * 0.8)) if x >= 1 else 0)))
         if sl and start(sl["von"]) <= t < start(sl["von"]) + sl.get("dauer", 1.5):
-            x = t - start(sl["von"]); setz(im, slb, W / 2, H * 0.225, auf(x), -3 + 3 * math.exp(-3 * x) * math.sin(13 * x), min(1.0, (sl.get("dauer", 1.5) - x) / 0.12))
+            x = t - start(sl["von"]); setz(im, slb, W / 2, H * 0.232, auf(x), -3 + 3 * math.exp(-3 * x) * math.sin(13 * x), min(1.0, (sl.get("dauer", 1.5) - x) / 0.12))
         for n, b in enumerate(B):
             A = start(b[0]); E = start(B[n + 1][0]) if n + 1 < len(B) else worte[b[-1]]["e"] + 0.25
             if worte[b[-1]]["e"] + 0.55 < E: E = worte[b[-1]]["e"] + 0.45
