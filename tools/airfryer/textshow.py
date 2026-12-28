@@ -2,6 +2,7 @@
 # Textshow für die Airfryer-Reihe (Kev Mo 28.12.2026, 11:25 und 11:31: normale Instagram-Schrift, Titel mittig, Zahl darunter, Untertitel im unteren Viertel;
 #   „Es muss nicht rot sein … selber perfekte Kombinationen … damit das Video am Ende Spaß macht“, „Texte sind für alle, die ohne Ton schauen“).
 # Alles steht im Bild, auch ohne Ton: Titel + Zahl → Gericht (Untertitel, gesprochenes Wort in der Farbe des Gerichts) → Mengen, sobald die Zutat zu sehen ist → Grad und Minuten als laufender Zähler → Schluss.
+# SCHLICHT (Kev 28.12., 11:49, gilt seitdem): "einfach": true → oben Reihe + Nummer bis "titel_ende" (3,9 s), danach nur noch weiße Untertitel (Kalorienzahl gelb wie immer), keine weiteren Einblendungen.
 # Farbe: jedes Rezept hat eine eigene Farbe (Pesto grün, Lachs orange …); Kalorien immer im Gelb des Aufklebers.
 # Wird von tools/testreels/fassungen.py benutzt (Fassung mit "show": {...}). Einzelne Bilder testen: python3 textshow.py probe <ordner>
 #   show = {"farbe": [r,g,b], "titel": [["100","Sattmacher"],["Airfryer","Rezepte"],["ohne","viel","Schnickschnack"]], "zahl": "Rezept 1 von 100", "titel_bis": Wort, "kopf_bis": Wort oder leer,
@@ -48,11 +49,11 @@ def setz(bild, im, cx, cy, s=1.0, dreh=0.0, a=1.0):
     if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     bild.alpha_composite(im, (max(0, int(cx - im.width / 2)), max(0, int(cy - im.height / 2))))
 def bloecke(worte, ab):
-    """Untertitel in Stücken zu höchstens 3 Wörtern und 19 Zeichen; Schnitt nach Satzzeichen."""
+    """Untertitel in Stücken zu höchstens 4 Wörtern und 19 Zeichen; Schnitt nach Satzzeichen."""
     out, cur = [], []
     for i in range(ab, len(worte)):
         t = worte[i]["w"]
-        if cur and (len(cur) == 3 or len(" ".join(worte[k]["w"] for k in cur) + " " + t) > 19): out.append(cur); cur = []
+        if cur and (len(cur) == 4 or len(" ".join(worte[k]["w"] for k in cur) + " " + t) > 19): out.append(cur); cur = []
         cur.append(i)
         if t[-1] in ".,:!?": out.append(cur); cur = []
     if cur: out.append(cur)
@@ -73,12 +74,12 @@ def zeichner(S, worte, dauer):
     d.text((30, 128), S["zahl"], font=fo, fill=farbe + (255,), anchor="ls")
     kb = start(S["kopf_bis"]) if S.get("kopf_bis") is not None else 9e9
     K = [(start(k["von"]), start(k["bis"]) if k.get("bis") is not None else dauer, schein(zeile([(t, tuple(k.get("farbe", farbe)) if i == 0 else WEISS) for i, t in enumerate(k["text"].split("|"))], 104))) for k in S.get("karten", [])]
-    B = bloecke(worte, S.get("ut_ab", S["titel_bis"])); UT = {}
+    einfach = S.get("einfach"); te = float(S.get("titel_ende", 3.9)); B = bloecke(worte, S.get("ut_ab", S["titel_bis"])); UT = {}
     def ut(n, akt):
         if (n, akt) not in UT:
             def c(i):
                 if re.search(r"\d", worte[i]["w"]) and i + 1 < len(worte) and worte[i + 1]["w"].lower().startswith("kalorien"): return GELB
-                return farbe if i == akt else WEISS
+                return farbe if i == akt and not einfach else WEISS
             UT[(n, akt)] = schein(zeile([(worte[i]["w"], c(i)) for i in B[n]], 94))
         return UT[(n, akt)]
     kc, zae, sl = S.get("kcal"), S.get("zaehler"), S.get("schluss"); KB = {}
@@ -88,6 +89,16 @@ def zeichner(S, worte, dauer):
     slb = schein(zeile([(sl["text"], farbe)], 124)) if sl else None
     def bild(t):
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        if einfach:          # Kev 28.12., 11:49: oben nur Reihe + Nummer, nach 3 bis 4 Sekunden weg, dann nur noch der Untertitel
+            if t < te:
+                a = min(1.0, (te - t) / 0.15)
+                for z in range(3): setz(im, titel(z, -1), W / 2, H * YT[z], a=a)
+                setz(im, badge, W * 0.66, H * 0.284, min(0.86, W * 0.62 / badge.width), 3, a)
+            for n, b in enumerate(B):
+                A = start(b[0]) if n else max(start(b[0]), te); E = start(B[n + 1][0]) if n + 1 < len(B) else worte[b[-1]]["e"] + 0.25
+                if worte[b[-1]]["e"] + 0.55 < E: E = worte[b[-1]]["e"] + 0.45
+                if A <= t < E: setz(im, ut(n, -1), W / 2, H * 0.757); break
+            return im
         x = (t - tb) / 0.35; x = 0.0 if x < 0 else 1.0 if x > 1 else 1 - (1 - x) ** 3          # 0 = großer Titel, 1 = Kopfzeile
         if x < 1:
             akt = max([i for i in range(n0) if worte[i]["s"] - 0.04 <= t] or [0]) if t < worte[n0 - 1]["e"] + 0.1 else -1
