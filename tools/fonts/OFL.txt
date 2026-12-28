@@ -91,3 +91,5 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Weitere Schriften in diesem Ordner unter der SIL Open Font License 1.1 (Quelle: Fontsource): Sofia Sans, DynaPuff, DM Serif Display, Patrick Hand, Fredoka, Shrikhand, Barlow Condensed. Permanent Marker: Apache License 2.0.
