@@ -175,6 +175,11 @@ NEU=dict(
             '25–30 Minuten backen, bis der Käse goldene Flecken hat und das Fleisch innen durch ist. Mit Basilikum bestreuen.'],
   frage='Was gibt es bei euch dazu: Reis, Nudeln oder Brot?', tags='#hähnchen #tomatemozzarella #ofengericht #familienessen #fitmitkev', name='Tomate-Mozzarella-Hähnchen aus dem Ofen', menge='4 Portionen', emo='🍅',
   prompt="A rectangular white ceramic baking dish"+FORM+"with four chicken breast fillets in red tomato sauce, each fillet topped with overlapping slices of red tomato and melted white mozzarella with golden brown spots, sprinkled with small fresh green basil leaves, one fillet served on a white plate in front cut open clearly showing the juicy white chicken under the melted mozzarella and tomato, a plain fork beside it, no pasta, no rice, no olives, no salad."),
+ # Ersatz für Tomate-Mozzarella-Hähnchen (Kev So 27.12., 21:40: ja; zu nah an Airfryer-Rezept 1), gebaut Mo 28.12.
+ TortelliniAuflauf=_rep('g105','TortelliniAuflauf',hook='Alles roh in die Form:',vs=850,name='Tortellini-Auflauf mit Schinken',menge='4 Portionen, Auflaufform 20 × 30 cm',emo='🧀',
+  intro='Zwischen den Feiertagen darf es schnell gehen: Tortellini, Schinken und Erbsen kommen roh in die Form, eine cremige Tomatensoße darüber, Käse drauf und ab in den Ofen. Die Tortellini garen direkt in der Soße, ohne Sahne und ohne Nudeltopf: {k} kcal und {p} g Eiweiß pro Portion statt 850 für die Sahne-Version!',
+  frage='Tortellini: mit Fleisch- oder mit Käsefüllung?',tags='#tortellini #auflauf #ofengericht #familienessen #fitmitkev',
+  prompt="siehe NOTIZEN"),
  PizzaZupfbrotBuch=dict(key='PizzaZupfbrotBuch', suess=False, hook='1 von 37 aus meinem Buch:', titel=['PIZZA-','ZUPFBROT'], portion='pro Stück', anzahl=8, vs=420, fix=(260,15,None,None),
   zutaten=[Z('400 g','Dinkelmehl','dinkelmehl','dinkelmehl',400), Z('250 g','Skyr','skyr','skyr',250), Z('2 EL','Olivenöl','olivenoel','oel',20), Z('1 Päckchen','Backpulver','backpulver','backpulver',0),
            Z('3 EL','Tomatenmark','tomatenmark','tomatenmark',45), Z('100 g','Putenschinken','putenschinken','putenschinken',100), Z('150 g','Mozzarella light','mozzarella_light','mozzarella',150), Z('2 Zehen','Knoblauch','knoblauch','knoblauch',0)],

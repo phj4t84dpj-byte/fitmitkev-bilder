@@ -3,7 +3,7 @@
 # (14:00 = B3 „Eure Fragen“ zum 30-Tage-Plan, kommt aus dem Buch-Start-Ordner; 07:00/16:50/19:00 = Reels: Quarkbällchen, Pizza-Nudelauflauf mit Buch-Ende, Mini-Hörnchen).
 # Zeile „Tauschen“ im 1. Kommentar (tausch.py) und Frage-Test im Beitragstext (frage_test.py, 24.12.–6.1.).
 # Herzhaft (7 + Buch): 11:10 Budapester Salat (TEST), 11:55 Butter Chicken, 12:35 Lahmacun, 13:20 Gewürzgurken-Dip (USA-TEST), 15:25 Bunter Reissalat,
-#   17:35 Djuvec-Auflauf, 18:15 Tomate-Mozzarella-Hähnchen, 19:45 Buch Pizza-Zupfbrot.
+#   17:35 Djuvec-Auflauf, 18:15 Tortellini-Auflauf (statt Tomate-Mozzarella-Hähnchen, seit Mo 28.12.), 19:45 Buch Pizza-Zupfbrot.
 # Silvester: 09:05 Neujahrshörnchen, 11:10 Budapester Salat, 13:20 Gewürzgurken-Dip, 15:25 Reissalat, 16:10 Bayerische Creme, 19:45 Pizza-Zupfbrot.
 # 19:45 Buch: Pizza-Zupfbrot (Festtagsküche in leicht, S. 36: 260 kcal · 15 g Eiweiß pro Stück), wortgleich aus dem Buch, ohne Tauschen-Zeile.
 # Bilder: seit So 27.12. baut ein HF-Auftrag die Boards (tools/board_job.py) → Links zeigen auf den Datensatz.
@@ -17,7 +17,7 @@ URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/bo
 TAG='2026-12-30'
 FR=[('06:00','KnoppersBowl'),('07:40','Laugenbroetchen'),('08:25','Streuseltaler'),('09:05','Eiserkuchen'),('09:50','Quarkstrudel'),('10:30','KaesekuchenBowl'),
     ('11:10','BudapesterSalat'),('11:55','ButterChicken'),('12:35','Lahmacun'),('13:20','GurkenDip'),
-    ('14:45','Liebesknochen'),('15:25','Reissalat'),('16:10','BayerischeCreme'),('17:35','DjuvecAuflauf'),('18:15','TomateMozzaHaehnchen'),
+    ('14:45','Liebesknochen'),('15:25','Reissalat'),('16:10','BayerischeCreme'),('17:35','DjuvecAuflauf'),('18:15','TortelliniAuflauf'),
     ('20:30','JapanKaesekuchen'),('21:15','Cremeschnitten'),('22:00','Ameisenkuchen')]
 def kopf(k,lab,emo,frage,tags): return f"{k} kcal {lab} {emo}\n\n{frage}\n\nRezept im 1. Kommentar ⤵️\n\n{tags}"
 def build(key):
