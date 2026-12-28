@@ -380,7 +380,7 @@ R['ZebraKuchen']=dict(key='ZebraKuchen',titel='Zebrakuchen in leicht',portion='p
             'Immer abwechselnd 2 EL hellen und 2 EL dunklen Teig genau in die Mitte der Form geben, bis alles verbraucht ist. Nicht verrühren.',
             '40–45 Minuten backen (Stäbchenprobe) und auskühlen lassen.'],
   schluss='',hook='Kuchen mit Streifen? Der macht das ganz von allein 🦓',frage='Zebrakuchen: zuerst den hellen oder den dunklen Streifen?',tags='#zebrakuchen #kuchenbacken #kaffeezeit #backen #fitmitkev',
-  oben=['Streifen im Kuchen?','Ganz von allein!'],anfang='D',
+  oben=['Streifen im Kuchen?','Ganz von allein!'],anfang='F',
   sprecher='Streifen im Kuchen? Das geht von allein. Hellen und dunklen Teig immer abwechselnd in die Mitte geben, dann backen. Ein Stück hat nur {k} Kalorien.')
 R['KasselerAuflauf']=dict(key='KasselerAuflauf',titel='Kasseler-Kartoffel-Auflauf mit Käse',portion='pro Portion',anzahl=4,vs=720,menge='4 Portionen, Auflaufform',
   zutaten=[Z('800 g','Kartoffeln (festkochend)','','kartoffeln',800),Z('400 g','Kasseler ohne Knochen (gegart, mager)','','kasseler',400),Z('300 ml','Milch (1,5 %)','','milch',300),Z('150 g','Frischkäse light','','frischkaese',150),Z('1 EL','Speisestärke','','speisestaerke',10),Z('80 g','geriebener Käse light','','reibekaese',80)],
@@ -394,17 +394,17 @@ R['KasselerAuflauf']=dict(key='KasselerAuflauf',titel='Kasseler-Kartoffel-Auflau
   oben=['Kasseler übrig?','Ab in den Auflauf!'],anfang='D',
   sprecher='Kasseler übrig? Ab in den Auflauf. Würfeln, mit Kartoffelscheiben mischen, cremige Soße darüber gießen, Käse darauf und goldbraun backen. Eine Portion hat nur {k} Kalorien.')
 R['SchokopuddingKuchen']=dict(key='SchokopuddingKuchen',titel='Schokopudding-Kuchen vom Blech',portion='pro Stück',anzahl=12,vs=370,menge='12 Stücke, Auflaufform 20 × 30 cm',
-  zutaten=[Z('3 Stück','Eier','','ei',st=3),Z('130 g','Erythrit','','erythrit',130),Z('120 g','Dinkelmehl','','dinkelmehl',120),Z('800 ml','Milch (1,5 %)','','milch',800),Z('2 Päckchen','Schokopudding-Pulver','','puddingpulver',74),Z('25 g','Backkakao','','kakao',25),Z('200 g','Skyr','','skyr',200),Z('100 g','Frischkäse light','','frischkaese',100)],
+  zutaten=[Z('4 Stück','Eier','','ei',st=4),Z('140 g','Erythrit','','erythrit',140),Z('150 g','Dinkelmehl','','dinkelmehl',150),Z('800 ml','Milch (1,5 %)','','milch',800),Z('2 Päckchen','Schokopudding-Pulver','','puddingpulver',74),Z('25 g','Backkakao','','kakao',25),Z('200 g','Skyr','','skyr',200),Z('100 g','Frischkäse light','','frischkaese',100)],
   ex=['1 TL Backpulver','1 TL Vanilleextrakt','1 Prise Salz'],exnut=[],
-  intro='Schokopudding gab es früher nach dem Mittagessen, hier liegt er zwischen einem lockeren Boden und einer dünnen weißen Creme. Der Pudding wird fest genug zum Schneiden und bleibt trotzdem cremig. Ohne Sahne und ohne Butter: {k} kcal und {p} g Eiweiß pro Stück statt 370 für ein Stück Schoko-Sahne-Schnitte!',
+  intro='Schokopudding gab es früher nach dem Mittagessen, hier liegt er dick zwischen zwei lockeren Böden, obendrauf kommt eine dünne weiße Creme. Der Pudding wird fest genug zum Schneiden und bleibt trotzdem cremig. Ohne Sahne und ohne Butter: {k} kcal und {p} g Eiweiß pro Stück statt 370 für ein Stück Schoko-Sahne-Schnitte!',
   schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und eine Form (20 × 30 cm) mit Backpapier auslegen.',
-            'Die Eier mit 50 g der Süße und Salz 5 Minuten schaumig schlagen. Mehl und Backpulver unterheben, in die Form streichen, 12–15 Minuten backen und auskühlen lassen.',
+            'Die Eier mit 60 g der Süße und Salz 5 Minuten schaumig schlagen. Mehl und Backpulver unterheben, in die Form streichen, 15–18 Minuten backen, auskühlen lassen und waagerecht halbieren.',
             'Puddingpulver, 20 g Kakao und 60 g der Süße mit etwas kalter Milch glatt rühren. Die restliche Milch aufkochen, das Pulver einrühren und 1 Minute köcheln lassen.',
-            'Den heißen Pudding auf den Boden gießen, glatt streichen und mindestens 3 Stunden kalt stellen.',
+            'Einen Boden zurück in die Form legen, den heißen Pudding darauf gießen, den zweiten Boden auflegen und mindestens 3 Stunden kalt stellen.',
             'Skyr, Frischkäse, Vanille und die restliche Süße verrühren, dünn daraufstreichen und mit dem restlichen Kakao bestäuben. In 12 Stücke schneiden.'],
   schluss='',hook='Schokopudding von früher, jetzt als Kuchen 🍫',frage='Schokopudding: mit Haut oder ohne?',tags='#schokopudding #blechkuchen #kindheit #backen #fitmitkev',
   oben=['Pudding von früher?','Jetzt als Kuchen!'],anfang='F',
-  sprecher='Schokopudding von früher, jetzt als Kuchen. Hellen Boden backen, heißen Pudding darüber gießen, kalt stellen, weiße Creme und Kakao darauf. Ein Stück hat nur {k} Kalorien.')
+  sprecher='Schokopudding von früher, jetzt als Kuchen. Heißen Pudding zwischen zwei helle Böden gießen, kalt stellen, weiße Creme und Kakao darauf. Ein Stück hat nur {k} Kalorien.')
 R['KartoffelHackAuflauf']=dict(key='KartoffelHackAuflauf',titel='Kartoffel-Hack-Auflauf ohne Vorkochen',portion='pro Portion',anzahl=4,vs=760,menge='4 Portionen, Auflaufform',
   zutaten=[Z('800 g','Kartoffeln (festkochend)','','kartoffeln',800),Z('500 g','Rinderhack (mager)','','hack',500),Z('1 Stück','Zwiebel','','zwiebel',st=1),Z('350 ml','Milch (1,5 %)','','milch',350),Z('100 g','Frischkäse light','','frischkaese',100),Z('80 g','geriebener Käse light','','reibekaese',80)],
   ex=['1 Zehe Knoblauch','1 TL Paprikapulver (edelsüß)','1 TL Salz, Pfeffer, 1 Prise Muskat'],exnut=[],
@@ -427,7 +427,7 @@ R['HackStrudel']=dict(key='HackStrudel',titel='Hack-Strudel mit Käse aus Quark-
             'Von der langen Seite aufrollen, die Enden gut verschließen und mit der Naht nach unten legen. Mit Milch benetzen und mit Sesam bestreuen.',
             '25–30 Minuten goldbraun backen, 10 Minuten ruhen lassen und in 10 Scheiben schneiden.'],
   schluss='',hook='Hackfleisch übrig? Ab in den Teig 😍',frage='Hack-Strudel: warm mit Salat oder kalt auf die Hand?',tags='#hackstrudel #hackfleisch #ohnehefe #abendessen #fitmitkev',
-  oben=['Hackfleisch da?','Ab in den Teig!'],anfang='D',
+  oben=['Hackfleisch da?','Ab in den Teig!'],anfang='F',
   sprecher='Hackfleisch da? Ab in den Teig. Mit Zwiebel und Paprika anbraten, Käse darüber, einrollen, Sesam darauf und goldbraun backen. Eine Scheibe hat nur {k} Kalorien.')
 sys.path.insert(0,T+'testreels'); import tr0301r
 _p=dict(tr0301r.R['PizzaBaguettes']); _p.update(tags=_p['igtags'],anfang='D'); R['PizzaBaguettes']=_p   # Video fertig: HF reels0301/PizzaBaguettes_D.mp4

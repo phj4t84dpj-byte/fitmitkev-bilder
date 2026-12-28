@@ -2688,5 +2688,467 @@
     "hook": "Brötchen ohne Hefe?|Nimm Kartoffeln!"
    }
   }
+ },
+ {
+  "name": "ZebraKuchen",
+  "titel": "Zebrakuchen in leicht · 175 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/ZebraKuchen.mp4",
+  "text": "Streifen im Kuchen? Das geht von allein. Hellen und dunklen Teig immer abwechselnd in die Mitte geben, dann backen. Ein Stück hat nur 175 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       5.2,
+       7.42
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.6,
+       4.95
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.6,
+       7.42
+      ],
+      "bis": 14,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       7.55,
+       10.3
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.4
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Streifen im Kuchen?|Ganz von allein!"
+   }
+  }
+ },
+ {
+  "name": "KasselerAuflauf",
+  "titel": "Kasseler-Kartoffel-Auflauf mit Käse · 420 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KasselerAuflauf.mp4",
+  "text": "Kasseler übrig? Ab in den Auflauf. Würfeln, mit Kartoffelscheiben mischen, cremige Soße darüber gießen, Käse darauf und goldbraun backen. Eine Portion hat nur 420 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.3,
+       12.45
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.2,
+       7.42
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.3,
+       12.45
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kasseler übrig?|Ab in den Auflauf!"
+   }
+  }
+ },
+ {
+  "name": "SchokopuddingKuchen",
+  "titel": "Schokopudding-Kuchen vom Blech · 155 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/SchokopuddingKuchen.mp4",
+  "text": "Schokopudding von früher, jetzt als Kuchen. Heißen Pudding zwischen zwei helle Böden gießen, kalt stellen, weiße Creme und Kakao darauf. Ein Stück hat nur 155 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.3,
+       12.4
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.6,
+       2.42
+      ],
+      "bis": 15,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 20,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 23,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.55,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Pudding von früher?|Jetzt als Kuchen!"
+   }
+  }
+ },
+ {
+  "name": "KartoffelHackAuflauf",
+  "titel": "Kartoffel-Hack-Auflauf ohne Vorkochen · 450 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KartoffelHackAuflauf.mp4",
+  "text": "Kartoffeln vorkochen? Brauchst du nicht. Hack anbraten, mit rohen Kartoffelscheiben schichten, Soße und Käse darüber, goldbraun backen. Eine Portion hat nur 450 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.5,
+       12.45
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       5.0
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.25,
+       7.42
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       10.3
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 17,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.45
+      ],
+      "bis": 20,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kartoffeln vorkochen?|Brauchst du nicht!"
+   }
+  }
+ },
+ {
+  "name": "HackStrudel",
+  "titel": "Hack-Strudel mit Käse aus Quark-Teig · 220 kcal pro Scheibe",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/HackStrudel.mp4",
+  "text": "Hackfleisch da? Ab in den Teig. Mit Zwiebel und Paprika anbraten, Käse darüber, einrollen, Sesam darauf und goldbraun backen. Eine Scheibe hat nur 220 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       10.5,
+       12.45
+      ],
+      "bis": 2,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.7,
+       14.4
+      ],
+      "bis": 6,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       2.55,
+       5.0
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.3,
+       7.6
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.75,
+       10.4
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.45
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Hackfleisch da?|Ab in den Teig!"
+   }
+  }
  }
 ]
