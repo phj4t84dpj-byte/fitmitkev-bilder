@@ -80,6 +80,19 @@ def e10(i, u):     # Prägeband
     kasten(i, "REZEPT 1 VON 100", M + 20, 676, BA, 78, WEISS, (200, 40, 40), px=24, py=11, r=5, dreh=1.2)
     kasten(u, "PESTO-HÄHNCHEN MIT", M, UY, BA, 80, WEISS, K, px=26, py=12, r=5, maxb=820, extra=rand)
 E = [("Instagram schlicht", e1), ("Weiße Etiketten", e2), ("Filzstift", e3), ("Plakat", e4), ("Kochbuch", e5), ("Einkaufszettel", e6), ("Wie dein Aufkleber", e7), ("Rund in Pesto-Grün", e8), ("Imbiss-Schild", e9), ("Prägeband", e10)]
+def passt(t, gr, maxb):
+    while F(DY, gr).getlength(t) > maxb: gr -= 1
+    return gr
+def e7b(i, u):     # Kev Mo 28.12., 12:02: Nr. 7, aber „ohne viel Schnickschnack“ ohne weiße Umrandung und oben alles 10 % kleiner
+    g1, g2, g3, g4 = [round(0.9 * g) for g in (passt(A, 104, 882), passt(B, 104, 882), passt(C, 70, 882), 70)]
+    for t, y, g in ((A, 345, g1), (B, 455, g2)): text(i, t, M, y, DY, g, WEISS, WEISS, 22, maxb=1000, schatten=0.7)
+    for t, y, g in ((A, 345, g1), (B, 455, g2)): text(i, t, M, y, DY, g, GELB, SCHWARZ, 8, maxb=1000)
+    text(i, C, M, 555, DY, g3, GELB, SCHWARZ, 8, maxb=1000); text(i, N, M, 640, DY, g4, WEISS, SCHWARZ, 8)
+    text(u, U, M, UY, DY, 76, WEISS, SCHWARZ, 9, maxb=800); print("Größen", g1, g2, g3, g4)
+def sieben(h1, h2, o):
+    i, u = leer(), leer(); e7b(i, u); gut = pruefen("7b Titel", i) and pruefen("7b Untertitel", u); B2 = []
+    for h, l, n in ((h1, i, "Titel"), (h2, u, "Untertitel")): a = h.convert("RGBA"); a.alpha_composite(l); a = a.convert("RGB"); a.save(f"{o}/Nummer-7-neu-{n}.jpg", quality=93); B2.append(a)
+    s = Image.new("RGB", (2 * 810 + 72, 1440 + 48), WEISS); [s.paste(b.resize((810, 1440), Image.LANCZOS), (24 + k * 834, 24)) for k, b in enumerate(B2)]; s.save(f"{o}/Nummer-7-neu.jpg", quality=92); return gut
 def pruefen(name, im):
     b = im.getchannel("A").point(lambda v: 255 if v > 110 else 0).getbbox(); ok = b[0] >= X0 and b[2] <= X1 and b[1] >= Y0 and b[3] <= Y1; print(f"{name}: Text liegt in x {b[0]}–{b[2]}, y {b[1]}–{b[3]}", "OK" if ok else "FEHLER"); return ok
 def bogen(paare, datei):
@@ -100,7 +113,7 @@ def alle(h1, h2, o):
     bogen(P[:5], f"{o}/Schriften-1-bis-5.jpg"); bogen(P[5:], f"{o}/Schriften-6-bis-10.jpg"); return gut
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "lokal":
-        ORT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts"); g = Image.open(sys.argv[2]).convert("RGB").resize((W, H)); print("alles frei:", alle(g, g, sys.argv[3]))
+        ORT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fonts"); g = Image.open(sys.argv[2]).convert("RGB").resize((W, H)); print("alles frei:", (sieben if "7b" in sys.argv else alle)(g, g, sys.argv[3]))
     else:
         import subprocess, requests, imageio_ffmpeg
         from huggingface_hub import HfApi
@@ -108,5 +121,5 @@ if __name__ == "__main__":
         for n in FN: lade(f"{os.environ['RAW']}/tools/fonts/{n}.ttf", n + ".ttf")
         lade(os.environ["VIDEO"], "v.mp4"); hg = []
         for t in ("T1", "T2"): subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-ss", os.environ[t], "-i", "v.mp4", "-frames:v", "1", "-vf", f"scale={W}:{H}:flags=lanczos", t + ".png"], check=True); hg.append(Image.open(t + ".png").convert("RGB"))
-        os.makedirs("o", exist_ok=True); assert alle(hg[0], hg[1], "o"), "Text außerhalb der freien Fläche"
+        os.makedirs("o", exist_ok=True); assert (sieben if os.environ.get("NUR") == "7b" else alle)(hg[0], hg[1], "o"), "Text außerhalb der freien Fläche"
         HfApi(token=os.environ["HF_TOKEN"]).upload_folder(folder_path="o", path_in_repo=os.environ["ZIEL"], repo_id="kevrsztorm/fitmitkev-bilder", repo_type="dataset"); print("FERTIG")
