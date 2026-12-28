@@ -9,7 +9,7 @@ from huggingface_hub import HfApi
 FF = imageio_ffmpeg.get_ffmpeg_exe(); api = HfApi(token=os.environ["HF_TOKEN"]); REPO = "kevrsztorm/fitmitkev-bilder"; RAW = os.environ["RAW"]; Z = os.environ["ZIEL"]
 def lade(u, p):
     r = requests.get(u, timeout=300); r.raise_for_status(); open(p, "wb").write(r.content)
-lade(RAW + "/tools/fonts/SofiaSans-ExtraBold.ttf", "t.ttf"); lade(RAW + "/tools/fonts/" + os.environ.get("ZAHL_SCHRIFT", "CherryBombOne-Regular.ttf"), "z.ttf"); lade(os.environ["VIDEO"], "v.mp4")
+lade(RAW + "/tools/fonts/SofiaSans-ExtraBold.ttf", "t.ttf"); lade(RAW + "/tools/fonts/" + os.environ.get("ZAHL_SCHRIFT", "DynaPuff-Bold.ttf"), "z.ttf"); lade(os.environ["VIDEO"], "v.mp4")
 W, H = 1080, 1920; ROT = (235, 64, 84)
 def zeile(d, txt, y, gr, pfad="t.ttf", cx=W / 2, farbe=(255, 255, 255), rand=(0, 0, 0), dick=0.055, maxb=0.86):
     f = ImageFont.truetype(pfad, gr)
