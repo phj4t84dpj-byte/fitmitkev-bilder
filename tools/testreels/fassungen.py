@@ -256,9 +256,15 @@ if __name__ == "__main__":
             else:
                 if fertig: ff("-i", "schnitt.mp4", "-i", "s.wav", "-map", "0:v", "-map", "1:a", "-af", "apad", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", "ton.mp4")
                 else: ton_stimme(dv, "ton.mp4")
-                untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien", ab=int((spez.get("reihe") or {}).get("untertitel_ab", 0)))
+                if spez.get("show"):   # Airfryer-Reihe seit Mo 28.12.2026: bewegte Texte in 1080 x 1920 (tools/airfryer/textshow.py), ersetzt Untertitel und Titel
+                    for q, zi in (("tools/airfryer/textshow.py", "textshow.py"), ("tools/fonts/SofiaSans-ExtraBold.ttf", "SofiaSans-ExtraBold.ttf"), ("tools/fonts/DynaPuff-Bold.ttf", "DynaPuff-Bold.ttf")):
+                        if not os.path.exists(zi): lade(f"{RAW}/{q}", zi)
+                    from textshow import show
+                    show("ton.mp4", aus, worte, spez["show"], ki=ki_markieren)
+                else: untertitel("ton.mp4", j["text"], "ut.mp4", words=worte, fontpfad="font.ttf", groesse=0.068, hoehe_anteil=0.75, gelb="kalorien", ab=int((spez.get("reihe") or {}).get("untertitel_ab", 0)))
                 hd = min(dv, float(spez.get("hook_dauer", 2.8)))
-                if spez.get("reihe"): R = spez["reihe"]; reihe("ut.mp4", aus, "font.ttf", R["titel"], R["schild"], worte, R.get("liste"), ki=ki_markieren)
+                if spez.get("show"): pass
+                elif spez.get("reihe"): R = spez["reihe"]; reihe("ut.mp4", aus, "font.ttf", R["titel"], R["schild"], worte, R.get("liste"), ki=ki_markieren)
                 elif spez.get("tafeln"):
                     L = [dict(text=spez["hook"], von=0, bis=hd, gelb=spez.get("hook_gelb"))] if spez.get("hook") else []
                     for x in spez["tafeln"]:
