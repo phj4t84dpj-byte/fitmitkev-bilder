@@ -1,0 +1,2706 @@
+[
+ {
+  "name": "KartoffelFladen",
+  "titel": "Kartoffel-Käse-Fladen aus der Pfanne · 325 kcal pro Fladen",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KartoffelFladen.mp4",
+  "text": "Käse-Fladen aus Kartoffeln, direkt aus der Pfanne. Kartoffelbrei mit Mehl verkneten, Mozzarella einpacken, flach drücken und goldbraun braten. Ein Fladen hat nur 325 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       9.55,
+       11.65
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.65
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       4.85,
+       6.85
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.0,
+       9.35
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       9.8,
+       11.65
+      ],
+      "bis": 18,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 22,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       11.8,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Käse-Fladen?|Direkt aus der Pfanne!"
+   }
+  }
+ },
+ {
+  "name": "HackBroetchen",
+  "titel": "Überbackene Hack-Brötchen · 180 kcal pro Hälfte",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/HackBroetchen.mp4",
+  "text": "Brötchen von gestern? Ab in den Ofen. Hack mit Paprika und Zwiebel mischen, auf die Hälften streichen, Käse darüber, backen. Eine Hälfte hat nur 180 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.62
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       9.95,
+       12.5
+      ],
+      "bis": 7,
+      "halt": "anfang",
+      "crop": [
+       0.11,
+       0.11,
+       0.99,
+       0.99
+      ]
+     },
+     {
+      "q": [
+       2.75,
+       5.1
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.3,
+       9.88
+      ],
+      "bis": 19,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       1.0,
+       2.62
+      ],
+      "bis": 20,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.3,
+       12.5
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Brötchen von gestern?|Hack drauf und backen!"
+   }
+  }
+ },
+ {
+  "name": "BrokkoliTaler",
+  "titel": "Brokkoli-Käse-Taler aus dem Ofen · 80 kcal pro Taler",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/BrokkoliTaler.mp4",
+  "text": "Brokkoli mag keiner? Mach Käse-Taler daraus. Fein hacken, mit Eiern, Haferflocken und Käse mischen, Häufchen aufs Blech, goldbraun backen. Ein Taler hat nur 80 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.95
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       9.8,
+       11.65
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       3.0,
+       5.05
+      ],
+      "bis": 12,
+      "halt": "anfang",
+      "crop": [
+       0.06,
+       0.08,
+       0.78,
+       0.8
+      ]
+     },
+     {
+      "q": [
+       5.25,
+       7.12
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.35,
+       9.65
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       1.4,
+       2.95
+      ],
+      "bis": 19,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       9.9,
+       11.65
+      ],
+      "bis": 23,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       11.78,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Brokkoli mag keiner?|Mach Käse-Taler daraus!"
+   }
+  }
+ },
+ {
+  "name": "KartoffelTuermchen",
+  "titel": "Kartoffel-Türmchen aus dem Muffinblech · 100 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KartoffelTuermchen.mp4",
+  "text": "Kartoffeln ins Muffinblech? Probier das mal. Dünn hobeln, mit Käse und Thymian mischen, in die Mulden stapeln, goldbraun backen. Ein Türmchen hat nur 100 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.95
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       3.0,
+       5.35
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.55,
+       7.6
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.78,
+       10.3
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       1.4,
+       2.95
+      ],
+      "bis": 19,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.4
+      ],
+      "bis": 23,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.55,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kartoffeln|ins Muffinblech?"
+   }
+  }
+ },
+ {
+  "name": "Apfeltaschen",
+  "titel": "Apfeltaschen aus Quark-Teig · 190 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/Apfeltaschen.mp4",
+  "text": "Apfeltaschen wie vom Bäcker, nur ohne Blätterteig. Äpfel mit Zimt weich dünsten, auf Quark-Teig geben, zuklappen, andrücken und goldbraun backen. Eine Tasche hat nur 190 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.0
+      ],
+      "bis": 4,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.0,
+       12.35
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       3.0,
+       4.95
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.0,
+       7.4
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.9
+      ],
+      "bis": 20,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.6,
+       12.35
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.52,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Apfeltaschen|ohne Blätterteig?"
+   }
+  }
+ },
+ {
+  "name": "KartoffelSchiffchen",
+  "titel": "Gefüllte Kartoffel-Schiffchen · 160 kcal pro Hälfte",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KartoffelSchiffchen.mp4",
+  "text": "Kartoffeln übrig? Mach Schiffchen daraus. Aushöhlen, das Innere mit Frischkäse, Schinken und Schnittlauch mischen, einfüllen, Käse darüber, backen. Eine Hälfte hat nur 160 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.95
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.25,
+       11.9
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       3.0,
+       5.1
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.25,
+       7.35
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.5,
+       10.1
+      ],
+      "bis": 17,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       1.4,
+       2.95
+      ],
+      "bis": 18,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.4,
+       11.9
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.5,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kartoffeln übrig?|Mach Schiffchen daraus!"
+   }
+  }
+ },
+ {
+  "name": "Schokobroetchen",
+  "titel": "Schokobrötchen aus Quark-Teig · 215 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/Schokobroetchen.mp4",
+  "text": "Schokobrötchen wie vom Bäcker, nur ohne Hefe. Quark-Teig mit Schokotropfen verkneten, acht Brötchen formen, aufs Blech setzen, goldbraun backen. Ein Brötchen hat nur 215 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       10.0,
+       12.3
+      ],
+      "bis": 4,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.6,
+       14.6
+      ],
+      "bis": 7,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       3.0,
+       5.1
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.25,
+       7.35
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.5,
+       9.85
+      ],
+      "bis": 19,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.8,
+       12.3
+      ],
+      "bis": 23,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.5,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Schokobrötchen|ganz ohne Hefe?"
+   }
+  }
+ },
+ {
+  "name": "Apfelmuskuchen",
+  "titel": "Apfelmus-Kuchen mit Zimt-Creme · 120 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/Apfelmuskuchen.mp4",
+  "text": "Apfelmus im Schrank? Mach Kuchen daraus. Dick auf den Boden gießen, zweiten Boden darauf, Vanillecreme darüber und mit Zimt bestäuben. Ein Stück hat nur 120 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.5,
+       12.42
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.25,
+       7.4
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.52,
+       5.12
+      ],
+      "bis": 14,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       7.5,
+       10.4
+      ],
+      "bis": 20,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.7,
+       12.42
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.52,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Apfelmus im Schrank?|Mach Kuchen daraus!"
+   }
+  }
+ },
+ {
+  "name": "HaehnchenReis",
+  "titel": "Hähnchen und Reis aus einer Form · 445 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/HaehnchenReis.mp4",
+  "text": "Reis roh in die Form? Ja, das geht. Paprika und Erbsen dazu, Brühe darüber, Hähnchen darauf, ab in den Ofen. Eine Portion hat nur 445 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 5,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.0,
+       12.35
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.52,
+       4.95
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.1,
+       7.42
+      ],
+      "bis": 14,
+      "halt": "anfang",
+      "crop": [
+       0.08,
+       0.16,
+       0.92,
+       1.0
+      ]
+     },
+     {
+      "q": [
+       7.52,
+       9.92
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 20,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       11.2,
+       12.35
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.52,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Reis roh in die Form?|Ja, das geht!"
+   }
+  }
+ },
+ {
+  "name": "Zwiebelkuchen",
+  "titel": "Zwiebelkuchen vom Blech ohne Hefe · 180 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/Zwiebelkuchen.mp4",
+  "text": "Zwiebelkuchen vom Blech, ganz ohne Hefe. Zwiebeln weich dünsten, mit Schinken auf den Quark-Teig geben, Eier-Creme darüber gießen, goldbraun backen. Ein Stück hat nur 180 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       9.95,
+       12.42
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.52,
+       5.12
+      ],
+      "bis": 9,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.25,
+       7.42
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.52,
+       9.85
+      ],
+      "bis": 18,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 20,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.4,
+       12.42
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.52,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Zwiebelkuchen|ganz ohne Hefe?"
+   }
+  }
+ },
+ {
+  "name": "Kartoffelrolle",
+  "titel": "Kartoffelrolle mit Hack und Spinat · 285 kcal pro Scheibe",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/Kartoffelrolle.mp4",
+  "text": "Kartoffeln mal ganz anders, als gefüllte Rolle. Scheiben mit Käse backen, Frischkäse, Hack und Spinat darauf, aufrollen, noch mal backen. Eine Scheibe hat nur 285 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.92
+      ],
+      "bis": 4,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       9.75,
+       12.15
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       3.0,
+       4.95
+      ],
+      "bis": 9,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.02,
+       7.42
+      ],
+      "bis": 11,
+      "halt": "ende"
+     },
+     {
+      "q": [
+       7.52,
+       9.62
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.4,
+       12.15
+      ],
+      "bis": 20,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       0.9,
+       2.92
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.4,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kartoffeln mal anders?|Als gefüllte Rolle!"
+   }
+  }
+ },
+ {
+  "name": "ZupfkuchenBlech",
+  "titel": "Zupfkuchen vom Blech · 150 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/ZupfkuchenBlech.mp4",
+  "text": "Der Zupfkuchen von früher, jetzt vom Blech. Schokoteig aufs Blech, cremige Quarkmasse darauf, den Rest in Flocken darüber zupfen, backen. Ein Stück hat nur 150 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.62
+      ],
+      "bis": 4,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.25,
+       12.65
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.75,
+       5.12
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.25,
+       7.65
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       8.4,
+       10.15
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.08,
+       0.16,
+       0.92,
+       1.0
+      ]
+     },
+     {
+      "q": [
+       1.0,
+       2.62
+      ],
+      "bis": 20,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.65
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Zupfkuchen vom Blech?|150 statt 340 kcal!"
+   }
+  }
+ },
+ {
+  "name": "KeksKuchen",
+  "titel": "Keks-Pudding-Kuchen ohne Backen · 160 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KeksKuchen.mp4",
+  "text": "Kuchen ohne Backen? Nur Kekse und Pudding. Butterkekse in die Form, warmen Schokopudding darüber, Schicht für Schicht, über Nacht kühlen. Ein Stück hat nur 160 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.92
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.2,
+       12.42
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.5,
+       7.42
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       3.1,
+       5.4
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       1.0,
+       2.92
+      ],
+      "bis": 17,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       7.6,
+       10.1
+      ],
+      "bis": 20,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.5,
+       12.42
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.52,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kuchen ohne Backen?|Nur Kekse und Pudding!"
+   }
+  }
+ },
+ {
+  "name": "FetaHaeppchen",
+  "titel": "Feta-Häppchen im Schinkenmantel · 40 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/FetaHaeppchen.mp4",
+  "text": "Nur drei Zutaten, und die Platte ist sofort leer. Feta würfeln, in Schinken wickeln, knusprig backen, etwas Honig darüber. Ein Häppchen hat nur 40 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 4,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 9,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 16,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       7.55,
+       9.3
+      ],
+      "bis": 19,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 23,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Nur 3 Zutaten?|Die sind sofort weg!"
+   }
+  }
+ },
+ {
+  "name": "GebrateneNudeln",
+  "titel": "Gebratene Nudeln mit Ofen-Backhähnchen · 480 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/GebrateneNudeln.mp4",
+  "text": "Gebratene Nudeln wie vom Asia-Imbiss. Hähnchen im Ofen knusprig backen, Gemüse und Ei scharf anbraten, Nudeln und Sojasoße dazu. Eine Portion hat nur 480 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.0
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.9
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 10,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.3,
+       2.0
+      ],
+      "bis": 19,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.0,
+       12.15
+      ],
+      "bis": 23,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.4,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Asia-Nudeln|lieber selber machen?"
+   }
+  }
+ },
+ {
+  "name": "GriessKuchen",
+  "titel": "Grießbrei-Kuchen mit heißen Kirschen · 145 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/GriessKuchen.mp4",
+  "text": "Grießbrei von früher, jetzt als Kuchen. Grießbrei kochen, Quark und Eier unterrühren, in die Form gießen, backen, heiße Kirschen darüber. Ein Stück hat nur 145 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       5.0
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.2,
+       7.42
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.6,
+       9.95
+      ],
+      "bis": 17,
+      "halt": "ende"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 20,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Grießbrei von früher?|Jetzt als Kuchen!"
+   }
+  }
+ },
+ {
+  "name": "KaeseRitter",
+  "titel": "Arme Ritter mit Schinken und Käse · 325 kcal pro Toast",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KaeseRitter.mp4",
+  "text": "Toast übrig? Mach Arme Ritter mit Käse daraus. Schinken und Käse darauf, zuklappen, durch die Eiermilch ziehen und goldbraun braten. Ein Toast hat nur 325 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 4,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.3,
+       12.4
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       5.0
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.3,
+       7.42
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 20,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       0.6,
+       2.42
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Toast übrig?|Mach das mit Käse!"
+   }
+  }
+ },
+ {
+  "name": "ThunfischNudelauflauf",
+  "titel": "Thunfisch-Nudelauflauf mit Mais und Erbsen · 445 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/ThunfischNudelauflauf.mp4",
+  "text": "Thunfisch in der Dose? Ab in den Auflauf. Mit Nudeln, Mais und Erbsen mischen, Soße und Käse darüber, goldbraun backen. Eine Portion hat nur 445 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 4,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.02,
+       11.05
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.3,
+       7.42
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.8
+      ],
+      "bis": 18,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 20,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.02,
+       11.05
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Thunfisch in der Dose?|Ab in den Auflauf!"
+   }
+  }
+ },
+ {
+  "name": "BlumenkohlGanz",
+  "titel": "Ganzer Blumenkohl mit Käse überbacken · 280 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/BlumenkohlGanz.mp4",
+  "text": "Blumenkohl im Ganzen? Ab in den Ofen. Vorkochen, cremige Soße darüber gießen, Käse und Schinken darauf, goldbraun überbacken. Eine Portion hat nur 280 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.0,
+       12.1
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.5,
+       4.0
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       4.4,
+       7.42
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.9
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.4
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.2,
+       12.1
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.3,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Blumenkohl im Ganzen?|Ab in den Ofen!"
+   }
+  }
+ },
+ {
+  "name": "PaprikaHaelften",
+  "titel": "Gefüllte Paprikahälften mit Hack und Käse · 185 kcal pro Hälfte",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/PaprikaHaelften.mp4",
+  "text": "Gefüllte Paprika? Halbier sie einfach. Hack mit Reis und Tomatensoße anbraten, einfüllen, Käse darüber streuen und goldbraun überbacken. Eine Hälfte hat nur 185 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.9
+      ],
+      "bis": 16,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 22,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Gefüllte Paprika?|Halbier sie einfach!"
+   }
+  }
+ },
+ {
+  "name": "BienenstichBlech",
+  "titel": "Bienenstich vom Blech ohne Hefe · 155 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/BienenstichBlech.mp4",
+  "text": "Bienenstich vom Blech, ganz ohne Hefe. Mandeln auf den Quark-Teig geben, goldbraun backen, durchschneiden und mit Vanillecreme füllen. Ein Stück hat nur 155 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.25,
+       11.9
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.4
+      ],
+      "bis": 11,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.4
+      ],
+      "bis": 13,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 18,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.4,
+       11.9
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.1,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Bienenstich|ganz ohne Hefe?"
+   }
+  }
+ },
+ {
+  "name": "KohlrabiSchnitzel",
+  "titel": "Kohlrabi-Schnitzel aus dem Ofen · 275 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KohlrabiSchnitzel.mp4",
+  "text": "Schnitzel ohne Fleisch? Nimm Kohlrabi. In Scheiben schneiden, vorkochen, panieren und im Ofen knusprig backen, dazu Kräuterquark. Eine Portion hat nur 275 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 9,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.9
+      ],
+      "bis": 11,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 15,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.0
+      ],
+      "bis": 17,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 21,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Schnitzel ohne Fleisch?|Nimm Kohlrabi!"
+   }
+  }
+ },
+ {
+  "name": "KartoffelPizza",
+  "titel": "Kartoffel-Pizza vom Blech · 240 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/KartoffelPizza.mp4",
+  "text": "Pizza ohne Teig? Nimm Kartoffeln. Dünne Scheiben aufs Blech legen, vorbacken, Tomatensoße, Schinken und Käse darauf, goldbraun überbacken. Ein Stück hat nur 240 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 12,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       8.1,
+       9.9
+      ],
+      "bis": 16,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Pizza ohne Teig?|Nimm Kartoffeln!"
+   }
+  }
+ },
+ {
+  "name": "LaugenAuflauf",
+  "titel": "Laugen-Auflauf mit Schinken und Käse · 450 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/LaugenAuflauf.mp4",
+  "text": "Laugenbrötchen übrig? Ab in den Auflauf. Würfeln, mit Schinken mischen, Eiermilch darüber gießen, Käse darauf und goldbraun backen. Eine Portion hat nur 450 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       6.5
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       9.9
+      ],
+      "bis": 16,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Laugenbrötchen übrig?|Ab in den Auflauf!"
+   }
+  }
+ },
+ {
+  "name": "PuddingSchnecken",
+  "titel": "Puddingschnecken ohne Hefe · 185 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/PuddingSchnecken.mp4",
+  "text": "Puddingschnecken wie vom Bäcker, nur ohne Hefe. Vanillepudding kochen, auf Quark-Teig streichen, aufrollen, schneiden und goldbraun backen. Eine Schnecke hat nur 185 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "F": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 4,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.25,
+       12.4
+      ],
+      "bis": 7,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 9,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 17,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 21,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Puddingschnecken|ganz ohne Hefe?"
+   }
+  }
+ },
+ {
+  "name": "NudelNester",
+  "titel": "Spaghetti-Nester aus dem Muffinblech · 135 kcal pro Nest",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/NudelNester.mp4",
+  "text": "Spaghetti übrig? Ab ins Muffinblech. Mit Ei mischen, zu Nestern drehen, Hacksoße hinein, Käse darüber und goldbraun überbacken. Ein Nest hat nur 135 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.25,
+       12.6
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 16,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.6
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.8,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Spaghetti übrig?|Ab ins Muffinblech!"
+   }
+  }
+ },
+ {
+  "name": "HackPueree",
+  "titel": "Hack-Auflauf mit Kartoffelpüree-Haube · 440 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/HackPueree.mp4",
+  "text": "Kartoffelpüree übrig? Ab auf den Auflauf. Hack mit Erbsen und Karotten anbraten, Püree darauf streichen, Käse darüber, goldbraun backen. Eine Portion hat nur 440 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 2,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       2.55,
+       5.0
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.3,
+       7.42
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 17,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.3,
+       12.4
+      ],
+      "bis": 23,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Püree übrig?|Ab auf den Auflauf!"
+   }
+  }
+ },
+ {
+  "name": "HaehnchenRahm",
+  "titel": "Hähnchen in Champignon-Rahmsoße · 470 kcal pro Portion mit Reis",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/HaehnchenRahm.mp4",
+  "text": "Rahmsoße ohne Sahne? Ja, das geht. Hähnchen und Champignons anbraten, Milch und Frischkäse dazu, cremig köcheln lassen. Eine Portion mit Reis hat nur 470 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 3,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.7,
+       10.2
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.4
+      ],
+      "bis": 17,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.7,
+       12.4
+      ],
+      "bis": 21,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Rahmsoße ohne Sahne?|Ja, das geht!"
+   }
+  }
+ },
+ {
+  "name": "HaehnchenBlech",
+  "titel": "Hähnchen und Kartoffeln vom Blech · 390 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/HaehnchenBlech.mp4",
+  "text": "Keine Lust auf Abwasch? Alles auf ein Blech. Kartoffeln, Paprika und Zwiebeln würzen, Hähnchen darauf, goldbraun backen. Eine Portion hat nur 390 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 4,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.3,
+       12.4
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.55,
+       10.0
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 17,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 21,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Keine Lust auf Abwasch?|Alles auf ein Blech!"
+   }
+  }
+ },
+ {
+  "name": "RiesenRoesti",
+  "titel": "Riesen-Rösti vom Blech mit Kräuterquark · 250 kcal pro Stück mit Dip",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/RiesenRoesti.mp4",
+  "text": "Rösti für alle? Ab aufs Blech. Kartoffeln reiben, gut ausdrücken, mit Käse mischen, flach verteilen und knusprig backen. Ein Stück mit Kräuterquark hat nur 250 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.05,
+       12.4
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.55,
+       4.95
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.05,
+       7.42
+      ],
+      "bis": 16,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": 22,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.5,
+       12.4
+      ],
+      "bis": 24,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.9,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Rösti für alle?|Ab aufs Blech!"
+   }
+  }
+ },
+ {
+  "name": "Kartoffelbroetchen",
+  "titel": "Kartoffelbrötchen ohne Hefe · 180 kcal pro Brötchen",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/extra2812/roh/Kartoffelbroetchen.mp4",
+  "text": "Brötchen ohne Hefe? Nimm Kartoffeln. Zerdrücken, mit Mehl und Quark verkneten, acht Kugeln formen und goldbraun backen. Ein Brötchen hat nur 180 Kalorien.",
+  "ziel": "extra2812",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.42
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       2.55,
+       5.05
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.45,
+       7.5
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.7,
+       10.05
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.9,
+       2.42
+      ],
+      "bis": 17,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.25,
+       12.5
+      ],
+      "bis": 21,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Brötchen ohne Hefe?|Nimm Kartoffeln!"
+   }
+  }
+ }
+]
