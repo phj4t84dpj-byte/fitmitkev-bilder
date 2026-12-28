@@ -58,7 +58,7 @@ def titel7(zahl):
     for t, y, g, c in ((*Z[0], GELB), (*Z[1], GELB), ("ohne viel Schnickschnack", 555, 60, GELB), (zahl, 640, 63, WEISS)):
         d.text((W / 2, y), t, font=F(RUND, g), fill=SCHWARZ + (255,), stroke_width=8, stroke_fill=SCHWARZ + (255,), anchor="mm"); d.text((W / 2, y), t, font=F(RUND, g), fill=c + (255,), anchor="mm")
     return o
-UT_Y = 1168 / 1920     # Mitte der Untertitel: über den unteren 35 %, die Instagram und Facebook verdecken
+UT_Y = 1344 / 1920     # Kev Mo 28.12., 12:29: „B finde ich tatsächlich viel besser“ = 70 % der Höhe; Name, Text und Musik liegen bei normalen Reels erst darunter
 def bloecke(worte, ab):
     """Untertitel in Stücken zu höchstens 4 Wörtern und 19 Zeichen; Schnitt nach Satzzeichen."""
     out, cur = [], []

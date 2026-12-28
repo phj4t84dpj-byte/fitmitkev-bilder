@@ -24,5 +24,5 @@ def baue(quelle, ziel, start=1.35, fps=30, **stil):
     shutil.rmtree(tmp); print("OK", os.path.basename(ziel), len(n), "Bilder")
 if __name__ == "__main__":
     for s in ("", "_hoch"): baue(os.path.join(ROOT, f"folgen/Fitmitkev{s}_folgen.mov"), os.path.join(ROOT, f"folgen/FitmitkevFB{s}_folgen.mov"))
-    # Airfryer-Reihe (Kev Mo 28.12.2026, 11:55 und 12:02): Schrift Nr. 7 (DynaPuff) und oberhalb der No-Go-Zone (untere 35 %), an der Stelle der Untertitel (60,8 %)
-    baue(os.path.join(ROOT, "folgen/Fitmitkev_folgen.mov"), os.path.join(ROOT, "folgen/FitmitkevFBair_folgen.mov"), schrift=os.path.join(ROOT, "tools/fonts/DynaPuff-Bold.ttf"), hoehe=1168 / 1920, groesse=0.070, teile=(("Rezept im ", WEISS), ("1. Kommentar", (255, 214, 48))))
+    # Airfryer-Reihe (Kev Mo 28.12.2026, 11:55 und 12:02): Schrift Nr. 7 (DynaPuff) und oberhalb von Name, Text und Musik, an der Stelle der Untertitel (70 %, Kev 12:29)
+    baue(os.path.join(ROOT, "folgen/Fitmitkev_folgen.mov"), os.path.join(ROOT, "folgen/FitmitkevFBair_folgen.mov"), schrift=os.path.join(ROOT, "tools/fonts/DynaPuff-Bold.ttf"), hoehe=1344 / 1920, groesse=0.070, teile=(("Rezept im ", WEISS), ("1. Kommentar", (255, 214, 48))))
