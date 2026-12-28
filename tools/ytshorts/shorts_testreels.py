@@ -18,13 +18,19 @@ PLAN=[
  ('BananenPancakes','tr2612_texte.json','gewinner2712/BananenPancakes_D.mp4','2027-01-03T19:00:00','Bananen zu braun? Ab in die Pfanne! Pancakes aus 3 Zutaten – nur {k} kcal pro Stück','#bananenpancakes #pancakes #frühstück'),
  ('ToastMuffins','tr2612_texte.json','gewinner2712/ToastMuffins_F.mp4','2027-01-04T19:00:00','Toast übrig? Ab ins Muffinblech! Mit Ei und Schinken – nur {k} kcal pro Stück','#toastmuffins #frühstück #resteessen'),
  ('NudelPizza','tr2512_texte.json','gewinner2712/NudelPizza_D.mp4','2027-01-05T19:00:00','Nudeln übrig? Mach Pizza daraus! Spaghetti-Pizza aus der Pfanne – nur {k} kcal pro Stück','#resteessen #spaghetti #pfannengericht'),
+  # Morgen-Check Mo 28.12.2026: neue Gewinner vom So 27.12. (Blumenkohl-Wings nicht: kommen in Kevs langem Video am Mi 30.12.). Texte ohne Silvester.
+ ('BlechFrikadellen','tr2712_texte.json','testreels2712/BlechFrikadellen_D.mp4','2027-01-04T09:00:00','Frikadellen für alle? Ab aufs Blech! Ohne Fettspritzer – nur {k} kcal pro Stück','#frikadellen #ofengericht #hackfleisch'),
+ ('Apfelringe','tr2712_texte.json','testreels2712/Apfelringe_F.mp4','2027-01-04T13:00:00','Äpfel übrig? Ab in den Teig! Apfelringe wie von der Kirmes – nur {k} kcal','#apfelringe #omasrezepte #äpfel'),
 ]
+ERSATZ=[('Für das Silvester-Buffet stehst du nicht eine Stunde am Herd und wendest Frikadellen:','Für eine große Runde musst du keine Stunde am Herd stehen und Frikadellen wenden:')]
 null=lambda t: re.sub(r'\d[\dO.,]*',lambda m:m.group().replace('O','0'),t)
 out=[]; txt=[]
 for key,quelle,video,termin,titel,tags in PLAN:
     Q=json.load(open(f'{B}/../testreels/{quelle}',encoding='utf-8'))
     if isinstance(Q,list): Q={x['key']:x for x in Q}                                     # Reel-Dateien (tools/reels07) sind Listen
-    r=Q[key]; t=null(r['ig']); k=str(r['kcal'])
+    r=Q[key]; t=null(r['ig'])
+    for a,b in ERSATZ: t=t.replace(a,b)
+    k=str(r['kcal'])
     t=re.sub(r'\n\n#.*\Z','',t,flags=re.S)
     for weg in ('Rezept von Fitmitkev 💪\n','📌 Speicher dir das Rezept hier gern ab, dann findest du es jederzeit wieder.\n\n','Bleib satt! 💪\n\n'): assert weg in t,weg; t=t.replace(weg,'')
     text=f"{t}\n\n👉 Mehr leichte Rezepte: https://www.youtube.com/@fitmitkev\n\n#shorts #rezept {tags}"; T=titel.format(k=k)+' #shorts'
