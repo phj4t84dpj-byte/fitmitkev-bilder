@@ -34,9 +34,11 @@ NUR = {20: ((2.7, 4.6), NAH)}      # Rezept 20: Korb ruhig ist nur 1,6 s fehlerf
 BIS3 = {3: 12, 6: 12}               # langer Name: lecker 2 läuft ein Wort länger
 ENDE2 = {20: ((7.7, 9.7), 1.4)}     # zusätzliche Szene vor dem Schlussbild
 SCHLUSS = {19: ((9.4, 11.8), NAH)}  # Rezept 19: Teller statt Korb (im ruhigen Korb liegen teils Penne statt Spiralnudeln)
+CROP2 = {19: [0.0, 0.0, 0.80, 0.80]}    # Rezept 19, lecker 1: unten rechts liegen Penne im Auflauf → wegschneiden
 def job(n):
     farbe, (a1, a2, a3, a4, a5), prep, dateien = P[n]; w = T[n].split(); nur = w.index("nur"); start = next(i for i in range(nur, len(w)) if w[i][-1] == ".") + 1; r = lambda q: [round(q[0], 2), round(q[1], 2)]
     t = [dict(q=r(a1), d=1.3), dict(q=r(a2), d=round(min(1.9, (a2[1] - a2[0]) * 1.15), 2)), dict(q=r(a3), bis=BIS3.get(n, 11)), dict(q=r(a4), bis=nur)]
+    if n in CROP2: t[1]["crop"] = CROP2[n]
     q, crop = NUR.get(n, ((a5[0], min(a5[1], a5[0] + 1.9)), None)); t.append(dict(q=r(q), bis=start, **({"crop": crop} if crop else {}))); pos = start
     for q, bis, *mehr in prep:
         p = dict(q=r(q))
