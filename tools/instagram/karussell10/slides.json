@@ -23,7 +23,7 @@
     "art": "rezept",
     "foto": "ofenkartoffel",
     "nr": 2,
-    "name": "Ofenkartoffel mit Quark und Schinken",
+    "name": "Ofenkartoffel mit Kräuterquark",
     "kcal": "365 kcal",
     "fakt": "27 g Eiweiß · 15 Min",
     "text": "Für 2: 2 große gekochte Kartoffeln, 250 g Magerquark, 60 g Schinkenwürfel, Kräuter"
@@ -32,7 +32,7 @@
     "art": "rezept",
     "foto": "nudelauflauf",
     "nr": 3,
-    "name": "Nudelauflauf mit Schinken und Erbsen",
+    "name": "Nudelauflauf mit Schinken",
     "kcal": "440 kcal",
     "fakt": "32 g Eiweiß · 15 Min",
     "text": "Für 3: 170 g Nudeln, 150 g Kochschinken, 150 g Erbsen, 120 g Frischkäse light"
@@ -41,7 +41,7 @@
     "art": "rezept",
     "foto": "halbhaehnchen",
     "nr": 4,
-    "name": "Halbes Hähnchen mit Gemüse",
+    "name": "Halbes Hähnchen",
     "kcal": "325 kcal",
     "fakt": "46 g Eiweiß · 40 Min",
     "text": "Für 2: 1 halbes Hähnchen, 300 g Möhren, Paprika, rote Zwiebel, Kirschtomaten"
@@ -59,7 +59,7 @@
     "art": "rezept",
     "foto": "senfhaehnchen",
     "nr": 6,
-    "name": "Senf-Hähnchen mit Kartoffeln",
+    "name": "Cremiges Senf-Hähnchen",
     "kcal": "405 kcal",
     "fakt": "46 g Eiweiß · 22 Min",
     "text": "Für 2: 2 Hähnchenfilets, 400 g gekochte Kartoffeln, 2 EL Senf, 80 g Frischkäse light"
@@ -68,7 +68,7 @@
     "art": "rezept",
     "foto": "burger",
     "nr": 7,
-    "name": "Knuspriger Hähnchen-Burger",
+    "name": "Knusper-Hähnchen-Burger",
     "kcal": "435 kcal",
     "fakt": "41 g Eiweiß · 12 Min",
     "text": "Für 2: 250 g Hähnchenbrust, 40 g Cornflakes, 1 Ei, 2 Brötchen, Joghurt, Salat"
@@ -173,7 +173,7 @@
     "art": "rezept",
     "foto": "armeritter",
     "nr": 6,
-    "name": "Arme Ritter mit Schinken und Käse",
+    "name": "Arme Ritter mit Käse",
     "kcal": "325 kcal",
     "fakt": "23 g Eiweiß · 1 Toast",
     "text": "4 Stück: 8 Scheiben Toast, 4 Scheiben Schinken, 4 Scheiben Käse light, 3 Eier"
@@ -257,10 +257,13 @@
     "art": "rezept",
     "foto": "gyros",
     "nr": 4,
-    "name": "Gyros überbacken mit Tzatziki",
+    "name": "Überbackenes Gyros",
     "kcal": "495 kcal",
     "fakt": "54 g Eiweiß pro Portion",
-    "text": "Für 4: 600 g Hähnchen, Zwiebeln, Kochcreme, 100 g Käse light, 250 g Skyr, Gurke, Reis"
+    "text": "Für 4: 600 g Hähnchen, Zwiebeln, Kochcreme, 100 g Käse light, Tzatziki aus Skyr, Reis",
+    "z": 1.14,
+    "fy": 1,
+    "fx": 0.6
    },
    {
     "art": "rezept",
@@ -311,7 +314,7 @@
     "art": "cover",
     "foto": "c4",
     "titel": "Airfryer-Zeiten\nzum Abspeichern",
-    "unter": "mit Temperatur"
+    "unter": "24 Gerichte mit Temperatur"
    },
    {
     "art": "tabelle",
@@ -374,11 +377,11 @@
       "180 °C · 40 Min"
      ]
     ],
-    "foto": "halbhaehnchen",
+    "foto": "f_kern",
     "fuss": "Im Kern: Filet mindestens 70 °C, Keule 75 °C.",
     "sub": null,
     "fh": 400,
-    "fy": 0.28
+    "fy": 0.38
    },
    {
     "art": "tabelle",
@@ -401,11 +404,11 @@
       "190 °C · 8–10 Min"
      ]
     ],
-    "foto": "f_kern",
+    "foto": "schwein",
     "fuss": "Schweinefilet und Hack: mindestens 70 °C im Kern. Nach der Hälfte wenden.",
     "sub": null,
-    "fh": 430,
-    "fy": 0.35
+    "fh": 480,
+    "fy": 0.5
    },
    {
     "art": "tabelle",
@@ -459,11 +462,11 @@
       "180 °C · 8–10 Min"
      ]
     ],
-    "foto": "zk_gebacken",
+    "foto": "pflaume",
     "fuss": "Wird Kuchen oben zu dunkel, etwas Alufolie auflegen und gut festdrücken.",
     "sub": null,
-    "fh": 430,
-    "fy": 0.35
+    "fh": 480,
+    "fy": 0.5
    }
   ]
  },
@@ -494,7 +497,9 @@
     "name": "Kokos-Curry mit Hähnchen",
     "kcal": "470 kcal",
     "fakt": "42 g Eiweiß",
-    "text": "300 g Hähnchen, 200 ml Kokosmilch light, ½ Paprika, 50 g Erbsen, 100 g Reis"
+    "text": "300 g Hähnchen, 200 ml Kokosmilch light, ½ Paprika, 50 g Erbsen, 100 g Reis",
+    "z": 1.12,
+    "fy": 1
    },
    {
     "art": "rezept",
@@ -527,50 +532,68 @@
     "art": "rezept",
     "foto": "omelett",
     "nr": "Sa",
-    "name": "Omelett mit Spinat und Tomate",
+    "name": "Omelett mit Spinat",
     "kcal": "290 kcal",
     "fakt": "26 g Eiweiß",
-    "text": "4 Eier, 80 g Spinat, 150 g Kirschtomaten, 50 g Käse light"
+    "text": "4 Eier, 80 g Spinat, 150 g Kirschtomaten, 50 g Käse light",
+    "z": 1.08,
+    "fy": 1
    },
    {
     "art": "rezept",
     "foto": "senf2",
     "nr": "So",
-    "name": "Senf-Hähnchen mit Kartoffeln",
+    "name": "Cremiges Senf-Hähnchen",
     "kcal": "405 kcal",
     "fakt": "46 g Eiweiß",
     "text": "2 Hähnchenfilets, 400 g kleine Kartoffeln, 2 EL Senf, 80 g Frischkäse light"
    },
    {
     "art": "liste",
-    "titel": "Die Einkaufsliste",
-    "sub": "Für 2 Personen, 7 Abendessen",
-    "zg": 30,
+    "titel": "Einkaufsliste, Teil 1",
+    "sub": "Gemüse und Vorrat, für 2 Personen",
+    "zg": 36,
     "gruppen": [
      [
       "Gemüse",
       [
-       "850 g Kartoffeln + 400 g kleine Kartoffeln",
-       "3 rote Paprika · 80 g Blattspinat",
-       "550 g Kirschtomaten · 1 Tomate",
-       "2 Zwiebeln · 1 rote Zwiebel · 1 Knolle Knoblauch",
-       "Petersilie · Basilikum"
-      ]
-     ],
-     [
-      "Fleisch, Eier und Kühlregal",
-      [
-       "920 g Hähnchenbrust · 500 g mageres Rinderhack",
-       "4 Eier · 100 ml Milch (1,5 %)",
-       "150 g Feta light · 150 g Reibekäse light",
-       "80 g Frischkäse light"
+       "850 g Kartoffeln",
+       "400 g kleine Kartoffeln",
+       "3 rote Paprika",
+       "550 g Kirschtomaten und 1 Tomate",
+       "2 Zwiebeln und 1 rote Zwiebel",
+       "80 g Blattspinat",
+       "Knoblauch, Petersilie, Basilikum"
       ]
      ],
      [
       "Vorrat und Tiefkühler",
       [
-       "200 g Reis · 140 g Nudeln · 50 g Erbsen (TK)",
-       "300 g passierte Tomaten · 200 ml Kokosmilch light"
+       "200 g Reis",
+       "140 g Nudeln",
+       "300 g passierte Tomaten",
+       "200 ml Kokosmilch light",
+       "50 g Erbsen (TK)"
+      ]
+     ]
+    ]
+   },
+   {
+    "art": "liste",
+    "titel": "Einkaufsliste, Teil 2",
+    "sub": "Kühlregal und Gewürze, für 2 Personen",
+    "zg": 36,
+    "gruppen": [
+     [
+      "Fleisch, Eier und Kühlregal",
+      [
+       "920 g Hähnchenbrust",
+       "500 g mageres Rinderhack",
+       "4 Eier",
+       "150 g Feta light",
+       "150 g geriebener Käse light",
+       "80 g Frischkäse light",
+       "100 ml Milch (1,5 %)"
       ]
      ],
      [
@@ -581,7 +604,7 @@
       ]
      ]
     ],
-    "fuss": "Fleisch für Donnerstag, Freitag und Sonntag gleich einfrieren und am Vortag im Kühlschrank auftauen."
+    "fuss": "Das Fleisch für Donnerstag, Freitag und Sonntag gleich einfrieren und am Vortag im Kühlschrank auftauen."
    }
   ]
  },
@@ -606,10 +629,10 @@
    },
    {
     "art": "schritt",
-    "foto": "zk_masse",
+    "foto": "zk_masse2",
     "kopf": "Schritt 1",
     "text": "Eier mit 60 g Erythrit schaumig schlagen. Skyr, Zitronenschale und den halben Saft dazu.",
-    "klein": "Mit Zucker: 40 g",
+    "klein": "Mit Zucker: 40 g statt 60 g",
     "gr": 46
    },
    {
@@ -671,7 +694,7 @@
     "art": "rezept",
     "foto": "handbrot",
     "nr": 3,
-    "name": "Handbrot mit Käse und Schinken",
+    "name": "Handbrot mit Käse",
     "kcal": "290 kcal",
     "fakt": "21 g Eiweiß · 1 Stück",
     "text": "6 Stück: 300 g Dinkelmehl, 300 g Skyr, 120 g Käse light, 100 g Schinken, Schmand"
@@ -762,7 +785,7 @@
     "fuss": null,
     "sub": null,
     "fh": 640,
-    "fy": 0.42,
+    "fy": 0.52,
     "zh": 112
    },
    {
@@ -975,10 +998,13 @@
     "art": "rezept",
     "foto": "spaghettipizza",
     "nr": 2,
-    "name": "Spaghetti? Pizza aus der Pfanne",
+    "name": "Spaghetti? Pfannen-Pizza",
     "kcal": "325 kcal",
     "fakt": "22 g Eiweiß pro Stück",
-    "text": "4 Stücke: 400 g gekochte Spaghetti, 2 Eier, passierte Tomaten, Schinken, 120 g Käse light"
+    "text": "4 Stücke: 400 g gekochte Spaghetti, 2 Eier, passierte Tomaten, Schinken, 120 g Käse light",
+    "z": 1.16,
+    "fy": 1,
+    "fx": 0.6
    },
    {
     "art": "rezept",

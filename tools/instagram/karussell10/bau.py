@@ -20,6 +20,8 @@ def foto(n,w=W,h=H,fx=.5,fy=.5,z=1.0):
     im=_p[n]; s=max(w/im.width,h/im.height)*z; im=im.resize((round(im.width*s),round(im.height*s)),Image.LANCZOS)
     x=round((im.width-w)*fx); y=round((im.height-h)*fy); return im.crop((x,y,x+w,y+h))
 def umbruch(d,t,fo,mw):
+    import re
+    t=re.sub(r"(\d|½|x) (?=[\wäöüÄÖÜ°(])",lambda m:m[1]+"\u00a0",t)
     out=[]
     for a in t.split("\n"):
         z=""
@@ -75,7 +77,7 @@ def tabelle(s):
         y+=4
         for t in umbruch(d,s["sub"],f(35,False),W-128): d.text((64,y),t,font=f(35,False),fill=(95,92,86)); y+=48
     y+=22; Z=s["zeilen"]; fuss=umbruch(d,s["fuss"],f(34,False),W-128) if s.get("fuss") else []
-    platz=H-60-(len(fuss)*46+24 if fuss else 0)-y; zh=min(s.get("zh",104),platz/len(Z)); g=int(min(s.get("zg",43),zh*.5))
+    platz=H-60-(len(fuss)*46+24 if fuss else 0)-y; zh=min(s.get("zh",128),platz/len(Z)); g=int(min(s.get("zg",43),zh*.5))
     for i,z in enumerate(Z):
         if i: d.line((64,y,W-64,y),fill=(214,209,200),width=2)
         d.text((64,y+zh/2),z[0],font=f(g),fill=INK,anchor="lm")
@@ -107,7 +109,7 @@ def cover(s):
     im=foto(s["foto"],fx=s.get("fx",.5),fy=s.get("fy",.5),z=s.get("z",1)); return titel(im,s)
 A=dict(cover=cover,rezept=rezept,schritt=schritt,tabelle=tabelle,liste=liste)
 P=json.loads(hol(os.environ["PLAN"])); nur=os.environ.get("NUR"); nur=nur.split(",") if nur else None
-ops=[]
+ops=[]; UE=[]
 from huggingface_hub import CommitOperationAdd as Op
 def add(im,p,q=93):
     b=io.BytesIO(); im.save(b,"JPEG",quality=q,subsampling=0); ops.append(Op(p,b.getvalue()))
@@ -117,11 +119,14 @@ for k in P:
     for i,s in enumerate(k["slides"],1):
         im=A[s["art"]](s); B.append(im); add(im,f"{ZIEL}/{k['nr']:02d}-{k['key']}-{i}.jpg")
     # Uebersicht: 4 Spalten
-    sp=k.get("sp",4 if len(B)>6 else 3); zz=(len(B)+sp-1)//sp; tw=600; th=750; rand=24; kopf=100
-    U=Image.new("RGB",(sp*tw+(sp+1)*rand,kopf+zz*(th+rand)+rand),(255,255,255)); d=ImageDraw.Draw(U)
+    sp=k.get("sp",5 if len(B)>8 else 4 if len(B)>6 else 3); zz=(len(B)+sp-1)//sp; tw=600; th=750; rand=24; kopf=110; lab=64
+    U=Image.new("RGB",(sp*tw+(sp+1)*rand,kopf+zz*(th+rand+lab)+rand),(255,255,255)); d=ImageDraw.Draw(U)
     d.text((rand,24),f"Karussell {k['nr']}: {k['name']}",font=f(50),fill=INK)
     for i,b in enumerate(B):
-        x=rand+(i%sp)*(tw+rand); y=kopf+(i//sp)*(th+rand); U.paste(b.resize((tw,th),Image.LANCZOS),(x,y))
-        d.rounded_rectangle((x+tw-74,y+14,x+tw-14,y+74),30,fill=(255,214,0)); d.text((x+tw-44,y+45),str(i+1),font=f(36),fill=INK,anchor="mm")
+        x=rand+(i%sp)*(tw+rand); y=kopf+lab+(i//sp)*(th+rand+lab); U.paste(b.resize((tw,th),Image.LANCZOS),(x,y))
+        d.text((x,y-34),f"Bild {k['nr']}.{i+1}",font=f(34),fill=(120,116,108),anchor="lm")
+    UE.append(U)
     add(U,f"{ZIEL}/Karussell-{k['nr']:02d}-Uebersicht.jpg",90); print("OK",k["nr"],len(B),flush=True)
+if not nur:
+    bb=io.BytesIO(); UE[0].save(bb,"PDF",save_all=True,append_images=UE[1:],resolution=150,quality=88); ops.append(Op(f"{ZIEL}/Alle-10-Karussells.pdf",bb.getvalue()))
 api.create_commit(REPO,ops,commit_message="Karussells",repo_type="dataset"); print("FERTIG",len(ops))
