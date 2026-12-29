@@ -11,32 +11,30 @@ W, H, FPS, S = 720, 1280, 24, 2
 BLAU, ROT, CREME, GOLD, GELB = (22,59,125), (193,32,43), (252,246,234), (200,163,75), (243,201,105)
 SEITEN = [1,24,32,67,73,95,145,161,193,211,228,248]     # Titelseite, Wochenplan, Einkaufsliste, dann die leckersten Rezeptseiten
 # Gerät: Bildschirm 356×726 bei 24 px Rand oben 176 … unten ~ 930
-PX, PY, PB, PH, R = 176, 172, 368, 744, 46       # Lage und Maße des Geräts, Eckenradius
-RAND = 10
+PX, PY, PB, PH, R = 223, 276, 274, 548, 36       # Lage und Maße des Geräts, Eckenradius
+RAND = 8
 def schrift(n, g): return ImageFont.truetype(f'{F}/{n}', g * S)
 def rund(b, h, r):
     m = Image.new('L', (b * 2, h * 2), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, b * 2 - 1, h * 2 - 1], r * 2, fill=255); return m.resize((b, h), Image.LANCZOS)
 def text_mitte(d, x, y, t, f, fill, **k): d.text((x, y), t, font=f, fill=fill, anchor='mm', **k)
 def kopf(netz, tag):
-    """Feste Teile: Titel oben, Foto, Hinweis-Pille (liegen über dem Gerät)."""
-    im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); s = S
-    # Titelband
-    sch = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).rounded_rectangle([40*s, 66*s, 680*s, 160*s], 24*s, fill=(0,0,0,120)); im.alpha_composite(sch.filter(ImageFilter.GaussianBlur(9*s)))
-    d.rounded_rectangle([40*s, 58*s, 680*s, 154*s], 24*s, fill=BLAU + (255,), outline=GOLD + (255,), width=4*s)
-    text_mitte(d, 320*s, 82*s, f'Tag {tag} aus meinem 30-Tage-Plan:', schrift('KaushanScript-Regular.ttf', 28), GELB + (255,))
-    text_mitte(d, 312*s, 124*s, 'SATT DURCH DEN JANUAR', schrift('Anton-Regular.ttf', 41), (255,255,255,255))
-    # Kevs Foto
-    g = 124*s; k = Image.open('/home/claude/ws/ebook_start/kev/kev_quadrat.png').convert('RGB').resize((g, g), Image.LANCZOS); x, y = 566*s, 44*s
-    d.ellipse([x-8*s, y-8*s, x+g+8*s, y+g+8*s], fill=(255,255,255,255)); d.ellipse([x-5*s, y-5*s, x+g+5*s, y+g+5*s], fill=GOLD + (255,)); im.paste(k, (x, y), rund(g, g, g // 2))
-    # Pille
-    t = 'Rezept + Plan im 1. Kommentar' if netz == 'FB' else 'Plan im Profil: Link antippen'
-    y0, y1 = 838, 902; sch = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).rounded_rectangle([58*s, (y0+8)*s, 662*s, (y1+8)*s], 32*s, fill=(0,0,0,150)); im.alpha_composite(sch.filter(ImageFilter.GaussianBlur(8*s)))
-    d.rounded_rectangle([58*s, y0*s, 662*s, y1*s], 32*s, fill=ROT + (255,), outline=(255,255,255,255), width=3*s); my = (y0+y1)//2
+    """Titel mit Foto (oben) und Hinweis-Pille (unten) als zwei Ebenen. Alles bleibt im freien Bereich von Instagram und Facebook:
+    oben 14 % frei, Pille endet bei 70 % der Höhe, rechts Platz für die Symbole (Kev 29.12., 17:12). Die Pille berührt das Handy nie."""
+    s = S; oben = Image.new('RGBA', (W * s, H * s), (0, 0, 0, 0)); unten = oben.copy()
+    def schatten(im, box, r): sch = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).rounded_rectangle([v * s for v in box], r * s, fill=(0, 0, 0, 130)); im.alpha_composite(sch.filter(ImageFilter.GaussianBlur(7 * s)))
+    schatten(oben, (92, 192, 628, 264), 20); d = ImageDraw.Draw(oben)
+    d.rounded_rectangle([92*s, 186*s, 628*s, 258*s], 20*s, fill=BLAU + (255,), outline=GOLD + (255,), width=3*s)
+    text_mitte(d, 318*s, 205*s, f'Tag {tag} aus meinem 30-Tage-Plan:', schrift('KaushanScript-Regular.ttf', 23), GELB + (255,))
+    text_mitte(d, 318*s, 236*s, 'SATT DURCH DEN JANUAR', schrift('Anton-Regular.ttf', 33), (255,255,255,255))
+    g = 84*s; k = Image.open('/home/claude/ws/ebook_start/kev/kev_quadrat.png').convert('RGB').resize((g, g), Image.LANCZOS); x, y = 552*s, 180*s
+    d.ellipse([x-6*s, y-6*s, x+g+6*s, y+g+6*s], fill=(255,255,255,255)); d.ellipse([x-4*s, y-4*s, x+g+4*s, y+g+4*s], fill=GOLD + (255,)); oben.paste(k, (x, y), rund(g, g, g // 2))
+    x0, x1, y0, y1 = 106, 614, 842, 896; schatten(unten, (x0, y0 + 6, x1, y1 + 6), 27); d = ImageDraw.Draw(unten)
+    d.rounded_rectangle([x0*s, y0*s, x1*s, y1*s], 27*s, fill=ROT + (255,), outline=(255,255,255,255), width=3*s); my = (y0 + y1) // 2; f = schrift('Poppins-Bold.ttf', 25)
     if netz == 'FB':
-        text_mitte(d, 340*s, my*s, t, schrift('Poppins-Bold.ttf', 28), (255,255,255,255)); a = 608
-        d.line([a*s, (my-15)*s, a*s, (my+13)*s], fill=(255,255,255,255), width=5*s); d.line([(a-11)*s, (my+3)*s, a*s, (my+15)*s, (a+11)*s, (my+3)*s], fill=(255,255,255,255), width=5*s, joint='curve')
-    else: text_mitte(d, 360*s, my*s, t, schrift('Poppins-Bold.ttf', 28), (255,255,255,255))
-    return im.resize((W, H), Image.LANCZOS)
+        text_mitte(d, 344*s, my*s, 'Rezept + Plan im 1. Kommentar', f, (255,255,255,255)); a = 576
+        d.line([a*s, (my-13)*s, a*s, (my+11)*s], fill=(255,255,255,255), width=5*s); d.line([(a-10)*s, (my+2)*s, a*s, (my+13)*s, (a+10)*s, (my+2)*s], fill=(255,255,255,255), width=5*s, joint='curve')
+    else: text_mitte(d, 360*s, my*s, 'Plan im Profil: Link antippen', f, (255,255,255,255))
+    return [im.resize((W, H), Image.LANCZOS) for im in (oben, unten)]
 def geraet():
     im = Image.new('RGBA', (PB + 80, PH + 80), (0,0,0,0)); m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle([40, 52, 40+PB, 52+PH], R, fill=170); im.putalpha(m.filter(ImageFilter.GaussianBlur(14)))
     k = Image.new('RGB', (PB, PH), (24,25,28)); im.paste(k, (40, 40), rund(PB, PH, R)); k2 = Image.new('RGB', (PB-4, PH-4), (92,95,102)); im.paste(k2, (42, 42), rund(PB-4, PH-4, R-2)); k3 = Image.new('RGB', (PB-8, PH-8), (12,12,14)); im.paste(k3, (44, 44), rund(PB-8, PH-8, R-4)); return im
@@ -61,7 +59,7 @@ def bauen(key, ziel, tag, dauer, probe=False):
         q = (t - a) / (e - a) * WISCH; i = min(WISCH - 1, int(q)); c = 1 - (1 - (q - i)) ** 2.6
         return halte[i] + (halte[i + 1] - halte[i]) * c
     for netz in ('FB', 'IG'):
-        ko = kopf(netz, tag); ziel_datei = f'{D}/aus/{key}-{netz}.mp4'; os.makedirs(D + '/aus', exist_ok=True)
+        ob, un = kopf(netz, tag); ziel_datei = f'{D}/aus/{key}-{netz}.mp4'; os.makedirs(D + '/aus', exist_ok=True)
         p = None if probe else subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{2*W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '12', '-preset', 'slow', '-pix_fmt', 'yuv420p', ziel_datei], stdin=subprocess.PIPE)
         P = []
         for n in range(N):
@@ -73,10 +71,12 @@ def bauen(key, ziel, tag, dauer, probe=False):
             if t < REIN: q = 1 - (1 - t / REIN) ** 3
             elif t > dauer - RAUS: q = 1 - ((t - (dauer - RAUS)) / RAUS) ** 2
             else: q = 1.0
-            q = max(0.0, q); ab = round((1 - q) * 1150); ab_k = Image.new('RGBA', (W, H), (10, 14, 24, 0)); ab_k.putalpha(DUNKEL.point(lambda v: round(v * q))); f.alpha_composite(ab_k)
-            g = ge.copy(); g.paste(schirm, (40 + RAND, 40 + RAND), bm); dd = ImageDraw.Draw(g); mx = 40 + PB // 2; dd.ellipse([mx - 8, 40 + RAND + 9, mx + 8, 40 + RAND + 25], fill=(12,12,14,255))
+            q = max(0.0, q); ab = round((1 - q) * 1060); ab_k = Image.new('RGBA', (W, H), (10, 14, 24, 0)); ab_k.putalpha(DUNKEL.point(lambda v: round(v * q))); f.alpha_composite(ab_k)
+            g = ge.copy(); g.paste(schirm, (40 + RAND, 40 + RAND), bm); dd = ImageDraw.Draw(g); mx = 40 + PB // 2; dd.ellipse([mx - 6, 40 + RAND + 7, mx + 6, 40 + RAND + 19], fill=(12,12,14,255))
             if PY - 40 + ab < H: f.alpha_composite(g.crop((0, 0, g.width, min(g.height, H - (PY - 40 + ab)))), (PX - 40, PY - 40 + ab))
-            kk = ko.copy(); kk.putalpha(kk.getchannel('A').point(lambda v: round(v * min(1.0, q * 1.0)))); f.alpha_composite(kk)
+            # Pille erst einblenden, wenn das Handy steht, und ausblenden, bevor es wieder herausfährt
+            pq = max(0.0, min(1.0, (t - REIN) / 0.18, (dauer - RAUS - t) / 0.12))
+            for e_, st_ in ((ob, q), (un, pq)): kk = e_.copy(); kk.putalpha(kk.getchannel('A').point(lambda v, z=st_: round(v * z))); f.alpha_composite(kk)
             arr = np.asarray(f); al = arr[..., 3:4].astype(np.uint8); links = arr[..., :3]; aus = np.concatenate([links, np.repeat(al, 3, 2)], 1)
             if probe:
                 if any(abs(t - z) < 0.5 / FPS for z in (0.2, 0.5, 0.75, 0.95, 1.25, 1.7, 2.1, 2.7, 3.6, dauer - 0.15)): bg = Image.open(probe).convert('RGBA').resize((W, H)); bg.alpha_composite(f); P.append(bg.convert('RGB').resize((360, 640)))
