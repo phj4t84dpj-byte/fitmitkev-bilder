@@ -89,7 +89,8 @@ def zeichner(S, worte, dauer):
     def ut(n, akt):
         if (n, akt) not in UT:
             def c(i):
-                if re.search(r"\d", worte[i]["w"]) and i + 1 < len(worte) and worte[i + 1]["w"].lower().startswith("kalorien"): return GELB
+                nach = [x["w"].lower() for x in worte[i + 1:i + 4]]
+                if re.search(r"\d", worte[i]["w"]) and nach and (nach[0].startswith("kalorien") and (i < 2 or worte[i - 1]["w"].lower() != "statt") or len(nach) == 3 and nach[0] == "statt" and nach[2].startswith("kalorien")): return GELB      # „nur 370 statt 640 Kalorien“: nur die 370 gelb
                 return farbe if i == akt and not einfach else WEISS
             UT[(n, akt)] = zeile([(worte[i]["w"], c(i)) for i in B[n]], 76, RUND, dick=0.12, maxb=0.74) if einfach else schein(zeile([(worte[i]["w"], c(i)) for i in B[n]], 94))
         return UT[(n, akt)]

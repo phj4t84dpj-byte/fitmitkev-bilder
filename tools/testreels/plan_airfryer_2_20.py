@@ -12,8 +12,6 @@ b = lambda x, y: (15 + x, 15 + y); c = lambda x, y: (30 + x, 30 + y)
 P = {
 2: ((255,140,66), [(.5,2.6),(3.6,5.6),(6.3,8.6),(8.9,11.3),(11.6,14.9)], [(b(.3,2.3),"12"),(b(2.6,4.4),"Glasnudeln"),(b(5.3,7.3),"Sojasoße"),(b(7.6,9.8),"alles"),(c(.5,1.9),0.75),(c(2.7,4.6),"Folge")], "ABC"),
 3: ((255,196,110), [(.5,2.8),(3.2,5.3),(5.7,8.3),(8.6,10.3),(10.7,14.9)], [(b(.4,2.0),"Hähnchen"),(b(2.8,4.7),"Spinat"),(b(5.4,7.1),"Frischkäse-Soße"),(b(7.7,9.7),"Käse"),(b(10.1,12.2),"und"),(b(12.6,14.7),"Folge")], "AB"),
-4: ((255,232,80), [(.5,2.8),(3.2,5.4),(5.8,7.8),(8.2,10.3),(10.8,14.9)], [(b(.1,2.0),"ab"),(b(5.6,6.9),"Hähnchen"),(b(7.55,9.6),"Zitrone",OBEN),(b(10.1,12.2),"und"),(b(12.6,14.7),"Folge")], "AB"),
-5: ((255,98,80), [(.4,2.8),(3.05,4.3),(6.1,8.5),(8.8,10.8),(11.9,14.9)], [(b(.1,2.4),"Spinat"),(b(2.8,5.0),"Tomaten"),(b(5.4,7.3),"Käse"),(b(9.85,12.3),"in"),(b(13.75,14.9),"Folge")], "AB"),
 6: ((255,140,150), [(.5,2.9),(3.3,5.6),(6.0,8.1),(8.5,10.6),(11.0,14.9)], [(b(.1,2.6),"in"),(b(3.0,5.4),"Bohnen"),(b(5.8,7.5),"und"),(b(7.95,10.2),"in"),(b(10.8,13.0),"Folge")], "AB"),
 7: ((255,176,92), [(.5,2.8),(3.3,5.9),(6.3,8.8),(9.2,11.7),(12.1,14.9)], [(b(.1,2.8),"Mehl"),(b(3.2,5.4),"ab"),(b(5.7,7.8),"Äpfel"),(b(8.2,10.3),"und"),(b(10.8,13.0),"Folge")], "AB"),
 8: ((255,92,72), [c(.55,3.2),c(3.6,5.4),(6.2,8.6),(9.1,11.3),c(10.7,14.9)], [(b(.2,2.8),"Feta"),(b(3.2,5.9),"Form,"),(b(6.4,8.3),"in"),(b(8.6,9.7),"cremig"),(c(3.6,5.4),"Nudeln",NAH),(c(7.4,9.6),"Folge")], "ABC"),
@@ -29,17 +27,20 @@ P = {
 18: ((255,190,90), [(1.3,2.9),(3.5,5.8),(6.1,8.3),(8.6,11.0),(11.4,14.9)], [(b(.1,2.8),"in"),(b(3.35,5.6),"12"),(b(5.9,7.8),"mit"),(b(8.5,10.4),"Soße"),(b(10.85,12.5),"Brötchen,"),(b(13.0,14.8),"Folge")], "AB"),
 19: ((150,230,110), [(.3,2.8),(4.3,5.85),(6.3,8.8),(9.1,11.0),c(2.6,4.8)], [(b(.1,2.4),"Schinken"),(b(3.1,5.3),"Frischkäse-Soße"),(b(5.6,7.5),"Käse"),(b(7.85,10.5),"und"),(b(12.0,14.0),"Folge")], "ABC"),
 20: ((120,220,140), [(1.1,2.35),(2.7,5.0),(5.4,7.4),(7.6,9.8),(13.3,14.9)], [(b(.05,1.45),"Eier,"),(b(2.85,5.5),"Taler"),(b(5.9,8.3),"Käse"),(b(8.6,10.8),"und"),(b(11.35,13.2),"Folge")], "AB"),
+22: ((255,232,80), [(.5,2.8),(3.2,5.4),(5.8,7.8),(8.2,10.3),(10.8,14.9)], [(b(.1,2.0),"ab"),(b(5.6,6.9),"Hähnchen"),(b(7.55,9.6),"Zitrone",OBEN),(b(10.1,12.2),"und"),(b(12.6,14.7),"Folge")], "AB"),
+23: ((255,98,80), [(.4,2.8),(3.05,4.3),(6.1,8.5),(8.8,10.8),(11.9,14.9)], [(b(.1,2.4),"Spinat"),(b(2.8,5.0),"Tomaten"),(b(5.4,7.3),"Käse"),(b(9.85,12.3),"in"),(b(13.75,14.9),"Folge")], "AB"),
 }
 NUR = {20: ((2.7, 4.6), NAH)}      # Rezept 20: Korb ruhig ist nur 1,6 s fehlerfrei → bei „nur 435 Kalorien“ die Käsefäden näher
 BIS3 = {3: 12, 6: 12}               # langer Name: lecker 2 läuft ein Wort länger
 ENDE2 = {20: ((7.7, 9.7), 1.4)}     # zusätzliche Szene vor dem Schlussbild
 SCHLUSS = {19: ((9.4, 11.8), NAH)}  # Rezept 19: Teller statt Korb (im ruhigen Korb liegen teils Penne statt Spiralnudeln)
+ROH = {22: "R004k", 23: "R005k", 4: "R004t", 5: "R005t"}      # Di 29.12.: Nr. 4 und 5 neu (Toasties, Tortellini), die alten sind jetzt 22 und 23
 CROP2 = {19: [0.0, 0.0, 0.80, 0.80]}    # Rezept 19, lecker 1: unten rechts liegen Penne im Auflauf → wegschneiden
 def job(n):
     farbe, (a1, a2, a3, a4, a5), prep, dateien = P[n]; w = T[n].split(); nur = w.index("nur"); start = next(i for i in range(nur, len(w)) if w[i][-1] == ".") + 1; r = lambda q: [round(q[0], 2), round(q[1], 2)]
     t = [dict(q=r(a1), d=1.3), dict(q=r(a2), d=round(min(1.9, (a2[1] - a2[0]) * 1.15), 2)), dict(q=r(a3), bis=BIS3.get(n, 11)), dict(q=r(a4), bis=nur)]
     if n in CROP2: t[1]["crop"] = CROP2[n]
-    q, crop = NUR.get(n, ((a5[0], min(a5[1], a5[0] + 1.9)), None)); t.append(dict(q=r(q), bis=start, **({"crop": crop} if crop else {}))); pos = start
+    q, crop = NUR.get(n, ((a5[0], min(a5[1], a5[0] + 3.1)), None)); t.append(dict(q=r(q), bis=start, **({"crop": crop} if crop else {}))); pos = start
     for q, bis, *mehr in prep:
         p = dict(q=r(q))
         if isinstance(bis, float): p["d"] = bis
@@ -52,7 +53,7 @@ def job(n):
     assert w[pos] == "Folge", (n, w[pos])
     for p in t: p.setdefault("halt", "anfang")
     show = {"einfach": True, "titel_ende": 3.9, "farbe": list(farbe), "titel": [["100", "Sattmacher"], ["Airfryer", "Rezepte"], ["ohne", "viel", "Schnickschnack"]], "zahl": f"{n} von 100", "titel_bis": 11, "ut_ab": 7}
-    return {"name": f"Airfryer{n:03d}", "titel": f"{n} von 100 · {' '.join(w[11:nur]).rstrip(',')}", "roh": [HF + f"airfryer/roh/R{n:03d}k_{x}.mp4" for x in dateien], "voice": None, "text": T[n], "ziel": "airfryer/fertig", "fassungen": {"D": {"teile": t, "show": show, "art": "Airfryer-Reihe"}}}
+    return {"name": f"Airfryer{n:03d}", "titel": f"{n} von 100 · {' '.join(w[11:nur]).rstrip(',')}", "roh": [HF + f"airfryer/roh/{ROH.get(n, f'R{n:03d}k')}_{x}.mp4" for x in dateien], "voice": None, "text": T[n], "ziel": "airfryer/fertig", "fassungen": {"D": {"teile": t, "show": show, "art": "Airfryer-Reihe"}}}
 if __name__ == "__main__":
     J = [job(n) for n in P]
     if len(sys.argv) > 1:       # grobe Probe ohne Stimme: Wortdauer nach Länge geschätzt (rund 18 s je Rezept)

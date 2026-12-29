@@ -31,4 +31,4 @@ if __name__ == "__main__":
     o = sys.argv[1] if len(sys.argv) > 1 else "."; X = [texte(n) for n in R]; json.dump(X, open(o + "/beitragstexte.json", "w"), ensure_ascii=False, indent=1)
     L = []
     for x in X: L += [f"REZEPT {x['nr']} VON 100", "", "===== FACEBOOK BEITRAG", x["facebook"], "", "===== FACEBOOK 1. KOMMENTAR", x["kommentar"], "", "===== INSTAGRAM (fitmitkevclips)", x["instagram"], "", "===== YOUTUBE TITEL", x["youtube_titel"], "", "===== YOUTUBE BESCHREIBUNG", x["youtube"], "", ""]
-    open(o + "/Airfryer-Rezept-1-bis-20-Texte.txt", "w").write("\n".join(L)); print(L[3], "\n----\n", L[6], "\n----\n", L[9][:500], "\n----\n", L[12]); print([len(X[0][k]) for k in ("facebook", "kommentar", "instagram", "youtube")])
+    open(o + "/Airfryer-Rezept-1-bis-23-Texte.txt", "w").write("\n".join(L)); print(L[3], "\n----\n", L[6], "\n----\n", L[9][:500], "\n----\n", L[12]); print([len(X[0][k]) for k in ("facebook", "kommentar", "instagram", "youtube")])
