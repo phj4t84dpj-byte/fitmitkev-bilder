@@ -122,6 +122,6 @@ for k in P:
     d.text((rand,24),f"Karussell {k['nr']}: {k['name']}",font=f(50),fill=INK)
     for i,b in enumerate(B):
         x=rand+(i%sp)*(tw+rand); y=kopf+(i//sp)*(th+rand); U.paste(b.resize((tw,th),Image.LANCZOS),(x,y))
-        d.rounded_rectangle((x+tw-74,y+14,x+tw-14,y+74),30,fill=(255,214,0)); d.text((x+tw-44,y+45),str(i),font=f(36),fill=INK,anchor="mm")
+        d.rounded_rectangle((x+tw-74,y+14,x+tw-14,y+74),30,fill=(255,214,0)); d.text((x+tw-44,y+45),str(i+1),font=f(36),fill=INK,anchor="mm")
     add(U,f"{ZIEL}/Karussell-{k['nr']:02d}-Uebersicht.jpg",90); print("OK",k["nr"],len(B),flush=True)
 api.create_commit(REPO,ops,commit_message="Karussells",repo_type="dataset"); print("FERTIG",len(ops))
