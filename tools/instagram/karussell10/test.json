@@ -1,0 +1,7 @@
+[{"nr":0,"key":"Test","name":"Test","slides":[
+{"art":"cover","foto":"spalten","fy":1,"z":1.0,"titel":"7 Sattmacher\naus dem Airfryer","unter":"alle bis 450 kcal","y":960},
+{"art":"rezept","foto":"spalten","nr":1,"name":"Kartoffelspalten mit Hack und Käse","kcal":"450 kcal","fakt":"41 g Eiweiß · 23 Min","text":"450 g Kartoffeln, 250 g mageres Hack, Zwiebel, Tomate, 60 g Käse light"},
+{"art":"rezept","foto":"butterchicken","nr":2,"name":"Butter Chicken","kcal":"445 kcal","fakt":"48 g Eiweiß · 25 Min","text":"500 g Hähnchen, passierte Tomaten, Skyr, Kochcreme, Curry, Reis"},
+{"art":"schritt","foto":"zitrone","kopf":"Schritt 3","text":"35 bis 40 Minuten bei 170 Grad backen, abkühlen lassen und den Guss darüber."},
+{"art":"tabelle","foto":"spalten","fh":380,"titel":"Kartoffeln","zeilen":[["Spalten, roh","190 °C · 23 Min"],["Ofenkartoffel, vorgekocht","200 °C · 15 Min"],["Gratin","170 °C · 28 Min"]],"fuss":"Einmal schütteln nach der Hälfte."}
+]}]
