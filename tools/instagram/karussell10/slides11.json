@@ -1,0 +1,86 @@
+[
+ {
+  "nr": 11,
+  "key": "30-Tage-Plan",
+  "name": "Burger, Nachos, Currywurst (mit Plan und Büchern)",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c11",
+    "titel": "Burger, Nachos,\nCurrywurst",
+    "unter": "7 Abendessen unter 500 kcal"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_burger",
+    "nr": 1,
+    "name": "Burger mit Käsefüllung",
+    "kcal": "410 kcal",
+    "fakt": "40 g Eiweiß · Tag 13",
+    "text": "Für 2: 250 g mageres Hack, 2 Scheiben Cheddar light, 2 Brötchen, Tomate, Skyr-Senf-Soße"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_nachos",
+    "nr": 2,
+    "name": "Loaded Nachos",
+    "kcal": "480 kcal",
+    "fakt": "41 g Eiweiß · Tag 16",
+    "text": "Für 2: 3 Vollkorn-Tortillas, 200 g mageres Hack, Kidneybohnen, Mais, 50 g Käse light, Skyr"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_currywurst",
+    "nr": 3,
+    "name": "Currywurst mit Pommes",
+    "kcal": "465 kcal",
+    "fakt": "21 g Eiweiß · Tag 5",
+    "text": "Für 2: 2 Geflügel-Bratwürste, 500 g Kartoffeln, 200 g passierte Tomaten, Curry, Honig"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_pizzanudel",
+    "nr": 4,
+    "name": "Pizza-Nudelauflauf",
+    "kcal": "410 kcal",
+    "fakt": "32 g Eiweiß · Tag 17",
+    "text": "Für 2: 125 g Vollkorn-Nudeln, 100 g Putenschinken, Champignons, Paprika, 50 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_gyros",
+    "nr": 5,
+    "name": "Überbackenes Gyros",
+    "kcal": "495 kcal",
+    "fakt": "54 g Eiweiß · Tag 3",
+    "text": "Für 2: 300 g Hähnchenbrust, Zwiebel, 50 g Käse light, 70 g Reis, Tzatziki aus Skyr"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_mac",
+    "nr": 6,
+    "name": "Mac and Cheese",
+    "kcal": "425 kcal",
+    "fakt": "39 g Eiweiß · Tag 22",
+    "text": "Für 2: 125 g Makkaroni, 150 g Hähnchenbrust, 50 g Käse light, 100 g Skyr, Milch"
+   },
+   {
+    "art": "rezept",
+    "foto": "p_crispy",
+    "nr": 7,
+    "name": "Crispy Chicken Burger",
+    "kcal": "405 kcal",
+    "fakt": "42 g Eiweiß · Tag 27",
+    "text": "Für 2: 250 g Hähnchenbrust, 30 g Haferflocken, 1 Ei, 2 Vollkornbrötchen, Skyr-Senf-Soße"
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Buch-9.jpg"
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Buch-10.jpg"
+   }
+  ]
+ }
+]

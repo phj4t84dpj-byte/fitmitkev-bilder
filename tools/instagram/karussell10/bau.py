@@ -107,7 +107,8 @@ def liste(s):
     return im
 def cover(s):
     im=foto(s["foto"],fx=s.get("fx",.5),fy=s.get("fy",.5),z=s.get("z",1)); return titel(im,s)
-A=dict(cover=cover,rezept=rezept,schritt=schritt,tabelle=tabelle,liste=liste)
+def bild(s): return Image.open(io.BytesIO(hol(s["datei"]))).convert("RGB")
+A=dict(bild=bild,cover=cover,rezept=rezept,schritt=schritt,tabelle=tabelle,liste=liste)
 P=json.loads(hol(os.environ["PLAN"])); nur=os.environ.get("NUR"); nur=nur.split(",") if nur else None
 ops=[]; UE=[]
 from huggingface_hub import CommitOperationAdd as Op
