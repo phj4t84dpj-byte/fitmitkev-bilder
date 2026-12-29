@@ -1,0 +1,111 @@
+[
+ {
+  "name": "BrokkoliBrot",
+  "titel": "Brokkoli-Brot und Muffins aus einem Teig · 115 kcal pro Scheibe",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh2/BrokkoliBrot.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/BrokkoliBrot.mp4"
+  ],
+  "text": "Brokkoli übrig? Mach Brot draus. Mit Eiern, Frischkäse und Haferflocken mixen, ab in die Form, Käse darauf und backen. Eine Scheibe hat nur 115 Kalorien.",
+  "ziel": "trbrot/fertig2",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.15
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.5,
+       11.68
+      ],
+      "bis": 5,
+      "halt": "ende"
+     },
+     {
+      "q": [
+       2.3,
+       3.75
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       4.12,
+       4.95
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.0,
+       7.4
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.5,
+       9.4
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.6,
+       2.15
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.0,
+       11.68
+      ],
+      "bis": 22,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       15.3,
+       17.6
+      ],
+      "bis": 24,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Brokkoli übrig?|Mach Brot draus!"
+   }
+  }
+ }
+]
