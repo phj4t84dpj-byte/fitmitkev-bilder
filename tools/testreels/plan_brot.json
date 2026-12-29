@@ -7,7 +7,7 @@
    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/BrokkoliBrot.mp4"
   ],
   "text": "Brokkoli übrig? Mach Brot draus. Mit Eiern, Frischkäse und Haferflocken mixen, ab in die Form, Käse darauf und backen. Eine Scheibe hat nur 115 Kalorien.",
-  "ziel": "trbrot",
+  "ziel": "trbrot/fertig",
   "fassungen": {
    "D": {
     "teile": [
@@ -30,7 +30,7 @@
      {
       "q": [
        2.3,
-       3.9
+       3.75
       ],
       "bis": 8,
       "halt": "anfang"
@@ -116,7 +116,7 @@
    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/KartoffelBrot.mp4"
   ],
   "text": "Kartoffeln übrig? Mach Brot draus. Zerdrücken, mit Eiern, Quark und Haferflocken verrühren, Kerne darauf und goldbraun backen. Eine Scheibe hat nur 135 Kalorien.",
-  "ziel": "trbrot",
+  "ziel": "trbrot/fertig",
   "fassungen": {
    "D": {
     "teile": [
@@ -209,7 +209,7 @@
    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/BohnenBrot.mp4"
   ],
   "text": "Bohnen im Schrank? Mach Brot draus. Mit Eiern und Quark mixen, Haferflocken dazu, Kerne darauf und goldbraun backen. Eine Scheibe hat nur 135 Kalorien.",
-  "ziel": "trbrot",
+  "ziel": "trbrot/fertig",
   "fassungen": {
    "D": {
     "teile": [
@@ -232,7 +232,7 @@
      {
       "q": [
        2.6,
-       3.95
+       3.8
       ],
       "bis": 10,
       "halt": "anfang"
@@ -310,7 +310,7 @@
    "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/MandarinenHafer.mp4"
   ],
   "text": "Mandarinen übrig? Ab in den Teig. Mit Eiern und Quark mixen, Haferflocken dazu, backen, weiße Creme und Mandarinen darauf. Eine Scheibe hat nur 105 Kalorien.",
-  "ziel": "trbrot",
+  "ziel": "trbrot/fertig",
   "fassungen": {
    "D": {
     "teile": [
@@ -333,7 +333,7 @@
      {
       "q": [
        2.75,
-       4.4
+       4.3
       ],
       "bis": 10,
       "halt": "anfang"
