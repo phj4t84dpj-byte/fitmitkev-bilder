@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D = os.path.dirname(os.path.abspath(__file__)); F = '/home/claude/fitmitkev-bilder/tools/fonts'
 W, H, FPS, S = 720, 1280, 24, 2
 BLAU, ROT, CREME, GOLD, GELB = (22,59,125), (193,32,43), (252,246,234), (200,163,75), (243,201,105)
-SEITEN = [1,24,25,32,67,73,95,145,161,187,193,211,228,248]     # Titelseite, Wochenplan, Einkaufsliste, dann die leckersten Rezeptseiten
+SEITEN = [1,24,32,67,73,95,145,161,193,211,228,248]     # Titelseite, Wochenplan, Einkaufsliste, dann die leckersten Rezeptseiten
 # Gerät: Bildschirm 356×726 bei 24 px Rand oben 176 … unten ~ 930
 PX, PY, PB, PH, R = 176, 172, 368, 744, 46       # Lage und Maße des Geräts, Eckenradius
 RAND = 10
@@ -48,6 +48,7 @@ def streifen(ziel):
     for x in L: st.paste(x, (0, y)); ys.append(y); y += x.height + ab
     # unter die letzte Seite noch die nächste, damit der Bildschirm voll ist
     n = Image.open(f'{D}/seiten/p{ziel + 1}.png').convert('RGB'); n = n.resize((b, round(n.height * b / n.width)), Image.LANCZOS); st.paste(n, (0, y)); return np.asarray(st, np.float32), ys
+DUNKEL = Image.fromarray(np.repeat(np.clip((925 - np.arange(H)) / 70, 0, 1)[:, None] * 105, W, 1).astype(np.uint8))      # nur hinter dem Handy abdunkeln, die Untertitel bleiben weiß
 def weich(x): return x * x * x * (x * (6 * x - 15) + 10)
 def bauen(key, ziel, tag, dauer, probe=False):
     st, ys = streifen(ziel); N = round(dauer * FPS); sh = PH - 2 * RAND; sb = PB - 2 * RAND; ge = geraet(); bm = rund(sb, sh, R - RAND + 2)
@@ -64,7 +65,7 @@ def bauen(key, ziel, tag, dauer, probe=False):
         p = None if probe else subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{2*W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '12', '-preset', 'slow', '-pix_fmt', 'yuv420p', ziel_datei], stdin=subprocess.PIPE)
         P = []
         for n in range(N):
-            t = n / FPS; y0 = pos(t); y1 = pos(t + 0.30 / FPS); k = max(1, min(24, int(abs(y1 - y0) / 2)))       # Bewegungsunschärfe wie bei einer Kamera
+            t = n / FPS; y0 = pos(t); y1 = pos(t + 0.16 / FPS); k = max(1, min(24, int(abs(y1 - y0) / 2)))       # Bewegungsunschärfe wie bei einer Kamera
             schirm = np.zeros((sh, sb, 3), np.float32)
             for i in range(k): o = int(round(y0 + (y1 - y0) * i / k)); schirm += st[o:o+sh]
             schirm = Image.fromarray((schirm / k).astype(np.uint8)); f = Image.new('RGBA', (W, H), (0,0,0,0))
@@ -72,7 +73,7 @@ def bauen(key, ziel, tag, dauer, probe=False):
             if t < REIN: q = 1 - (1 - t / REIN) ** 3
             elif t > dauer - RAUS: q = 1 - ((t - (dauer - RAUS)) / RAUS) ** 2
             else: q = 1.0
-            q = max(0.0, q); ab = round((1 - q) * 1150); f.alpha_composite(Image.new('RGBA', (W, H), (10, 14, 24, round(105 * q))))
+            q = max(0.0, q); ab = round((1 - q) * 1150); ab_k = Image.new('RGBA', (W, H), (10, 14, 24, 0)); ab_k.putalpha(DUNKEL.point(lambda v: round(v * q))); f.alpha_composite(ab_k)
             g = ge.copy(); g.paste(schirm, (40 + RAND, 40 + RAND), bm); dd = ImageDraw.Draw(g); mx = 40 + PB // 2; dd.ellipse([mx - 8, 40 + RAND + 9, mx + 8, 40 + RAND + 25], fill=(12,12,14,255))
             if PY - 40 + ab < H: f.alpha_composite(g.crop((0, 0, g.width, min(g.height, H - (PY - 40 + ab)))), (PX - 40, PY - 40 + ab))
             kk = ko.copy(); kk.putalpha(kk.getchannel('A').point(lambda v: round(v * min(1.0, q * 1.0)))); f.alpha_composite(kk)
