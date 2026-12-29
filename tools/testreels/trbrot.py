@@ -9,17 +9,17 @@ for k,v in {'passiert':(30,1.5,5,0.3),'baguette':(260,8.5,54,1.5),'lachsschinken
 NUT.setdefault('bohnen_weiss',(95,6.5,12.5,0.6)); NUT.setdefault('sonnenblumenkerne',(600,22,12,51)); NUT.setdefault('sesam',(600,20,10,52))
 R={}
 R['BrokkoliBrot']=dict(key='BrokkoliBrot',titel='Brokkoli-Brot und Muffins aus einem Teig',portion='pro Scheibe',anzahl=16,vs=190,menge='8 Scheiben und 6 Muffins',
-  zutaten=[Z('500 g','Brokkoli','','brokkoli',500),Z('200 g','zarte Haferflocken','','haferflocken',200),Z('4 Stück','Eier','','ei',st=4),Z('250 g','körniger Frischkäse','','huettenkaese',250),Z('60 g','geriebener Käse light','','reibekaese',60),Z('30 g','Kürbiskerne','','kuerbiskerne',30)],
+  zutaten=[Z('500 g','Brokkoli','','brokkoli',500),Z('200 g','zarte Haferflocken','','haferflocken',200),Z('4 Stück','Eier','','ei',st=4),Z('250 g','körniger Frischkäse','','huettenkaese',250),Z('60 g','geriebener Käse light (für obendrauf)','','reibekaese',60),Z('30 g','Kürbiskerne','','kuerbiskerne',30)],
   ex=['1 Päckchen Backpulver','1½ TL Salz, 1 Prise Muskat'],exnut=[],
   intro='Aus einem Brokkoli werden ein kleines Brot und sechs Muffins, ganz ohne Weizenmehl. Alles kommt in den Mixer, der Teig reicht für beide Formen. Das Brot schmeckt mild und bleibt saftig, die Muffins sind perfekt zum Mitnehmen: {k} kcal und {p} g Eiweiß pro Scheibe statt 190 für eine dicke Scheibe Körnerbrot mit Butter! Ein Muffin hat rund {m} kcal.',
   schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Eine kleine Kastenform (20 cm) mit Backpapier und 6 Muffinmulden mit Förmchen auslegen.',
             'Den Brokkoli in Röschen teilen, 5 Minuten dämpfen, abkühlen lassen und in einem Tuch gut ausdrücken. Das ist wichtig, sonst wird das Brot nass.',
-            'Brokkoli, Eier, körnigen Frischkäse, Haferflocken, Käse, Backpulver und Gewürze sehr fein mixen und 10 Minuten quellen lassen.',
-            'Die Hälfte in die Kastenform, den Rest in die Mulden füllen. Kürbiskerne daraufstreuen.',
+            'Brokkoli, Eier, körnigen Frischkäse, Haferflocken, Backpulver und Gewürze sehr fein mixen und 10 Minuten quellen lassen.',
+            'Die Hälfte in die Kastenform, den Rest in die Mulden füllen. Käse und Kürbiskerne daraufstreuen.',
             'Muffins 25 Minuten, Brot 45–50 Minuten backen. Vor dem Schneiden ganz auskühlen lassen.'],
-  schluss='',hook='Aus Brokkoli wird Brot? Ja, und Muffins gleich dazu 🥦',frage='Was nimmst du: das Brot oder die Muffins?',tags='#brokkolibrot #brotbacken #muffins #eiweißbrot #fitmitkev',
-  oben=['Aus Brokkoli','wird Brot?'],anfang='F',
-  sprecher='Aus Brokkoli wird Brot. Mit Haferflocken, Eiern und körnigem Frischkäse fein mixen, eine Hälfte wird Brot, die andere Muffins. Eine Scheibe hat nur {k} Kalorien.')
+  schluss='',hook='Brokkoli übrig? Mach Brot draus, und Muffins gleich dazu 🥦',frage='Was nimmst du: das Brot oder die Muffins?',tags='#brokkolibrot #brotbacken #muffins #eiweißbrot #fitmitkev',
+  oben=['Brokkoli übrig?','Mach Brot draus!'],anfang='F',
+  sprecher='Brokkoli übrig? Mach Brot draus. Mit Eiern, Frischkäse und Haferflocken mixen, ab in die Form, Käse darauf und backen. Eine Scheibe hat nur {k} Kalorien.')
 R['KartoffelBrot']=dict(key='KartoffelBrot',titel='Kartoffelbrot ohne Weizenmehl',portion='pro Scheibe',anzahl=12,vs=210,menge='12 Scheiben, Kastenform 25 cm',
   zutaten=[Z('500 g','Kartoffeln (mehligkochend)','','kartoffeln',500),Z('200 g','zarte Haferflocken','','haferflocken',200),Z('3 Stück','Eier','','ei',st=3),Z('150 g','Magerquark','','quark',150),Z('25 g','Sonnenblumenkerne','','sonnenblumenkerne',25)],
   ex=['1 Päckchen Backpulver','1½ TL Salz, 1 TL Brotgewürz','zum Belegen: Frischkäse und Schnittlauch'],exnut=[],
@@ -29,9 +29,9 @@ R['KartoffelBrot']=dict(key='KartoffelBrot',titel='Kartoffelbrot ohne Weizenmehl
             'Kartoffeln, Eier, Quark, Haferflocken, Backpulver, Salz und Brotgewürz verrühren und 10 Minuten quellen lassen.',
             'In die Form füllen, glatt streichen und mit den Sonnenblumenkernen bestreuen.',
             '55–60 Minuten backen. Wird es oben zu dunkel, mit Backpapier abdecken. Ganz auskühlen lassen, dann in 12 Scheiben schneiden.'],
-  schluss='Getoastet wird es außen richtig knusprig.',hook='Aus Kartoffeln wird Brot 🥔 ohne Hefe und ohne Kneten:',frage='Kartoffelbrot: mit Frischkäse oder mit Marmelade?',tags='#kartoffelbrot #brotbacken #ohnehefe #kartoffeln #fitmitkev',
-  oben=['Aus Kartoffeln','wird Brot?'],anfang='F',
-  sprecher='Aus Kartoffeln wird Brot. Zerdrücken, mit Eiern, Quark und Haferflocken verrühren, in die Form füllen, Kerne darauf und goldbraun backen. Eine Scheibe hat nur {k} Kalorien.')
+  schluss='Getoastet wird es außen richtig knusprig.',hook='Kartoffeln übrig? Mach Brot draus 🥔 ohne Hefe und ohne Kneten:',frage='Kartoffelbrot: mit Frischkäse oder mit Marmelade?',tags='#kartoffelbrot #brotbacken #ohnehefe #kartoffeln #fitmitkev',
+  oben=['Kartoffeln übrig?','Mach Brot draus!'],anfang='F',
+  sprecher='Kartoffeln übrig? Mach Brot draus. Zerdrücken, mit Eiern, Quark und Haferflocken verrühren, Kerne darauf und goldbraun backen. Eine Scheibe hat nur {k} Kalorien.')
 R['BohnenBrot']=dict(key='BohnenBrot',titel='Brot aus weißen Bohnen',portion='pro Scheibe',anzahl=12,vs=190,menge='12 Scheiben, Kastenform 25 cm',
   zutaten=[Z('500 g','weiße Bohnen (Dose, abgetropft)','','bohnen_weiss',500),Z('4 Stück','Eier','','ei',st=4),Z('150 g','zarte Haferflocken','','haferflocken',150),Z('100 g','Magerquark','','quark',100),Z('20 g','Kürbiskerne','','kuerbiskerne',20),Z('10 g','Sesam','','sesam',10)],
   ex=['1 Päckchen Backpulver','1½ TL Salz, 1 TL Brotgewürz','zum Belegen: Frischkäse und Gurke'],exnut=[],
@@ -41,9 +41,9 @@ R['BohnenBrot']=dict(key='BohnenBrot',titel='Brot aus weißen Bohnen',portion='p
             'Bohnen, Eier und Quark ganz glatt mixen. Haferflocken, Backpulver, Salz und Brotgewürz dazugeben, noch einmal kurz mixen und 10 Minuten quellen lassen.',
             'In die Form füllen und mit Sesam und Kürbiskernen bestreuen.',
             '50–55 Minuten goldbraun backen, ganz auskühlen lassen und in 12 Scheiben schneiden.'],
-  schluss='',hook='Aus weißen Bohnen wird Brot 😳 ohne Hefe und ohne Kneten:',frage='Brot aus Bohnen: probierst du es oder eher nicht?',tags='#bohnenbrot #brotbacken #ohnehefe #eiweißbrot #fitmitkev',
-  oben=['Aus weißen Bohnen','wird Brot?'],anfang='F',
-  sprecher='Aus weißen Bohnen wird Brot. Mit Eiern, Quark und Haferflocken glatt mixen, in die Form gießen, Kerne darauf und backen. Eine Scheibe hat nur {k} Kalorien.')
+  schluss='',hook='Bohnen im Schrank? Mach Brot draus 😳 ohne Hefe und ohne Kneten:',frage='Brot aus Bohnen: probierst du es oder eher nicht?',tags='#bohnenbrot #brotbacken #ohnehefe #eiweißbrot #fitmitkev',
+  oben=['Bohnen im Schrank?','Mach Brot draus!'],anfang='F',
+  sprecher='Bohnen im Schrank? Mach Brot draus. Mit Eiern und Quark mixen, Haferflocken dazu, Kerne darauf und goldbraun backen. Eine Scheibe hat nur {k} Kalorien.')
 R['MandarinenHafer']=dict(key='MandarinenHafer',titel='Mandarinen-Haferkuchen und Muffins aus einem Teig',portion='pro Scheibe',anzahl=16,vs=290,menge='8 Scheiben und 6 Muffins',
   zutaten=[Z('300 g','Mandarinen (geschält, für den Teig)','','mandarinen',300),Z('250 g','zarte Haferflocken','','haferflocken',250),Z('3 Stück','Eier','','ei',st=3),Z('150 g','Magerquark','','quark',150),Z('90 g','Erythrit','','erythrit',90),Z('200 g','Skyr (für die Creme)','','skyr',200),Z('100 g','Mandarinen (für obendrauf)','','mandarinen',100)],
   ex=['1 Päckchen Backpulver','1 TL Vanilleextrakt','1 Prise Salz'],exnut=[],
@@ -53,9 +53,9 @@ R['MandarinenHafer']=dict(key='MandarinenHafer',titel='Mandarinen-Haferkuchen un
             'Die Hälfte in die Kastenform, den Rest in die Mulden füllen.',
             'Muffins 22–25 Minuten, Kuchen 40–45 Minuten backen und auskühlen lassen.',
             'Skyr mit dem restlichen Erythrit verrühren, daraufstreichen und mit Mandarinen belegen.'],
-  schluss='',hook='Ein Teig, zwei Kuchen 🍊',frage='Was nimmst du: Kuchen oder Muffin?',tags='#mandarinenkuchen #haferflocken #muffins #backen #fitmitkev',
-  oben=['Ein Teig,','zwei Kuchen!'],anfang='F',
-  sprecher='Ein Teig, zwei Kuchen. Mandarinen mit Haferflocken, Eiern und Quark mixen, eine Hälfte wird Kuchen, die andere Muffins. Eine Scheibe hat nur {k} Kalorien.')
+  schluss='',hook='Mandarinen übrig? Ab in den Teig 🍊',frage='Was nimmst du: Kuchen oder Muffin?',tags='#mandarinenkuchen #haferflocken #muffins #backen #fitmitkev',
+  oben=['Mandarinen übrig?','Ab in den Teig!'],anfang='F',
+  sprecher='Mandarinen übrig? Ab in den Teig. Mit Eiern und Quark mixen, Haferflocken dazu, backen, weiße Creme und Mandarinen darauf. Eine Scheibe hat nur {k} Kalorien.')
 VERBOTEN=('abnehm','ohne zucker','zuckerfrei','kein zucker','zugesetzter zucker','xylit','kommentiere','konditor','im glas','höfliche menschen','weihnacht','advent','plätzchen','silvester')
 def klar(s): return s
 out={}

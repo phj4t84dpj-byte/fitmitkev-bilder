@@ -1,0 +1,422 @@
+[
+ {
+  "name": "BrokkoliBrot",
+  "titel": "Brokkoli-Brot und Muffins aus einem Teig · 115 kcal pro Scheibe",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh2/BrokkoliBrot.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/BrokkoliBrot.mp4"
+  ],
+  "text": "Brokkoli übrig? Mach Brot draus. Mit Eiern, Frischkäse und Haferflocken mixen, ab in die Form, Käse darauf und backen. Eine Scheibe hat nur 115 Kalorien.",
+  "ziel": "trbrot",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.15
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.5,
+       11.68
+      ],
+      "bis": 5,
+      "halt": "ende"
+     },
+     {
+      "q": [
+       2.3,
+       3.9
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       4.0,
+       4.9
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.0,
+       7.4
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.5,
+       9.4
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.6,
+       2.15
+      ],
+      "bis": 19,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.0,
+       11.68
+      ],
+      "bis": 22,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       15.3,
+       17.6
+      ],
+      "bis": 24,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Brokkoli übrig?|Mach Brot draus!"
+   }
+  }
+ },
+ {
+  "name": "KartoffelBrot",
+  "titel": "Kartoffelbrot ohne Weizenmehl · 135 kcal pro Scheibe",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh2/KartoffelBrot.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/KartoffelBrot.mp4"
+  ],
+  "text": "Kartoffeln übrig? Mach Brot draus. Zerdrücken, mit Eiern, Quark und Haferflocken verrühren, Kerne darauf und goldbraun backen. Eine Scheibe hat nur 135 Kalorien.",
+  "ziel": "trbrot",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       11.4,
+       12.62
+      ],
+      "bis": 5,
+      "halt": "ende"
+     },
+     {
+      "q": [
+       2.5,
+       3.9
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.3,
+       7.4
+      ],
+      "bis": 12,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       8.15,
+       9.9
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.6,
+       2.4
+      ],
+      "bis": 17,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       10.1,
+       12.62
+      ],
+      "bis": 21,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.7,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Kartoffeln übrig?|Mach Brot draus!"
+   }
+  }
+ },
+ {
+  "name": "BohnenBrot",
+  "titel": "Brot aus weißen Bohnen · 135 kcal pro Scheibe",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh2/BohnenBrot.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/BohnenBrot.mp4"
+  ],
+  "text": "Bohnen im Schrank? Mach Brot draus. Mit Eiern und Quark mixen, Haferflocken dazu, Kerne darauf und goldbraun backen. Eine Scheibe hat nur 135 Kalorien.",
+  "ziel": "trbrot",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 4,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       11.5,
+       12.45
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.6,
+       3.95
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       4.0,
+       4.9
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.2,
+       7.4
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       8.1,
+       9.9
+      ],
+      "bis": 15,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.6,
+       2.4
+      ],
+      "bis": 18,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       11.5,
+       12.45
+      ],
+      "bis": 20,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Bohnen im Schrank?|Mach Brot draus!"
+   }
+  }
+ },
+ {
+  "name": "MandarinenHafer",
+  "titel": "Mandarinen-Haferkuchen und Muffins aus einem Teig · 105 kcal pro Scheibe",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh2/MandarinenHafer.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trbrot/roh/MandarinenHafer.mp4"
+  ],
+  "text": "Mandarinen übrig? Ab in den Teig. Mit Eiern und Quark mixen, Haferflocken dazu, backen, weiße Creme und Mandarinen darauf. Eine Scheibe hat nur 105 Kalorien.",
+  "ziel": "trbrot",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.4
+      ],
+      "bis": 3,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       13.65,
+       14.95
+      ],
+      "bis": 6,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.75,
+       4.4
+      ],
+      "bis": 10,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       4.5,
+       5.1
+      ],
+      "bis": 11,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       5.2,
+       7.4
+      ],
+      "bis": 13,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       1.3,
+       2.4
+      ],
+      "bis": 14,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       7.6,
+       9.9
+      ],
+      "bis": 17,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       10.2,
+       11.85
+      ],
+      "bis": 19,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       8.4,
+       9.95
+      ],
+      "bis": 22,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       16.0,
+       18.6
+      ],
+      "bis": 24,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       13.3,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Mandarinen übrig?|Ab in den Teig!"
+   }
+  }
+ }
+]
