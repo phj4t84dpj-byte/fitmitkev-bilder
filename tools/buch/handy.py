@@ -1,0 +1,86 @@
+# -*- coding: utf-8 -*-
+# Smartphone-CTA für alle Plan-Reels (Kev Di 29.12.2026, 16:49: „Blende lieber generell ein Smartphone ein was ganz schnell durch das Ebook scrollt“)
+#   Handy fährt von unten herein, das E-Book rauscht durch (Titelseite, Wochenplan, Einkaufsliste, Rezeptseiten) und bleibt auf der Seite des Gerichts stehen; am Schluss fährt es wieder heraus (Schleife zum Anfang).
+#   Ergebnis: <key>-<FB|IG>.mp4 mit Bild links und Deckkraft (Graustufen) rechts, 1440×1280, 24 Bilder/s → tools/video/handy_ende.py legt es über das Reel.
+#   python3 handy.py <key> <Seite> <Tag> <Dauer in s> [probe]
+import sys, os, subprocess, math
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+D = os.path.dirname(os.path.abspath(__file__)); F = '/home/claude/fitmitkev-bilder/tools/fonts'
+W, H, FPS, S = 720, 1280, 24, 2
+BLAU, ROT, CREME, GOLD, GELB = (22,59,125), (193,32,43), (252,246,234), (200,163,75), (243,201,105)
+SEITEN = [1,24,25,32,67,73,95,145,161,187,193,211,228,248]     # Titelseite, Wochenplan, Einkaufsliste, dann die leckersten Rezeptseiten
+# Gerät: Bildschirm 356×726 bei 24 px Rand oben 176 … unten ~ 930
+PX, PY, PB, PH, R = 176, 172, 368, 744, 46       # Lage und Maße des Geräts, Eckenradius
+RAND = 10
+def schrift(n, g): return ImageFont.truetype(f'{F}/{n}', g * S)
+def rund(b, h, r):
+    m = Image.new('L', (b * 2, h * 2), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, b * 2 - 1, h * 2 - 1], r * 2, fill=255); return m.resize((b, h), Image.LANCZOS)
+def text_mitte(d, x, y, t, f, fill, **k): d.text((x, y), t, font=f, fill=fill, anchor='mm', **k)
+def kopf(netz, tag):
+    """Feste Teile: Titel oben, Foto, Hinweis-Pille (liegen über dem Gerät)."""
+    im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); s = S
+    # Titelband
+    sch = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).rounded_rectangle([40*s, 66*s, 680*s, 160*s], 24*s, fill=(0,0,0,120)); im.alpha_composite(sch.filter(ImageFilter.GaussianBlur(9*s)))
+    d.rounded_rectangle([40*s, 58*s, 680*s, 154*s], 24*s, fill=BLAU + (255,), outline=GOLD + (255,), width=4*s)
+    text_mitte(d, 320*s, 82*s, f'Tag {tag} aus meinem 30-Tage-Plan:', schrift('KaushanScript-Regular.ttf', 28), GELB + (255,))
+    text_mitte(d, 312*s, 124*s, 'SATT DURCH DEN JANUAR', schrift('Anton-Regular.ttf', 41), (255,255,255,255))
+    # Kevs Foto
+    g = 124*s; k = Image.open('/home/claude/ws/ebook_start/kev/kev_quadrat.png').convert('RGB').resize((g, g), Image.LANCZOS); x, y = 566*s, 44*s
+    d.ellipse([x-8*s, y-8*s, x+g+8*s, y+g+8*s], fill=(255,255,255,255)); d.ellipse([x-5*s, y-5*s, x+g+5*s, y+g+5*s], fill=GOLD + (255,)); im.paste(k, (x, y), rund(g, g, g // 2))
+    # Pille
+    t = 'Rezept + Plan im 1. Kommentar' if netz == 'FB' else 'Plan im Profil: Link antippen'
+    y0, y1 = 838, 902; sch = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).rounded_rectangle([58*s, (y0+8)*s, 662*s, (y1+8)*s], 32*s, fill=(0,0,0,150)); im.alpha_composite(sch.filter(ImageFilter.GaussianBlur(8*s)))
+    d.rounded_rectangle([58*s, y0*s, 662*s, y1*s], 32*s, fill=ROT + (255,), outline=(255,255,255,255), width=3*s); my = (y0+y1)//2
+    if netz == 'FB':
+        text_mitte(d, 340*s, my*s, t, schrift('Poppins-Bold.ttf', 28), (255,255,255,255)); a = 608
+        d.line([a*s, (my-15)*s, a*s, (my+13)*s], fill=(255,255,255,255), width=5*s); d.line([(a-11)*s, (my+3)*s, a*s, (my+15)*s, (a+11)*s, (my+3)*s], fill=(255,255,255,255), width=5*s, joint='curve')
+    else: text_mitte(d, 360*s, my*s, t, schrift('Poppins-Bold.ttf', 28), (255,255,255,255))
+    return im.resize((W, H), Image.LANCZOS)
+def geraet():
+    im = Image.new('RGBA', (PB + 80, PH + 80), (0,0,0,0)); m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle([40, 52, 40+PB, 52+PH], R, fill=170); im.putalpha(m.filter(ImageFilter.GaussianBlur(14)))
+    k = Image.new('RGB', (PB, PH), (24,25,28)); im.paste(k, (40, 40), rund(PB, PH, R)); k2 = Image.new('RGB', (PB-4, PH-4), (92,95,102)); im.paste(k2, (42, 42), rund(PB-4, PH-4, R-2)); k3 = Image.new('RGB', (PB-8, PH-8), (12,12,14)); im.paste(k3, (44, 44), rund(PB-8, PH-8, R-4)); return im
+def streifen(ziel):
+    b = PB - 2 * RAND; folge = [p for p in SEITEN if p != ziel]; i = folge.index(1); folge = folge + [ziel]
+    L = []
+    for p in folge: x = Image.open(f'{D}/seiten/p{p}.png').convert('RGB'); L.append(x.resize((b, round(x.height * b / x.width)), Image.LANCZOS))
+    ab = 10; h = sum(x.height + ab for x in L) + 400; st = Image.new('RGB', (b, h), (214, 219, 228)); y = 0; ys = []
+    for x in L: st.paste(x, (0, y)); ys.append(y); y += x.height + ab
+    # unter die letzte Seite noch die nächste, damit der Bildschirm voll ist
+    n = Image.open(f'{D}/seiten/p{ziel + 1}.png').convert('RGB'); n = n.resize((b, round(n.height * b / n.width)), Image.LANCZOS); st.paste(n, (0, y)); return np.asarray(st, np.float32), ys
+def weich(x): return x * x * x * (x * (6 * x - 15) + 10)
+def bauen(key, ziel, tag, dauer, probe=False):
+    st, ys = streifen(ziel); N = round(dauer * FPS); sh = PH - 2 * RAND; sb = PB - 2 * RAND; ge = geraet(); bm = rund(sb, sh, R - RAND + 2)
+    REIN, RAUS = 0.38, 0.32; a, e = 0.45, min(3.35, dauer - 2.0)     # Beginn und Ende des Schnelllaufs
+    zielpos = ys[-1]; M = len(ys) - 1; WISCH = 4; halte = [0] + [ys[round(M * i / WISCH)] - (40 if i < WISCH else 0) for i in range(1, WISCH + 1)]
+    def pos(t):
+        if t <= a: return 0.0
+        if t >= e: return float(zielpos)
+        # vier Wischer wie mit dem Daumen: schnell los, am Ende kurz ausrollen (so erkennt man die Gerichte)
+        q = (t - a) / (e - a) * WISCH; i = min(WISCH - 1, int(q)); c = 1 - (1 - (q - i)) ** 2.6
+        return halte[i] + (halte[i + 1] - halte[i]) * c
+    for netz in ('FB', 'IG'):
+        ko = kopf(netz, tag); ziel_datei = f'{D}/aus/{key}-{netz}.mp4'; os.makedirs(D + '/aus', exist_ok=True)
+        p = None if probe else subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{2*W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '12', '-preset', 'slow', '-pix_fmt', 'yuv420p', ziel_datei], stdin=subprocess.PIPE)
+        P = []
+        for n in range(N):
+            t = n / FPS; y0 = pos(t); y1 = pos(t + 0.30 / FPS); k = max(1, min(24, int(abs(y1 - y0) / 2)))       # Bewegungsunschärfe wie bei einer Kamera
+            schirm = np.zeros((sh, sb, 3), np.float32)
+            for i in range(k): o = int(round(y0 + (y1 - y0) * i / k)); schirm += st[o:o+sh]
+            schirm = Image.fromarray((schirm / k).astype(np.uint8)); f = Image.new('RGBA', (W, H), (0,0,0,0))
+            # Einfahrt / Ausfahrt
+            if t < REIN: q = 1 - (1 - t / REIN) ** 3
+            elif t > dauer - RAUS: q = 1 - ((t - (dauer - RAUS)) / RAUS) ** 2
+            else: q = 1.0
+            q = max(0.0, q); ab = round((1 - q) * 1150); f.alpha_composite(Image.new('RGBA', (W, H), (10, 14, 24, round(105 * q))))
+            g = ge.copy(); g.paste(schirm, (40 + RAND, 40 + RAND), bm); dd = ImageDraw.Draw(g); mx = 40 + PB // 2; dd.ellipse([mx - 8, 40 + RAND + 9, mx + 8, 40 + RAND + 25], fill=(12,12,14,255))
+            if PY - 40 + ab < H: f.alpha_composite(g.crop((0, 0, g.width, min(g.height, H - (PY - 40 + ab)))), (PX - 40, PY - 40 + ab))
+            kk = ko.copy(); kk.putalpha(kk.getchannel('A').point(lambda v: round(v * min(1.0, q * 1.0)))); f.alpha_composite(kk)
+            arr = np.asarray(f); al = arr[..., 3:4].astype(np.uint8); links = arr[..., :3]; aus = np.concatenate([links, np.repeat(al, 3, 2)], 1)
+            if probe:
+                if any(abs(t - z) < 0.5 / FPS for z in (0.2, 0.5, 0.75, 0.95, 1.25, 1.7, 2.1, 2.7, 3.6, dauer - 0.15)): bg = Image.open(probe).convert('RGBA').resize((W, H)); bg.alpha_composite(f); P.append(bg.convert('RGB').resize((360, 640)))
+            else: p.stdin.write(aus.tobytes())
+        if probe:
+            s = Image.new('RGB', (366 * len(P), 640), 'white'); [s.paste(x, (i * 366, 0)) for i, x in enumerate(P)]; s.save(f'{D}/_probe_{key}_{netz}.jpg', quality=90)
+        else: p.stdin.close(); assert p.wait() == 0; print(ziel_datei, os.path.getsize(ziel_datei) // 1024, 'KB', N, 'Bilder')
+if __name__ == '__main__': bauen(sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), float(sys.argv[4]), sys.argv[5] if len(sys.argv) > 5 else False)
