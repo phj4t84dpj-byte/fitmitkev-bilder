@@ -54,7 +54,7 @@ def rezept(s):
     d.text((x+22,y+30),s["fakt"],font=f(40),fill="white",anchor="lm"); y+=60+22
     for t in z: d.text((64,y),t,font=f(37,False),fill=(238,238,238)); y+=50
     if s.get("nr"): 
-        d.rounded_rectangle((60,60,60+92,60+92),14,fill="white"); d.text((106,107),str(s["nr"]),font=f(56),fill=INK,anchor="mm")
+        d.rounded_rectangle((60,60,60+92,60+92),14,fill="white"); d.text((106,107),str(s["nr"]),font=f(56 if len(str(s["nr"]))<2 else 46),fill=INK,anchor="mm")
     return im
 def schritt(s):
     im=foto(s["foto"],fx=s.get("fx",.5),fy=s.get("fy",.5),z=s.get("z",1)); d0=ImageDraw.Draw(im); fo=f(s.get("gr",50))

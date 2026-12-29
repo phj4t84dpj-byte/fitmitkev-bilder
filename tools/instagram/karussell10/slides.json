@@ -1,0 +1,1054 @@
+[
+ {
+  "nr": 1,
+  "key": "Airfryer-Sattmacher",
+  "name": "7 Sattmacher aus dem Airfryer",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c1",
+    "titel": "7 Sattmacher\naus dem Airfryer",
+    "unter": "alle bis 450 kcal"
+   },
+   {
+    "art": "rezept",
+    "foto": "spalten",
+    "nr": 1,
+    "name": "Kartoffelspalten mit Hack und Käse",
+    "kcal": "450 kcal",
+    "fakt": "41 g Eiweiß · 23 Min",
+    "text": "Für 2: 450 g Kartoffeln, 250 g mageres Hack, 60 g Käse light, Zwiebel, Tomate"
+   },
+   {
+    "art": "rezept",
+    "foto": "ofenkartoffel",
+    "nr": 2,
+    "name": "Ofenkartoffel mit Quark und Schinken",
+    "kcal": "365 kcal",
+    "fakt": "27 g Eiweiß · 15 Min",
+    "text": "Für 2: 2 große gekochte Kartoffeln, 250 g Magerquark, 60 g Schinkenwürfel, Kräuter"
+   },
+   {
+    "art": "rezept",
+    "foto": "nudelauflauf",
+    "nr": 3,
+    "name": "Nudelauflauf mit Schinken und Erbsen",
+    "kcal": "440 kcal",
+    "fakt": "32 g Eiweiß · 15 Min",
+    "text": "Für 3: 170 g Nudeln, 150 g Kochschinken, 150 g Erbsen, 120 g Frischkäse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "halbhaehnchen",
+    "nr": 4,
+    "name": "Halbes Hähnchen mit Gemüse",
+    "kcal": "325 kcal",
+    "fakt": "46 g Eiweiß · 40 Min",
+    "text": "Für 2: 1 halbes Hähnchen, 300 g Möhren, Paprika, rote Zwiebel, Kirschtomaten"
+   },
+   {
+    "art": "rezept",
+    "foto": "gratin",
+    "nr": 5,
+    "name": "Kartoffelgratin mit Schinken",
+    "kcal": "355 kcal",
+    "fakt": "25 g Eiweiß · 28 Min",
+    "text": "Für 3: 600 g Kartoffeln, 100 g Kochschinken, 150 g Frischkäse light, 200 ml Milch"
+   },
+   {
+    "art": "rezept",
+    "foto": "senfhaehnchen",
+    "nr": 6,
+    "name": "Senf-Hähnchen mit Kartoffeln",
+    "kcal": "405 kcal",
+    "fakt": "46 g Eiweiß · 22 Min",
+    "text": "Für 2: 2 Hähnchenfilets, 400 g gekochte Kartoffeln, 2 EL Senf, 80 g Frischkäse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "burger",
+    "nr": 7,
+    "name": "Knuspriger Hähnchen-Burger",
+    "kcal": "435 kcal",
+    "fakt": "41 g Eiweiß · 12 Min",
+    "text": "Für 2: 250 g Hähnchenbrust, 40 g Cornflakes, 1 Ei, 2 Brötchen, Joghurt, Salat"
+   },
+   {
+    "art": "tabelle",
+    "titel": "Alle Zeiten auf\neinen Blick",
+    "zeilen": [
+     [
+      "Kartoffelspalten",
+      "190 °C · 23 Min"
+     ],
+     [
+      "Ofenkartoffel",
+      "200 °C · 15 Min"
+     ],
+     [
+      "Nudelauflauf",
+      "170 °C · 15 Min"
+     ],
+     [
+      "Halbes Hähnchen",
+      "180 °C · 40 Min"
+     ],
+     [
+      "Kartoffelgratin",
+      "170 °C · 28 Min"
+     ],
+     [
+      "Senf-Hähnchen",
+      "180 °C · 22 Min"
+     ],
+     [
+      "Hähnchen-Burger",
+      "190 °C · 12 Min"
+     ]
+    ],
+    "foto": null,
+    "fuss": "Airfryer vorheizen. Jedes Gerät ist etwas anders, schau beim ersten Mal ein paar Minuten früher nach.",
+    "sub": null,
+    "zh": 118
+   }
+  ]
+ },
+ {
+  "nr": 2,
+  "key": "Warme-Brotzeit",
+  "name": "6 warme Brotzeiten",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c2",
+    "titel": "6 warme Brotzeiten\nfür den Abend",
+    "unter": "alle unter 460 kcal"
+   },
+   {
+    "art": "rezept",
+    "foto": "burgerbrot",
+    "nr": 1,
+    "name": "Cheeseburger-Brot",
+    "kcal": "405 kcal",
+    "fakt": "33 g Eiweiß · 2 Hälften",
+    "text": "Für 4: 4 Baguettebrötchen, 400 g mageres Hack, 100 g Käse light, Gewürzgurken"
+   },
+   {
+    "art": "rezept",
+    "foto": "toasties",
+    "nr": 2,
+    "name": "Pizza-Toasties",
+    "kcal": "455 kcal",
+    "fakt": "31 g Eiweiß · 2 Stück",
+    "text": "Für 2: 8 Scheiben Vollkorntoast, passierte Tomaten, 80 g Schinken, 80 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "croque",
+    "nr": 3,
+    "name": "Croque Madame",
+    "kcal": "425 kcal",
+    "fakt": "37 g Eiweiß · mit Ei",
+    "text": "Für 2: 4 Scheiben Vollkorntoast, 100 g Putenschinken, 4 Scheiben Käse light, 2 Eier"
+   },
+   {
+    "art": "rezept",
+    "foto": "hackbroetchen",
+    "nr": 4,
+    "name": "Überbackene Hack-Brötchen",
+    "kcal": "180 kcal",
+    "fakt": "18 g Eiweiß · 1 Hälfte",
+    "text": "8 Hälften: 4 Brötchen von gestern, 400 g mageres Hack, Paprika, 120 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "pizzabaguette",
+    "nr": 5,
+    "name": "Pizza-Baguette",
+    "kcal": "295 kcal",
+    "fakt": "21 g Eiweiß · 1 Stück",
+    "text": "4 Stück: 1 Baguette von gestern, Tomaten, 100 g Schinken, Champignons, 120 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "armeritter",
+    "nr": 6,
+    "name": "Arme Ritter mit Schinken und Käse",
+    "kcal": "325 kcal",
+    "fakt": "23 g Eiweiß · 1 Toast",
+    "text": "4 Stück: 8 Scheiben Toast, 4 Scheiben Schinken, 4 Scheiben Käse light, 3 Eier"
+   },
+   {
+    "art": "tabelle",
+    "titel": "So werden sie warm",
+    "zeilen": [
+     [
+      "Cheeseburger-Brot",
+      "Ofen 200 °C · 8 Min"
+     ],
+     [
+      "Pizza-Toasties",
+      "Airfryer 180 °C · 8 Min"
+     ],
+     [
+      "Croque Madame",
+      "Airfryer 200 °C · 8 Min"
+     ],
+     [
+      "Hack-Brötchen",
+      "Ofen 200 °C · 25 Min"
+     ],
+     [
+      "Pizza-Baguette",
+      "Ofen 200 °C · 15 Min"
+     ],
+     [
+      "Arme Ritter",
+      "Pfanne · 4 Min je Seite"
+     ]
+    ],
+    "foto": null,
+    "fuss": "Beim Croque kommt das Spiegelei zum Schluss obendrauf. Den Croque kannst du auch im Ofen machen, gleiche Zeit.",
+    "sub": null,
+    "zh": 128,
+    "zg": 40
+   }
+  ]
+ },
+ {
+  "nr": 3,
+  "key": "Haehnchen-Reis-Sosse",
+  "name": "5 Hähnchen-Abendessen mit Reis und Soße",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c3",
+    "titel": "5 x Hähnchen\nmit Reis und Soße",
+    "unter": "alle unter 500 kcal"
+   },
+   {
+    "art": "rezept",
+    "foto": "butterchicken",
+    "nr": 1,
+    "name": "Butter Chicken",
+    "kcal": "445 kcal",
+    "fakt": "48 g Eiweiß pro Portion",
+    "text": "Für 3: 500 g Hähnchen, 400 g passierte Tomaten, 150 g Skyr, Kochcreme, Curry, Reis"
+   },
+   {
+    "art": "rezept",
+    "foto": "suesssauer",
+    "nr": 2,
+    "name": "Hähnchen süß-sauer",
+    "kcal": "445 kcal",
+    "fakt": "40 g Eiweiß pro Portion",
+    "text": "Für 4: 600 g Hähnchen, Paprika, Karotten, 200 g Ananas, Ketchup, Sojasoße, Reis"
+   },
+   {
+    "art": "rezept",
+    "foto": "curry",
+    "nr": 3,
+    "name": "Kokos-Curry",
+    "kcal": "470 kcal",
+    "fakt": "42 g Eiweiß pro Portion",
+    "text": "Für 4: 600 g Hähnchen, 400 ml Kokosmilch light, Paprika, Erbsen, Currypulver, Reis"
+   },
+   {
+    "art": "rezept",
+    "foto": "gyros",
+    "nr": 4,
+    "name": "Gyros überbacken mit Tzatziki",
+    "kcal": "495 kcal",
+    "fakt": "54 g Eiweiß pro Portion",
+    "text": "Für 4: 600 g Hähnchen, Zwiebeln, Kochcreme, 100 g Käse light, 250 g Skyr, Gurke, Reis"
+   },
+   {
+    "art": "rezept",
+    "foto": "paprikarahm",
+    "nr": 5,
+    "name": "Paprika-Rahmhähnchen",
+    "kcal": "430 kcal",
+    "fakt": "40 g Eiweiß pro Portion",
+    "text": "Für 4: 500 g Hähnchen, 2 Paprika, 200 g Skyr, 100 ml Kochcreme, Brühe, Reis"
+   },
+   {
+    "art": "tabelle",
+    "titel": "Damit die Soße\ncremig bleibt",
+    "zeilen": [
+     [
+      "1. Pfanne vom Herd ziehen",
+      ""
+     ],
+     [
+      "2. Kurz abkühlen lassen",
+      ""
+     ],
+     [
+      "3. Erst dann den Skyr einrühren",
+      ""
+     ],
+     [
+      "4. Nicht mehr kochen lassen",
+      ""
+     ]
+    ],
+    "foto": "c3",
+    "fuss": "Kocht Skyr mit, wird er krümelig. Das gilt für Butter Chicken und Rahmhähnchen.",
+    "sub": null,
+    "fh": 520,
+    "fy": 0.95,
+    "zh": 92,
+    "zg": 42
+   }
+  ]
+ },
+ {
+  "nr": 4,
+  "key": "Airfryer-Zeiten",
+  "name": "Airfryer-Zeiten Spickzettel",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c4",
+    "titel": "Airfryer-Zeiten\nzum Abspeichern",
+    "unter": "mit Temperatur"
+   },
+   {
+    "art": "tabelle",
+    "titel": "Kartoffeln",
+    "zeilen": [
+     [
+      "Spalten, roh",
+      "190 °C · 20 Min"
+     ],
+     [
+      "Kleine Würfel, roh",
+      "190 °C · 22 Min"
+     ],
+     [
+      "Ganze, vorgekocht",
+      "200 °C · 15 Min"
+     ],
+     [
+      "Kartoffel-Bällchen",
+      "200 °C · 15–18 Min"
+     ],
+     [
+      "Gratin, vorgekocht",
+      "170 °C · 28 Min"
+     ]
+    ],
+    "foto": "c4",
+    "fuss": "Nach der Hälfte einmal schütteln.",
+    "sub": null,
+    "fh": 430,
+    "fy": 0.72,
+    "z": 1.1
+   },
+   {
+    "art": "tabelle",
+    "titel": "Hähnchen",
+    "zeilen": [
+     [
+      "Filet, 160 g",
+      "190 °C · 22 Min"
+     ],
+     [
+      "Filet, flach und paniert",
+      "190 °C · 12 Min"
+     ],
+     [
+      "Streifen",
+      "190 °C · 12 Min"
+     ],
+     [
+      "Tenders, paniert",
+      "200 °C · 12–14 Min"
+     ],
+     [
+      "Wings",
+      "190 °C · 22–25 Min"
+     ],
+     [
+      "Halbes Hähnchen",
+      "180 °C · 40 Min"
+     ]
+    ],
+    "foto": "halbhaehnchen",
+    "fuss": "Im Kern: Filet mindestens 70 °C, Keule 75 °C.",
+    "sub": null,
+    "fh": 400,
+    "fy": 0.28
+   },
+   {
+    "art": "tabelle",
+    "titel": "Fleisch und Käse",
+    "zeilen": [
+     [
+      "Schweinefilet, 350 g",
+      "180 °C · 20 Min"
+     ],
+     [
+      "Hackspieße",
+      "190 °C · 12 Min"
+     ],
+     [
+      "Halloumi in Stiften",
+      "200 °C · 8–10 Min"
+     ],
+     [
+      "Datteln im Speck",
+      "190 °C · 8–10 Min"
+     ]
+    ],
+    "foto": "f_kern",
+    "fuss": "Schweinefilet und Hack: mindestens 70 °C im Kern. Nach der Hälfte wenden.",
+    "sub": null,
+    "fh": 430,
+    "fy": 0.35
+   },
+   {
+    "art": "tabelle",
+    "titel": "Aufläufe und Brot",
+    "zeilen": [
+     [
+      "Nudelauflauf",
+      "170 °C · 15 Min"
+     ],
+     [
+      "Tortellini mit Soße",
+      "170 °C · 16 Min"
+     ],
+     [
+      "Gnocchi mit Hähnchen",
+      "180 °C · 18 Min"
+     ],
+     [
+      "Gefüllter Toast",
+      "180 °C · 8 Min"
+     ],
+     [
+      "Toast mit Ei",
+      "170 °C · 9 Min"
+     ]
+    ],
+    "foto": "nudelauflauf",
+    "fuss": "Die Form sollte etwa 20 cm haben und rundherum Luft lassen.",
+    "sub": null,
+    "fh": 430,
+    "fy": 0.3
+   },
+   {
+    "art": "tabelle",
+    "titel": "Süßes",
+    "zeilen": [
+     [
+      "Quarkbällchen",
+      "170 °C · 12 Min"
+     ],
+     [
+      "Apfel-Pfannkuchen",
+      "170 °C · 15 Min"
+     ],
+     [
+      "Zwetschgenkuchen, 20 cm",
+      "160 °C · 28 Min"
+     ],
+     [
+      "Mutzen",
+      "180 °C · 8–10 Min"
+     ]
+    ],
+    "foto": "zk_gebacken",
+    "fuss": "Wird Kuchen oben zu dunkel, etwas Alufolie auflegen und gut festdrücken.",
+    "sub": null,
+    "fh": 430,
+    "fy": 0.35
+   }
+  ]
+ },
+ {
+  "nr": 5,
+  "key": "Ein-Einkauf",
+  "name": "1 Einkauf, 7 Abendessen",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c5",
+    "titel": "1 Einkauf,\n7 Abendessen",
+    "unter": "für 2 Personen, mit Liste"
+   },
+   {
+    "art": "rezept",
+    "foto": "spalten2",
+    "nr": "Mo",
+    "name": "Kartoffelspalten mit Hack und Käse",
+    "kcal": "450 kcal",
+    "fakt": "41 g Eiweiß",
+    "text": "450 g Kartoffeln, 250 g Hack, 60 g Käse light, Zwiebel, Tomate"
+   },
+   {
+    "art": "rezept",
+    "foto": "curry2",
+    "nr": "Di",
+    "name": "Kokos-Curry mit Hähnchen",
+    "kcal": "470 kcal",
+    "fakt": "42 g Eiweiß",
+    "text": "300 g Hähnchen, 200 ml Kokosmilch light, ½ Paprika, 50 g Erbsen, 100 g Reis"
+   },
+   {
+    "art": "rezept",
+    "foto": "fetapasta",
+    "nr": "Mi",
+    "name": "Cremige Feta-Pasta",
+    "kcal": "435 kcal",
+    "fakt": "24 g Eiweiß",
+    "text": "140 g Nudeln, 400 g Kirschtomaten, 150 g Feta light, Knoblauch"
+   },
+   {
+    "art": "rezept",
+    "foto": "hackreis",
+    "nr": "Do",
+    "name": "Paprika-Hack-Reis-Pfanne",
+    "kcal": "445 kcal",
+    "fakt": "38 g Eiweiß",
+    "text": "250 g Hack, 100 g Reis, 1 Paprika, 200 g passierte Tomaten, 40 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "blech",
+    "nr": "Fr",
+    "name": "Hähnchen und Kartoffeln vom Blech",
+    "kcal": "390 kcal",
+    "fakt": "40 g Eiweiß",
+    "text": "300 g Hähnchen, 400 g Kartoffeln, 1 Paprika, 1 rote Zwiebel"
+   },
+   {
+    "art": "rezept",
+    "foto": "omelett",
+    "nr": "Sa",
+    "name": "Omelett mit Spinat und Tomate",
+    "kcal": "290 kcal",
+    "fakt": "26 g Eiweiß",
+    "text": "4 Eier, 80 g Spinat, 150 g Kirschtomaten, 50 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "senf2",
+    "nr": "So",
+    "name": "Senf-Hähnchen mit Kartoffeln",
+    "kcal": "405 kcal",
+    "fakt": "46 g Eiweiß",
+    "text": "2 Hähnchenfilets, 400 g kleine Kartoffeln, 2 EL Senf, 80 g Frischkäse light"
+   },
+   {
+    "art": "liste",
+    "titel": "Die Einkaufsliste",
+    "sub": "Für 2 Personen, 7 Abendessen",
+    "zg": 30,
+    "gruppen": [
+     [
+      "Gemüse",
+      [
+       "850 g Kartoffeln + 400 g kleine Kartoffeln",
+       "3 rote Paprika · 80 g Blattspinat",
+       "550 g Kirschtomaten · 1 Tomate",
+       "2 Zwiebeln · 1 rote Zwiebel · 1 Knolle Knoblauch",
+       "Petersilie · Basilikum"
+      ]
+     ],
+     [
+      "Fleisch, Eier und Kühlregal",
+      [
+       "920 g Hähnchenbrust · 500 g mageres Rinderhack",
+       "4 Eier · 100 ml Milch (1,5 %)",
+       "150 g Feta light · 150 g Reibekäse light",
+       "80 g Frischkäse light"
+      ]
+     ],
+     [
+      "Vorrat und Tiefkühler",
+      [
+       "200 g Reis · 140 g Nudeln · 50 g Erbsen (TK)",
+       "300 g passierte Tomaten · 200 ml Kokosmilch light"
+      ]
+     ],
+     [
+      "Hast du bestimmt schon da",
+      [
+       "Öl, Senf, Honig, Tomatenmark, Gemüsebrühe",
+       "Curry, Paprika, Muskat, italienische Kräuter"
+      ]
+     ]
+    ],
+    "fuss": "Fleisch für Donnerstag, Freitag und Sonntag gleich einfrieren und am Vortag im Kühlschrank auftauen."
+   }
+  ]
+ },
+ {
+  "nr": 6,
+  "key": "Zitronenkuchen",
+  "name": "Zitronenkuchen ohne Mehl",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c6",
+    "titel": "Zitronenkuchen\nohne Mehl",
+    "unter": "160 kcal pro Stück"
+   },
+   {
+    "art": "schritt",
+    "foto": "zk_zutaten",
+    "kopf": "Das brauchst du",
+    "text": "150 g gemahlene Mandeln, 3 Eier, 200 g Skyr, 1 Bio-Zitrone",
+    "klein": "70 g Erythrit oder 50 g Zucker, 1 TL Backpulver. Springform mit 20 cm, ergibt 8 Stücke.",
+    "gr": 46
+   },
+   {
+    "art": "schritt",
+    "foto": "zk_masse",
+    "kopf": "Schritt 1",
+    "text": "Eier mit 60 g Erythrit schaumig schlagen. Skyr, Zitronenschale und den halben Saft dazu.",
+    "klein": "Mit Zucker: 40 g",
+    "gr": 46
+   },
+   {
+    "art": "schritt",
+    "foto": "zk_form2",
+    "kopf": "Schritt 2",
+    "text": "Mandeln und Backpulver unterheben und ab in die Form.",
+    "klein": null,
+    "gr": 48
+   },
+   {
+    "art": "schritt",
+    "foto": "zk_gebacken",
+    "kopf": "Schritt 3",
+    "text": "Bei 170 °C Ober-/Unterhitze 35 bis 40 Minuten backen, dann abkühlen lassen.",
+    "klein": null,
+    "gr": 48
+   },
+   {
+    "art": "schritt",
+    "foto": "zk_stueck2",
+    "kopf": "Schritt 4",
+    "text": "10 g gemahlenes Erythrit mit dem restlichen Zitronensaft verrühren und darüberstreichen.",
+    "klein": "Pro Stück 160 kcal und 10 g Eiweiß",
+    "gr": 46
+   }
+  ]
+ },
+ {
+  "nr": 7,
+  "key": "Gefuellte-Taschen",
+  "name": "5 gefüllte Taschen",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c7",
+    "titel": "Außen knusprig,\ninnen Käse",
+    "unter": "5 Taschen unter 480 kcal"
+   },
+   {
+    "art": "rezept",
+    "foto": "calzone",
+    "nr": 1,
+    "name": "Calzone ohne Hefe",
+    "kcal": "440 kcal",
+    "fakt": "35 g Eiweiß · 1 Stück",
+    "text": "4 Stück: 300 g Dinkelmehl, 300 g Skyr, 150 g Schinken, Champignons, 120 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "burgerwrap",
+    "nr": 2,
+    "name": "Smash-Burger-Wrap",
+    "kcal": "385 kcal",
+    "fakt": "33 g Eiweiß · 1 Stück",
+    "text": "4 Stück: 4 Tortillas, 400 g mageres Hack, Cheddar light, Gurke, Zwiebel, Burgersoße"
+   },
+   {
+    "art": "rezept",
+    "foto": "handbrot",
+    "nr": 3,
+    "name": "Handbrot mit Käse und Schinken",
+    "kcal": "290 kcal",
+    "fakt": "21 g Eiweiß · 1 Stück",
+    "text": "6 Stück: 300 g Dinkelmehl, 300 g Skyr, 120 g Käse light, 100 g Schinken, Schmand"
+   },
+   {
+    "art": "rezept",
+    "foto": "quesadilla",
+    "nr": 4,
+    "name": "Hähnchen-Quesadilla",
+    "kcal": "470 kcal",
+    "fakt": "44 g Eiweiß · 1 Stück",
+    "text": "2 Stück: 2 Vollkorn-Tortillas, 200 g Hähnchen, 60 g Käse light, Paprika, Mais, Skyr-Dip"
+   },
+   {
+    "art": "rezept",
+    "foto": "taschen",
+    "nr": 5,
+    "name": "Hähnchen-Käse-Taschen",
+    "kcal": "225 kcal",
+    "fakt": "20 g Eiweiß · 1 Stück",
+    "text": "8 Stück: 250 g Dinkelmehl, 250 g Skyr, 250 g Hähnchen, Frischkäse, Käse light, Paprika"
+   },
+   {
+    "art": "tabelle",
+    "titel": "Ein Teig für drei",
+    "zeilen": [
+     [
+      "Dinkelmehl",
+      "300 g"
+     ],
+     [
+      "Skyr",
+      "300 g"
+     ],
+     [
+      "Backpulver",
+      "1 Päckchen"
+     ],
+     [
+      "Salz",
+      "½ TL"
+     ]
+    ],
+    "foto": "taschen",
+    "fuss": "Für die Taschen reichen je 250 g Mehl und Skyr, fürs Handbrot 2 TL Backpulver. Backen bei 200 °C für etwa 20 Minuten.",
+    "sub": "Für Calzone, Handbrot und Taschen: alles verkneten, ausrollen, füllen.",
+    "fh": 480,
+    "fy": 0.3,
+    "zh": 80,
+    "zg": 40
+   }
+  ]
+ },
+ {
+  "nr": 8,
+  "key": "Baukasten",
+  "name": "Abendessen-Baukasten",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c8",
+    "titel": "Was koche ich heute?\n4 x wählen, fertig",
+    "unter": "immer unter 560 kcal",
+    "gr": 74
+   },
+   {
+    "art": "tabelle",
+    "titel": "1. Was satt macht",
+    "zeilen": [
+     [
+      "250 g Kartoffeln",
+      "190 kcal"
+     ],
+     [
+      "50 g Reis (roh)",
+      "175 kcal"
+     ],
+     [
+      "50 g Nudeln (roh)",
+      "180 kcal"
+     ],
+     [
+      "120 g Gnocchi",
+      "190 kcal"
+     ]
+    ],
+    "foto": "bk_beilage",
+    "fuss": null,
+    "sub": null,
+    "fh": 640,
+    "fy": 0.42,
+    "zh": 112
+   },
+   {
+    "art": "tabelle",
+    "titel": "2. Eiweiß dazu",
+    "zeilen": [
+     [
+      "150 g Hähnchenbrust",
+      "160 kcal"
+     ],
+     [
+      "120 g mageres Rinderhack",
+      "155 kcal"
+     ],
+     [
+      "2 Eier",
+      "180 kcal"
+     ],
+     [
+      "80 g Feta light",
+      "145 kcal"
+     ]
+    ],
+    "foto": "bk_eiweiss",
+    "fuss": null,
+    "sub": null,
+    "fh": 640,
+    "fy": 0.45,
+    "zh": 112
+   },
+   {
+    "art": "tabelle",
+    "titel": "3. Eine große\nPortion Gemüse",
+    "zeilen": [
+     [
+      "200 g Brokkoli",
+      "60 kcal"
+     ],
+     [
+      "200 g Paprika",
+      "50 kcal"
+     ],
+     [
+      "200 g Möhren",
+      "70 kcal"
+     ],
+     [
+      "200 g Zucchini",
+      "35 kcal"
+     ]
+    ],
+    "foto": "bk_gemuese",
+    "fuss": null,
+    "sub": null,
+    "fh": 590,
+    "fy": 0.55,
+    "zh": 106
+   },
+   {
+    "art": "tabelle",
+    "titel": "4. Und eine Soße",
+    "zeilen": [
+     [
+      "100 g Skyr mit Kräutern",
+      "65 kcal"
+     ],
+     [
+      "150 g passierte Tomaten",
+      "45 kcal"
+     ],
+     [
+      "Senf + 40 g Frischkäse light",
+      "75 kcal"
+     ],
+     [
+      "100 ml Kokosmilch light + Curry",
+      "75 kcal"
+     ]
+    ],
+    "foto": "bk_sosse",
+    "fuss": null,
+    "sub": null,
+    "fh": 640,
+    "fy": 0.5,
+    "zh": 112,
+    "zg": 40
+   },
+   {
+    "art": "schritt",
+    "foto": "bk_bsp1",
+    "kopf": "Beispiel 1: rund 495 kcal",
+    "text": "Reis, Hähnchen, Brokkoli und Kräuter-Skyr",
+    "klein": "1 TL Öl zum Braten ist mitgerechnet. 55 g Eiweiß.",
+    "gr": 52
+   },
+   {
+    "art": "schritt",
+    "foto": "bk_bsp2",
+    "kopf": "Beispiel 2: rund 475 kcal",
+    "text": "Kartoffeln, Hack, Paprika und Tomatensoße",
+    "klein": "1 TL Öl zum Braten ist mitgerechnet. 34 g Eiweiß.",
+    "gr": 52
+   }
+  ]
+ },
+ {
+  "nr": 9,
+  "key": "Airfryer-Fehler",
+  "name": "5 Airfryer-Fehler",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c9",
+    "titel": "Labbrig statt knusprig?\n5 Airfryer-Fehler",
+    "unter": "Nr. 4 ist sogar gefährlich",
+    "gr": 74
+   },
+   {
+    "art": "schritt",
+    "foto": "f_voll",
+    "kopf": "Fehler 1",
+    "text": "Der Korb ist zu voll",
+    "klein": "Ohne Luft wird nichts knusprig, es dampft nur. Backe lieber in zwei Runden."
+   },
+   {
+    "art": "schritt",
+    "foto": "f_nass",
+    "kopf": "Fehler 2",
+    "text": "Die Kartoffeln sind noch nass",
+    "klein": "Nach dem Waschen gut trocken tupfen. Erst danach kommen Öl und Gewürze dazu."
+   },
+   {
+    "art": "schritt",
+    "foto": "f_schuetteln",
+    "kopf": "Fehler 3",
+    "text": "Einschalten und vergessen",
+    "klein": "Nach der Hälfte der Zeit einmal schütteln oder wenden. Sonst bleibt die Unterseite blass."
+   },
+   {
+    "art": "schritt",
+    "foto": "f_papier",
+    "kopf": "Fehler 4",
+    "text": "Backpapier ohne Essen drauf",
+    "klein": "Es fliegt hoch, kann ans Heizelement kommen und anbrennen. Also nie leer mit vorheizen."
+   },
+   {
+    "art": "schritt",
+    "foto": "f_kern",
+    "kopf": "Fehler 5",
+    "text": "Fleisch nur nach Gefühl",
+    "klein": "Ein Thermometer kostet wenig. Hähnchenfilet braucht mindestens 70 °C im Kern, die Keule 75 °C."
+   },
+   {
+    "art": "tabelle",
+    "titel": "Kurz gemerkt",
+    "zeilen": [
+     [
+      "Luft lassen",
+      ""
+     ],
+     [
+      "Trocken tupfen",
+      ""
+     ],
+     [
+      "Einmal schütteln",
+      ""
+     ],
+     [
+      "Papier nur mit Essen",
+      ""
+     ],
+     [
+      "Kerntemperatur messen",
+      ""
+     ]
+    ],
+    "foto": "c4",
+    "fuss": null,
+    "sub": null,
+    "fh": 520,
+    "fy": 0.72,
+    "z": 1.05,
+    "zh": 104,
+    "zg": 46
+   }
+  ]
+ },
+ {
+  "nr": 10,
+  "key": "Reste",
+  "name": "Von gestern übrig?",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c10",
+    "titel": "Von gestern übrig?\nMach das daraus",
+    "unter": "6 Ideen unter 480 kcal"
+   },
+   {
+    "art": "rezept",
+    "foto": "roesti",
+    "nr": 1,
+    "name": "Kartoffeln? Rösti mit Ei",
+    "kcal": "345 kcal",
+    "fakt": "13 g Eiweiß pro Portion",
+    "text": "Für 2: 500 g gekochte Kartoffeln, 1 Zwiebel, 2 Eier, 1 EL Öl, Schnittlauch"
+   },
+   {
+    "art": "rezept",
+    "foto": "spaghettipizza",
+    "nr": 2,
+    "name": "Spaghetti? Pizza aus der Pfanne",
+    "kcal": "325 kcal",
+    "fakt": "22 g Eiweiß pro Stück",
+    "text": "4 Stücke: 400 g gekochte Spaghetti, 2 Eier, passierte Tomaten, Schinken, 120 g Käse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "pueretaler",
+    "nr": 3,
+    "name": "Püree? Taler mit Käsekern",
+    "kcal": "120 kcal",
+    "fakt": "6 g Eiweiß pro Taler",
+    "text": "8 Taler: 500 g Kartoffelpüree, 1 Ei, 60 g Dinkelmehl, 100 g Mozzarella light"
+   },
+   {
+    "art": "rezept",
+    "foto": "reistaler",
+    "nr": 4,
+    "name": "Reis? Knusprige Käse-Taler",
+    "kcal": "420 kcal",
+    "fakt": "29 g Eiweiß pro Portion",
+    "text": "Für 3: 400 g gekochter Reis, 3 Eier, 100 g Käse light, Frühlingszwiebeln, Skyr-Dip"
+   },
+   {
+    "art": "rezept",
+    "foto": "brotchips",
+    "nr": 5,
+    "name": "Altes Brot? Chips mit Dip",
+    "kcal": "185 kcal",
+    "fakt": "10 g Eiweiß pro Portion",
+    "text": "Für 4: 200 g Baguette, 1 EL Olivenöl, Knoblauch, Paprika, 200 g Skyr, Frischkäse light"
+   },
+   {
+    "art": "rezept",
+    "foto": "knusperwrap",
+    "nr": 6,
+    "name": "Hähnchen? Knusper-Wrap",
+    "kcal": "475 kcal",
+    "fakt": "45 g Eiweiß pro Wrap",
+    "text": "2 Wraps: 200 g gegartes Hähnchen, 2 Tortillas, 50 g Käse light, Paprika, Joghurtsoße"
+   },
+   {
+    "art": "tabelle",
+    "titel": "Noch mehr Reste",
+    "zeilen": [
+     [
+      "Brötchen",
+      "Hack drauf · 180 kcal"
+     ],
+     [
+      "Baguette",
+      "Pizza-Baguette · 295 kcal"
+     ],
+     [
+      "Croissants",
+      "Waffeln · 340 kcal"
+     ],
+     [
+      "Camembert",
+      "Obatzda · 105 kcal"
+     ],
+     [
+      "Braune Bananen",
+      "Pancakes · 105 kcal"
+     ]
+    ],
+    "foto": "pizzabaguette",
+    "fuss": "Werte pro Hälfte, Stück oder Portion.",
+    "sub": null,
+    "fh": 460,
+    "fy": 0.3,
+    "zh": 104,
+    "zg": 40
+   }
+  ]
+ }
+]
