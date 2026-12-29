@@ -1,0 +1,69 @@
+[
+ {
+  "nr": 12,
+  "key": "Was-soll-ich-essen",
+  "name": "Was soll ich bloß essen? (Problem und Lösung)",
+  "sp": 5,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c12",
+    "titel": "Was soll ich\nbloß essen?",
+    "unter": "Jeden Abend dieselbe Frage",
+    "gr": 92
+   },
+   {
+    "art": "schritt",
+    "foto": "pl_leer",
+    "kopf": "Kennst du das?",
+    "text": "Du willst anfangen. Aber womit?",
+    "klein": "Morgens nimmst du es dir fest vor. Abends stehst du vor dem Kühlschrank und isst wieder irgendwas.",
+    "gr": 54
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Plan-3.jpg"
+   },
+   {
+    "art": "schritt",
+    "foto": "pl_broetchen",
+    "kopf": "Tag 1: Frühstück",
+    "text": "Hafer-Skyr-Brötchen mit Frischkäse",
+    "klein": "375 kcal · 27 g Eiweiß. Am Sonntag schon gebacken.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "pl_suppe",
+    "kopf": "Tag 1: Mittag",
+    "text": "Cremige Pizzasuppe",
+    "klein": "450 kcal · 39 g Eiweiß. Vom Vortag, also nur warm machen.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "pl_chili",
+    "kopf": "Tag 1: Abendessen",
+    "text": "Chili con Carne mit Reis",
+    "klein": "465 kcal · 37 g Eiweiß. Für alle am Tisch, der Rest ist dein Mittagessen morgen.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "pl_kuchen",
+    "kopf": "Tag 1: Und ja, Kuchen",
+    "text": "Apfel-Puddingkuchen vom Blech",
+    "klein": "185 kcal pro Stück. Der ganze Tag hat rund 1.520 kcal.",
+    "gr": 54
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Plan-8.jpg"
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Plan-9.jpg"
+   }
+  ]
+ }
+]
