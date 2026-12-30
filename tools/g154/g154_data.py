@@ -103,6 +103,7 @@ for _k,_r in ALLE.items():
             if not _META.setdefault(_k,{}).get(a) and _a.get(a): _META[_k][a]=_a[a]
 R=list(ALLE.values())
 PLURAL={'Kaesebroetchen','KFKaesenudeln','OfenTacos'}
+_META['Bananenbrot'].update(NAME='Bananenbrot aus reifen Bananen',MENGE='12 Scheiben, Kastenform 25 cm')
 NAME={k:(_META.get(k,{}).get('NAME') or v.get('name') or k) for k,v in ALLE.items()}
 EMO={k:(_META.get(k,{}).get('EMO') or v.get('emo') or '😍') for k,v in ALLE.items()}
 MENGE={k:(_META.get(k,{}).get('MENGE') or v.get('menge') or '').replace('Glasform','Auflaufform') for k,v in ALLE.items()}
