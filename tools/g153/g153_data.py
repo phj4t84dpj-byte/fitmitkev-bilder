@@ -65,7 +65,7 @@ NEU=dict(
  Tortilla=_rep('g93','Tortilla', hook='In 10 Minuten knusprig:', tags='#tortilla #quesadilla #hähnchen #abendessen #fitmitkev', z="crispy chicken tortilla"),
  GyrosBowl=_rep('g136','GyrosBowl', hook='Griechisch für dich allein:', tags='#gyros #bowl #nurfürdich #tzatziki #fitmitkev', z="gyros bowl"),
  SpaetzleBuch=_rep('g136','SpaetzleBuch', hook='Selbst geschabt:', tags='#spätzle #champignons #rahmsoße #vegetarisch #fitmitkev', z="spaetzle with mushrooms"),
- Huehnerfrikassee=dict(key='Huehnerfrikassee', suess=False, hook='Cremig ohne Sahne:', titel=['HÜHNERFRIKASSEE','MIT REIS'], portion='pro Portion', anzahl=4, vs=None, fix=(465,48,None,None),
+ Huehnerfrikassee=dict(key='Huehnerfrikassee', suess=False, hook='Cremig mit Skyr:', titel=['HÜHNERFRIKASSEE','MIT REIS'], portion='pro Portion', anzahl=4, vs=None, fix=(465,48,None,None),
   zutaten=[Z('600 g','Hähnchenbrust','haehnchenbrust','haehnchen',600),Z('250 g','Champignons','champignons','champignons',250),Z('2 Stück','Karotten','karotten','karotte',st=2),Z('500 ml','Hühnerbrühe','huehnerbruehe','bruehe',500),Z('150 g','Skyr','skyr','skyr',150),Z('100 ml','Kochcreme (7 % Fett)','kochsahne','kochcreme',100),Z('200 g','Reis (roh)','reis','reis',200),Z('100 g','Erbsen (TK)','erbsen','erbsen',100)],
   ex=['20 g Dinkelmehl, ½ Zitrone','1 Lorbeerblatt, 1 TL Öl','Salz, Pfeffer, Muskat'],
   intro='Hühnerfrikassee mit Skyr und wenig Kochcreme statt Sahne und Butter-Mehlschwitze, aber genauso cremig. Dazu Erbsen, Champignons und Reis, der die Soße aufsaugt: {k} kcal und {p} g Eiweiß pro Portion.',

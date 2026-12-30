@@ -503,5 +503,29 @@
   "desc": "Mandarinen-Quarkauflauf in leicht. Zutaten (4 Portionen, Auflaufform 20 × 30 cm): 500 g Magerquark, 3 Stück Eier, 60 g Weichweizengrieß, 1 Päckchen Vanillepudding-Pulver, 60 g Erythrit oder 45 g Zucker, 350 g Mandarinen (2 kleine Dosen, abgetropft), 100 ml Milch (1,5 %), 1 TL Öl (für die Form), 1 TL Backpulver, 1 TL Zitronenabrieb, 1 Prise Salz, 1 TL Puder-Erythrit zum Bestäuben. Nährwerte pro Portion: ca. 315 kcal | 24 g Eiweiß. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
   "link": "https://www.youtube.com/@fitmitkev",
   "date": "2027-01-04T16:15:00"
+ },
+ {
+  "n": 43,
+  "key": "OfenPancakeReel",
+  "name": "Herzhafter Ofen-Pancake aus nur 2 Zutaten",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1912/OfenPancake_untertitel.mp4",
+  "board": "Herzhaft unter 500 kcal",
+  "boardId": "620863567320330675",
+  "title": "Herzhafter Ofen-Pancake aus nur 2 Zutaten",
+  "desc": "Herzhafter Ofen-Pancake aus nur 2 Zutaten. Zutaten (2 Pancakes): 250 g Körniger Frischkäse, 2 Stück Eier, 1 TL Italienische Kräuter, 80 g Putenschinken, 40 g Frischkäse light, 50 g Eisbergsalat, ½ Stück Salatgurke, Salz, Pfeffer, ½ TL Paprikapulver. Nährwerte pro Pancake: ca. 290 kcal | 33 g Eiweiß | 6 g Kohlenhydrate | 15 g Fett. Der herzhafte Pancake aus dem Ofen: nur körniger Frischkäse und Eier, glatt püriert und aufs Blech gegossen. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-05T10:05:00"
+ },
+ {
+  "n": 44,
+  "key": "BirneHeleneReel",
+  "name": "Birne-Helene-Kuchen vom Blech",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2112/BirneHeleneC_untertitel.mp4",
+  "board": "Leichte Kuchen",
+  "boardId": "620863567320330673",
+  "title": "Birne-Helene-Kuchen vom Blech",
+  "desc": "Birne-Helene-Kuchen vom Blech. Zutaten (20 Stücke, Blech 30 × 40 cm): 300 g Dinkelmehl, 40 g Backkakao, 4 Stück Eier, 150 g Erythrit oder 110 g Zucker, 650 ml Milch (150 ml Teig, 500 ml Pudding), 2 Dosen Birnenhälften (500 g abgetropft), 1 Päckchen Vanillepudding-Pulver, 50 g Zartbitterschokolade, 50 ml neutrales Öl, 1 Päckchen Backpulver. Nährwerte pro Stück: ca. 145 kcal | 5 g Eiweiß | 18 g Kohlenhydrate | 6 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-05T16:15:00"
  }
 ]
