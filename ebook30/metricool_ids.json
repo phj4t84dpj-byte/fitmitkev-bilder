@@ -96,5 +96,23 @@
   "uuid": "2344787542862808583",
   "zeit": "2027-01-08T18:20",
   "bild": "ebook30/Handy-oder-Papier.jpg"
+ },
+ "Frage-Kompletter-Tag": {
+  "facebook": 493687004,
+  "uuid": "8171351965792748465",
+  "zeit": "2027-01-01T19:20",
+  "bild": "ebook30/Frage-Kompletter-Tag.jpg"
+ },
+ "Frage-Schichtdienst": {
+  "facebook": 493687125,
+  "uuid": "4946124970810294905",
+  "zeit": "2027-01-03T19:20",
+  "bild": "ebook30/Frage-Schichtdienst.jpg"
+ },
+ "Frage-Fruehstueck-tauschen": {
+  "facebook": 493687170,
+  "uuid": "-3665225486938453234",
+  "zeit": "2027-01-07T12:05",
+  "bild": "ebook30/Frage-Fruehstueck-tauschen.jpg"
  }
 }
