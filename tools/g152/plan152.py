@@ -9,7 +9,7 @@ sys.path.insert(0,"/home/claude/fitmitkev-bilder/tools/einplanen"); import schut
 D=os.path.dirname(os.path.abspath(__file__))
 URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/boards152/{}.jpg"
 TAG='2027-01-09'
-SO=[('06:00','BienenstichBowl'),('06:30','Zimtschnecken'),('07:35','KaeseSchinkenWaffeln'),('08:10','Schneekuchen'),('08:45','BlaubeerMuffins'),('09:20','Zupfkuchen'),('09:55','Quarktaschen'),('10:30','KalterHundBowl'),('11:05','KartoffelHackAuflauf'),('11:40','PizzaSchnitzel'),('12:32','Reisauflauf'),('13:00','Himbeertraum'),('13:30','Kartoffelsalat'),('14:35','BountyRiegel'),('15:10','Mandelkuchen'),('15:45','PuddingStreusel'),('16:20','SnickersBowl'),('17:20','ToastHawaiiAuflauf'),('17:45','KaeseLauchNudeln'),('19:35','Lasagne'),('20:10','StachelbeerBaiser'),('20:45','MarmorBlech')]
+SO=[('06:00','BienenstichBowl'),('06:30','Zimtschnecken'),('07:35','KaeseSchinkenWaffeln'),('08:10','Schulkuchen'),('08:45','BlaubeerMuffins'),('09:20','ZimtstreuselSkyr'),('09:55','MandelhoernchenBuch'),('10:30','MilchschnitteBowl'),('11:05','KartoffelHackAuflauf'),('11:40','PizzaSchnitzel'),('12:32','Reisauflauf'),('13:00','Himbeertraum'),('13:30','Kartoffelsalat'),('14:35','BountyRiegel'),('15:10','Mandelkuchen'),('15:45','PuddingStreusel'),('16:20','SnickersBowl'),('17:20','ToastHawaiiAuflauf'),('17:45','KaeseLauchNudeln'),('19:35','Lasagne'),('20:10','SchwarzwaelderSkyr'),('20:45','MarmorBlech')]
 def kopf(k,lab,emo,frage,tags): return f"{k} kcal {lab} {emo}\n\n{frage}\n\nRezept im 1. Kommentar ⤵️\n\n{tags}"
 def build(key):
     r=G.ALLE[key]; k,p,c,f=G.macros4(r); lab=r['portion']

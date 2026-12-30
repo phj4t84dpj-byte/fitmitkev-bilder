@@ -40,24 +40,20 @@ _RZ=" stands in the right two thirds of the picture"
 # K11 ist das Abendessen von Tag 6 (Kürbis-Hähnchen-Blech, Buch S. 79–81).
 NUT.setdefault('passierte',(24,1.4,3.5,0.2)); NUT.setdefault('rinderhack',(130,21,0,5)); NUT.setdefault('vollkornbrot',(215,7,40,1.5)); NUT.setdefault('kuerbis',(26,1,4.6,0.1))
 NEU=dict(
+ Schulkuchen=_rep('g129','Schulkuchen', hook='Aus der Schulkantine:', tags='#schokokuchen #blechkuchen #schokoglasur #backen #fitmitkev', z="school chocolate sheet cake"),
+ MandelhoernchenBuch=_rep('g109','MandelhoernchenBuch', hook='Beim Bäcker zuerst weg:', tags='#mandelhörnchen #marzipan #bäckerei #backen #fitmitkev', frage='Mandelhörnchen oder Nussecke: Was nimmst du beim Bäcker?', z="almond crescents"),
+ MilchschnitteBowl=_rep('g136','MilchschnitteBowl', hook='Wie aus dem Kühlregal:', tags='#milchschnitte #bowl #nurfürdich #schokokuchen #fitmitkev', z="milk slice bowl"),
+ SchwarzwaelderSkyr=_rep('g129','SchwarzwaelderSkyr', hook='Saftig ganz ohne Mehl:', tags='#schwarzwälderkirsch #skyrkuchen #kirschen #backen #fitmitkev', z="black forest skyr cake"),
  BienenstichBowl=_rep('g126','BienenstichBowl', hook='Mandelkruste zum Löffeln:', tags='#bienenstich #bowl #nurfürdich #backen #fitmitkev', z="bee sting cake bowl"),
  Zimtschnecken=_rep('g125','Zimtschnecken', hook='Ohne Hefe, ohne Warten:', tags='#zimtschnecken #ohnehefe #zimt #backen #fitmitkev', z="cinnamon rolls"),
  KaeseSchinkenWaffeln=_rep('g136','KaeseSchinkenWaffeln', hook='Herzhaft zum Frühstück:', tags='#waffeln #herzhaft #frühstück #brunch #fitmitkev', z="savory waffles"),
- Schneekuchen=_rep('g135','Schneekuchen', hook='Weiß wie frischer Schnee:', tags='#schneekuchen #kokoskuchen #blechkuchen #backen #fitmitkev', emo='❄️', frage='Kokos im Kuchen: Liebe oder lieber ohne?', z="coconut snow sheet cake"),
  BlaubeerMuffins=dict(key='BlaubeerMuffins', suess=True, hook='Wie aus dem Café:', titel=['BLAUBEER-','MUFFINS'], portion='pro Stück', anzahl=12, vs=380,
   zutaten=[Z('250 g','Dinkelmehl','dinkelmehl','dinkelmehl',250),Z('200 g','Skyr','skyr','skyr',200),Z('200 g','Blaubeeren (TK)','blaubeeren','blaubeeren',200),Z('2 Stück','Eier','eier','ei',st=2),Z('100 ml','Milch (1,5 %)','milch','milch',100),Z('80 g','Erythrit oder 60 g Zucker','erythrit','erythrit',80),Z('50 ml','Neutrales Öl','oel','oel',45),Z('1 Päckchen','Backpulver','backpulver','backpulver',16)],
   ex=['1 TL Vanilleextrakt, 1 Prise Salz'],
   intro='Blaubeer-Muffins wie aus dem Café: oben goldbraun und leicht knusprig, innen locker, und in jedem Bissen steckt eine saftige Beere. Der Teig ist in zehn Minuten gerührt, Skyr macht ihn saftig: {k} kcal und {p} g Eiweiß pro Muffin statt 380 für den großen aus dem Café!',
   schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und ein Muffinblech mit 12 Papierförmchen auslegen.','Eier, Erythrit, Öl und Vanille 2 Minuten schaumig rühren, dann Skyr und Milch unterrühren.','Mehl, Backpulver und Salz mischen und nur kurz unterheben. Die gefrorenen Blaubeeren mit 1 TL Mehl bestäuben und vorsichtig unterziehen, dann sinken sie nicht ab.','Auf die Förmchen verteilen, 22–25 Minuten goldbraun backen und auf einem Gitter abkühlen lassen.'],
   frage='Muffins: mit Blaubeeren oder mit Schokostückchen?', tags='#blaubeermuffins #muffins #backen #kaffeeklatsch #fitmitkev', name='Blaubeer-Muffins', menge='12 Stück, Muffinblech', emo='🫐', z="blueberry muffins"),
- Zupfkuchen=_rep('g114','Zupfkuchen', hook='Zwei Kuchen in einem:', tags='#zupfkuchen #käsekuchen #schokolade #backen #fitmitkev', z="russian zupfkuchen"),
- Quarktaschen=dict(key='Quarktaschen', suess=True, hook='Wie vom Bäcker:', titel=['QUARKTASCHEN','OHNE HEFE'], portion='pro Stück', anzahl=8, vs=380,
-  zutaten=[Z('250 g','Dinkelmehl','dinkelmehl','dinkelmehl',250),Z('400 g','Magerquark','magerquark','quark',400),Z('1 Stück','Ei','ei','ei',st=1),Z('4 EL','Milch (1,5 %)','milch','milch',60),Z('80 g','Erythrit oder 60 g Zucker','erythrit','erythrit',80),Z('40 ml','Neutrales Öl','oel','oel',36),Z('½ Päckchen','Vanillepudding-Pulver','vanillepudding_pulver','puddingpulver',19),Z('2 TL','Backpulver','backpulver','backpulver',8)],
-  ex=['1 TL Vanilleextrakt, 1 Prise Salz'],
-  intro='Quarktaschen wie aus der Bäckerei, nur ohne Hefe und ohne Gehzeit: ein weicher Teig aus Quark und wenig Öl, in der Mitte eine cremige Vanille-Quark-Füllung. Lauwarm schmecken sie am besten: {k} kcal und {p} g Eiweiß pro Stück statt 380 für eine Quarktasche aus Plunderteig!',
-  schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Mehl, Backpulver, 40 g Erythrit und Salz mischen. 150 g Quark, Öl und 3 EL Milch zugeben und zu einem glatten Teig kneten.','Das Ei trennen. 250 g Quark, Puddingpulver, 40 g Erythrit, Vanille und das Eiweiß glatt rühren.','Den Teig zu einem Rechteck (24 × 48 cm) ausrollen und in 8 Quadrate schneiden. In die Mitte je einen gehäuften Esslöffel Füllung geben und die vier Ecken zur Mitte klappen.','Auf ein Blech mit Backpapier setzen. Das Eigelb mit 1 EL Milch verrühren, den Teig damit bestreichen und 18–20 Minuten goldbraun backen.'],
-  frage='Beim Bäcker: Quarktasche oder Puddingteilchen?', tags='#quarktaschen #ohnehefe #bäckerei #backen #fitmitkev', name='Quarktaschen ohne Hefe', menge='8 Stück, Backblech', emo='🥐', z="quark pastries"),
- KalterHundBowl=_rep('g125','KalterHundBowl', hook='Der Ofen bleibt aus:', tags='#kalterhund #bowl #ohnebacken #nurfürdich #fitmitkev', frage='Kalter Hund, Kalte Schnauze oder Kekskuchen: Wie heißt er bei euch?', z="biscuit chocolate bowl"),
+ ZimtstreuselSkyr=_rep('g127','ZimtstreuselSkyr', hook='Streusel oben und unten:', tags='#streuselkuchen #zimtstreusel #skyrkuchen #backen #fitmitkev', z="cinnamon streusel skyr cake"),
  KartoffelHackAuflauf=_rep('g131','KartoffelHackAuflauf', hook='Eine Form für alle:', tags='#auflauf #kartoffelauflauf #hackfleisch #familienessen #fitmitkev', z="potato mince casserole"),
  PizzaSchnitzel=dict(key='PizzaSchnitzel', suess=False, hook='Knusprig ohne Fritteuse:', titel=['PIZZA-SCHNITZEL','AUS DEM OFEN'], portion='pro Stück', anzahl=4, vs=750,
   zutaten=[Z('4 Stück','Schweineschnitzel (500 g)','schweineschnitzel','schweineschnitzel',500),Z('60 g','Cornflakes (ungesüßt)','cornflakes','cornflakes',60),Z('1 Stück','Ei','ei','ei',st=1),Z('40 g','Dinkelmehl','dinkelmehl','dinkelmehl',40),Z('200 g','Passierte Tomaten','passierte_tomaten','passierte',200),Z('125 g','Mozzarella light','mozzarella_light','mozzarella',125),Z('60 g','Salami (fettarm)','salami','salami',60),Z('2 TL','Oregano','oregano','oregano',4)],
@@ -96,23 +92,17 @@ NEU=dict(
   schritte=['Den Ofen auf 200 °C Ober-/Unterhitze vorheizen. Den Kürbis entkernen und mit Schale in Spalten schneiden. Paprika und Zwiebeln grob schneiden, die Hähnchenbrust in 8 große Stücke schneiden.','Alles mit Olivenöl, Paprikapulver, Kräutern, Salz und Pfeffer mischen und auf einem Blech mit Backpapier verteilen.','25–30 Minuten backen.','Den Feta darüberbröseln und weitere 5 Minuten backen. Mit je 1 Scheibe Brot servieren.'],
   frage='Kürbis: mit Schale oder ohne?', tags='#kürbis #hähnchen #vomblech #ofengericht #fitmitkev', name='Kürbis-Hähnchen-Blech mit Feta', menge='4 Portionen', emo='🧡', z="pumpkin chicken tray"),
  Lasagne=_rep('g133','Lasagne', hook='Cremig ohne Béchamel:', tags='#lasagne #auflauf #hackfleisch #familienessen #fitmitkev', fix=(340,35,None,None), z="lasagne"),
- StachelbeerBaiser=dict(key='StachelbeerBaiser', suess=True, hook='Säuerlich mit süßer Haube:', titel=['STACHELBEER-','BAISER-KUCHEN'], portion='pro Stück', anzahl=12, vs=380,
-  zutaten=[Z('200 g','Dinkelmehl','dinkelmehl','dinkelmehl',200),Z('150 g','Skyr','skyr','skyr',150),Z('3 Stück','Eier','eier','ei',st=3),Z('390 g','Stachelbeeren (abgetropft)','stachelbeeren','stachelbeeren_glas',390),Z('140 g','Erythrit oder 105 g Zucker','erythrit','erythrit',140),Z('40 ml','Neutrales Öl','oel','oel',36),Z('1 Päckchen','Vanillepudding-Pulver','vanillepudding_pulver','puddingpulver',37),Z('20 g','Mandelblättchen','mandelblaettchen','mandelblaettchen',20)],
-  ex=['2 TL Backpulver, 1 Prise Salz','250 ml Stachelbeersaft (aus dem Glas)'], exnut=[(100,0,24,0)],
-  intro='Stachelbeerkuchen mit Baiser stand auf fast jeder Kaffeetafel, und das aus gutem Grund: ein weicher Boden, säuerliche Beeren in Vanillepudding und obendrauf eine helle, luftige Haube mit Mandeln. {k} kcal und {p} g Eiweiß pro Stück statt 380 mit Butterteig!',
-  schritte=['Den Ofen auf 180 °C Ober-/Unterhitze vorheizen und eine Springform (26 cm) mit Backpapier auslegen. Die Eier trennen. Eigelb, 50 g Erythrit, Öl und Skyr cremig rühren, Mehl, Backpulver und Salz unterheben. In die Form streichen und 15 Minuten vorbacken.','250 ml Stachelbeersaft mit Puddingpulver und 20 g Erythrit unter Rühren aufkochen, bis er dick wird. Die Stachelbeeren unterheben und auf dem Boden verteilen.','Das Eiweiß steif schlagen, dabei 70 g Erythrit einrieseln lassen. Die Masse wellig auf die Beeren streichen und mit Mandelblättchen bestreuen.','Bei 160 °C noch 20–25 Minuten backen, bis die Haube goldene Spitzen hat. In der Form ganz auskühlen lassen.'],
-  frage='Stachelbeeren: Liebe oder viel zu sauer?', tags='#stachelbeerkuchen #baiser #kaffeetafel #backen #fitmitkev', name='Stachelbeer-Baiser-Kuchen', menge='12 Stücke, Springform 26 cm', emo='😍', z="gooseberry meringue cake"),
  MarmorBlech=_rep('g115','MarmorBlech', hook='Ein Blech für die ganze Familie:', tags='#marmorkuchen #blechkuchen #schokolade #backen #fitmitkev', z="marble sheet cake"),
 )
 def _t(k,a,b,f='intro'):
     r=NEU[k]
     if f=='schritte': alt=list(r['schritte']); r['schritte']=[x.replace(a,b) for x in alt]; assert r['schritte']!=alt,(k,a)
     else: alt=r[f]; r[f]=alt.replace(a,b); assert r[f]!=alt,(k,a)
+_t('SchwarzwaelderSkyr','aus der Konditorei','mit Sahne')
+_t('MandelhoernchenBuch',' und ohne zusätzlichen Zucker','')
 _t('Zimtschnecken','In 40 Minuten stehen 12 Schnecken auf dem Tisch:','Lauwarm schmecken sie am besten:')
 _t('KaeseSchinkenWaffeln','Nach drei Tagen Süßem endlich etwas Herzhaftes: fluffige','Waffeln müssen nicht süß sein: fluffige')
 _t('KaeseSchinkenWaffeln','warm zum Frühstück und kalt auf dem Silvester-Buffet:','warm zum Frühstück und kalt in der Brotdose:')
-_t('Schneekuchen','Falls es draußen wieder nur regnet, gibt es weiße Weihnachten eben auf dem Blech: ein','Falls es draußen nur regnet, gibt es den Schnee eben auf dem Blech: ein')
-_t('KalterHundBowl','Kalter Hund wie bei Oma, nur als Bowl für dich allein:','Kalter Hund in leicht, als Bowl für dich allein:')
 _t('Himbeertraum','Noch kein Dessert für heute Abend? Himbeertraum','Noch kein Dessert fürs Wochenende? Himbeertraum')
 _t('Kartoffelsalat','Kartoffelsalat wie bei Oma, cremig, aber ganz ohne Mayonnaise:','Kartoffelsalat in leicht, cremig, aber ganz ohne Mayonnaise:')
 _t('ToastHawaiiAuflauf','Toast Hawaii gab es früher bei jedem Kindergeburtstag. Hier','Toast Hawaii kennt jeder vom Kindergeburtstag. Hier')
