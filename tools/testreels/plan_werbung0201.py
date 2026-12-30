@@ -18,6 +18,9 @@ def jobs():
         roh = [dict(q=T[i]["q"], halt="ganz", **({"crop": T[i]["crop"]} if "crop" in T[i] else {})) for i in hinter]
         T[-1]["bis"] = c + 4                                  # Schlussbild bis „30-Tage-Plan“, dann hinter dem Handy weiter
         for x, bis in zip(roh, (c + 12, c + 17, "ende")): T.append(dict(x, bis=bis))
+        if n == "Apfelringe":                                 # Gabel springt im Rohvideo bei 13,36–13,72 s: Stelle herausschneiden, zwei Schnitte daraus machen
+            i = [k for k, x in enumerate(T) if x["q"] == [12.55, 14.95]][0]
+            T[i:i+1] = [dict(q=[12.55, 13.3], bis=c - 1, halt="ganz"), dict(q=[13.8, 14.95], bis=c + 1, halt="ganz")]; T[i+2]["bis"] = c + 9
         F["art"] = "Gewinner, neues Ende mit Smartphone"
         out.append({"name": n, "titel": j["titel"], "roh": j["roh"], "voice": None, "text": j["text"] + " " + CTA, "gesprochen": g + " " + CTAG, "ziel": "werbung0201", "fassungen": {"W": F}})
     return out
