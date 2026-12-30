@@ -104,6 +104,7 @@ for _k,_r in ALLE.items():
 R=list(ALLE.values())
 PLURAL={'Kaesebroetchen','KFKaesenudeln','OfenTacos'}
 _META['Bananenbrot'].update(NAME='Bananenbrot aus reifen Bananen',MENGE='12 Scheiben, Kastenform 25 cm')
+_META['Schinkennudeln'].update(NAME='Schinkennudeln mit Ei und Käse'); _META['Obstboden'].update(NAME='Obstboden mit Pudding und Tortenguss'); _META['BrownieBowl'].update(MENGE='1 Bowl, kleine Auflaufform 15 × 10 cm'); _META['Bolognese'].update(EMO='🍝'); _META['PizzaMuffins'].update(EMO='🍕')
 NAME={k:(_META.get(k,{}).get('NAME') or v.get('name') or k) for k,v in ALLE.items()}
 EMO={k:(_META.get(k,{}).get('EMO') or v.get('emo') or '😍') for k,v in ALLE.items()}
 MENGE={k:(_META.get(k,{}).get('MENGE') or v.get('menge') or '').replace('Glasform','Auflaufform') for k,v in ALLE.items()}
