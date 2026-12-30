@@ -80,6 +80,7 @@ _t('PhiladelphiaTorte','am Vortag gemacht und zu Silvester einfach aus dem Kühl
 _t('Moehrenkuchen','Möhrenkuchen ist der dankbarste Kuchen für die Feiertage: Er','Möhrenkuchen ist der dankbarste Kuchen überhaupt: Er')
 _t('Champignons','nur gleich eine ganze Pfanne fürs Buffet:','nur gleich eine ganze Pfanne für alle:')
 _t('Schinkennudeln','Schinkennudeln wie bei Oma: aus einer Pfanne,','Schinkennudeln aus einer Pfanne:')
+NEU['CordonBleu']['ex']=list(NEU['CordonBleu']['ex'])+['etwas Petersilie für die Kartoffeln']
 _t('Bananenbrot','Bananenbrot wie im Café: saftig, nach Zimt duftend, mit knackigen Haselnüssen obendrauf. Gesüßt wird nur mit drei sehr reifen Bananen, ganz ohne Haushaltszucker und ohne Butter:','Die Bananen haben schon braune Punkte? Genau dann schmeckt Bananenbrot am besten: saftig, nach Zimt duftend, mit knackigen Haselnüssen obendrauf. Drei sehr reife Bananen machen es süß, Butter braucht es keine:')
 _t('Obstboden','braucht keine Sahne, und auf einmal sitzt man wieder bei Oma in der Küche:','und Sahne braucht es keine:')
 ALLE=dict(NEU)
