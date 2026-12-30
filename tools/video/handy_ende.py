@@ -17,7 +17,7 @@ def ff(*a):
     r = subprocess.run([FF, "-y", "-loglevel", "error", *a], capture_output=True, text=True)
     if r.returncode: print(r.stderr[-2500:]); raise SystemExit(1)
 for j in json.loads(os.environ["JOBS"]):
-    lade(j["video"], "v.mp4"); lade(j["handy"], "h.mp4"); dv, dh, ab = dauer("v.mp4"), dauer("h.mp4"), float(j["ab"]); n = j["name"] + j.get("endung", "_handy")
+    lade(j["video"], "v.mp4"); lade(j["handy"], "h.mp4"); dv, dh = dauer("v.mp4"), dauer("h.mp4"); ab = round(dv - dh, 3) if j["ab"] == "auto" else float(j["ab"]); n = j["name"] + j.get("endung", "_handy")
     print(n, "Reel", dv, "Handy", dh, "ab", ab, "bis", round(ab + dh, 2), flush=True); assert abs(ab + dh - dv) < 0.35, "Handy passt nicht zum Ende"
     fk = (f"[1:v]split[x][y];[x]crop=720:1280:0:0,format=rgb24[b];[y]crop=720:1280:720:0,format=gray[a];[b][a]alphamerge,setpts=PTS+{ab:.3f}/TB[h];"
           f"[0:v][h]overlay=0:0:eof_action=pass:format=auto,format=yuv420p[v]")
