@@ -1,0 +1,163 @@
+[
+ {
+  "nr": 15,
+  "key": "Das-esse-ich",
+  "name": "Das esse ich an einem Tag",
+  "sp": 4,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "d_cover",
+    "titel": "Das esse ich\nan einem Tag",
+    "unter": "4 Mahlzeiten, mit Kuchen",
+    "gr": 78,
+    "ugr": 40,
+    "ein": [
+     "misc/Kev-Vorher-Nachher-Hochzeit.jpg",
+     668,
+     70,
+     350
+    ]
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Tag-2.jpg"
+   },
+   {
+    "art": "schritt",
+    "foto": "d_fruehstueck",
+    "kopf": "Frühstück",
+    "text": "Bauernfrühstück",
+    "klein": "460 kcal · 31 g Eiweiß. Für 2: 500 g gekochte Kartoffeln, 4 Eier, 100 g Putenschinken, 1 Zwiebel, 2 Gewürzgurken, Schnittlauch, 1 TL Öl.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "d_mittag",
+    "kopf": "Mittag",
+    "text": "Paprika-Hack-Reis-Pfanne",
+    "klein": "445 kcal · 38 g Eiweiß. Für 4: 500 g mageres Rinderhack, 200 g Reis, 2 Paprika, 1 Zwiebel, 400 g passierte Tomaten, 500 ml Brühe, 80 g Reibekäse light.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "d_bowl",
+    "kopf": "Nachmittag",
+    "text": "Käsekuchen-Bowl mit Mandarinen",
+    "klein": "290 kcal · 25 g Eiweiß. Für 1: 150 g Skyr, 1 Ei, 10 g Puddingpulver, 15 g Erythrit oder 10 g Zucker, 80 g Mandarinen, 1 Butterkeks.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "d_abend",
+    "kopf": "Abendessen",
+    "text": "Gyros-Kartoffel-Auflauf",
+    "klein": "410 kcal · 46 g Eiweiß. Für 4: 500 g Hähnchen, 700 g Kartoffeln, 2 Paprika, 1 Zwiebel, 80 g Reibekäse light, 250 g Skyr, ½ Gurke, Gyrosgewürz, 1 EL Öl.",
+    "gr": 54
+   },
+   {
+    "art": "tabelle",
+    "titel": "Mein Tag auf\neinen Blick",
+    "zeilen": [
+     [
+      "Bauernfrühstück",
+      "460 kcal"
+     ],
+     [
+      "Paprika-Hack-Reis-Pfanne",
+      "445 kcal"
+     ],
+     [
+      "Käsekuchen-Bowl",
+      "290 kcal"
+     ],
+     [
+      "Gyros-Kartoffel-Auflauf",
+      "410 kcal"
+     ],
+     [
+      "Zusammen",
+      "1.605 kcal"
+     ]
+    ],
+    "zh": 138,
+    "zg": 44,
+    "fuss": "Dazu 140 g Eiweiß. Das ist mein Tag und keine Vorgabe für dich. Wie viel du brauchst, ist bei jedem anders. Kuchen darf aber immer dabei sein."
+   }
+  ]
+ },
+ {
+  "nr": 16,
+  "key": "Haferflocken-und-Skyr",
+  "name": "Hast du Haferflocken und Skyr zu Hause?",
+  "sp": 3,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "s_cover",
+    "titel": "Hast du Haferflocken\nund Skyr zu Hause?",
+    "unter": "Dann hast du morgen frische Brötchen",
+    "gr": 74,
+    "ugr": 40
+   },
+   {
+    "art": "schritt",
+    "foto": "s_teig",
+    "kopf": "Kein Kneten, kein Warten",
+    "text": "Alles in eine Schüssel",
+    "klein": "250 g Haferflocken im Mixer kurz mahlen. Mit 300 g Skyr, 2 Eiern, 2 TL Backpulver und 1 TL Salz verrühren. 5 Minuten quellen lassen.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "s_offen",
+    "kopf": "Ab in den Ofen",
+    "text": "8 Brötchen formen und backen",
+    "klein": "Mit nassen Händen formen, dann klebt nichts. 25 Minuten bei 180 °C Ober-/Unterhitze.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "s_belegt",
+    "kopf": "Herzhaft oder süß?",
+    "text": "So kannst du sie belegen",
+    "klein": "Mit körnigem Frischkäse und Gurke, mit Ei und Schnittlauch oder mit Frischkäse und Marmelade. Zwei Brötchen mit 50 g körnigem Frischkäse: 375 kcal, 27 g Eiweiß.",
+    "gr": 54
+   },
+   {
+    "art": "tabelle",
+    "titel": "Das brauchst du",
+    "sub": "Für 8 Hafer-Skyr-Brötchen",
+    "zeilen": [
+     [
+      "Zarte Haferflocken",
+      "250 g"
+     ],
+     [
+      "Skyr",
+      "300 g"
+     ],
+     [
+      "Eier",
+      "2 Stück"
+     ],
+     [
+      "Backpulver",
+      "2 TL"
+     ],
+     [
+      "Salz",
+      "1 TL"
+     ]
+    ],
+    "zh": 130,
+    "zg": 46,
+    "fuss": "Kein Skyr da? Magerquark geht genauso. Übrige Brötchen einfrieren und morgens im Toaster aufbacken."
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Haben-6.jpg"
+   }
+  ]
+ }
+]

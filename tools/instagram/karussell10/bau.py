@@ -106,7 +106,11 @@ def liste(s):
     if y>H-24: print("!! UEBERLAUF",s["titel"],y)
     return im
 def cover(s):
-    im=foto(s["foto"],fx=s.get("fx",.5),fy=s.get("fy",.5),z=s.get("z",1)); return titel(im,s)
+    im=foto(s["foto"],fx=s.get("fx",.5),fy=s.get("fy",.5),z=s.get("z",1))
+    if s.get("ein"):  # kleines Foto oben rechts mit weissem Rand: [Repo-Pfad, x, y, Breite]
+        p,x,y,w=s["ein"]; e=Image.open(io.BytesIO(hol(p))).convert("RGB"); e=e.resize((w,round(w*e.height/e.width)),Image.LANCZOS); m=Image.new("L",e.size,0); ImageDraw.Draw(m).rounded_rectangle((0,0,e.width-1,e.height-1),18,fill=255)
+        ImageDraw.Draw(im).rounded_rectangle((x-9,y-9,x+w+8,y+e.height+8),26,fill="white"); im.paste(e,(x,y),m)
+    return titel(im,s)
 def bild(s): return Image.open(io.BytesIO(hol(s["datei"]))).convert("RGB")
 A=dict(bild=bild,cover=cover,rezept=rezept,schritt=schritt,tabelle=tabelle,liste=liste)
 P=json.loads(hol(os.environ["PLAN"])); nur=os.environ.get("NUR"); nur=nur.split(",") if nur else None
