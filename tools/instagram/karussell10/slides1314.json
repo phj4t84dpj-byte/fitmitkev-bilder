@@ -1,0 +1,272 @@
+[
+ {
+  "nr": 13,
+  "key": "Hunger-am-Abend",
+  "name": "21 Uhr und die Küche ruft? (Samstag)",
+  "sp": 4,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "h_cover",
+    "titel": "21 Uhr und die\nKüche ruft?",
+    "unter": "3 Schritte ohne Zähne zusammenbeißen",
+    "gr": 88,
+    "ugr": 42
+   },
+   {
+    "art": "schritt",
+    "foto": "h_leer",
+    "kopf": "Vorweg",
+    "text": "Hunger ist kein Versagen",
+    "klein": "Er ist eine Information: Dein Tag war wahrscheinlich nicht sättigend genug.",
+    "gr": 58
+   },
+   {
+    "art": "schritt",
+    "foto": "h_kuchen",
+    "kopf": "Schritt 1: Erst essen",
+    "text": "Dein Dessert, im Sitzen",
+    "klein": "Zum Beispiel zwei Stücke Schokokuchen vom Blech, zusammen 230 kcal. Du musst nichts aushalten.",
+    "gr": 58
+   },
+   {
+    "art": "schritt",
+    "foto": "h_tee",
+    "kopf": "Schritt 2: Dann eine Pause",
+    "text": "Ein Tee oder ein großes Glas Wasser",
+    "klein": "Warte zehn Minuten. Das ist kein Verbot, nur eine Pause.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "h_brot",
+    "kopf": "Schritt 3: Immer noch Hunger?",
+    "text": "Dann iss.",
+    "klein": "Ein Brot mit Ei oder Skyr mit Banane. Etwas, das wirklich satt macht.",
+    "gr": 66
+   },
+   {
+    "art": "tabelle",
+    "titel": "Macht abends satt",
+    "sub": "Jede Zeile hat rund 200 kcal. Zum Abspeichern.",
+    "zeilen": [
+     [
+      "1 Scheibe Vollkornbrot, 1 Ei",
+      "190 kcal"
+     ],
+     [
+      "150 g Skyr, 1 Banane",
+      "200 kcal"
+     ],
+     [
+      "200 g Skyr, 1 Apfel",
+      "205 kcal"
+     ],
+     [
+      "2 Scheiben Vollkornbrot",
+      "215 kcal"
+     ],
+     [
+      "250 g Kartoffeln",
+      "190 kcal"
+     ]
+    ],
+    "zh": 150,
+    "zg": 42,
+    "fuss": "Oder eine halbe Portion vom Abendessen, die hat meistens 200 bis 250 kcal."
+   },
+   {
+    "art": "schritt",
+    "foto": "h_morgen",
+    "kopf": "Und morgen?",
+    "text": "Tagsüber etwas mehr essen, nicht weniger",
+    "klein": "Wer abends oft Hunger hat, hat tagsüber meist zu wenig gegessen.",
+    "gr": 54
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Notfall-8.jpg"
+   }
+  ]
+ },
+ {
+  "nr": 14,
+  "key": "Vorkoch-Sonntag",
+  "name": "3 Dinge am Sonntag (Sonntag)",
+  "sp": 5,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "v_cover",
+    "titel": "3 Dinge am Sonntag,\nund die Woche\nist vorbereitet",
+    "unter": "In dieser Reihenfolge",
+    "gr": 74
+   },
+   {
+    "art": "schritt",
+    "foto": "v_kuchen",
+    "kopf": "1. Zuerst der Kuchen",
+    "text": "Apfel-Puddingkuchen vom Blech",
+    "klein": "185 kcal pro Stück. Er kommt zuerst dran, weil er abkühlen muss. Der Ofen arbeitet, während du kochst.",
+    "gr": 54
+   },
+   {
+    "art": "tabelle",
+    "titel": "Apfel-Puddingkuchen",
+    "sub": "12 Stücke, Blech 20 × 30 cm",
+    "zeilen": [
+     [
+      "Dinkelmehl",
+      "200 g"
+     ],
+     [
+      "Skyr",
+      "150 g + 500 g"
+     ],
+     [
+      "Butter",
+      "40 g"
+     ],
+     [
+      "Milch (1,5 %)",
+      "500 ml"
+     ],
+     [
+      "Vanillepudding-Pulver",
+      "2 Päckchen"
+     ],
+     [
+      "Erythrit (oder 68 g Zucker)",
+      "90 g"
+     ],
+     [
+      "Äpfel",
+      "3 Stück"
+     ],
+     [
+      "Backpulver, Zimt",
+      "je 1 TL"
+     ]
+    ],
+    "zh": 76,
+    "zg": 36,
+    "rot": 1,
+    "fuss": "Mehl, 150 g Skyr, Butter, 30 g Erythrit und Backpulver verkneten, ins Blech drücken. Pudding aus Milch, Pulver und 60 g Erythrit kochen, 10 Minuten abkühlen lassen, 500 g Skyr einrühren, daraufstreichen. Mit Apfelspalten und Zimt belegen. 45 Minuten bei 175 °C Ober-/Unterhitze, dann 3 Stunden kühlen."
+   },
+   {
+    "art": "schritt",
+    "foto": "v_suppe",
+    "kopf": "2. Dann die Suppe",
+    "text": "Cremige Pizzasuppe",
+    "klein": "450 kcal pro Portion. Eine isst du heute Abend, die zweite ist dein Mittagessen morgen.",
+    "gr": 58
+   },
+   {
+    "art": "tabelle",
+    "titel": "Cremige Pizzasuppe",
+    "sub": "2 Portionen, je mit 1 Scheibe Vollkornbrot",
+    "zeilen": [
+     [
+      "Rinderhack (5 % Fett)",
+      "200 g"
+     ],
+     [
+      "Zwiebel, Paprika",
+      "½, 1 Stück"
+     ],
+     [
+      "Champignons",
+      "100 g"
+     ],
+     [
+      "Mais (Dose)",
+      "70 g"
+     ],
+     [
+      "Passierte Tomaten",
+      "250 g"
+     ],
+     [
+      "Gemüsebrühe",
+      "250 ml"
+     ],
+     [
+      "Schmelzkäse light, Skyr",
+      "50 g, 75 g"
+     ],
+     [
+      "Tomatenmark, Öl",
+      "1 EL, 1 TL"
+     ]
+    ],
+    "zh": 80,
+    "zg": 36,
+    "fuss": "Hack im Öl anbraten, Zwiebel und Tomatenmark dazu. Gemüse 3 Minuten mitbraten. Tomaten, Brühe und Mais dazu, mit Oregano, Salz und Pfeffer 15 Minuten köcheln. Schmelzkäse schmelzen lassen, vom Herd nehmen, Skyr einrühren."
+   },
+   {
+    "art": "schritt",
+    "foto": "v_broetchen",
+    "kopf": "3. Zum Schluss die Brötchen",
+    "text": "Hafer-Skyr-Brötchen",
+    "klein": "Zwei sind für morgen früh. Den Rest frierst du ein und backst ihn im Toaster auf.",
+    "gr": 58
+   },
+   {
+    "art": "tabelle",
+    "titel": "Hafer-Skyr-Brötchen",
+    "sub": "8 Brötchen, ohne Kneten",
+    "zeilen": [
+     [
+      "Zarte Haferflocken",
+      "250 g"
+     ],
+     [
+      "Skyr",
+      "300 g"
+     ],
+     [
+      "Eier",
+      "2 Stück"
+     ],
+     [
+      "Backpulver",
+      "2 TL"
+     ],
+     [
+      "Salz",
+      "1 TL"
+     ]
+    ],
+    "zh": 104,
+    "zg": 40,
+    "fuss": "Haferflocken kurz im Mixer mahlen, mit allem verrühren, 5 Minuten quellen lassen. Mit nassen Händen 8 Brötchen formen, 25 Minuten bei 180 °C Ober-/Unterhitze backen. Zwei Brötchen mit 50 g körnigem Frischkäse und Gurke sind ein Frühstück mit 375 kcal."
+   },
+   {
+    "art": "tabelle",
+    "titel": "Das ist am Montag\nschon fertig",
+    "sub": "Fehlt nur noch das Abendessen.",
+    "zeilen": [
+     [
+      "Frühstück: 2 Brötchen",
+      "375 kcal"
+     ],
+     [
+      "Mittag: Pizzasuppe",
+      "450 kcal"
+     ],
+     [
+      "Süßes: 1 Stück Kuchen",
+      "185 kcal"
+     ]
+    ],
+    "zh": 170,
+    "zg": 46,
+    "fuss": "Die Suppe nur langsam erhitzen, nicht kochen, dann bleibt sie schön cremig."
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Sonntag-9.jpg"
+   }
+  ]
+ }
+]
