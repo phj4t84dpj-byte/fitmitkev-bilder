@@ -479,5 +479,29 @@
   "desc": "Germknödel als Kuchen. Zutaten (12 Stücke, Springform 26 cm): 400 g Dinkelmehl, ½ Würfel frische Hefe (21 g), 600 ml Milch (1,5 %), 1 Stück Ei, 60 g Erythrit oder 45 g Zucker, 40 g Butter, 200 g Pflaumenmus, 20 g gemahlener Mohn, ½ Päckchen Vanillepudding-Pulver, 1 Prise Salz, 1 EL Puder-Erythrit zum Bestäuben. Nährwerte pro Stück: ca. 210 kcal | 7 g Eiweiß | 34 g Kohlenhydrate | 5 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
   "link": "https://www.youtube.com/@fitmitkev",
   "date": "2027-01-03T16:15:00"
+ },
+ {
+  "n": 41,
+  "key": "KaeseReisTalerReel",
+  "name": "Käse-Reis-Taler aus der Pfanne",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2712/KaeseReisTaler_D.mp4",
+  "board": "Herzhaft unter 500 kcal",
+  "boardId": "620863567320330675",
+  "title": "Käse-Reis-Taler aus der Pfanne",
+  "desc": "Käse-Reis-Taler aus der Pfanne. Zutaten (3 Portionen = 12 Taler): 400 g Gekochter Reis (vom Vortag), 3 Stück Eier, 100 g Reibekäse light, 2 Stück Frühlingszwiebeln, 2 TL Öl, 200 g Skyr, 1 TL Paprikapulver, ½ Bund Schnittlauch, Salz, Pfeffer. Nährwerte pro Portion: ca. 420 kcal | 29 g Eiweiß | 41 g Kohlenhydrate | 15 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-04T10:05:00"
+ },
+ {
+  "n": 42,
+  "key": "MandarinenQuarkauflaufReel",
+  "name": "Mandarinen-Quarkauflauf in leicht",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels0101/MandarinenQuarkauflauf_D.mp4",
+  "board": "Leichte Kuchen",
+  "boardId": "620863567320330673",
+  "title": "Mandarinen-Quarkauflauf in leicht",
+  "desc": "Mandarinen-Quarkauflauf in leicht. Zutaten (4 Portionen, Auflaufform 20 × 30 cm): 500 g Magerquark, 3 Stück Eier, 60 g Weichweizengrieß, 1 Päckchen Vanillepudding-Pulver, 60 g Erythrit oder 45 g Zucker, 350 g Mandarinen (2 kleine Dosen, abgetropft), 100 ml Milch (1,5 %), 1 TL Öl (für die Form), 1 TL Backpulver, 1 TL Zitronenabrieb, 1 Prise Salz, 1 TL Puder-Erythrit zum Bestäuben. Nährwerte pro Portion: ca. 315 kcal | 24 g Eiweiß. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-04T16:15:00"
  }
 ]
