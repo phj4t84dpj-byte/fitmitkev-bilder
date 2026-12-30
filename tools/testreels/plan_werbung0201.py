@@ -9,7 +9,7 @@ CTAG = CTA.replace("30-Tage", "Dreißig-Tage").replace("meinen 3", "meinen drei"
 Z = {"210": "zweihundertzehn", "75": "fünfundsiebzig", "190": "hundertneunzig", "325": "dreihundertfünfundzwanzig", "140": "hundertvierzig"}
 # (Plan-Datei, Name, Fassung, Hintergrund hinter dem Handy: drei weitere ruhige Ausschnitte; der letzte ist wieder der Anfang = Schleife)
 R = [("plan_2712_gewinner_b.json", "ToastMuffins", "F", (5, 3, 0)), ("plan_2712.json", "BlechFrikadellen", "D", (3, 4, 0)), ("plan_2712.json", "BlumenkohlWings", "F", (3, 5, 0)),
-     ("plan_2712_gewinner.json", "NudelPizza", "D", (5, 0, 0)), ("plan_2512.json", "PufferWaffeln", "F", (4, 5, 0)), ("plan_2712.json", "Apfelringe", "F", (3, 4, 0))]
+     ("plan_2712_gewinner.json", "NudelPizza", "D", (5, 6, 0)), ("plan_2512.json", "PufferWaffeln", "F", (4, 5, 0)), ("plan_2712.json", "Apfelringe", "F", (3, 4, 0))]
 def jobs():
     out = []
     for f, n, v, hinter in R:

@@ -2,7 +2,7 @@
 # Smartphone-CTA für alle Plan-Reels (Kev Di 29.12.2026, 16:49: „Blende lieber generell ein Smartphone ein was ganz schnell durch das Ebook scrollt“)
 #   Handy fährt von unten herein, das E-Book rauscht durch (Titelseite, Wochenplan, Einkaufsliste, Rezeptseiten) und bleibt auf der Seite des Gerichts stehen; am Schluss fährt es wieder heraus (Schleife zum Anfang).
 #   Ergebnis: <key>-<FB|IG>.mp4 mit Bild links und Deckkraft (Graustufen) rechts, 1440×1280, 24 Bilder/s → tools/video/handy_ende.py legt es über das Reel.
-#   python3 handy.py <key> <Seite> <Tag> <Dauer in s> <Paket ab s> [probe]
+#   python3 handy.py <key> <Seite> <Tag> <Dauer in s> <Paket ab s> [probe]     Tag 0 = Rezept steht nicht im Plan (Kev Mi 30.12.2026: virale Rezepte mit Hinweis auf die E-Books), Zielseite dann 24 (Wochenplan)
 import sys, os, subprocess, math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -24,7 +24,7 @@ def kopf(netz, tag, z1=None, z2='SATT DURCH DEN JANUAR'):
     def schatten(im, box, r): sch = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sch).rounded_rectangle([v * s for v in box], r * s, fill=(0, 0, 0, 130)); im.alpha_composite(sch.filter(ImageFilter.GaussianBlur(7 * s)))
     schatten(oben, (92, 192, 628, 264), 20); d = ImageDraw.Draw(oben)
     d.rounded_rectangle([92*s, 186*s, 628*s, 258*s], 20*s, fill=BLAU + (255,), outline=GOLD + (255,), width=3*s)
-    text_mitte(d, 318*s, 205*s, z1 or f'Tag {tag} aus meinem 30-Tage-Plan:', schrift('KaushanScript-Regular.ttf', 23), GELB + (255,))
+    text_mitte(d, 318*s, 205*s, z1 or (f'Tag {tag} aus meinem 30-Tage-Plan:' if tag else 'Noch mehr Ideen? Mein 30-Tage-Plan:'), schrift('KaushanScript-Regular.ttf', 23), GELB + (255,))
     text_mitte(d, 318*s, 236*s, z2, schrift('Anton-Regular.ttf', 33), (255,255,255,255))
     g = 84*s; k = Image.open('/home/claude/ws/ebook_start/kev/kev_quadrat.png').convert('RGB').resize((g, g), Image.LANCZOS); x, y = 552*s, 180*s
     d.ellipse([x-6*s, y-6*s, x+g+6*s, y+g+6*s], fill=(255,255,255,255)); d.ellipse([x-4*s, y-4*s, x+g+4*s, y+g+4*s], fill=GOLD + (255,)); oben.paste(k, (x, y), rund(g, g, g // 2))
