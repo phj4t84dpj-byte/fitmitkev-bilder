@@ -455,5 +455,29 @@
   "desc": "Hack-Muffins mit Käsekern. Zutaten (12 Stück, Muffinblech): 500 g Rinderhack (mager), 120 g Mozzarella light (in 12 Würfeln), 100 g Magerquark, 40 g Zarte Haferflocken, 1 Stück Ei, 1 Stück Zwiebel, 2 EL Ketchup, 1 EL Senf, 1 TL Paprikapulver, 2 EL gehackte Petersilie, 1 TL Salz, Pfeffer, 1 TL Öl für die Form. Nährwerte pro Stück: ca. 105 kcal | 13 g Eiweiß | 4 g Kohlenhydrate | 4 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
   "link": "https://www.youtube.com/@fitmitkev",
   "date": "2027-01-02T16:15:00"
+ },
+ {
+  "n": 39,
+  "key": "KnusperTortelliniReel",
+  "name": "Knusper-Tortellini aus dem Ofen",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2912/KnusperTortellini_D.mp4",
+  "board": "Herzhaft unter 500 kcal",
+  "boardId": "620863567320330675",
+  "title": "Knusper-Tortellini aus dem Ofen",
+  "desc": "Knusper-Tortellini aus dem Ofen. Zutaten (8 Portionen als Snack): 500 g Frische Tortellini (Kühlregal, Füllung nach Wahl), 2 EL Olivenöl, 30 g Parmesan (fein gerieben), 250 g Magerquark, 1 EL Paprikapulver (edelsüß), ½ Bund Schnittlauch, Salz, Pfeffer. Nährwerte pro Portion: ca. 240 kcal | 12 g Eiweiß | 29 g Kohlenhydrate | 8 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-03T10:05:00"
+ },
+ {
+  "n": 40,
+  "key": "GermknoedelKuchenReel",
+  "name": "Germknödel als Kuchen",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels0201/GermknoedelKuchen_D.mp4",
+  "board": "Leichte Kuchen",
+  "boardId": "620863567320330673",
+  "title": "Germknödel als Kuchen",
+  "desc": "Germknödel als Kuchen. Zutaten (12 Stücke, Springform 26 cm): 400 g Dinkelmehl, ½ Würfel frische Hefe (21 g), 600 ml Milch (1,5 %), 1 Stück Ei, 60 g Erythrit oder 45 g Zucker, 40 g Butter, 200 g Pflaumenmus, 20 g gemahlener Mohn, ½ Päckchen Vanillepudding-Pulver, 1 Prise Salz, 1 EL Puder-Erythrit zum Bestäuben. Nährwerte pro Stück: ca. 210 kcal | 7 g Eiweiß | 34 g Kohlenhydrate | 5 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-03T16:15:00"
  }
 ]
