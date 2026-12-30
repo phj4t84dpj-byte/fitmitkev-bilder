@@ -89,6 +89,7 @@ _t('Eierschecke','Eierschecke wie aus Sachsen, mit allen','Eierschecke kommt aus
 _t('Schneewittchen','Der Schneewittchenkuchen von Omas Kaffeetafel: saftiger','Schneewittchenkuchen für die Kaffeetafel: saftiger')
 _t('Zebrakuchen','Zebrakuchen wie früher auf dem Kindergeburtstag:','Zebrakuchen kennt fast jeder vom Kindergeburtstag:')
 _t('Sonntagsbraten','zwei Stunden im Ofen geschmort,','langsam im Ofen geschmort,')
+_t('Tortilla','mit dem gesalzenen Skyr als Dip servieren','mit dem gesalzenen Skyr und etwas gehackter Petersilie als Dip servieren','schritte'); NEU['Tortilla']['ex']=list(NEU['Tortilla']['ex'])+['etwas Petersilie']   # Foto zeigt Kräuter im Dip
 _t('BirneHeleneBowl','Glasform','Auflaufform','schritte')
 for _z in NEU['BirneHeleneBowl']['zutaten']:
     if _z['name']=='Erythrit': _z['name']='Erythrit oder 10 g Zucker'
