@@ -7,11 +7,11 @@
   "slides": [
    {
     "art": "cover",
-    "foto": "h_cover",
-    "titel": "21 Uhr und die\nKüche ruft?",
-    "unter": "3 Schritte ohne Zähne zusammenbeißen",
+    "foto": "h_cover2",
+    "titel": "21 Uhr.\nDie Küche ruft.",
+    "unter": "3 Schritte und 5 Ideen mit rund 200 kcal",
     "gr": 88,
-    "ugr": 42
+    "ugr": 40
    },
    {
     "art": "schritt",
@@ -47,8 +47,8 @@
    },
    {
     "art": "tabelle",
-    "titel": "Macht abends satt",
-    "sub": "Jede Zeile hat rund 200 kcal. Zum Abspeichern.",
+    "titel": "5 Ideen, die abends\nsatt machen",
+    "sub": "Jede hat rund 200 kcal.",
     "zeilen": [
      [
       "1 Scheibe Vollkornbrot, 1 Ei",
@@ -71,7 +71,7 @@
       "190 kcal"
      ]
     ],
-    "zh": 150,
+    "zh": 142,
     "zg": 42,
     "fuss": "Oder eine halbe Portion vom Abendessen, die hat meistens 200 bis 250 kcal."
    },
@@ -99,7 +99,7 @@
     "art": "cover",
     "foto": "v_cover",
     "titel": "3 Dinge am Sonntag,\nund die Woche\nist vorbereitet",
-    "unter": "In dieser Reihenfolge",
+    "unter": "Mit Rezepten und Einkaufsliste",
     "gr": 74
    },
    {
@@ -146,9 +146,13 @@
      [
       "Backpulver, Zimt",
       "je 1 TL"
+     ],
+     [
+      "Mandelblättchen (wer mag)",
+      "20 g"
      ]
     ],
-    "zh": 76,
+    "zh": 70,
     "zg": 36,
     "rot": 1,
     "fuss": "Mehl, 150 g Skyr, Butter, 30 g Erythrit und Backpulver verkneten, ins Blech drücken. Pudding aus Milch, Pulver und 60 g Erythrit kochen, 10 Minuten abkühlen lassen, 500 g Skyr einrühren, daraufstreichen. Mit Apfelspalten und Zimt belegen. 45 Minuten bei 175 °C Ober-/Unterhitze, dann 3 Stunden kühlen."
@@ -242,26 +246,54 @@
     "fuss": "Haferflocken kurz im Mixer mahlen, mit allem verrühren, 5 Minuten quellen lassen. Mit nassen Händen 8 Brötchen formen, 25 Minuten bei 180 °C Ober-/Unterhitze backen. Zwei Brötchen mit 50 g körnigem Frischkäse und Gurke sind ein Frühstück mit 375 kcal."
    },
    {
-    "art": "tabelle",
-    "titel": "Das ist am Montag\nschon fertig",
-    "sub": "Fehlt nur noch das Abendessen.",
-    "zeilen": [
+    "art": "liste",
+    "titel": "Der Einkauf für alles",
+    "sub": "Für 12 Stücke Kuchen, 2 Portionen Suppe, 8 Brötchen",
+    "zg": 30,
+    "gr": 60,
+    "gruppen": [
      [
-      "Frühstück: 2 belegte Brötchen",
-      "375 kcal"
+      "Obst und Gemüse",
+      [
+       "Äpfel: 3 Stück",
+       "Paprika: 1 Stück · Zwiebel: 1 Stück",
+       "Champignons: 100 g",
+       "Gurke: 1 Stück"
+      ]
      ],
      [
-      "Mittag: Pizzasuppe",
-      "450 kcal"
+      "Kühlregal",
+      [
+       "Skyr: 1.025 g",
+       "Rinderhack (5 % Fett): 200 g",
+       "Eier: 2 Stück",
+       "Milch (1,5 %): 500 ml",
+       "Butter: 40 g · Schmelzkäse light: 50 g",
+       "Körniger Frischkäse: 50 g"
+      ]
      ],
      [
-      "Süßes: 1 Stück Kuchen",
-      "185 kcal"
+      "Vorrat",
+      [
+       "Zarte Haferflocken: 250 g · Dinkelmehl: 200 g",
+       "Vanillepudding-Pulver: 2 Päckchen",
+       "Erythrit: 90 g (oder 68 g Zucker)",
+       "Passierte Tomaten: 250 g · Mais: 70 g",
+       "Gemüsebrühe: 250 ml · Tomatenmark: 1 EL",
+       "Vollkornbrot: 2 Scheiben",
+       "Backpulver, Zimt, Öl, Oregano, Salz, Pfeffer",
+       "Mandelblättchen (wer mag): 20 g"
+      ]
      ]
-    ],
-    "zh": 170,
-    "zg": 46,
-    "fuss": "Die Suppe nur langsam erhitzen, nicht kochen, dann bleibt sie schön cremig."
+    ]
+   },
+   {
+    "art": "schritt",
+    "foto": "v_montag",
+    "kopf": "Und so sieht dein Montag aus",
+    "text": "Frühstück, Mittag und Kuchen sind schon fertig",
+    "klein": "Belegte Brötchen 375 kcal, Pizzasuppe 450 kcal, ein Stück Kuchen 185 kcal. Fehlt nur noch das Abendessen.",
+    "gr": 50
    },
    {
     "art": "bild",
