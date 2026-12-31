@@ -2,7 +2,10 @@
  {
   "name": "NudelnRoh",
   "titel": "Nudelauflauf mit Hähnchen und Brokkoli, Nudeln roh in die Form · 475 kcal pro Portion",
-  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trtrend/roh/NudelnRoh.mp4",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trtrend/roh/NudelnRoh.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trtrend/roh/NudelnRoh2.mp4"
+  ],
   "text": "Nudeln roh in die Form? Ja, das geht. Hähnchen und Brokkoli dazu, cremige Brühe darüber, Käse darauf und backen. Eine Portion hat nur 475 Kalorien.",
   "ziel": "trtrend/fertig",
   "fassungen": {
@@ -18,8 +21,8 @@
      },
      {
       "q": [
-       12.9,
-       14.3
+       16.0,
+       17.7
       ],
       "bis": 8,
       "halt": "anfang",
@@ -64,8 +67,8 @@
      },
      {
       "q": [
-       12.52,
-       14.98
+       15.45,
+       18.9
       ],
       "bis": "ende",
       "halt": "anfang"
@@ -114,7 +117,13 @@
        4.95
       ],
       "bis": 11,
-      "halt": "anfang"
+      "halt": "anfang",
+      "crop": [
+       0.07,
+       0.14,
+       0.93,
+       1.0
+      ]
      },
      {
       "q": [
@@ -134,16 +143,16 @@
      },
      {
       "q": [
-       10.0,
-       10.75
+       9.98,
+       10.5
       ],
-      "bis": 15,
+      "bis": 14,
       "halt": "anfang"
      },
      {
       "q": [
-       10.6,
-       11.7
+       10.5,
+       11.72
       ],
       "bis": 17,
       "halt": "anfang"
@@ -159,7 +168,7 @@
      {
       "q": [
        0.05,
-       2.48
+       2.44
       ],
       "bis": "ende",
       "halt": "ganz",
@@ -190,7 +199,13 @@
        1.7
       ],
       "bis": 2,
-      "halt": "ganz"
+      "halt": "ganz",
+      "crop": [
+       0.05,
+       0.0,
+       0.95,
+       0.9
+      ]
      },
      {
       "q": [
@@ -254,7 +269,10 @@
  {
   "name": "GyrosNudelsalat",
   "titel": "Gyros-Nudelsalat · 355 kcal pro Portion",
-  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trtrend/roh/GyrosNudelsalat.mp4",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trtrend/roh/GyrosNudelsalat.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/trtrend/roh/GyrosNudelsalat2.mp4"
+  ],
   "text": "Nudelsalat mit Gyros? Schmeckt wie beim Griechen. Hähnchen mit Gyrosgewürz anbraten, Nudeln, Paprika und Gurke dazu, Zaziki-Dressing drüber. Eine Portion hat nur 355 Kalorien.",
   "ziel": "trtrend/fertig",
   "fassungen": {
@@ -270,8 +288,8 @@
      },
      {
       "q": [
-       12.9,
-       14.6
+       16.25,
+       18.0
       ],
       "bis": 7,
       "halt": "anfang",
@@ -330,8 +348,8 @@
      },
      {
       "q": [
-       12.55,
-       14.95
+       15.85,
+       19.3
       ],
       "bis": "ende",
       "halt": "anfang"
