@@ -1,0 +1,400 @@
+[
+ {
+  "name": "BestofKuchen",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2112/QuarkauflaufKirsch.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/fmkreels/MarmorkuchenBowl.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/topreels/Quarkbaellchen.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/topreels/SpekKaeseBowl.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1212/KalterHund_voiceover.mp4"
+  ],
+  "text": "Das waren eure Kuchen-Lieblinge 2026, und den ersten kennt ihr alle von Oma. Marmorkuchen als Mini-Kuchen nur für dich, der ganze Kuchen hat 330 Kalorien. Quarkbällchen wie von der Kirmes, nur aus dem Ofen statt aus dem Fett, 65 Kalorien pro Bällchen. Spekulatius-Käsekuchen als Bowl, die ganze Bowl hat 450 Kalorien. Kalter Hund wie früher, nur in leicht, 125 Kalorien pro Scheibe. Und zum Schluss Omas Quarkauflauf mit Kirschen, außen goldbraun, innen cremig, 315 Kalorien pro Portion. Alle fünf Rezepte stehen im ersten Kommentar. Welcher war euer Favorit: Marmorkuchen oder Quarkbällchen?",
+  "ziel": "bestof2026",
+  "fassungen": {
+   "D": {
+    "art": "Best of 2026 · Stimme + Text",
+    "hook": "Eure 5 Kuchen-|Lieblinge 2026",
+    "hook_gelb": "5",
+    "hook_dauer": 4.6,
+    "teile": [
+     {
+      "q": [
+       26.3,
+       28.5
+      ],
+      "bis": 5
+     },
+     {
+      "q": [
+       17.25,
+       18.35
+      ],
+      "bis": 8
+     },
+     {
+      "q": [
+       19.1,
+       20.6
+      ],
+      "bis": 11
+     },
+     {
+      "q": [
+       20.95,
+       21.45
+      ],
+      "bis": 13
+     },
+     {
+      "q": [
+       21.85,
+       24.4
+      ],
+      "bis": 19
+     },
+     {
+      "q": [
+       24.85,
+       26.05
+      ],
+      "bis": 25
+     },
+     {
+      "q": [
+       42.3,
+       44.4
+      ],
+      "bis": 30
+     },
+     {
+      "q": [
+       37.6,
+       39.45
+      ],
+      "bis": 38
+     },
+     {
+      "q": [
+       40.0,
+       42.1
+      ],
+      "bis": 42
+     },
+     {
+      "q": [
+       54.05,
+       56.1
+      ],
+      "bis": 45
+     },
+     {
+      "q": [
+       45.05,
+       48.4
+      ],
+      "bis": 51
+     },
+     {
+      "q": [
+       69.8,
+       72.5
+      ],
+      "bis": 55
+     },
+     {
+      "q": [
+       61.7,
+       64.3
+      ],
+      "bis": 62
+     },
+     {
+      "q": [
+       0.05,
+       2.8
+      ],
+      "bis": 69
+     },
+     {
+      "q": [
+       8.3,
+       10.2
+      ],
+      "bis": 73
+     },
+     {
+      "q": [
+       12.75,
+       14.95
+      ],
+      "bis": 77
+     },
+     {
+      "q": [
+       57.75,
+       59.1
+      ],
+      "bis": 80
+     },
+     {
+      "q": [
+       72.7,
+       74.95
+      ],
+      "bis": 84
+     },
+     {
+      "q": [
+       26.3,
+       28.4
+      ],
+      "bis": 89
+     },
+     {
+      "q": [
+       42.2,
+       44.6
+      ],
+      "bis": "ende"
+     }
+    ],
+    "tafeln": [
+     {
+      "text": "Marmorkuchen|330 kcal",
+      "gelb": "330",
+      "von": 13,
+      "bis": 25
+     },
+     {
+      "text": "Quarkbällchen|65 kcal",
+      "gelb": "65",
+      "von": 25,
+      "bis": 42
+     },
+     {
+      "text": "Spekulatius-Käsekuchen|450 kcal",
+      "gelb": "450",
+      "von": 42,
+      "bis": 51
+     },
+     {
+      "text": "Kalter Hund|125 kcal",
+      "gelb": "125",
+      "von": 51,
+      "bis": 62
+     },
+     {
+      "text": "Omas Quarkauflauf|315 kcal",
+      "gelb": "315",
+      "von": 62,
+      "bis": 77
+     },
+     {
+      "text": "Alle 5 Rezepte|im 1. Kommentar",
+      "gelb": "5",
+      "von": 77
+     }
+    ]
+   }
+  }
+ },
+ {
+  "name": "BestofSattmacher",
+  "roh": [
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2912/roh/KnusperTortellini.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2512/roh/StollenRitter.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2712/roh/KaeseReisTaler.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2812/roh/HackMuffins.mp4",
+   "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels2312/roh/Gluecksschweinchen.mp4"
+  ],
+  "text": "Knusprige Tortellini statt Chips, das war euer meistgesehenes herzhaftes Rezept 2026, 240 Kalorien pro Portion. Stollen übrig? Ab in die Pfanne damit, 320 Kalorien pro Scheibe. Reis vom Vortag wird zu Talern mit Käse, 420 Kalorien pro Portion. Hackbraten gibt es auch als Muffin, mit einem Kern aus Käse, 105 Kalorien pro Stück. Und zum Jahreswechsel: Glücksschweinchen ganz ohne Hefe, 150 Kalorien pro Schweinchen. Alle fünf Rezepte stehen im ersten Kommentar. Was nehmt ihr lieber: Knusper-Tortellini oder Hack-Muffins?",
+  "ziel": "bestof2026",
+  "fassungen": {
+   "D": {
+    "art": "Best of 2026 · Stimme + Text",
+    "hook": "Eure 5|Sattmacher 2026",
+    "hook_gelb": "5",
+    "hook_dauer": 4.6,
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.6
+      ],
+      "bis": 4
+     },
+     {
+      "q": [
+       5.2,
+       6.6
+      ],
+      "bis": 7
+     },
+     {
+      "q": [
+       7.4,
+       9.5
+      ],
+      "bis": 10
+     },
+     {
+      "q": [
+       12.8,
+       14.95
+      ],
+      "bis": 15
+     },
+     {
+      "q": [
+       18.0,
+       19.8
+      ],
+      "bis": 17
+     },
+     {
+      "q": [
+       15.1,
+       17.65
+      ],
+      "bis": 22
+     },
+     {
+      "q": [
+       25.4,
+       27.5
+      ],
+      "bis": 26
+     },
+     {
+      "q": [
+       35.2,
+       37.3
+      ],
+      "bis": 30
+     },
+     {
+      "q": [
+       30.2,
+       32.65
+      ],
+      "bis": 34
+     },
+     {
+      "q": [
+       42.0,
+       43.9
+      ],
+      "bis": 38
+     },
+     {
+      "q": [
+       45.1,
+       47.65
+      ],
+      "bis": 44
+     },
+     {
+      "q": [
+       50.4,
+       52.2
+      ],
+      "bis": 49
+     },
+     {
+      "q": [
+       57.75,
+       59.9
+      ],
+      "bis": 53
+     },
+     {
+      "q": [
+       60.1,
+       62.65
+      ],
+      "bis": 57
+     },
+     {
+      "q": [
+       70.4,
+       72.3
+      ],
+      "bis": 60
+     },
+     {
+      "q": [
+       72.75,
+       74.95
+      ],
+      "bis": 64
+     },
+     {
+      "q": [
+       39.8,
+       41.7
+      ],
+      "bis": 67
+     },
+     {
+      "q": [
+       27.8,
+       29.8
+      ],
+      "bis": 71
+     },
+     {
+      "q": [
+       12.8,
+       14.9
+      ],
+      "bis": 76
+     },
+     {
+      "q": [
+       55.5,
+       57.4
+      ],
+      "bis": "ende"
+     }
+    ],
+    "tafeln": [
+     {
+      "text": "Knusper-Tortellini|240 kcal",
+      "gelb": "240",
+      "von": 10,
+      "bis": 15
+     },
+     {
+      "text": "Stollen aus der Pfanne|320 kcal",
+      "gelb": "320",
+      "von": 15,
+      "bis": 26
+     },
+     {
+      "text": "Reis-Taler mit Käse|420 kcal",
+      "gelb": "420",
+      "von": 26,
+      "bis": 38
+     },
+     {
+      "text": "Hack-Muffins|105 kcal",
+      "gelb": "105",
+      "von": 38,
+      "bis": 53
+     },
+     {
+      "text": "Glücksschweinchen|150 kcal",
+      "gelb": "150",
+      "von": 53,
+      "bis": 64
+     },
+     {
+      "text": "Alle 5 Rezepte|im 1. Kommentar",
+      "gelb": "5",
+      "von": 64
+     }
+    ]
+   }
+  }
+ }
+]
