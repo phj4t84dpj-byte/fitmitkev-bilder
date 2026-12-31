@@ -1,0 +1,87 @@
+[
+ {
+  "nr": 11,
+  "key": "30-Tage-Plan",
+  "name": "7 Abendessen unter 500 kcal (mit Plan und Büchern), neue Gerichte",
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "c11b",
+    "titel": "Cannelloni,\nToast Hawaii,\nSchinkennudeln",
+    "unter": "7 Abendessen unter 500 kcal",
+    "gr": 80
+   },
+   {
+    "art": "rezept",
+    "foto": "q_cannelloni",
+    "nr": 1,
+    "name": "Cannelloni mit Hack und Spinat",
+    "kcal": "425 kcal",
+    "fakt": "42 g Eiweiß · Tag 4",
+    "text": "Für 2: 5 Lasagneplatten, 200 g mageres Hack, 150 g TK-Spinat, 250 g passierte Tomaten, 125 g Skyr, 60 g Mozzarella light"
+   },
+   {
+    "art": "rezept",
+    "foto": "q_toasthawaii",
+    "nr": 2,
+    "name": "Toast Hawaii mit Salat",
+    "kcal": "410 kcal",
+    "fakt": "28 g Eiweiß · Tag 20",
+    "text": "Für 2: 4 Scheiben Vollkorntoast, 4 Scheiben Putenschinken, 4 Ananasringe, 4 Scheiben Käse light, Blattsalat"
+   },
+   {
+    "art": "rezept",
+    "foto": "q_schinkennudeln",
+    "nr": 3,
+    "name": "Schinkennudeln",
+    "kcal": "490 kcal",
+    "fakt": "36 g Eiweiß · Tag 24",
+    "text": "Für 2: 140 g Nudeln, 100 g Putenschinken, 2 Eier, 50 g Käse light, 50 g Skyr, Zwiebel, Petersilie"
+   },
+   {
+    "art": "rezept",
+    "foto": "q_croque",
+    "nr": 4,
+    "name": "Croque Madame",
+    "kcal": "425 kcal",
+    "fakt": "37 g Eiweiß · Tag 26",
+    "text": "Für 2: 4 Scheiben Vollkorntoast, 100 g Putenschinken, 4 Scheiben Käse light, 2 Eier, Skyr-Senf-Creme"
+   },
+   {
+    "art": "rezept",
+    "foto": "q_bauernfruehstueck",
+    "nr": 5,
+    "name": "Bauernfrühstück",
+    "kcal": "470 kcal",
+    "fakt": "33 g Eiweiß · Tag 12",
+    "text": "Für 2: 500 g gekochte Kartoffeln vom Vortag, 5 Eier, 100 g Putenschinken, 1 Zwiebel, Schnittlauch"
+   },
+   {
+    "art": "rezept",
+    "foto": "q_fajita",
+    "nr": 6,
+    "name": "Hähnchen-Fajita-Pfanne mit Reis",
+    "kcal": "455 kcal",
+    "fakt": "39 g Eiweiß · Tag 18",
+    "text": "Für 2: 250 g Hähnchenbrust, 1 Paprika, 1 rote Zwiebel, 75 g Mais, 120 g Reis, 75 g Skyr, Limette"
+   },
+   {
+    "art": "rezept",
+    "foto": "q_brokkoliauflauf",
+    "nr": 7,
+    "name": "Hähnchen-Brokkoli-Auflauf",
+    "kcal": "440 kcal",
+    "fakt": "44 g Eiweiß · Tag 10",
+    "text": "Für 2: 250 g Hähnchenbrust, 250 g Brokkoli, 75 g Reis, 100 ml Kochcreme, 50 g Käse light"
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Buch-9b.jpg"
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Buch-10.jpg"
+   }
+  ]
+ }
+]
