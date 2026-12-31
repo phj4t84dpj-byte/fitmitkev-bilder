@@ -29,12 +29,12 @@ S1=[('M',11.3,13.4,'2026'),('M',2.2,3.5,'und'),('M',3.75,5.65,'von'),('M',5.8,6.
     ('S',12.75,14.1,'stehen'),('K',12.7,14.95,'Welcher'),('M',11.3,13.5,'oder'),('Q',12.1,14.7,'ende')]
 V1=[('Marmorkuchen|330 kcal','330','Marmorkuchen'),('Quarkbällchen|65 kcal','65','Quarkbällchen'),('Spekulatius-Käsekuchen|450 kcal','450','Spekulatius-Käsekuchen'),('Kalter Hund|125 kcal','125','Kalter'),('Omas Quarkauflauf|315 kcal','315',('Und',1)),('Alle 5 Rezepte|im 1. Kommentar','5','Alle')]
 R2=[('T','reels2912/roh/KnusperTortellini.mp4'),('S','testreels2512/roh/StollenRitter.mp4'),('R','reels2712/roh/KaeseReisTaler.mp4'),('H','reels2812/roh/HackMuffins.mp4'),('G','testreels2312/roh/Gluecksschweinchen.mp4')]
-S2=[('T',0.05,2.6,'das'),('T',5.2,6.6,'meistgesehenes'),('T',7.4,9.5,'2026'),('T',12.8,14.95,'Stollen'),
-    ('S',3.0,4.8,'Ab'),('S',0.1,2.65,('320',1)),('S',10.4,12.5,'Reis'),
-    ('R',5.2,7.3,('zu',1)),('R',0.2,2.65,'420'),('R',12.0,13.9,'Hackbraten'),
-    ('H',0.1,2.65,('mit',2)),('H',5.4,7.2,'105'),('H',12.75,14.9,('Und',1)),
-    ('G',0.1,2.65,('ganz',1)),('G',10.4,12.3,'150'),('G',12.75,14.95,'Alle'),
-    ('R',9.8,11.7,'stehen'),('S',12.8,14.8,'Was'),('T',12.8,14.9,'oder'),('H',10.5,12.4,'ende')]
+S2=[('T',0.05,2.6,'das'),('T',5.2,7.2,'Rezept'),('T',7.35,9.55,'240'),('T',12.6,14.98,'Stollen'),
+    ('S',3.0,4.8,'Ab'),('S',0.1,2.65,('Kalorien',2)),('S',10.4,12.5,'Reis'),
+    ('R',5.2,7.3,('mit',1)),('R',0.4,2.65,('Kalorien',3)),('R',12.1,13.9,'Hackbraten'),
+    ('H',0.4,2.65,('mit',2)),('H',5.4,7.2,'105'),('H',12.7,14.95,'Und'),
+    ('G',0.1,2.65,'ganz'),('G',10.4,12.4,('Kalorien',5)),('G',12.75,14.95,'Alle'),
+    ('R',9.8,11.7,'stehen'),('S',12.7,14.8,'Was'),('T',12.6,14.95,'oder'),('H',10.4,12.55,'ende')]
 V2=[('Knusper-Tortellini|240 kcal','240','2026'),('Stollen aus der Pfanne|320 kcal','320','Stollen'),('Reis-Taler mit Käse|420 kcal','420','Reis'),('Hack-Muffins|105 kcal','105','Hackbraten'),('Glücksschweinchen|150 kcal','150',('Und',1)),('Alle 5 Rezepte|im 1. Kommentar','5','Alle')]
 P=[bau('BestofKuchen',T1,R1,S1,'Eure 5 Kuchen-|Lieblinge 2026','5',V1),bau('BestofSattmacher',T2,R2,S2,'Eure 5|Sattmacher 2026','5',V2)]
 json.dump(P,open(f'{D}/plan_bestof.json','w'),ensure_ascii=False,indent=1)
