@@ -41,6 +41,7 @@
 #   (Einblendungen aus tools/video/reihe_text.py; der Titel ersetzt die Untertitel bis zum Wort "untertitel_ab"). Im Job: "gesprochen" = Text in Worten zum Ausrichten („Hundert … eins“), "text" = Anzeige mit Ziffern (gleich viele Wörter);
 #   "tempo": 1.08 = Stimme etwas schneller (ohne Tonhöhe zu ändern).
 # Seit Do 31.12.2026: env WARM = 1 tönt jedes Bild etwas wärmer (colorbalance), 0 = aus.
+# Seit Do 31.12.2026, 16:30 (Kev spricht die Airfryer-Reihe selbst): im Job "stimme_fertig": true = die Stimme ist schon fertig bearbeitet (kein PUTZEN), "stimme_pegel": 1.0 = Lautstärke der Stimme im Mix (sonst 1.6).
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
 import os, re, json, subprocess, requests, sys, time
 from PIL import Image, ImageDraw, ImageFont
@@ -172,11 +173,12 @@ def bildschnitt(teile, W, H, fps, aus):
         filt.append(k); namen.append(f"[v{i}]")
     filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0[v]")
     ff("-i", "roh.mp4", "-filter_complex", ";".join(filt), "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "13", "-pix_fmt", "yuv420p", aus)
+STIMME_PEGEL = 1.6   # je Job änderbar: "stimme_pegel" (seit Do 31.12.2026: Kevs eigene, fertig bearbeitete Aufnahme läuft mit "stimme_fertig": true ohne PUTZEN und mit Pegel 1.0)
 def musik(dv):
     fade = f"afade=t=in:d=0.5,afade=t=out:st={dv - 1.2:.2f}:d=1.2"
     ff("-i", "m.audio", "-vn", "-af", f"{AF},atrim=0:{dv:.2f},asetpts=N/SR/TB,volume={PEGEL},{fade},apad,atrim=0:{dv:.2f}", "-ar", "44100", "-ac", "2", "musik.wav")
 def ton_stimme(dv, aus):
-    ff("-i", "s.wav", "-af", f"{AF},adelay=300:all=1,volume=1.6,apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "stimme.wav"); musik(dv)
+    ff("-i", "s.wav", "-af", f"{AF},adelay=300:all=1,volume={STIMME_PEGEL:g},apad,atrim=0:{dv:.2f},asetpts=N/SR/TB", "-ar", "44100", "-ac", "2", "stimme.wav"); musik(dv)
     ff("-i", "stimme.wav", "-i", "musik.wav", "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.97[a]", "-map", "[a]", "-ar", "44100", "-ac", "2", "mix.wav")
     ff("-i", "schnitt.mp4", "-i", "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dv:.2f}", "-movflags", "+faststart", aus)
 def ton_asmr(teile, dv, aus):
@@ -233,9 +235,10 @@ if __name__ == "__main__":
                "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "9", "-c:a", "aac", "-b:a", "256k", "roh.mp4")
         else: lade(j["roh"], "roh.mp4")
         dr, (W, H), fps, ton = info("roh.mp4"); print(f"===== {n}: {dr:.2f} s, {W}x{H}, {fps} fps, Ton {ton}", flush=True)
+        STIMME_PEGEL = float(j.get("stimme_pegel", 1.6))
         fertig = j.get("ton_aus"); lade(fertig or j["voice"], "s.audio"); vs = 0.0 if fertig else 0.3      # fertiger Ton hat die 0,3 s Vorlauf schon
         if fertig and (j.get("ton_teile") or j.get("ton_tempo")): ton_schneiden("s.audio", j.get("ton_teile") or [[0.0, round(info("s.audio")[0] - 0.02, 2)]], float(j.get("ton_tempo", 1.0)), "s.wav")
-        else: ff("-i", "s.audio", "-vn", "-af", AF if fertig else f"{AF},{PUTZEN}" + (f",atempo={float(j['tempo']):.4f}" if j.get("tempo") else ""), "-ar", "44100", "-ac", "2", "s.wav")
+        else: ff("-i", "s.audio", "-vn", "-af", AF if (fertig or j.get("stimme_fertig")) else f"{AF},{PUTZEN}" + (f",atempo={float(j['tempo']):.4f}" if j.get("tempo") else ""), "-ar", "44100", "-ac", "2", "s.wav")
         TON_LAENGE = info("s.wav")[0]
         w = j.get("worte") or ausrichten(j.get("gesprochen") or j["text"], "s.wav")
         if j.get("gesprochen") and not j.get("worte"):
