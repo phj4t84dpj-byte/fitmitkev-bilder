@@ -6,24 +6,15 @@
   "slides": [
    {
     "art": "cover",
-    "foto": "MacA_37",
-    "titel": "Mac and Cheese,\nBurger,\nCurrywurst",
+    "foto": "Nac_12",
+    "titel": "Burger,\nNachos,\nCurrywurst",
     "unter": "7 Abendessen unter 500 kcal",
-    "gr": 76
-   },
-   {
-    "art": "rezept",
-    "foto": "MacA_12",
-    "nr": 1,
-    "name": "Mac and Cheese mit Hähnchen",
-    "kcal": "425 kcal",
-    "fakt": "39 g Eiweiß · Tag 22",
-    "text": "Für 2: 125 g Makkaroni, 150 g Hähnchenbrust, 50 g Käse light, 100 g Skyr, Milch"
+    "gr": 80
    },
    {
     "art": "rezept",
     "foto": "BurB_112",
-    "nr": 2,
+    "nr": 1,
     "name": "Burger mit Käsefüllung",
     "kcal": "410 kcal",
     "fakt": "40 g Eiweiß · Tag 13",
@@ -32,7 +23,7 @@
    {
     "art": "rezept",
     "foto": "Nud_112",
-    "nr": 3,
+    "nr": 2,
     "name": "Pizza-Nudelauflauf",
     "kcal": "410 kcal",
     "fakt": "32 g Eiweiß · Tag 17",
@@ -41,7 +32,7 @@
    {
     "art": "rezept",
     "foto": "Can_12",
-    "nr": 4,
+    "nr": 3,
     "name": "Cannelloni mit Hack und Spinat",
     "kcal": "425 kcal",
     "fakt": "42 g Eiweiß · Tag 4",
@@ -49,8 +40,8 @@
    },
    {
     "art": "rezept",
-    "foto": "Nac_12",
-    "nr": 5,
+    "foto": "Nac_112",
+    "nr": 4,
     "name": "Loaded Nachos",
     "kcal": "480 kcal",
     "fakt": "41 g Eiweiß · Tag 16",
@@ -59,7 +50,7 @@
    {
     "art": "rezept",
     "foto": "Cur_87",
-    "nr": 6,
+    "nr": 5,
     "name": "Currywurst mit Pommes",
     "kcal": "465 kcal",
     "fakt": "21 g Eiweiß · Tag 5",
@@ -68,11 +59,20 @@
    {
     "art": "rezept",
     "foto": "CroA_37",
-    "nr": 7,
+    "nr": 6,
     "name": "Croque Madame",
     "kcal": "425 kcal",
     "fakt": "37 g Eiweiß · Tag 26",
     "text": "Für 2: 4 Scheiben Vollkorntoast, 100 g Putenschinken, 4 Scheiben Käse light, 2 Eier, Skyr-Senf-Creme"
+   },
+   {
+    "art": "rezept",
+    "foto": "Bau_112",
+    "nr": 7,
+    "name": "Bauernfrühstück",
+    "kcal": "470 kcal",
+    "fakt": "33 g Eiweiß · Tag 12",
+    "text": "Für 2: 500 g gekochte Kartoffeln vom Vortag, 5 Eier, 100 g Putenschinken, 1 Zwiebel, Schnittlauch"
    },
    {
     "art": "bild",
