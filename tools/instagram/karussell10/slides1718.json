@@ -2,15 +2,15 @@
  {
   "nr": 17,
   "key": "Chicken-Parmesan",
-  "name": "475 kcal. Kein Witz. (Samstag)",
+  "name": "Chicken Parmesan",
   "sp": 5,
   "slides": [
    {
     "art": "cover",
     "foto": "cp_riss",
-    "titel": "475 kcal.\nKein Witz.",
-    "unter": "Chicken Parmesan, Schritt für Schritt",
-    "gr": 96,
+    "titel": "Ich wette, so knusprig\nwar dein Hähnchen\nnoch nie.",
+    "unter": "Chicken Parmesan, 475 kcal pro Portion",
+    "gr": 72,
     "ugr": 42,
     "z": 1.12,
     "fy": 0
@@ -115,7 +115,7 @@
  {
   "nr": 18,
   "key": "Das-Foto",
-  "name": "Auf diesem Foto habe ich mich nicht wiedererkannt (Sonntag)",
+  "name": "Auf diesem Foto habe ich mich nicht wiedererkannt",
   "sp": 4,
   "slides": [
    {
