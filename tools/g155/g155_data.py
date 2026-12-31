@@ -80,6 +80,7 @@ _t('Langos','Langos wie vom Weihnachtsmarkt, nur ohne Fritteuse: der','Langos wi
 _t('Ofenkartoffel','So eine dicke Ofenkartoffel hole ich mir sonst am Imbissstand.','So eine dicke Ofenkartoffel gibt es sonst am Imbissstand.')
 _t('Papageienkuchen','Zu Silvester ist er so bunt wie das Feuerwerk, und die Kinder dürfen beim Klecksen helfen:','Die Kinder dürfen beim Klecksen helfen:')
 _t('Nusstorte','So kennt man die Nusstorte von den Kaffeetafeln an den Feiertagen.','So kennt man die Nusstorte von der Kaffeetafel am Sonntag.')
+_t('Nusstorte','Den Boden waagerecht durchschneiden, mit der Hälfte der Creme füllen und mit dem Rest rundum einstreichen.','Den Boden zweimal waagerecht durchschneiden, mit zwei Dritteln der Creme füllen und mit dem Rest oben und rundum einstreichen.','schritte')
 _t('Gewuerzkuchen','Wer nach den Feiertagen noch Lebkuchengewürz im Schrank hat, weiß jetzt, wohin damit:','Wer noch Lebkuchengewürz im Schrank hat, weiß jetzt, wohin damit:')
 ALLE=dict(NEU)
 for _v in ALLE.values(): _v.setdefault('kurz',['–','–','–'])      # Kurzschritte zeigt nur die alte Board-Fassung mit Box
