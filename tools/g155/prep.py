@@ -26,7 +26,7 @@ def gross(key,sel):
     g=SK.get(key,GS); z=ZK.get(key,ZIEL)
     return dict(s=g,glatt=True,decken=True,dx=round(z[0]-(1024*(1-g)+g*cx)/_f),dy=round(z[1]-(1280*(1-g)+g*cy)/_f))
 # G155 nach dem ersten Kontaktbogen: ergänzt oder ersetzt Werte der Regel „gross“. weg = [(Mitte x, Mitte y, Radius x, Radius y), …] in Rohbild-Pixeln: Gegenstand herausrechnen (Schälchen/Möhren hinter Kachelspalte und Foto)
-ZUSATZ={}
+ZUSATZ={'KoernerBroetchen':dict(s=1.0,dx=0,dy=170,decken=False)}   # sonst liegen die hinteren Brötchen unter der kcal-Zeile
 def weg(im,L):
     h,w=im.shape[:2]; k=4; kl=cv2.resize(im,(w//k,h//k),interpolation=cv2.INTER_AREA); m=np.zeros(kl.shape[:2],np.uint8); M=np.zeros((h,w),np.float32)
     for x,y,a,b in L:
