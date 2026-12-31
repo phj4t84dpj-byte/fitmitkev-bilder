@@ -40,6 +40,7 @@
 # Seit So 27.12.2026 (Airfryer-Reihe): Fassung mit "reihe": {"titel": {"zeilen": [["100","Sattmacher"],…]}, "schild": {"text": "Rezept 1 von 100", "bis": Wort}, "liste": {"kopf": …, "bis": Wort, "zeilen": [["2 EL Pesto", Wort], …]}, "untertitel_ab": Wort}
 #   (Einblendungen aus tools/video/reihe_text.py; der Titel ersetzt die Untertitel bis zum Wort "untertitel_ab"). Im Job: "gesprochen" = Text in Worten zum Ausrichten („Hundert … eins“), "text" = Anzeige mit Ziffern (gleich viele Wörter);
 #   "tempo": 1.08 = Stimme etwas schneller (ohne Tonhöhe zu ändern).
+# Seit Do 31.12.2026: env WARM = 1 tönt jedes Bild etwas wärmer (colorbalance), 0 = aus.
 # Ergebnis: <ziel>/<Name>_<A–D>.mp4, <ziel>/<Name>_bogen.jpg (für Kev), <ziel>/<Name>_pruef.jpg (alle 0,5 s, für mich)
 import os, re, json, subprocess, requests, sys, time
 from PIL import Image, ImageDraw, ImageFont
@@ -47,6 +48,7 @@ import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe(); DRY = bool(os.environ.get("DRY"))
 RAW = os.environ.get("RAW", "https://raw.githubusercontent.com/phj4t84dpj-byte/fitmitkev-bilder/main")
 MUSIK = os.environ.get("MUSIK", "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/fmkreels/Mutzen_musik.mp4")
+WARM = float(os.environ.get("WARM", "0") or 0)   # Bild wärmer tönen (Kev 31.12.2026: Küchenlicht wärmer); 1 = normal, 0 = aus
 VOR = float(os.environ.get("VOR", "0.10")); NACH = float(os.environ.get("NACH", "1.5")); PEGEL = float(os.environ.get("MUSIK_PEGEL", "0.10"))
 def lade(u, p):
     if os.path.exists(u): open(p, "wb").write(open(u, "rb").read()); return
@@ -165,6 +167,7 @@ def bildschnitt(teile, W, H, fps, aus):
             cw, ch = int(W * (x1 - x0)) // 2 * 2, int(H * (y1 - y0)) // 2 * 2
             k += f",crop={cw}:{ch}:{int(W * x0)}:{int(H * y0)},scale={W}:{H}:flags=lanczos"
         if f > 1.05 and not flink: k += f",minterpolate=fps={fps:g}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        if WARM: k += f",colorbalance=rm={0.06 * WARM:.3f}:bm={-0.09 * WARM:.3f}:rh={0.05 * WARM:.3f}:bh={-0.08 * WARM:.3f}:rs={0.02 * WARM:.3f}:bs={-0.03 * WARM:.3f}"
         n = round(D * fps); k += f",fps={fps:g},tpad=stop_mode=clone:stop_duration=0.5,trim=end_frame={n},setpts=N/({fps:g}*TB),setsar=1,format=yuv420p[v{i}]"
         filt.append(k); namen.append(f"[v{i}]")
     filt.append("".join(namen) + f"concat=n={len(namen)}:v=1:a=0[v]")
