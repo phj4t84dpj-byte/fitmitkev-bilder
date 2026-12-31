@@ -21,12 +21,12 @@ def bau(name,text,roh,szenen,hook,gelb,tafeln):
         if i: t[-2]['bis']=t[-1]['von']
     return dict(name=name,roh=[B+u for _,u in roh],text=text,ziel='bestof2026',fassungen={'D':dict(art='Best of 2026 · Stimme + Text',hook=hook,hook_gelb=gelb,hook_dauer=4.6,teile=teile,tafeln=t)})
 R1=[('A','reels2112/QuarkauflaufKirsch.mp4'),('M','fmkreels/MarmorkuchenBowl.mp4'),('Q','topreels/Quarkbaellchen.mp4'),('S','topreels/SpekKaeseBowl.mp4'),('K','reels1212/KalterHund_voiceover.mp4')]
-S1=[('M',11.3,13.5,'und'),('M',2.25,3.35,'kennt'),('M',4.1,5.6,'von'),('M',5.95,6.45,'Marmorkuchen'),('M',6.85,9.4,('der',1)),('M',9.85,11.05,'Quarkbällchen'),
-    ('Q',12.3,14.4,'nur'  if False else ('nur',2)),('Q',7.6,9.45,('65',1)),('Q',10.0,12.1,'Spekulatius-Käsekuchen'),
-    ('S',9.05,11.1,('die',1)),('S',0.05,3.4,'Kalter'),
-    ('K',9.8,12.5,('nur',3)),('K',1.7,4.3,('Und',1)),
-    ('A',0.05,2.8,'außen'),('A',8.3,10.2,'315'),('A',12.75,14.95,'Alle'),
-    ('S',12.75,14.1,'stehen'),('K',12.7,14.95,'Welcher'),('M',11.3,13.4,'oder'),('Q',12.2,14.6,'ende')]
+S1=[('M',11.3,13.4,'2026'),('M',2.2,3.5,'und'),('M',3.75,5.65,'von'),('M',5.8,6.6,'Marmorkuchen'),('M',6.8,9.5,'dich'),('M',9.75,11.05,('hat',1)),('M',11.3,13.5,'Quarkbällchen'),
+    ('Q',12.3,14.4,('nur',2)),('Q',7.6,9.45,'65'),('Q',10.0,12.1,'Spekulatius-Käsekuchen'),
+    ('S',9.0,11.15,('die',1)),('S',0.05,3.4,'Kalter'),
+    ('K',9.8,12.5,('nur',3)),('K',1.1,4.35,'Und'),
+    ('A',0.02,2.95,'außen'),('A',8.3,10.45,'315'),('A',12.7,14.98,'Alle'),
+    ('S',12.75,14.1,'stehen'),('K',12.7,14.95,'Welcher'),('M',11.3,13.5,'oder'),('Q',12.1,14.7,'ende')]
 V1=[('Marmorkuchen|330 kcal','330','Marmorkuchen'),('Quarkbällchen|65 kcal','65','Quarkbällchen'),('Spekulatius-Käsekuchen|450 kcal','450','Spekulatius-Käsekuchen'),('Kalter Hund|125 kcal','125','Kalter'),('Omas Quarkauflauf|315 kcal','315',('Und',1)),('Alle 5 Rezepte|im 1. Kommentar','5','Alle')]
 R2=[('T','reels2912/roh/KnusperTortellini.mp4'),('S','testreels2512/roh/StollenRitter.mp4'),('R','reels2712/roh/KaeseReisTaler.mp4'),('H','reels2812/roh/HackMuffins.mp4'),('G','testreels2312/roh/Gluecksschweinchen.mp4')]
 S2=[('T',0.05,2.6,'das'),('T',5.2,6.6,'meistgesehenes'),('T',7.4,9.5,'2026'),('T',12.8,14.95,'Stollen'),
