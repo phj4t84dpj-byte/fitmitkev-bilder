@@ -527,5 +527,29 @@
   "desc": "Birne-Helene-Kuchen vom Blech. Zutaten (20 Stücke, Blech 30 × 40 cm): 300 g Dinkelmehl, 40 g Backkakao, 4 Stück Eier, 150 g Erythrit oder 110 g Zucker, 650 ml Milch (150 ml Teig, 500 ml Pudding), 2 Dosen Birnenhälften (500 g abgetropft), 1 Päckchen Vanillepudding-Pulver, 50 g Zartbitterschokolade, 50 ml neutrales Öl, 1 Päckchen Backpulver. Nährwerte pro Stück: ca. 145 kcal | 5 g Eiweiß | 18 g Kohlenhydrate | 6 g Fett. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
   "link": "https://www.youtube.com/@fitmitkev",
   "date": "2027-01-05T16:15:00"
+ },
+ {
+  "n": 45,
+  "key": "VorratBroetchenReel",
+  "name": "Quark-Brötchen ohne Hefe",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels2212/QuarkBroetchenB_untertitel.mp4",
+  "board": "Frühstück",
+  "boardId": "620863567320330676",
+  "title": "Quark-Brötchen ohne Hefe",
+  "desc": "Quark-Brötchen ohne Hefe. Zutaten (6 Stück): 250 g Magerquark, 250 g Dinkelmehl, 1 Stück Ei, 1 Päckchen Backpulver, 1 TL Salz. Nährwerte pro Stück: ca. 185 kcal | 11 g Eiweiß | 31 g Kohlenhydrate | 2 g Fett. Über die Feiertage sind die Läden zu? Diese Brötchen backst du aus dem, was im Vorrat ist: Quark, Mehl, Ei und Backpulver, ganz ohne Hefe und ohne Gehzeit. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-06T10:05:00"
+ },
+ {
+  "n": 46,
+  "key": "BiscoffBowlReel",
+  "name": "Lotus-Biscoff-Bowl nur für dich",
+  "video": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/reels1912/BiscoffBowl2_untertitel.mp4",
+  "board": "Bowls",
+  "boardId": "620863567320330674",
+  "title": "Lotus-Biscoff-Bowl nur für dich",
+  "desc": "Lotus-Biscoff-Bowl nur für dich. Zutaten (1 Bowl, Auflaufform 15 × 10 cm): 150 g Skyr, 1 Stück Ei, 15 g Erythrit oder 10 g Zucker, 20 g Dinkelmehl, ½ TL Zimt, 2 Stück Karamellkekse, 15 g Karamellkeks-Creme. Nährwerte die ganze Bowl: ca. 415 kcal | 28 g Eiweiß | 40 g Kohlenhydrate | 16 g Fett. Schmeckt wie Lotus Biscoff, nur als warme Bowl für dich allein: cremiger Skyr-Kuchen mit Zimt, obendrauf geschmolzene Karamellkeks-Creme und Keksbrösel. Mehr Rezepte auf meinem YouTube-Kanal Fitmitkev.",
+  "link": "https://www.youtube.com/@fitmitkev",
+  "date": "2027-01-06T16:15:00"
  }
 ]
