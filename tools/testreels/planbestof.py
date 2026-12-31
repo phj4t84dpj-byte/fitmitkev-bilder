@@ -19,6 +19,7 @@ def bau(name,text,roh,szenen,hook,gelb,tafeln):
     for i,(txt,g,w) in enumerate(tafeln):
         t.append(dict(text=txt,gelb=g,von=wort(*w) if isinstance(w,tuple) else wort(w)))
         if i: t[-2]['bis']=t[-1]['von']
+    t[-1]['bis']=wort('Welcher' if 'Welcher' in text else 'Was')      # danach liegt oben die Folgen-Karte
     return dict(name=name,roh=[B+u for _,u in roh],text=text,ziel='bestof2026',fassungen={'D':dict(art='Best of 2026 · Stimme + Text',hook=hook,hook_gelb=gelb,hook_dauer=4.6,teile=teile,tafeln=t)})
 R1=[('A','reels2112/QuarkauflaufKirsch.mp4'),('M','fmkreels/MarmorkuchenBowl.mp4'),('Q','topreels/Quarkbaellchen.mp4'),('S','topreels/SpekKaeseBowl.mp4'),('K','reels1212/KalterHund_voiceover.mp4')]
 S1=[('M',11.3,13.4,'2026'),('M',2.2,3.5,'und'),('M',3.75,5.65,'von'),('M',5.8,6.6,'Marmorkuchen'),('M',6.8,9.5,'dich'),('M',9.75,11.05,('hat',1)),('M',11.3,13.5,'Quarkbällchen'),
