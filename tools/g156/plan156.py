@@ -7,7 +7,7 @@ import g156_data as G
 import suesse
 sys.path.insert(0,"/home/claude/fitmitkev-bilder/tools/einplanen"); import schutz, tausch, frage_test
 D=os.path.dirname(os.path.abspath(__file__))
-URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/boards155/{}.jpg"
+URL="https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/boards156/{}.jpg"
 TAG='2027-01-13'
 SO=[('06:00', 'FruchtzwergeBowl'), ('06:30', 'BountyKuchen'), ('07:35', 'Laugenbroetchen'), ('08:10', 'Streuseltaler'), ('08:45', 'QuarkGugelhupf'), ('09:20', 'JapanKaesekuchen'), ('09:55', 'Rotkaeppchen'), ('10:30', 'KinderBuenoBowl'), ('11:05', 'Reissalat'), ('11:40', 'SalamiPizza'), ('13:00', 'Amerikaner'), ('13:30', 'ButterChicken'), ('14:35', 'GedeckterApfel'), ('15:10', 'Liebesknochen'), ('15:45', 'MozzarellaSticks'), ('16:20', 'KnoppersBowl'), ('17:20', 'TomateMozzaHaehnchen'), ('17:45', 'Zwiebelkuchen'), ('18:35', 'Kartoffelgratin'), ('19:35', 'PaprikaBuch'), ('20:10', 'Ameisenkuchen'), ('20:45', 'Cremeschnitten')]
 def kopf(k,lab,emo,frage,tags): return f"{k} kcal {lab} {emo}\n\n{frage}\n\nRezept im 1. Kommentar ⤵️\n\n{tags}"

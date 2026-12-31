@@ -57,6 +57,10 @@ if SCHNITT != 'grabcut' and not DRY:
         im = Image.open(f'{D}/hero/{k}.jpg').convert('RGB'); m = np.asarray(remove(im, session=ses, only_mask=True).convert('L').resize(im.size)); h, w = m.shape
         fest = (m > 110).astype(np.uint8); n, lab, st, _ = cv2.connectedComponentsWithStats(fest); gross = [i for i in range(1, n) if st[i, cv2.CC_STAT_AREA] > 0.004 * h * w]
         a = np.where(cv2.dilate(np.isin(lab, gross).astype(np.uint8), np.ones((9, 9), np.uint8)) > 0, m, 0).astype(np.uint8); a = cv2.GaussianBlur(a, (0, 0), 1.6)
+        if os.environ.get('WARM'):                          # Hintergrund wärmer färben (Tisch honigbraun wie bis 30.12.), Essen nur leicht; ohne neues Foto
+            x = np.asarray(im, dtype=float); mm = cv2.GaussianBlur(m.astype(float) / 255, (0, 0), 3)[..., None]; t = x[int(h * .9):, :int(w * .3)][m[int(h * .9):, :int(w * .3)] < 40]
+            z0 = np.array([float(v) for v in os.environ.get('WARM_TISCH', '196,138,90').split(',')]); gain = np.clip(z0 / np.maximum(np.median(t, 0), 1), .35, 1.05) if len(t) > 500 else np.array([.88, .72, .55])
+            food = np.array([1.0, .955, .87]); im = Image.fromarray(np.clip(x * (mm * food + (1 - mm) * gain), 0, 255).astype(np.uint8)); im.save(f'{D}/hero/{k}.jpg', quality=95); print('WARM', k, gain.round(2), flush=True)
         im.putalpha(Image.fromarray(a)); im.save(f'{D}/hero_cut/{k}.png'); print('Schnitt', k, SCHNITT, f'{(a > 128).mean() * 100:.0f} % der Fläche', flush=True)
 print(lauf(py, 'render.py', *KEYS, env=env)[-6000:], flush=True)
 pg = lauf(py, 'pruef_gross.py', *KEYS, env=env); print(pg, flush=True)
