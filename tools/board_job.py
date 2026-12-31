@@ -34,7 +34,7 @@ PFAD = [D] + [f'{R}/tools/{d}' for d in sorted(os.listdir(f'{R}/tools')) if d[:1
 os.chdir(D); G = __import__(f'{SERIE}_data'); ALLE = list(G.ALLE); KEYS = [k for k in (os.environ.get('KEYS') or '').split(',') if k] or ALLE
 F = json.loads(os.environ.get('FOTOS') or '{}'); aus = {}
 for k in KEYS:
-    n = F.get(k, f'{SERIE}/{k}_s1.jpg'); p = f'{D}/raw/{k}_s1.jpg'
+    n = F.get(k, f'{os.environ.get("FOTO_DIR") or SERIE}/{k}_s1.jpg'); p = f'{D}/raw/{k}_s1.jpg'
     if not DRY:
         q = requests.get(f'https://huggingface.co/datasets/{DS}/resolve/main/{n}', timeout=180)
         if q.status_code != 200: print('KEIN FOTO', k, n, q.status_code, flush=True); continue

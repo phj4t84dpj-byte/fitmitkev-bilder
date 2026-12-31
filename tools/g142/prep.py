@@ -40,7 +40,7 @@ def weg(im,L):
     return np.clip(im*(1-M)+f*M,0,255).astype(np.uint8)
 def prep(key):
     sel=json.load(open(f'{D}/hero/_auswahl.json'))[key]
-    t=dict(T.get(key) or gross(key,sel),**ZUSATZ.get(key,{})); im=cv2.imread(f'{D}/raw/{sel}.jpg')
+    neu=bool(os.environ.get('FOTO_DIR')); t=dict((None if neu else T.get(key)) or gross(key,sel),**({} if neu else ZUSATZ.get(key,{}))); im=cv2.imread(f'{D}/raw/{sel}.jpg')
     if t.get('weg'): im=weg(im,t['weg'])
     if t.get('zeilen'):                  # Vieleck in Rohbild-Pixeln: Zeile für Zeile mit dem Tischholz vom linken Bildrand füllen (Maserung läuft waagerecht), wenn rechts gleich das Gericht anfängt
         h_,w_=im.shape[:2]; m_=np.zeros((h_,w_),np.float32); cv2.fillPoly(m_,[np.array(t['zeilen'],np.int32)],1.0); m_=cv2.GaussianBlur(m_,(0,0),3)[:,:,None]
