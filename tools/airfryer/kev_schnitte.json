@@ -1,348 +1,360 @@
 {
-"hinweis": "Schnittkarten für Kevs Aufnahmen vom 31.12.2026 (nur Zeiten, kein Ton). karte = [Quelle von, Quelle bis, Ziel von] in Sekunden. Erstellt lokal mit kev_schnitt_lokal.py.",
-"dateien": {
-"A": 243.605,
-"B": 295.424
-},
-"klang": "highpass=f=70:poles=2,equalizer=f=220:t=q:w=1.0:g=-2,equalizer=f=3500:t=q:w=0.9:g=2,equalizer=f=8000:t=q:w=0.8:g=1.5,acompressor=threshold=-26dB:ratio=2.2:attack=6:release=120:makeup=1,volume=16.5dB,alimiter=limit=0.794:attack=3:release=50:level=0",
-"rezepte": {
-"1": {
-"datei": "A",
-"karte": [
-[
-2.745,
-10.395,
-0.0
-],
-[
-10.645,
-22.685,
-7.65
-]
-],
-"laenge": 19.69,
-"weg": [
-[
-10.39,
-10.65,
-"Pause 0.70 s"
-]
-]
-},
-"2": {
-"datei": "A",
-"karte": [
-[
-23.985,
-48.275,
-0.0
-]
-],
-"laenge": 24.29,
-"weg": []
-},
-"3": {
-"datei": "A",
-"karte": [
-[
-49.64,
-71.175,
-0.0
-]
-],
-"laenge": 21.54,
-"weg": []
-},
-"4": {
-"datei": "A",
-"karte": [
-[
-73.08,
-96.21,
-0.0
-]
-],
-"laenge": 23.13,
-"weg": []
-},
-"5": {
-"datei": "A",
-"karte": [
-[
-96.64,
-118.37,
-0.0
-]
-],
-"laenge": 21.73,
-"weg": []
-},
-"6": {
-"datei": "A",
-"karte": [
-[
-119.695,
-141.215,
-0.0
-]
-],
-"laenge": 21.52,
-"weg": []
-},
-"7": {
-"datei": "A",
-"karte": [
-[
-144.325,
-165.32,
-0.0
-]
-],
-"laenge": 21.0,
-"weg": []
-},
-"8": {
-"datei": "A",
-"karte": [
-[
-167.605,
-188.765,
-0.0
-]
-],
-"laenge": 21.16,
-"weg": []
-},
-"9": {
-"datei": "A",
-"karte": [
-[
-191.025,
-214.34,
-0.0
-]
-],
-"laenge": 23.32,
-"weg": []
-},
-"10": {
-"datei": "A",
-"karte": [
-[
-216.885,
-229.545,
-0.0
-],
-[
-229.78,
-240.065,
-12.66
-]
-],
-"laenge": 22.95,
-"weg": [
-[
-229.54,
-229.78,
-"Pause 0.69 s"
-]
-]
-},
-"12": {
-"datei": "B",
-"karte": [
-[
-2.415,
-25.24,
-0.0
-]
-],
-"laenge": 22.82,
-"weg": []
-},
-"13": {
-"datei": "B",
-"karte": [
-[
-27.14,
-47.75,
-0.0
-]
-],
-"laenge": 20.61,
-"weg": []
-},
-"14": {
-"datei": "B",
-"karte": [
-[
-50.755,
-72.16,
-0.0
-]
-],
-"laenge": 21.41,
-"weg": []
-},
-"15": {
-"datei": "B",
-"karte": [
-[
-74.045,
-87.585,
-0.0
-],
-[
-89.2,
-91.39,
-13.54
-],
-[
-92.92,
-97.955,
-15.73
-],
-[
-101.55,
-104.35,
-20.765
-]
-],
-"laenge": 23.57,
-"weg": [
-[
-87.58,
-89.2,
-"Pause 2.07 s"
-],
-[
-91.39,
-92.92,
-"Pause 1.98 s"
-],
-[
-97.96,
-101.55,
-"Versprecher"
-]
-]
-},
-"16": {
-"datei": "B",
-"karte": [
-[
-106.605,
-129.525,
-0.0
-]
-],
-"laenge": 22.92,
-"weg": []
-},
-"17": {
-"datei": "B",
-"karte": [
-[
-133.35,
-145.235,
-0.0
-],
-[
-148.6,
-159.075,
-11.885
-]
-],
-"laenge": 22.36,
-"weg": [
-[
-145.23,
-148.6,
-"Versprecher"
-]
-]
-},
-"18": {
-"datei": "B",
-"karte": [
-[
-161.905,
-169.352,
-0.0
-],
-[
-173.523,
-190.58,
-7.447
-]
-],
-"laenge": 24.5,
-"weg": [
-[
-169.35,
-173.52,
-"Versprecher"
-]
-]
-},
-"19": {
-"datei": "B",
-"karte": [
-[
-193.395,
-216.68,
-0.0
-]
-],
-"laenge": 23.29,
-"weg": []
-},
-"20": {
-"datei": "B",
-"karte": [
-[
-220.55,
-226.56,
-0.0
-],
-[
-229.28,
-246.865,
-6.01
-]
-],
-"laenge": 23.59,
-"weg": [
-[
-226.56,
-229.28,
-"Versprecher"
-]
-]
-},
-"22": {
-"datei": "B",
-"karte": [
-[
-248.2,
-269.76,
-0.0
-]
-],
-"laenge": 21.56,
-"weg": []
-},
-"23": {
-"datei": "B",
-"karte": [
-[
-272.325,
-294.325,
-0.0
-]
-],
-"laenge": 22.0,
-"weg": []
-}
-}
+ "hinweis": "Schnittkarten für Kevs Aufnahmen vom 31.12.2026 (nur Zeiten, kein Ton). karte = [Quelle von, Quelle bis, Ziel von] in Sekunden. Erstellt lokal mit kev_schnitt_lokal.py. Datei C = Kevs neue Aufnahme vom 1.1.2027 (Rezept 1 und 2), eigene Klang-Kette klang_C (leiser verstärkt, weil lauter aufgenommen).",
+ "dateien": {
+  "A": 243.605,
+  "B": 295.424,
+  "C": 63.957
+ },
+ "klang": "highpass=f=70:poles=2,equalizer=f=220:t=q:w=1.0:g=-2,equalizer=f=3500:t=q:w=0.9:g=2,equalizer=f=8000:t=q:w=0.8:g=1.5,acompressor=threshold=-26dB:ratio=2.2:attack=6:release=120:makeup=1,volume=16.5dB,alimiter=limit=0.794:attack=3:release=50:level=0",
+ "rezepte": {
+  "1": {
+   "datei": "C",
+   "karte": [
+    [
+     5.84,
+     28.415,
+     0.0
+    ]
+   ],
+   "laenge": 22.57,
+   "weg": []
+  },
+  "2": {
+   "datei": "C",
+   "karte": [
+    [
+     31.63,
+     46.915,
+     0.0
+    ],
+    [
+     47.08,
+     51.88,
+     15.285
+    ],
+    [
+     52.865,
+     60.68,
+     20.085
+    ]
+   ],
+   "laenge": 27.9,
+   "weg": [
+    [
+     46.91,
+     47.08,
+     "Pause 0.62 s"
+    ],
+    [
+     51.88,
+     52.86,
+     "Pause 1.43 s"
+    ]
+   ]
+  },
+  "3": {
+   "datei": "A",
+   "karte": [
+    [
+     49.64,
+     71.175,
+     0.0
+    ]
+   ],
+   "laenge": 21.54,
+   "weg": []
+  },
+  "4": {
+   "datei": "A",
+   "karte": [
+    [
+     73.08,
+     96.21,
+     0.0
+    ]
+   ],
+   "laenge": 23.13,
+   "weg": []
+  },
+  "5": {
+   "datei": "A",
+   "karte": [
+    [
+     96.64,
+     118.37,
+     0.0
+    ]
+   ],
+   "laenge": 21.73,
+   "weg": []
+  },
+  "6": {
+   "datei": "A",
+   "karte": [
+    [
+     119.695,
+     141.215,
+     0.0
+    ]
+   ],
+   "laenge": 21.52,
+   "weg": []
+  },
+  "7": {
+   "datei": "A",
+   "karte": [
+    [
+     144.325,
+     165.32,
+     0.0
+    ]
+   ],
+   "laenge": 21.0,
+   "weg": []
+  },
+  "8": {
+   "datei": "A",
+   "karte": [
+    [
+     167.605,
+     188.765,
+     0.0
+    ]
+   ],
+   "laenge": 21.16,
+   "weg": []
+  },
+  "9": {
+   "datei": "A",
+   "karte": [
+    [
+     191.025,
+     214.34,
+     0.0
+    ]
+   ],
+   "laenge": 23.32,
+   "weg": []
+  },
+  "10": {
+   "datei": "A",
+   "karte": [
+    [
+     216.885,
+     229.545,
+     0.0
+    ],
+    [
+     229.78,
+     240.065,
+     12.66
+    ]
+   ],
+   "laenge": 22.95,
+   "weg": [
+    [
+     229.54,
+     229.78,
+     "Pause 0.69 s"
+    ]
+   ]
+  },
+  "12": {
+   "datei": "B",
+   "karte": [
+    [
+     2.415,
+     25.24,
+     0.0
+    ]
+   ],
+   "laenge": 22.82,
+   "weg": []
+  },
+  "13": {
+   "datei": "B",
+   "karte": [
+    [
+     27.14,
+     47.75,
+     0.0
+    ]
+   ],
+   "laenge": 20.61,
+   "weg": []
+  },
+  "14": {
+   "datei": "B",
+   "karte": [
+    [
+     50.755,
+     72.16,
+     0.0
+    ]
+   ],
+   "laenge": 21.41,
+   "weg": []
+  },
+  "15": {
+   "datei": "B",
+   "karte": [
+    [
+     74.045,
+     87.585,
+     0.0
+    ],
+    [
+     89.2,
+     91.39,
+     13.54
+    ],
+    [
+     92.92,
+     97.955,
+     15.73
+    ],
+    [
+     101.55,
+     104.35,
+     20.765
+    ]
+   ],
+   "laenge": 23.57,
+   "weg": [
+    [
+     87.58,
+     89.2,
+     "Pause 2.07 s"
+    ],
+    [
+     91.39,
+     92.92,
+     "Pause 1.98 s"
+    ],
+    [
+     97.96,
+     101.55,
+     "Versprecher"
+    ]
+   ]
+  },
+  "16": {
+   "datei": "B",
+   "karte": [
+    [
+     106.605,
+     129.525,
+     0.0
+    ]
+   ],
+   "laenge": 22.92,
+   "weg": []
+  },
+  "17": {
+   "datei": "B",
+   "karte": [
+    [
+     133.35,
+     145.235,
+     0.0
+    ],
+    [
+     148.6,
+     159.075,
+     11.885
+    ]
+   ],
+   "laenge": 22.36,
+   "weg": [
+    [
+     145.23,
+     148.6,
+     "Versprecher"
+    ]
+   ]
+  },
+  "18": {
+   "datei": "B",
+   "karte": [
+    [
+     161.905,
+     169.352,
+     0.0
+    ],
+    [
+     173.523,
+     190.58,
+     7.447
+    ]
+   ],
+   "laenge": 24.5,
+   "weg": [
+    [
+     169.35,
+     173.52,
+     "Versprecher"
+    ]
+   ]
+  },
+  "19": {
+   "datei": "B",
+   "karte": [
+    [
+     193.395,
+     216.68,
+     0.0
+    ]
+   ],
+   "laenge": 23.29,
+   "weg": []
+  },
+  "20": {
+   "datei": "B",
+   "karte": [
+    [
+     220.55,
+     226.56,
+     0.0
+    ],
+    [
+     229.28,
+     246.865,
+     6.01
+    ]
+   ],
+   "laenge": 23.59,
+   "weg": [
+    [
+     226.56,
+     229.28,
+     "Versprecher"
+    ]
+   ]
+  },
+  "22": {
+   "datei": "B",
+   "karte": [
+    [
+     248.2,
+     269.76,
+     0.0
+    ]
+   ],
+   "laenge": 21.56,
+   "weg": []
+  },
+  "23": {
+   "datei": "B",
+   "karte": [
+    [
+     272.325,
+     294.325,
+     0.0
+    ]
+   ],
+   "laenge": 22.0,
+   "weg": []
+  }
+ },
+ "klang_C": "highpass=f=70:poles=2,equalizer=f=220:t=q:w=1.0:g=-2,equalizer=f=3500:t=q:w=0.9:g=2,equalizer=f=8000:t=q:w=0.8:g=1.5,acompressor=threshold=-26dB:ratio=2.2:attack=6:release=120:makeup=1,volume=12.5dB,alimiter=limit=0.794:attack=3:release=50:level=0"
 }

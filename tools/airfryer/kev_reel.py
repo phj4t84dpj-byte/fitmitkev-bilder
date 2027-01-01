@@ -35,7 +35,7 @@ TON = {}
 def klang(k):
     if k not in QUELLE: print("FEHLER: Aufnahme", k, "fehlt im privaten Ordner (erwartet", S["dateien"][k], "s)"); raise SystemExit(1)
     if k not in TON:
-        r = subprocess.run([FF, "-loglevel", "error", "-i", QUELLE[k], "-af", "pan=mono|c0=0.5*c0+0.5*c1," + S["klang"], "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True)
+        r = subprocess.run([FF, "-loglevel", "error", "-i", QUELLE[k], "-af", "pan=mono|c0=0.5*c0+0.5*c1," + S.get("klang_" + k, S["klang"]), "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True)
         TON[k] = np.frombuffer(r.stdout, dtype=np.float32)
     return TON[k]
 def stimme(n):
