@@ -50,12 +50,22 @@ P = {
  # Teig fließt in die Form · Gabel · Buttermilch zu Mehl und Eiern · Teig näher · Kokosraspel · Ofen · Heber zieht ein Stück · Gabel näher
  "KokosButtermilchKuchen": {"D": [s(0.3, 2.05, 3), s(12.55, 14.3, 7), s(2.8, 4.8, 13), s(0.8, 2.05, 16, crop=NAH), s(5.3, 6.55, 18), s(8.05, 9.3, 19), s(10.8, 12.05, zeit=11.1),
                                   s(12.55, 14.3, ENDE, crop=NAH)]},
+ # BigMacRolle (Stimme b): Anfang und Schluss aus dem Nachdreh N2 (Rolle MIT Soße und Sesam; erst ab 16,3, davor wird aus dem Messer ein Heber).
+ #   Der Teller aus N2 (20–25) zeigt Salat, der nicht im Rezept steht → nicht verwenden.
+ "BigMacRolle": {"D": [s(16.3, 18.2, 4), s(7.8, 8.95, 8), s(2.85, 4.6, 14), s(5.1, 6.0, 15), s(9.4, 10.2, 16), s(10.6, 12.0, 18), s(12.85, 14.1, 20),
+                       s(17.6, 19.8, zeit=11.4), s(17.8, 19.8, ENDE, crop=NAH)]},
+ # HonigSenfHaehnchen (Stimme c): Marinade fließt zuerst; Blech nah bei „Alles auf ein Blech“; Pinsel in Echtzeit, der Ofen kommt etwas vor „backen“.
+ "HonigSenfHaehnchen": {"D": [s(0.15, 2.4, zeit=2.9), s(10.8, 12.28, 7, crop=NAH), s(2.65, 4.55, 12), s(5.3, 7.4, zeit=8.4), s(7.65, 8.75, 17), s(10.03, 11.4, 19),
+                              s(12.4, 14.9, zeit=13.2), s(12.9, 14.9, ENDE, crop=NAH)]},
+ # BlechDoener (Stimme a): 3,3–3,6 im Rohvideo ist fehlerhaft (Fleisch wächst plötzlich) → davor und danach getrennt; Schluss aus dem Nachdreh N1 (Gabel hebt Streifen, dann ruhig nah).
+ "BlechDoener": {"D": [s(0.15, 1.9, 3), s(2.55, 3.25, zeit=2.44), s(3.8, 4.8, 8), s(5.2, 5.85, 9), s(8.4, 9.65, 12), s(0.3, 2.05, 16, crop=NAH), s(10.45, 11.9, 18), s(12.6, 13.9, 20),
+                       s(15.3, 17.6, zeit=12.0), s(20.3, 22.4, ENDE)]},
 }
 ERST = {"FantaKuchen": {"D": "Creme fließt über den Boden"}, "SkyrBrownies": {"D": "Heber schiebt ein Stück heraus"}, "ButterkuchenBlech": {"D": "Heber zieht ein Stück heraus"},
         "WindbeutelDessert": {"D": "Kirschsoße fließt über die Creme"}, "QuarkBagels": {"D": "Gabel öffnet einen Bagel"}, "WrapAuflauf": {"D": "Ofen"},
-        "KokosButtermilchKuchen": {"D": "Teig fließt in die Form"}, "BigMacRolle": {"D": "Heber zieht eine Scheibe heraus"}, "HonigSenfHaehnchen": {"D": "Ofen"},
+        "KokosButtermilchKuchen": {"D": "Teig fließt in die Form"}, "BigMacRolle": {"D": "Scheibe fällt, Käse zieht Fäden"}, "HonigSenfHaehnchen": {"D": "Marinade fließt über die Keulen"},
         "BlechDoener": {"D": "Fleischstreifen gleiten aufs Fladenbrot"}}
-ROH2 = {}
+ROH2 = {"BigMacRolle": "trjan/roh/BigMacRolle_N2.mp4", "BlechDoener": "trjan/roh/BlechDoener_N1.mp4"}
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj07_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j07",
