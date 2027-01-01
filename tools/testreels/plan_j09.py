@@ -8,7 +8,7 @@
 #   TacoAuflauf, Calzone, Moussaka, ZwiebelSahneHaehnchen, SpiegeleiKuchen, HeidelbeerMuffins: fertiges Gericht nur aus N1 (im Rohvideo verschwindet der Heber oder die Gabel dreht sich)
 #   Calzone                N1 Heber nur bis 1,55 (danach taucht hinten eine zweite Hälfte auf)
 #   Moussaka               Käse nur ab 11,3 (davor springt die Menge) · Gabel N1 nur bis 7,3
-#   Eierlikoerkuchen       Gabel nur 12,55–13,8 (danach dreht sich das Stück)
+#   Eierlikoerkuchen       Guss und Gabel nur aus N1 (im Rohvideo wirkt der Guss grünlich)
 #   SpaghettieisSchnitten  Erdbeersoße nur 1,3–2,3 (davor springt der Strahl) · Gabel nur 12,55–14,05
 #   Streuseltaler          Gabel nur 12,55–13,8 (danach ein anderes Werkzeug)
 # Erste Einstellung höchstens 2–3 s und Bewegung ab dem ersten Bild (Kev 29.12.); keine Szene über 1,4-fach gedehnt; Schluss immer das fertige Gericht.
@@ -40,11 +40,11 @@ P = {
  "ZwiebelSahneHaehnchen": {"D": [s(15.05, 17.3, zeit=2.5), s(21.05, 22.3, 6), s(3.05, 4.8, 10), s(5.3, 7.05, 13), s(7.8, 8.8, 15), s(10.55, 11.3, 16), s(12.8, 14.3, 18),
                                  s(16.05, 18.05, zeit=12.35), s(21.3, 23.3, ENDE, crop=NAH)]},
  # Heber hebt ein Stück · Gabel · Teig · Ofen · Quarkcreme · Aprikosen · Guss · Heber näher · Gabel weit
- "SpiegeleiKuchen": {"D": [s(15.05, 17.05, 4), s(20.05, 21.55, 7), s(2.8, 4.05, 11), s(6.55, 7.3, 12), s(7.8, 9.3, 15), s(10.05, 11.3, 17), s(12.55, 13.8, 19),
+ "SpiegeleiKuchen": {"D": [s(15.05, 17.05, 4), s(20.05, 21.55, 7), s(2.8, 4.05, 11), s(6.55, 7.3, 12), s(7.8, 9.3, 15), s(32.0, 33.5, 17), s(38.05, 39.3, 19),
                            s(15.3, 17.05, zeit=11.35, crop=NAH), s(20.8, 22.3, ENDE)]},
  # Guss läuft über den Gugelhupf · Gabel · Eierlikör · Mehl · Teig in die Form · Ofen · Guss näher · Gabel weit · Guss weit
- "Eierlikoerkuchen": {"D": [s(0.05, 2.3, 3), s(12.55, 13.8, 6), s(2.8, 4.3, 10), s(5.55, 6.55, 12), s(7.8, 8.8, 16), s(10.8, 11.55, 17), s(0.55, 1.8, 19, crop=NAH),
-                            s(12.55, 13.8, zeit=10.5), s(0.3, 2.3, ENDE)]},
+ "Eierlikoerkuchen": {"D": [s(15.05, 17.3, 3), s(20.3, 21.55, 6), s(2.8, 4.3, 10), s(5.55, 6.55, 12), s(7.8, 8.8, 16), s(10.8, 11.55, 17), s(18.0, 19.25, 19, crop=NAH),
+                            s(22.8, 24.05, zeit=10.5), s(17.3, 19.3, ENDE)]},
  # Erdbeersoße fließt auf die Creme · weiße Schokolade · Gabel · Teig · Ofen · Creme · Erdbeersoße näher · weiße Schokolade · Gabel weit · Gabel näher
  "SpaghettieisSchnitten": {"D": [s(1.3, 2.3, zeit=1.3), s(10.3, 11.3, 3), s(12.55, 14.05, 6), s(2.8, 4.05, 10), s(6.55, 7.3, 11), s(7.8, 9.3, 13), s(1.3, 2.3, 15, crop=NAH),
                                  s(10.55, 12.05, 18), s(12.55, 14.05, zeit=12.0), s(12.8, 14.05, ENDE, crop=NAH)]},
@@ -59,10 +59,11 @@ ERST = {"TacoAuflauf": {"D": "Löffel hebt eine Portion, Käse zieht Fäden"}, "
         "Moussaka": {"D": "Heber hebt ein Stück mit allen Schichten"}, "ZwiebelSahneHaehnchen": {"D": "Löffel hebt ein Filet aus der Soße"}, "SpiegeleiKuchen": {"D": "Heber hebt ein Stück"},
         "Eierlikoerkuchen": {"D": "Guss läuft über den Gugelhupf"}, "SpaghettieisSchnitten": {"D": "Erdbeersoße fließt auf die Creme"}, "Streuseltaler": {"D": "Guss läuft über die Taler"},
         "HeidelbeerMuffins": {"D": "Löffel hebt einen Muffin aus dem Blech"}}
-ROH2 = {n: f"trjan/roh/{n}_N1.mp4" for n in ("TacoAuflauf", "Calzone", "Moussaka", "ZwiebelSahneHaehnchen", "SpiegeleiKuchen", "HeidelbeerMuffins")}
+ROH2 = {n: f"trjan/roh/{n}_N1.mp4" for n in ("TacoAuflauf", "Calzone", "Moussaka", "ZwiebelSahneHaehnchen", "SpiegeleiKuchen", "HeidelbeerMuffins", "Eierlikoerkuchen")}
+ROH3 = {"SpiegeleiKuchen": "trjan/roh/SpiegeleiKuchen_N2.mp4"}      # Zeiten im dritten Video + 30,0 (Aprikosen mit dem Löffel, glatter Guss)
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj09_texte.json", encoding="utf-8"))
-    return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j09",
+    return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] + ([HF + ROH3[n]] if n in ROH3 else []) if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j09",
              "fassungen": {x: {"teile": t, "hook": "|".join(T[n]["oben"]), "art": f"{ERST[n][x]} zuerst · zwei Zeilen oben + Stimme"} for x, t in f.items()}} for n, f in P.items() if not namen or n in namen]
 def pruefe():
     for n, f in P.items():
