@@ -14,7 +14,7 @@ def s(a, b, bis=None, halt="ganz", crop=None, d=None, zeit=None):
 ENDE = "ende"
 NAH = [0.10, 0.16, 0.90, 0.96]      # zweite Verwendung einer Szene, näher heran
 # Sekunde, in der die vorletzte Szene endet (aus zeiten_j11.py)
-Z = {"GefuellteZucchini": 9.9, "Ofenkartoffel": 9.2, "BratwurstBlech": 12.2, "BrathaehnchenKeulen": 11.0, "KritharakiAuflauf": 11.3, "KokosSchokoSchnitten": 10.4, "MoehrenNussKuchen": 11.1, "Crepes": 10.8, "NussSchnecken": 9.9, "PflaumenStreuselKuchen": 11.1}
+Z = {"GefuellteZucchini": 9.9, "Ofenkartoffel": 9.2, "BratwurstBlech": 12.2, "BrathaehnchenKeulen": 11.0, "KritharakiAuflauf": 11.3, "KokosSchokoSchnitten": 10.4, "MoehrenNussKuchen": 11.1, "Crepes": 11.2, "NussSchnecken": 9.9, "PflaumenStreuselKuchen": 11.1}
 P = {
  "GefuellteZucchini": {"D": [s(15.55, 17.05, 2), s(20.8, 22.05, 5), s(3.05, 4.8, 9), s(5.3, 6.3, 12), s(7.8, 9.05, 16), s(9.85, 11.05, 18), s(17.05, 19.05, zeit=Z["GefuellteZucchini"]), s(22.3, 24.3, ENDE)]},
  "Ofenkartoffel": {"D": [s(0.3, 2.05, 4), s(15.05, 16.3, 7), s(2.8, 4.3, 11), s(5.3, 6.55, 15), s(7.8, 9.3, 19), s(0.3, 2.05, zeit=Z["Ofenkartoffel"], crop=NAH), s(21.8, 23.8, ENDE)]},
@@ -23,7 +23,7 @@ P = {
  "KritharakiAuflauf": {"D": [s(15.3, 17.3, 3), s(3.05, 4.8, 9), s(5.3, 7.05, 12), s(7.8, 9.05, 14), s(11.3, 12.05, 15), s(12.8, 14.3, 17), s(17.3, 19.3, zeit=Z["KritharakiAuflauf"]), s(22.3, 24.3, ENDE)]},
  "KokosSchokoSchnitten": {"D": [s(0.05, 2.05, 3), s(10.05, 11.3, 7), s(2.8, 4.3, 11), s(5.3, 7.05, 15), s(0.55, 2.05, 18, crop=NAH), s(10.05, 11.3, zeit=Z["KokosSchokoSchnitten"], crop=NAH), s(12.8, 14.8, ENDE)]},
  "MoehrenNussKuchen": {"D": [s(0.05, 2.3, 3), s(15.3, 16.8, 6), s(2.8, 4.3, 10), s(5.3, 6.55, 12), s(7.8, 9.3, 16), s(11.3, 12.05, 17), s(0.3, 1.8, 19, crop=NAH), s(16.8, 18.8, zeit=Z["MoehrenNussKuchen"]), s(20.8, 22.8, ENDE)]},
- "Crepes": {"D": [s(15.05, 17.05, 3), s(20.8, 22.05, 7), s(2.8, 4.3, 12), s(5.3, 6.55, 16), s(10.3, 11.55, 18), s(0.05, 1.05, 20), s(17.05, 18.8, zeit=Z["Crepes"]), s(22.05, 24.05, ENDE)]},
+ "Crepes": {"D": [s(15.05, 17.3, 4), s(20.8, 22.3, 8), s(2.8, 4.3, 13), s(5.3, 6.55, 17), s(10.3, 11.3, 19), s(0.05, 1.05, 20), s(17.3, 19.05, zeit=Z["Crepes"]), s(22.3, 24.3, ENDE)]},
  "NussSchnecken": {"D": [s(0.05, 2.05, 4), s(20.55, 21.8, 7), s(2.8, 4.3, 11), s(6.05, 7.3, 15), s(8.8, 9.55, 16), s(0.3, 1.55, 18, crop=NAH), s(15.8, 17.8, zeit=Z["NussSchnecken"]), s(22.05, 24.05, ENDE)]},
  "PflaumenStreuselKuchen": {"D": [s(15.3, 17.05, 3), s(20.8, 22.8, 8), s(2.8, 4.05, 12), s(5.05, 5.9, 14), s(6.3, 7.3, 16), s(8.05, 9.05, 18), s(10.8, 11.8, 19), s(17.05, 19.05, zeit=Z["PflaumenStreuselKuchen"]), s(22.8, 24.6, ENDE)]},
 }
