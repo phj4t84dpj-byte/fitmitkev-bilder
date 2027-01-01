@@ -53,7 +53,7 @@ P = {
  "Eiersalat": {"F": [s(0.05, 1.05, 1), s(8.3, 9.5, 3), s(5.05, 6.5, 7), s(2.55, 3.7, 10), s(3.7, 4.8, zeit=6.1), s(8.5, 9.8, 15, crop=NAH), s(10.05, 11.1, 17),
                      s(0.05, 1.05, 20, crop=NAH), s(10.8, 12.3, zeit=11.2, crop=NAH), s(12.55, 14.8, ENDE)]},
  # Löffel in den Kuchen · Möhren fallen · Möhren 2 · rühren · Teig in die Form · Ofen · Frischkäse verstreichen · Ofen näher · Löffel in den Kuchen näher
- "RuebliBowl": {"F": [s(0.05, 2.3, 4), s(2.55, 3.7, 6), s(3.6, 4.8, zeit=4.7), s(5.3, 6.05, 11, crop=RO88), s(7.8, 8.7, 12), s(10.3, 11.1, 13), s(12.55, 14.8, 17),
+ "RuebliBowl": {"F": [s(0.05, 2.3, 4), s(2.55, 3.6, 6), s(3.6, 4.8, zeit=4.7), s(5.3, 6.05, 11, crop=RO88), s(7.8, 8.7, 12), s(10.3, 11.1, 13), s(12.55, 14.8, 17),
                       s(10.6, 12.3, zeit=11.1, crop=NAH), s(0.05, 2.3, ENDE, crop=NAH)]},
  # Ofen-Zeitraffer · Löffel übergießt näher · Soße über das Hähnchen · Soße näher · Paprika fällt · Käse rieselt · Ofen näher · Gabel auf dem Teller (Reis) · Löffel übergießt · Teller näher
  "PaprikaSahneHaehnchen": {"D": [s(7.55, 9.3, 1), s(10.3, 11.6, 3, crop=NAH), s(0.05, 1.3, 7), s(0.5, 2.3, 10, crop=NAH), s(2.55, 3.9, 12), s(5.05, 6.1, 14),
