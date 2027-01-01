@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 # Schnittplan Januar-Test-Reels, Paket J06 (für Sa 9.1.2027) für tools/testreels/fassungen.py: 10 Probe-Reels, jedes Gericht nur EINMAL.
-#   9× D (Hitze oder Handlung zuerst) · 1× F (fertiges Gericht zuerst), alle mit Stimme, Untertiteln und zwei kurzen Zeilen oben.
+#   10× D (Hitze oder Handlung zuerst), alle mit Stimme, Untertiteln und zwei kurzen Zeilen oben.
 # „bis“ = Nummer des Sprecher-Worts (ab 0 gezählt), bei dem die nächste Szene beginnt; „zeit“ = Sekunde im fertigen Reel. Stimm-Links stehen in einer privaten Datei (nicht im Repo).
 #   python3 plan_j06.py > plan_j06.json   (ohne Stimmen; die Links kommen beim HF-Job über env STIMMEN)
 # Rohvideos: HF trjan/roh/<Name>.mp4 (alle auf dem 60er-Bogen gesichtet). MohnQuarkKuchen lief schon in J05, dafür BroetchenAuflauf.
 # Was ich weglasse („Keine KI-Fehler“):
 #   BananenbrotOhneMehl    Scheiben-Szene nur 1,05–2,3 (davor verschiebt sich die Scheibe von selbst) · Schneebesen nur 5,05–6,3 (danach Sprung zum fertigen Teig)
-#   KirschSchmandKuchen    Teig-Löffel nur 4,05–4,8 (davor springt der Löffel) · Kirschen nur 5,05–6,3 · Guss erst ab 0,3 · Gabel nur 12,55–14,05
+#   KirschSchmandKuchen    Stück-Szene erst ab 11,05 (davor liegt der Heber still = Standbild) · Teig-Löffel nur 4,05–4,8 (davor springt der Löffel) · Kirschen nur 5,05–6,3 · Guss erst ab 0,3 · Gabel nur 12,55–14,05
 #   RosinenQuarkBroetchen  Teelöffel-Szene 0–2,3 gar nicht (Löffel springt) · rühren nur 5,05–5,8 und ohne den rechten Rand (rosa Fleck)
 #   BroetchenAuflauf       Löffel nur 0,05–1,05 (danach hebt sich das Stück ohne sichtbaren Löffel) · Schluss aus Nachdreh N1 (+15)
 #   OnePotBolognese        Spaghetti gleiten nur 1,3–2,3 (bei 1,05 gelber Streifen) · Hack nur 2,55–4,05
@@ -34,8 +34,8 @@ P = {
  # Teig fließt in die Form · Haferflocken gleiten in die Schüssel (zwei Teile) · Schneebesen · Teig näher · Walnüsse · Ofen · Scheiben · Scheiben näher
  "BananenbrotOhneMehl": {"D": [s(7.8, 10.05, 3), s(2.55, 4.8, 7), s(3.3, 4.8, 12, crop=NAH), s(5.05, 6.3, 13), s(8.3, 10.05, 17, crop=NAH), s(10.55, 12.05, 19), s(12.55, 14.8, zeit=11.67),
                                s(1.05, 2.3, zeit=13.1), s(1.05, 2.3, ENDE, crop=NAH)]},
- # Tortenheber zieht ein Stück heraus · Gabel drückt die Ecke ab · Löffel drückt den Teig flach · Kirschen · Guss · Ofen · Stück näher · Gabel näher
- "KirschSchmandKuchen": {"F": [s(10.3, 12.3, 4), s(12.55, 14.05, 9), s(4.05, 4.8, 12), s(5.05, 6.3, 14), s(0.55, 2.3, 16), s(8.55, 9.55, 17), s(10.55, 12.3, zeit=10.4, crop=NAH),
+ # Guss fließt über die Kirschen · Tortenheber zieht ein Stück heraus · Löffel drückt den Teig flach · Kirschen · Guss näher · Ofen · Stück näher · Gabel näher
+ "KirschSchmandKuchen": {"D": [s(0.3, 2.3, 4), s(11.05, 12.3, 9), s(4.05, 4.8, 12), s(5.05, 6.3, 14), s(0.55, 2.3, 16, crop=NAH), s(8.55, 9.55, 17), s(10.55, 12.3, zeit=10.4, crop=NAH),
                                s(12.55, 14.05, ENDE, crop=NAH)]},
  # Eier fließen aufs Blech · Ofen · Eier näher · Schinken und Paprika · Käse · Ofen näher · Frühlingszwiebeln · Pfannenwender zieht ein Stück heraus · dasselbe näher
  "BlechOmelett": {"D": [s(0.05, 2.05, 3), s(8.05, 9.55, 6), s(0.3, 2.05, 10, crop=NAH), s(2.55, 4.8, 14), s(5.8, 7.05, 16), s(8.3, 9.3, 17, crop=NAH), s(10.3, 12.05, 19),
@@ -49,9 +49,9 @@ P = {
  # Soße fließt in die Pfanne · Soße blubbert · Fleisch · Paprika · Zwiebeln · Soße näher · blubbert näher · Löffel gibt Schaschlik auf den Teller · dasselbe näher
  "SchaschlikPfanne": {"D": [s(0.05, 2.3, 4), s(9.8, 11.3, 7), s(3.05, 4.8, 9), s(5.9, 6.8, 11), s(7.8, 9.3, 13), s(0.3, 2.3, 15, crop=NAH), s(10.55, 12.3, 17, crop=NAH),
                             s(12.8, 14.8, zeit=11.44), s(13.05, 14.8, ENDE, crop=NAH)]},
- # Brühe fließt über die Spaghetti · Soße blubbert näher · Hack · passierte Tomaten · Spaghetti gleiten hinein · Brühe näher · Parmesan · blubbert · Parmesan näher
- "OnePotBolognese": {"D": [s(7.55, 9.8, 3), s(10.55, 12.55, 8, crop=NAH), s(2.55, 4.05, 10), s(5.55, 7.05, 13), s(1.3, 2.3, 15), s(8.3, 9.8, 17, crop=NAH), s(12.8, 14.05, 19),
-                           s(10.3, 12.55, zeit=12.82), s(13.3, 14.8, ENDE, crop=NAH)]},
+ # Brühe fließt über die Spaghetti · Soße blubbert näher · Hack · passierte Tomaten · Spaghetti gleiten hinein · Brühe näher · Parmesan · Parmesan näher
+ "OnePotBolognese": {"D": [s(7.55, 9.8, 3), s(10.55, 12.55, 8, crop=NAH), s(2.55, 4.05, 10), s(5.55, 7.05, 13), s(1.3, 2.3, 15), s(8.3, 9.8, 17, crop=NAH),
+                           s(12.8, 14.8, zeit=11.7), s(12.8, 14.8, ENDE, crop=NAH)]},
  # Gnocchi gleiten in die Form · Ofen · Tomatensoße · Kirschtomaten und Mozzarella · Ofen näher · Basilikum · Löffel bricht den Mozzarella · dasselbe näher
  "GnocchiCaprese": {"D": [s(2.55, 4.8, 5), s(10.55, 12.05, 10), s(5.3, 7.05, 12), s(7.55, 9.8, 16), s(11.3, 12.05, 17, crop=NAH), s(12.8, 14.3, 19), s(0.05, 2.3, zeit=11.19),
                           s(0.3, 2.3, ENDE, crop=NAH)]},
@@ -61,7 +61,7 @@ P = {
  # Ofen · Käsesoße fließt · Kartoffelstifte aufs Blech · Ofen näher · Käsesoße (erster Teil) · Jalapeños und Frühlingszwiebeln · dasselbe näher · Gabel zieht eine Pommes heraus · dasselbe näher
  "ChiliCheesePommes": {"D": [s(5.05, 7.3, 4), s(1.3, 2.3, 8), s(3.05, 4.8, 11), s(6.05, 7.3, 13, crop=NAH), s(0.05, 1.05, 15), s(10.05, 12.3, 19), s(10.8, 12.3, zeit=11.85, crop=NAH),
                              s(13.55, 14.8, zeit=13.0), s(13.55, 14.8, ENDE, crop=NAH)]}}
-ERST = {"BananenbrotOhneMehl": {"D": "Teig fließt in die Form"}, "KirschSchmandKuchen": {"F": "Stück wird herausgezogen"}, "BlechOmelett": {"D": "Eier fließen aufs Blech"},
+ERST = {"BananenbrotOhneMehl": {"D": "Teig fließt in die Form"}, "KirschSchmandKuchen": {"D": "Guss fließt über die Kirschen"}, "BlechOmelett": {"D": "Eier fließen aufs Blech"},
         "RosinenQuarkBroetchen": {"D": "Ofen"}, "BroetchenAuflauf": {"D": "Ofen"}, "SchaschlikPfanne": {"D": "Soße fließt in die Pfanne"},
         "OnePotBolognese": {"D": "Brühe fließt über die Spaghetti"}, "GnocchiCaprese": {"D": "Gnocchi gleiten in die Form"}, "BirneHeleneKuchen": {"D": "Schokoteig fließt in die Form"},
         "ChiliCheesePommes": {"D": "Ofen"}}
