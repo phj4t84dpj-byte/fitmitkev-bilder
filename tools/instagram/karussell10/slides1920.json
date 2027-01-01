@@ -44,7 +44,7 @@
     "art": "tabelle",
     "foto": "schoko_b",
     "fh": 400,
-    "fy": 0.12,
+    "fy": 0.05,
     "titel": "So kann dein\nAbend-Teller aussehen",
     "gr": 60,
     "zeilen": [
@@ -94,7 +94,7 @@
    },
    {
     "art": "schritt",
-    "foto": "apfel_1c",
+    "foto": "apfel_tief",
     "kopf": "1. Ein Kuchen",
     "text": "Backen und in Stücke schneiden",
     "klein": "Apfel-Puddingkuchen vom Blech, 185 kcal pro Stück. Hält sich im Kühlschrank bis Dienstag.",
@@ -165,8 +165,8 @@
    {
     "art": "tabelle",
     "foto": "broet_w",
-    "fh": 430,
-    "fy": 0.95,
+    "fh": 470,
+    "fy": 0.68,
     "titel": "So startet dein Montag",
     "gr": 62,
     "zeilen": [
@@ -187,7 +187,7 @@
       "1.010 kcal"
      ]
     ],
-    "zh": 128,
+    "zh": 118,
     "zg": 42,
     "fuss": "Zusammen 76 g Eiweiß, und alles ist schon fertig. Es fehlt nur noch das Abendessen."
    },
