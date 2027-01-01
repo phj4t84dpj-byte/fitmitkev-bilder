@@ -10,7 +10,7 @@
 #   ApfelCrumble           Creme nur 12,55–14,3 (danach Löffelrest am Rand)
 #   JaegerSchnitzelAuflauf Schnitzel wenden nur 2,55–3,55 (danach zweites Werkzeug)
 #   KaeseLauchAuflauf      Hack nur 3,8–4,8 (davor wechselt der Wender die Richtung)
-#   HaehnchenSuessSauer    rühren nur 11,05–11,8 (sonst zwei Holzwender) · Löffel neben Reis erst ab 13,05
+#   HaehnchenSuessSauer    Soße nur 1,55–2,3 (davor springt das Kännchen von links nach rechts) · rühren nur 11,05–11,8 (sonst zwei Holzwender) · Löffel neben Reis erst ab 13,05
 #   SpaghettiCarbonara     Zangen-Szene (10,05–12,3) gar nicht (zwei Zangen)
 #   FladenbrotPizza        Gabel nur 12,55–14,05 (danach springt die Gabel)
 #   MohnQuarkKuchen        Schneebesen nur 5,05–6,05 (danach Sprung zur fertigen Masse)
@@ -48,8 +48,8 @@ P = {
  # Ofen · Löffel bricht Kruste · Hack · Lauch · Pfanne über die Kartoffelwürfel · Käsesoße · Ofen näher · Löffel näher · Löffel
  "KaeseLauchAuflauf": {"D": [s(12.55, 14.8, 3), s(0.3, 2.05, 6), s(3.8, 4.8, 8), s(5.55, 6.8, 10), s(7.8, 9.8, 15), s(10.3, 12.05, 17), s(13.05, 14.8, 19, crop=NAH),
                              s(0.3, 2.3, zeit=12.75, crop=NAH), s(0.55, 2.3, ENDE)]},
- # Soße gießen · Löffel neben Reis näher · Hähnchen · Paprika und Möhren · Ananas · Soße näher · rühren · Löffel neben Reis · dasselbe näher
- "HaehnchenSuessSauer": {"D": [s(0.05, 2.3, 5), s(13.3, 14.8, 8, crop=NAH), s(3.3, 4.8, 10), s(5.55, 7.3, 13), s(8.05, 9.55, 15), s(1.05, 2.3, 17, crop=NAH), s(11.05, 11.8, zeit=9.3),
+ # Ananas gleitet in die Pfanne · Soße (nur 1,55–2,3: davor springt das Kännchen) · Hähnchen (zwei Teile) · Paprika und Möhren · Ananas näher · Soße näher · rühren · Löffel neben Reis · dasselbe näher
+ "HaehnchenSuessSauer": {"D": [s(8.05, 9.8, 3), s(1.55, 2.3, 5), s(2.55, 3.55, 8), s(3.55, 4.8, 10), s(5.55, 7.3, 13), s(8.05, 9.55, 15, crop=NAH), s(1.55, 2.3, 17, crop=NAH), s(11.05, 11.8, zeit=9.3),
                                s(13.05, 14.8, zeit=11.4), s(13.3, 14.8, ENDE, crop=NAH)]},
  # Eiercreme gießen · Gabel dreht auf näher · Schinkenwürfel · Ei und Parmesan verquirlen · Spaghetti in die Pfanne · Eiercreme näher · Gabel dreht auf · dasselbe näher
  "SpaghettiCarbonara": {"D": [s(0.05, 2.3, 3), s(12.55, 14.05, 8, crop=NAH), s(2.8, 4.55, 10), s(5.3, 7.05, 14), s(7.8, 9.55, 18), s(0.55, 2.3, 20, crop=NAH), s(12.55, 14.3, zeit=12.0),
@@ -63,7 +63,7 @@ P = {
  "NaanPfanne": {"D": [s(0.05, 2.3, 3), s(10.55, 12.3, 6), s(3.05, 4.8, 10), s(5.3, 6.05, 11), s(8.8, 9.8, 12), s(1.05, 2.3, 16, crop=NAH), s(10.8, 12.3, 18, crop=NAH),
                       s(12.55, 14.05, zeit=11.93), s(12.55, 14.05, ENDE, crop=NAH)]}}
 ERST = {"HotDogBlech": {"D": "Ofen"}, "BananenHaferKekse": {"F": "Gabel bricht einen Keks"}, "ApfelCrumble": {"D": "Ofen"}, "JaegerSchnitzelAuflauf": {"D": "Ofen"},
-        "KaeseLauchAuflauf": {"D": "Ofen"}, "HaehnchenSuessSauer": {"D": "Soße läuft in die Pfanne"}, "SpaghettiCarbonara": {"D": "Eiercreme läuft über die Spaghetti"},
+        "KaeseLauchAuflauf": {"D": "Ofen"}, "HaehnchenSuessSauer": {"D": "Ananas gleitet in die Pfanne"}, "SpaghettiCarbonara": {"D": "Eiercreme läuft über die Spaghetti"},
         "FladenbrotPizza": {"D": "Ofen"}, "MohnQuarkKuchen": {"D": "Stück wird herausgezogen"}, "NaanPfanne": {"D": "Naan wird in der Pfanne gewendet"}}
 ROH2 = {}
 def jobs(namen=None):
