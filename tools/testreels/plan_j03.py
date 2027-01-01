@@ -53,10 +53,10 @@ P = {
  "Griessschnitten": {"D": [s(5.05, 7.3, 2), s(0.05, 1.05, 6), s(2.8, 4.8, 11), s(5.05, 7.3, 16, crop=NAH), s(7.55, 8.8, zeit=8.3), s(10.55, 11.55, 20),
                            s(10.55, 11.55, zeit=10.68, crop=NAH), s(12.55, 13.8, zeit=12.13), s(12.7, 13.8, zeit=13.23, crop=NAH), s(14.3, 14.8, ENDE)]},
  # Ofen · Rolle anheben näher · Quark verstreichen · Guss über die Rollen · Ofen näher · Beerensoße · Rolle anheben · Gabel · Stück mit Füllung
- "QuarkPfannkuchenOfen": {"D": [s(7.55, 9.8, 4), s(0.05, 1.8, 8, crop=NAH), s(2.55, 4.8, 12), s(5.05, 7.3, 16), s(8.0, 9.8, 17, crop=NAH), s(10.05, 12.05, 20),
-                                s(0.05, 1.8, d=1.7), s(12.55, 13.3, d=0.95), s(14.05, 14.8, ENDE)]},
+ "QuarkPfannkuchenOfen": {"D": [s(7.55, 9.8, 4), s(0.05, 1.8, 8, crop=NAH), s(2.55, 4.8, 12), s(5.05, 7.3, 16), s(8.0, 9.8, 18, crop=NAH), s(10.05, 12.05, 20),
+                                s(0.05, 1.8, d=1.85), s(12.55, 13.3, d=0.95), s(14.05, 14.8, ENDE)]},
  # Guss läuft · Gabel näher · Zitronenabrieb · Schneebesen · Teig in die Form · Ofen · Guss · Guss näher · Gabel · Stück
- "Zitronenkuchen": {"F": [s(0.05, 2.55, 3), s(12.55, 13.55, 5, crop=NAH), s(2.8, 4.8, 9), s(6.05, 7.3, 13), s(7.8, 9.55, 16), s(10.05, 11.8, 17), s(0.05, 2.55, d=1.75),
+ "Zitronenkuchen": {"F": [s(0.05, 2.55, 3), s(12.55, 13.55, 5, crop=NAH), s(2.8, 4.8, zeit=4.7), s(6.05, 7.3, zeit=5.95), s(7.8, 9.55, zeit=6.95), s(10.05, 11.8, 17), s(0.05, 2.55, d=1.75),
                           s(0.8, 2.55, d=1.7, crop=NAH), s(12.55, 13.55, d=1.25), s(14.05, 14.8, ENDE)]}}
 ERST = {"HaehnchenGyrosBlech": {"D": "Ofen"}, "MaultaschenAuflauf": {"D": "Ofen"}, "KartoffelEcken": {"D": "Ofen"}, "SchupfnudelPfanne": {"D": "Schupfnudeln werden gewendet"},
         "BurgerNudelsalat": {"F": "Sesam auf den fertigen Salat"}, "HackbaellchenToskana": {"D": "Soße wird angegossen"}, "KohlrouladenAuflauf": {"D": "Ofen"},
