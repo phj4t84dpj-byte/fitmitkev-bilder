@@ -1,0 +1,533 @@
+[
+{
+"nr": 1,
+"name": [
+"Pesto-Hähnchen"
+],
+"video": "airfryer/roh/R001k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 2,
+"name": [
+"Glasnudel",
+"Pad Thai"
+],
+"video": "airfryer/roh/R002k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 3,
+"name": [
+"Cremige Gnocchi",
+"mit Hähnchen"
+],
+"video": "airfryer/roh/R003k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 4,
+"name": [
+"Pizza-Toasties"
+],
+"video": "airfryer/roh/R004t_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 5,
+"name": [
+"Käse-Tortellini"
+],
+"video": "airfryer/roh/R005t_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 6,
+"name": [
+"Schweinefilet",
+"im Schinkenmantel"
+],
+"video": "airfryer/roh/R006k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 7,
+"name": [
+"Apfel-Pfannkuchen"
+],
+"video": "airfryer/roh/R007k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 8,
+"name": [
+"Cremige",
+"Feta-Pasta"
+],
+"video": "airfryer/roh/R008k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 9,
+"name": [
+"Gefüllte",
+"Ofenkartoffel"
+],
+"video": "airfryer/roh/R009k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 10,
+"name": [
+"Halbes Hähnchen",
+"mit Ofengemüse"
+],
+"video": "airfryer/roh/R010k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 11,
+"name": [
+"Kartoffelspalten",
+"mit Hack und Käse"
+],
+"video": "airfryer/roh/R011k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 12,
+"name": [
+"Wrap-Auflauf",
+"mit Hähnchen"
+],
+"video": "airfryer/roh/R012k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 13,
+"name": [
+"Senf-Hähnchen",
+"mit Kartoffeln"
+],
+"video": "airfryer/roh/R013k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 14,
+"name": [
+"Zwetschgenkuchen"
+],
+"video": "airfryer/roh/R014k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 15,
+"name": [
+"Kebab-Spieße",
+"im Wrap"
+],
+"video": "airfryer/roh/R015k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 16,
+"name": [
+"Frühstückstoast"
+],
+"video": "airfryer/roh/R016k_E.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 17,
+"name": [
+"Kartoffelgratin",
+"mit Schinken"
+],
+"video": "airfryer/roh/R017k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 18,
+"name": [
+"Hähnchen-Burger"
+],
+"video": "airfryer/roh/R018k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 19,
+"name": [
+"Nudelauflauf",
+"mit Schinken und Käse"
+],
+"video": "airfryer/roh/R019k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 20,
+"name": [
+"Kartoffel-Ei-Taler"
+],
+"video": "airfryer/roh/R020k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 21,
+"name": [
+"Schokokuchen",
+"mit Quark"
+],
+"video": "airfryer/roh/R021k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 22,
+"name": [
+"Zitronen-Hähnchen",
+"mit Kartoffeln"
+],
+"video": "airfryer/roh/R004k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 23,
+"name": [
+"Omelett mit",
+"Spinat und Tomate"
+],
+"video": "airfryer/roh/R005k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 24,
+"name": [
+"Zwiebel-Rahm-",
+"Hähnchen"
+],
+"video": "airfryer/roh/R024k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 25,
+"name": [
+"Blumenkohl-",
+"Käse-Taler"
+],
+"video": "airfryer/roh/R025k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 26,
+"name": [
+"Frikadellen",
+"mit Möhren"
+],
+"video": "airfryer/roh/R026k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 27,
+"name": [
+"Hähnchen mit",
+"Spinat-Spätzle"
+],
+"video": "airfryer/roh/R027k_C.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 28,
+"name": [
+"Kaiserschmarrn"
+],
+"video": "airfryer/roh/R028k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 29,
+"name": [
+"Flammkuchen"
+],
+"video": "airfryer/roh/R029k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 30,
+"name": [
+"Bauernfrühstück"
+],
+"video": "airfryer/roh/R030k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 31,
+"name": [
+"Hähnchenschenkel"
+],
+"video": "airfryer/roh/R031k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 32,
+"name": [
+"Hackbällchen",
+"in Tomatensoße"
+],
+"video": "airfryer/roh/R032k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 33,
+"name": [
+"Kartoffelecken",
+"mit Kräuterquark"
+],
+"video": "airfryer/roh/R033k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 34,
+"name": [
+"Hähnchen-",
+"Reis-Pfanne"
+],
+"video": "airfryer/roh/R034k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 35,
+"name": [
+"Berliner"
+],
+"video": "airfryer/roh/R035k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 36,
+"name": [
+"Käse-Wrap",
+"mit Paprika"
+],
+"video": "airfryer/roh/R036k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 37,
+"name": [
+"Feta-Happen"
+],
+"video": "airfryer/roh/R037k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 38,
+"name": [
+"Cordon bleu"
+],
+"video": "airfryer/roh/R038k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 39,
+"name": [
+"Pizza-Ecken",
+"mit Dip"
+],
+"video": "airfryer/roh/R039k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 40,
+"name": [
+"Hähnchen-Bites"
+],
+"video": "airfryer/roh/R040k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 41,
+"name": [
+"Fischstäbchen"
+],
+"video": "airfryer/roh/R041k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 42,
+"name": [
+"Gnocchi-Churros"
+],
+"video": "airfryer/roh/R042k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 43,
+"name": [
+"Kartoffel-Schinken-",
+"Schiffchen"
+],
+"video": "airfryer/roh/R043k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 44,
+"name": [
+"Hackfleisch-",
+"Brötchen"
+],
+"video": "airfryer/roh/R044k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 45,
+"name": [
+"Hähnchen mit",
+"Spinat-Feta-Füllung"
+],
+"video": "airfryer/roh/R045k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 46,
+"name": [
+"Eier-Auflauf",
+"mit Gemüse"
+],
+"video": "airfryer/roh/R046k_A.mp4",
+"t": [
+14.0
+]
+},
+{
+"nr": 47,
+"name": [
+"Süßkartoffel",
+"mit Hack"
+],
+"video": "airfryer/roh/R047k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 48,
+"name": [
+"Hähnchen in",
+"Champignonsoße"
+],
+"video": "airfryer/roh/R048k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 49,
+"name": [
+"Quarkbällchen"
+],
+"video": "airfryer/roh/R049k_A.mp4",
+"t": [
+9.7
+]
+},
+{
+"nr": 50,
+"name": [
+"Pide mit",
+"Spinat und Feta"
+],
+"video": "airfryer/roh/R050k_A.mp4",
+"t": [
+9.7
+]
+}
+]
