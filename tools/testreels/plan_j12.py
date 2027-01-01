@@ -27,7 +27,7 @@ P = {
 }
 ERST = {"Koettbullar": {"D": "Rahmsoße läuft über die Köttbullar"}, "PutenRoellchen": {"D": "Löffel hebt ein Röllchen aus der Soße"}, "PizzaSchnitzel": {"D": "Heber hebt ein Schnitzel vom Blech"}, "BlumenkohlHackAuflauf": {"D": "Käsesoße fließt auf den Auflauf"}, "HaehnchenSpiesse": {"D": "Erdnusssoße läuft über die Spieße"},
         "KaramellFlan": {"D": "Karamell läuft über den Pudding"}, "BananenSchokoKuchen": {"D": "Heber hebt ein Stück Bananenkuchen"}, "Himbeertraum": {"D": "Creme fließt auf die Himbeeren"}, "Papageienkuchen": {"D": "Rosa Teig fließt in die Form"}, "Rotweinkuchen": {"D": "Rotwein fließt in den Teig"}}
-ROH2 = {n: f"trjan/roh/{n}_{'N2' if n in ('PizzaSchnitzel', 'HaehnchenSpiesse') else 'N1'}.mp4" for n in P}
+ROH2 = {n: f"trjan/roh/{n}_{'N2' if n in ('PizzaSchnitzel', 'HaehnchenSpiesse', 'KaramellFlan') else 'N1'}.mp4" for n in P}
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj12_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j12",
