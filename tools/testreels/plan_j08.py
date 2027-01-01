@@ -10,7 +10,7 @@
 #   RigatoniTorte       Soße nur 2,55–3,8 und 4,3–4,8 (bei 4,05 springt der Topf) · Gabel nur 12,55–13,8 (ab 14,3 ein fremdes Bild)
 #   Nusskuchen          Gabel nur bis 14,05
 #   SchlemmerHaehnchen  Gabel nur 0,05–1,8
-#   SchokoKirschKuchen  Teig nur 5,3–6,8 (danach Strahl rötlich) · Heber nur 10,3–11,3 (danach sieht die Frucht wie eine Himbeere aus) · Gabel nur 12,55–14,05
+#   SchokoKirschKuchen  Kakao nur bis 4,3 (danach verschwindet die Schale in einem Bild) · Teig nur 5,3–6,8 (danach Strahl rötlich) · Heber nur 10,3–11,3 (danach sieht die Frucht wie eine Himbeere aus) · Gabel nur 12,55–14,05
 # Erste Einstellung höchstens 2–3 s und Bewegung ab dem ersten Bild (Kev 29.12.); keine Szene über 1,4-fach gedehnt; Schluss immer das fertige Gericht.
 # Zwei Teile nacheinander OHNE Wechsel des Ausschnitts dürfen sich im Rohvideo nicht überlappen (Prüfung unten).
 import json, sys, os
@@ -46,17 +46,19 @@ P = {
  "PideSchiffchen": {"D": [s(0.05, 2.3, zeit=2.6), s(2.55, 4.8, 14), s(5.3, 6.8, 16), s(11.55, 12.3, 17), s(12.8, 14.55, 19),
                           s(0.05, 2.3, zeit=9.9), s(0.3, 2.3, ENDE, crop=NAH)]},
  # SchokoKirschKuchen (Stimme a): Kirschen fallen auf den Teig · Heber · Kakao zum Mehl · Teig in die Form · Kirschen näher · Ofen · Heber näher · Gabel weit · Gabel näher
- "SchokoKirschKuchen": {"D": [s(0.05, 2.3, 6), s(10.3, 11.3, 8), s(2.8, 4.8, 12), s(5.3, 6.8, 17), s(0.55, 2.05, 19, crop=NAH), s(9.05, 10.05, 20),
+ "SchokoKirschKuchen": {"D": [s(0.05, 2.3, 6), s(10.3, 11.3, 8), s(2.8, 4.3, 12), s(5.3, 6.8, 17), s(0.55, 2.05, 19, crop=NAH), s(9.05, 10.05, 20),
                               s(10.3, 11.3, zeit=9.6, crop=NAH), s(12.55, 14.05, zeit=11.2), s(12.55, 14.05, ENDE, crop=NAH)]},
  # KnoblauchKaeseBrot (Stimme b): Nachdreh N1 (+15,0): Quark gleitet auf Mehl 15,8–18,3 · Knoblauchbutter fließt auf den rohen Teig 20,3–24,8. Pinsel im Rohvideo nur 4,3–5,05 (davor springt er), Ofen erst ab 8,55 (7,8–8,05 Störbild).
- #   Gabel zieht einen Streifen · Quark zu Mehl · Butter fließt · Pinsel · Käse · Ofen · Petersilie · Dip · Streifen weit · Dip näher
- "KnoblauchKaeseBrot": {"D": [s(0.05, 1.8, 3), s(15.8, 18.3, 8), s(20.3, 21.55, zeit=5.75), s(4.3, 5.05, 11), s(5.3, 6.8, 13), s(9.05, 9.8, 14), s(10.3, 12.05, 16), s(12.8, 14.3, 19),
+ #   Die Butter-Szene aus N1 bleibt weg (Blech sieht dort anders aus als im Rohvideo).
+ #   Gabel zieht einen Streifen · Quark zu Mehl · Pinsel · Käse · Ofen · Petersilie · Dip · Streifen weit · Dip näher
+ "KnoblauchKaeseBrot": {"D": [s(0.05, 1.8, 3), s(15.8, 18.3, 8), s(4.3, 5.05, zeit=5.78), s(5.3, 6.8, 13), s(9.05, 9.8, 14), s(10.3, 12.05, 16), s(12.8, 14.3, 19),
                               s(0.05, 1.8, zeit=13.0), s(12.8, 14.3, ENDE, crop=NAH)]},
  # ApfelkuchenBlech (Stimme c): Nachdreh N1 (+15,0): Gabel nimmt einen Bissen 15,05–17,3 (danach wechselt das Bild) · Heber hebt ein Stück 20,8–22,55, hält es ruhig 22,55–24,8.
  #   Im Rohvideo: Stück nur 0,05–1,3 (danach gleitet es von allein) · Teig nur bis 6,8 · Äpfel nur 9,05–9,8.
- #   Heber hebt ein Stück · Gabel · Milch zu Mehl und Eiern · Teig in die Form · Äpfel · Zimt · Ofen · Heber zieht ein Stück heraus · Stück ruhig auf dem Heber
+ #   Der fertige Kuchen kommt nur aus N1 (das Stück im Rohvideo sieht etwas anders aus).
+ #   Heber hebt ein Stück · Gabel · Milch zu Mehl und Eiern · Teig in die Form · Äpfel · Zimt · Ofen · Heber näher · Stück ruhig auf dem Heber
  "ApfelkuchenBlech": {"D": [s(20.8, 22.55, 3), s(15.05, 17.3, 7), s(2.55, 4.8, 12), s(5.55, 6.8, 15), s(9.05, 9.8, 17), s(10.3, 11.8, 19), s(13.55, 14.8, 20),
-                            s(0.05, 1.3, zeit=10.3), s(22.55, 24.8, ENDE)]},
+                            s(20.8, 22.55, zeit=10.3, crop=NAH), s(22.55, 24.8, ENDE)]},
 }
 ERST = {"MaulwurfKuchen": {"D": "Krümel fallen auf die Creme"}, "Buchteln": {"D": "Vanillesoße fließt über die Buchteln"}, "RigatoniTorte": {"D": "Heber hebt ein Tortenstück, Käse zieht Fäden"},
         "KnoblauchKaeseBrot": {"D": "Gabel zieht einen Streifen, Käse zieht Fäden"}, "Nusskuchen": {"D": "Klinge schneidet eine Scheibe ab"}, "BiftekiBlech": {"D": "Gabel öffnet ein Bifteki, Feta läuft heraus"},
