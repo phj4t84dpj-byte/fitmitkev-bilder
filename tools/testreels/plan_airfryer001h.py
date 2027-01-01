@@ -13,7 +13,8 @@ GESPROCHEN = "Hundert Sattmacher Airfryer Rezepte ohne viel Schnickschnack. Reze
 def d(a, b, dauer): return dict(s(a, b), d=dauer)
 def z(a, b, zeit): return dict(s(a, b), zeit=zeit)
 OHNE_KOPF = [0.10, 0.14, 0.96, 1.00]
-TEILE = [d(0.45, 1.85, 1.5), d(3.2, 5.2, 2.1), d(5.55, 7.9, 2.35), z(8.05, 10.3, 8.4), z(10.55, 11.85, 9.85), dict(s(11.9, 14.9, 21), crop=OHNE_KOPF),
+TEILE = [d(0.40, 1.60, 1.25), d(3.05, 5.2, 2.35),   # Schublade nur bis 1,6 (danach läge „1 von 100“ auf dem Aufkleber)
+         d(5.55, 7.9, 2.35), z(8.05, 10.3, 8.4), z(10.55, 11.85, 9.85), dict(s(11.9, 14.9, 21), crop=OHNE_KOPF),
          s(B + 0.05, B + 1.5, 23), s(B + 3.0, B + 4.1, 25), z(B + 5.6, B + 6.5, 16.6), s(B + 8.8, B + 9.6, 28), s(B + 10.3, B + 11.45, 31), s(B + 12.35, B + 13.65, 34),
          d(0.60, 2.10, 1.5), dict(s(12.3, 14.95, "ende"), crop=OHNE_KOPF)]
 GRUEN = [150, 225, 70]
