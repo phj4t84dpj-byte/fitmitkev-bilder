@@ -48,12 +48,21 @@ P = {
  # SchokoKirschKuchen (Stimme a): Kirschen fallen auf den Teig · Heber · Kakao zum Mehl · Teig in die Form · Kirschen näher · Ofen · Heber näher · Gabel weit · Gabel näher
  "SchokoKirschKuchen": {"D": [s(0.05, 2.3, 6), s(10.3, 11.3, 8), s(2.8, 4.8, 12), s(5.3, 6.8, 17), s(0.55, 2.05, 19, crop=NAH), s(9.05, 10.05, 20),
                               s(10.3, 11.3, zeit=9.6, crop=NAH), s(12.55, 14.05, zeit=11.2), s(12.55, 14.05, ENDE, crop=NAH)]},
+ # KnoblauchKaeseBrot (Stimme b): Nachdreh N1 (+15,0): Quark gleitet auf Mehl 15,8–18,3 · Knoblauchbutter fließt auf den rohen Teig 20,3–24,8. Pinsel im Rohvideo nur 4,3–5,05 (davor springt er), Ofen erst ab 8,55 (7,8–8,05 Störbild).
+ #   Gabel zieht einen Streifen · Quark zu Mehl · Butter fließt · Pinsel · Käse · Ofen · Petersilie · Dip · Streifen weit · Dip näher
+ "KnoblauchKaeseBrot": {"D": [s(0.05, 1.8, 3), s(15.8, 18.3, 8), s(20.3, 21.55, zeit=5.75), s(4.3, 5.05, 11), s(5.3, 6.8, 13), s(9.05, 9.8, 14), s(10.3, 12.05, 16), s(12.8, 14.3, 19),
+                              s(0.05, 1.8, zeit=13.0), s(12.8, 14.3, ENDE, crop=NAH)]},
+ # ApfelkuchenBlech (Stimme c): Nachdreh N1 (+15,0): Gabel nimmt einen Bissen 15,05–17,3 (danach wechselt das Bild) · Heber hebt ein Stück 20,8–22,55, hält es ruhig 22,55–24,8.
+ #   Im Rohvideo: Stück nur 0,05–1,3 (danach gleitet es von allein) · Teig nur bis 6,8 · Äpfel nur 9,05–9,8.
+ #   Heber hebt ein Stück · Gabel · Milch zu Mehl und Eiern · Teig in die Form · Äpfel · Zimt · Ofen · Heber zieht ein Stück heraus · Stück ruhig auf dem Heber
+ "ApfelkuchenBlech": {"D": [s(20.8, 22.55, 3), s(15.05, 17.3, 7), s(2.55, 4.8, 12), s(5.55, 6.8, 15), s(9.05, 9.8, 17), s(10.3, 11.8, 19), s(13.55, 14.8, 20),
+                            s(0.05, 1.3, zeit=10.3), s(22.55, 24.8, ENDE)]},
 }
 ERST = {"MaulwurfKuchen": {"D": "Krümel fallen auf die Creme"}, "Buchteln": {"D": "Vanillesoße fließt über die Buchteln"}, "RigatoniTorte": {"D": "Heber hebt ein Tortenstück, Käse zieht Fäden"},
         "KnoblauchKaeseBrot": {"D": "Gabel zieht einen Streifen, Käse zieht Fäden"}, "Nusskuchen": {"D": "Klinge schneidet eine Scheibe ab"}, "BiftekiBlech": {"D": "Gabel öffnet ein Bifteki, Feta läuft heraus"},
-        "SchlemmerHaehnchen": {"D": "Gabel öffnet ein Filet"}, "PideSchiffchen": {"D": "Pide wird angehoben, Käse zieht Fäden"}, "ApfelkuchenBlech": {"D": "Heber zieht ein Stück heraus"},
+        "SchlemmerHaehnchen": {"D": "Gabel öffnet ein Filet"}, "PideSchiffchen": {"D": "Pide wird angehoben, Käse zieht Fäden"}, "ApfelkuchenBlech": {"D": "Heber hebt ein Stück heraus"},
         "SchokoKirschKuchen": {"D": "Kirschen fallen auf den Teig"}}
-ROH2 = {}
+ROH2 = {"KnoblauchKaeseBrot": "trjan/roh/KnoblauchKaeseBrot_N1.mp4", "ApfelkuchenBlech": "trjan/roh/ApfelkuchenBlech_N1.mp4"}
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj08_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j08",
