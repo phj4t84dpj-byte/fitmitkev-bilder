@@ -42,7 +42,7 @@ P = {
  "WindbeutelDessert": {"D": [s(1.3, 2.3, 1), s(10.55, 11.55, 4), s(12.8, 14.3, 7), s(3.05, 4.8, 11), s(5.3, 6.3, zeit=5.75), s(6.8, 7.55, 13), s(8.05, 10.05, 16),
                              s(1.3, 2.3, 18, crop=NAH), s(10.55, 11.55, zeit=10.42, crop=NAH), s(12.8, 14.3, zeit=11.8), s(12.8, 14.3, ENDE, crop=NAH)]},
  # Gabel öffnet einen Bagel · Ofen · Mehl zum Frischkäse · rohe Ringe im Ofen · Pinsel · Sesam · Ofen · Schnittlauch weit · Schnittlauch näher
- "QuarkBagels": {"D": [s(0.05, 1.55, 3), s(10.3, 12.3, 6), s(2.8, 4.8, 11), s(10.05, 10.8, 13, crop=NAH), s(5.05, 6.3, 16), s(8.05, 9.55, 18), s(10.8, 12.3, 20),
+ "QuarkBagels": {"D": [s(0.05, 1.55, 3), s(10.3, 12.3, 6), s(2.8, 4.8, 11), s(5.05, 7.3, 16), s(8.05, 9.55, 18), s(10.8, 12.3, 20),
                        s(12.55, 14.8, zeit=12.31), s(12.8, 14.8, ENDE, crop=NAH)]},
  # Ofen · Löffel zieht Käsefäden · Hack auf den Wrap · Tomatensoße über die Rollen · Käse · Ofen näher · Frühlingszwiebeln · Frühlingszwiebeln näher · Löffel näher
  "WrapAuflauf": {"D": [s(10.3, 12.3, zeit=1.62), s(0.05, 1.05, 6), s(3.05, 4.8, 11), s(5.05, 7.3, 14), s(7.8, 9.55, 16), s(10.05, 11.05, 17, crop=NAH), s(12.55, 14.8, zeit=10.8),
