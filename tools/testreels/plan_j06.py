@@ -8,10 +8,10 @@
 #   BananenbrotOhneMehl    Scheiben-Szene nur 1,05–2,3 (davor verschiebt sich die Scheibe von selbst) · Schneebesen nur 5,05–6,3 (danach Sprung zum fertigen Teig)
 #   KirschSchmandKuchen    Stück-Szene erst ab 11,05 (davor liegt der Heber still = Standbild) · Teig-Löffel nur 4,05–4,8 (davor springt der Löffel) · Kirschen nur 5,05–6,3 · Guss erst ab 0,3 · Gabel nur 12,55–14,05
 #   RosinenQuarkBroetchen  Teelöffel-Szene 0–2,3 gar nicht (Löffel springt) · rühren nur 5,05–5,8 und ohne den rechten Rand (rosa Fleck)
-#   BroetchenAuflauf       Löffel nur 0,05–1,05 (danach hebt sich das Stück ohne sichtbaren Löffel) · Schluss aus Nachdreh N1 (+15)
+#   BroetchenAuflauf       Löffel nur 0,05–1,05 (danach hebt sich das Stück ohne sichtbaren Löffel) · Schluss aus Nachdreh N1 (+15), Löffel-Szene nur bis 2,55 (bei 2,8 kleiner Ruck)
 #   OnePotBolognese        Spaghetti gleiten nur 1,3–2,3 (bei 1,05 gelber Streifen) · Hack nur 2,55–4,05
 #   BirneHeleneKuchen      Schneebesen nur 2,55–3,55 (danach roter Fleck, Sprung) · Birne erst ab 5,8 (davor doppelt) · Gabel nur 12,8–13,8 (danach fliegt das Stück)
-#   ChiliCheesePommes      Käsesoße nur 0,05–1,05 oder 1,3–2,3 (dazwischen wandert der Topf) · Gabel nur 13,55–14,8
+#   ChiliCheesePommes      Käsesoße nur 0,05–1,05 oder 1,3–2,3 (dazwischen wandert der Topf) · Jalapeños nur bis 12,05 (danach Ruck im Bild) · Gabel nur 13,55–14,8
 # Erste Einstellung höchstens 2–3 s und Bewegung ab dem ersten Bild (Kev 29.12.); keine Szene über 1,4-fach gedehnt; Schluss immer das fertige Gericht.
 # Zwei Teile nacheinander OHNE Wechsel des Ausschnitts dürfen sich im Rohvideo nicht überlappen (Prüfung unten).
 import json, sys, os
@@ -45,7 +45,7 @@ P = {
                                  s(12.8, 14.8, ENDE, crop=NAH)]},
  # Ofen · Löffel bricht die Kruste · Brötchenwürfel · Schinken und Frühlingszwiebeln · Eiermilch · Käse · Ofen näher · Nachdreh: Löffel hebt eine Portion · Portion auf dem Teller
  "BroetchenAuflauf": {"D": [s(12.55, 14.8, 3), s(0.05, 1.05, 7), s(2.8, 4.8, 9), s(5.05, 7.3, 13), s(7.55, 9.8, 15), s(10.55, 12.05, 17), s(13.05, 14.8, 19, crop=NAH),
-                            s(15.55, 18.3, zeit=12.81), s(20.3, 22.3, ENDE)]},
+                            s(15.3, 17.55, zeit=12.81), s(20.3, 22.3, ENDE)]},
  # Soße fließt in die Pfanne · Soße blubbert · Fleisch · Paprika · Zwiebeln · Soße näher · blubbert näher · Löffel gibt Schaschlik auf den Teller · dasselbe näher
  "SchaschlikPfanne": {"D": [s(0.05, 2.3, 4), s(9.8, 11.3, 7), s(3.05, 4.8, 9), s(5.9, 6.8, 11), s(7.8, 9.3, 13), s(0.3, 2.3, 15, crop=NAH), s(10.55, 12.3, 17, crop=NAH),
                             s(12.8, 14.8, zeit=11.44), s(13.05, 14.8, ENDE, crop=NAH)]},
@@ -59,8 +59,8 @@ P = {
  "BirneHeleneKuchen": {"D": [s(0.05, 2.3, 4), s(12.8, 13.8, 7), s(2.55, 3.55, 9), s(0.55, 2.3, 13, crop=NAH), s(5.8, 7.3, 16), s(8.3, 9.3, 17), s(10.55, 12.55, zeit=10.77),
                              s(10.8, 12.55, ENDE, crop=NAH)]},
  # Ofen · Käsesoße fließt · Kartoffelstifte aufs Blech · Ofen näher · Käsesoße (erster Teil) · Jalapeños und Frühlingszwiebeln · dasselbe näher · Gabel zieht eine Pommes heraus · dasselbe näher
- "ChiliCheesePommes": {"D": [s(5.05, 7.3, 4), s(1.3, 2.3, 8), s(3.05, 4.8, 11), s(6.05, 7.3, 13, crop=NAH), s(0.05, 1.05, 15), s(10.05, 12.3, 19), s(10.8, 12.3, zeit=11.85, crop=NAH),
-                             s(13.55, 14.8, zeit=13.0), s(13.55, 14.8, ENDE, crop=NAH)]}}
+ "ChiliCheesePommes": {"D": [s(5.05, 7.3, 4), s(1.3, 2.3, 8), s(3.05, 4.8, 11), s(6.05, 7.3, 13, crop=NAH), s(0.05, 1.05, 15), s(10.05, 12.05, 19), s(10.8, 12.05, zeit=11.7, crop=NAH),
+                             s(13.55, 14.8, zeit=12.92), s(13.55, 14.8, ENDE, crop=NAH)]}}
 ERST = {"BananenbrotOhneMehl": {"D": "Teig fließt in die Form"}, "KirschSchmandKuchen": {"D": "Guss fließt über die Kirschen"}, "BlechOmelett": {"D": "Eier fließen aufs Blech"},
         "RosinenQuarkBroetchen": {"D": "Ofen"}, "BroetchenAuflauf": {"D": "Ofen"}, "SchaschlikPfanne": {"D": "Soße fließt in die Pfanne"},
         "OnePotBolognese": {"D": "Brühe fließt über die Spaghetti"}, "GnocchiCaprese": {"D": "Gnocchi gleiten in die Form"}, "BirneHeleneKuchen": {"D": "Schokoteig fließt in die Form"},
