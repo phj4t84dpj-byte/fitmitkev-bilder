@@ -40,7 +40,7 @@ P = {
  "ZwiebelSahneHaehnchen": {"D": [s(15.05, 17.3, zeit=2.5), s(21.05, 22.3, 6), s(3.05, 4.8, 10), s(5.3, 7.05, 13), s(7.8, 8.8, 15), s(10.55, 11.3, 16), s(12.8, 14.3, 18),
                                  s(16.05, 18.05, zeit=12.35), s(21.3, 23.3, ENDE, crop=NAH)]},
  # Heber hebt ein Stück · Gabel · Teig · Ofen · Quarkcreme · Aprikosen · Guss · Heber näher · Gabel weit
- "SpiegeleiKuchen": {"D": [s(15.05, 17.05, 4), s(20.05, 21.55, 7), s(2.8, 4.05, 11), s(6.55, 7.3, 12), s(7.8, 9.3, 15), s(32.0, 33.5, 17), s(38.05, 39.3, 19),
+ "SpiegeleiKuchen": {"D": [s(15.05, 17.05, 4), s(20.05, 21.55, 7), s(2.8, 4.05, 11), s(6.55, 7.3, 12), s(7.8, 9.3, 15), s(31.8, 33.3, 17), s(37.25, 38.5, 19),
                            s(15.3, 17.05, zeit=11.35, crop=NAH), s(20.8, 22.3, ENDE)]},
  # Guss läuft über den Gugelhupf · Gabel · Eierlikör · Mehl · Teig in die Form · Ofen · Guss näher · Gabel weit · Guss weit
  "Eierlikoerkuchen": {"D": [s(15.05, 17.3, 3), s(20.3, 21.55, 6), s(2.8, 4.3, 10), s(5.55, 6.55, 12), s(7.8, 8.8, 16), s(10.8, 11.55, 17), s(18.0, 19.25, 19, crop=NAH),
@@ -60,7 +60,7 @@ ERST = {"TacoAuflauf": {"D": "Löffel hebt eine Portion, Käse zieht Fäden"}, "
         "Eierlikoerkuchen": {"D": "Guss läuft über den Gugelhupf"}, "SpaghettieisSchnitten": {"D": "Erdbeersoße fließt auf die Creme"}, "Streuseltaler": {"D": "Guss läuft über die Taler"},
         "HeidelbeerMuffins": {"D": "Löffel hebt einen Muffin aus dem Blech"}}
 ROH2 = {n: f"trjan/roh/{n}_N1.mp4" for n in ("TacoAuflauf", "Calzone", "Moussaka", "ZwiebelSahneHaehnchen", "SpiegeleiKuchen", "HeidelbeerMuffins", "Eierlikoerkuchen")}
-ROH3 = {"SpiegeleiKuchen": "trjan/roh/SpiegeleiKuchen_N2.mp4"}      # Zeiten im dritten Video + 30,0 (Aprikosen mit dem Löffel, glatter Guss)
+ROH3 = {"SpiegeleiKuchen": "trjan/roh/SpiegeleiKuchen_N3.mp4"}      # Zeiten im dritten Video + 30,0 (Aprikosen mit dem Löffel, glatter Guss)
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj09_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] + ([HF + ROH3[n]] if n in ROH3 else []) if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j09",
