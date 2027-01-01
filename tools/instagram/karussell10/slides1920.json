@@ -1,0 +1,200 @@
+[
+ {
+  "nr": 19,
+  "key": "21-Uhr",
+  "name": "21 Uhr. Die Küche ruft. (Samstag)",
+  "sp": 4,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "nacht",
+    "titel": "21 Uhr.\nDie Küche ruft.",
+    "gr": 96,
+    "y": 90
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Abend-2.jpg"
+   },
+   {
+    "art": "schritt",
+    "foto": "skyr",
+    "kopf": "Schritt 1",
+    "text": "Erst etwas Richtiges",
+    "klein": "Skyr, Quark oder körniger Frischkäse. Dazu Obst oder ein paar Scheiben Gurke.",
+    "gr": 60
+   },
+   {
+    "art": "schritt",
+    "foto": "toastie",
+    "kopf": "Schritt 2",
+    "text": "Etwas Warmes dazu",
+    "klein": "Ein Toastie, ein Ei oder ein Rest vom Mittag. Klein reicht, Hauptsache satt.",
+    "gr": 60
+   },
+   {
+    "art": "schritt",
+    "foto": "schoko_a",
+    "kopf": "Schritt 3",
+    "text": "Süß darf sein",
+    "klein": "Ein Stück Kuchen auf dem Teller. In Ruhe, nicht im Stehen an der Küchenzeile.",
+    "gr": 60
+   },
+   {
+    "art": "tabelle",
+    "foto": "schoko_b",
+    "fh": 400,
+    "fy": 0.12,
+    "titel": "So kann dein\nAbend-Teller aussehen",
+    "gr": 60,
+    "zeilen": [
+     [
+      "150 g Skyr mit Obst",
+      "130 kcal"
+     ],
+     [
+      "1 Toastie mit Schinken und Käse",
+      "230 kcal"
+     ],
+     [
+      "1 Stück Schokokuchen vom Blech",
+      "115 kcal"
+     ],
+     [
+      "Alles zusammen",
+      "475 kcal"
+     ]
+    ],
+    "zh": 122,
+    "zg": 40,
+    "fuss": "Zusammen rund 38 g Eiweiß. Damit gehst du satt ins Bett statt hungrig an den Kühlschrank."
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Abend-7.jpg"
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Abend-8.jpg"
+   }
+  ]
+ },
+ {
+  "nr": 20,
+  "key": "Sonntag",
+  "name": "3 Dinge am Sonntag (Sonntag)",
+  "sp": 4,
+  "slides": [
+   {
+    "art": "cover",
+    "foto": "apfel_2a",
+    "titel": "3 Dinge am Sonntag.\nDie Woche ist\nvorbereitet.",
+    "gr": 74,
+    "y": 64
+   },
+   {
+    "art": "schritt",
+    "foto": "apfel_1c",
+    "kopf": "1. Ein Kuchen",
+    "text": "Backen und in Stücke schneiden",
+    "klein": "Apfel-Puddingkuchen vom Blech, 185 kcal pro Stück. Hält sich im Kühlschrank bis Dienstag.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "suppe",
+    "kopf": "2. Eine Suppe",
+    "text": "Einmal kochen, zweimal essen",
+    "klein": "Cremige Pizzasuppe mit Hack, 450 kcal pro Portion mit Brot. Eine für heute Abend, eine für Montagmittag.",
+    "gr": 54
+   },
+   {
+    "art": "schritt",
+    "foto": "broet_n",
+    "kopf": "3. Brötchen für morgens",
+    "text": "Backen, einfrieren, nur noch aufbacken",
+    "klein": "Hafer-Skyr-Brötchen. Zwei für Montag, der Rest kommt ins Gefrierfach. Belegt sind sie in zwei Minuten.",
+    "gr": 54
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Woche-5.jpg"
+   },
+   {
+    "art": "liste",
+    "titel": "Die Einkaufsliste dafür",
+    "sub": "Für 12 Stücke Kuchen, 2 Portionen Suppe, 8 Brötchen",
+    "zg": 30,
+    "gr": 60,
+    "gruppen": [
+     [
+      "Obst und Gemüse",
+      [
+       "Äpfel: 3 Stück",
+       "Paprika: 1 Stück · Zwiebel: 1 Stück",
+       "Champignons: 100 g",
+       "Gurke: 1 Stück"
+      ]
+     ],
+     [
+      "Kühlregal",
+      [
+       "Skyr: 1.025 g",
+       "Rinderhack (5 % Fett): 200 g",
+       "Eier: 2 Stück",
+       "Milch (1,5 %): 500 ml",
+       "Butter: 40 g · Schmelzkäse light: 50 g",
+       "Körniger Frischkäse: 50 g"
+      ]
+     ],
+     [
+      "Vorrat",
+      [
+       "Zarte Haferflocken: 250 g · Dinkelmehl: 200 g",
+       "Vanillepudding-Pulver: 2 Päckchen",
+       "Erythrit: 90 g (oder 68 g Zucker)",
+       "Passierte Tomaten: 250 g · Mais: 70 g",
+       "Gemüsebrühe: 250 ml · Tomatenmark: 1 EL",
+       "Vollkornbrot: 2 Scheiben",
+       "Backpulver, Zimt, Öl, Oregano, Salz, Pfeffer",
+       "Mandelblättchen (wer mag): 20 g"
+      ]
+     ]
+    ]
+   },
+   {
+    "art": "tabelle",
+    "foto": "broet_w",
+    "fh": 430,
+    "fy": 0.95,
+    "titel": "So startet dein Montag",
+    "gr": 62,
+    "zeilen": [
+     [
+      "Morgens: 2 belegte Brötchen",
+      "375 kcal"
+     ],
+     [
+      "Mittags: Pizzasuppe mit Brot",
+      "450 kcal"
+     ],
+     [
+      "Dazu: 1 Stück Apfelkuchen",
+      "185 kcal"
+     ],
+     [
+      "Alles zusammen",
+      "1.010 kcal"
+     ]
+    ],
+    "zh": 128,
+    "zg": 42,
+    "fuss": "Zusammen 76 g Eiweiß, und alles ist schon fertig. Es fehlt nur noch das Abendessen."
+   },
+   {
+    "art": "bild",
+    "datei": "instagram/karussell10/Woche-8.jpg"
+   }
+  ]
+ }
+]
