@@ -8,19 +8,24 @@ W='/home/claude/ws/gewinner0101'; os.makedirs(W,exist_ok=True)
 VERBOTEN=('abnehm','ohne zucker','zuckerfrei','zugesetzter zucker','xylit','esn','kommentiere','konditor','höflich','gta','im glas','weihnacht','advent','festtag','feiertag','silvester')
 TAG={'2027-01-14':'Do 14.1.','2027-01-02':'Sa 2.1.','2026-12-30':'Mi 30.12.','2026-12-31':'Do 31.12.','2027-01-08':'Fr 8.1.','2027-01-04':'Mo 4.1.','2027-01-06':'Mi 6.1.','2027-01-05':'Di 5.1.','2027-01-07':'Do 7.1.','2027-01-12':'Di 12.1.','2027-01-09':'Sa 9.1.','2027-01-10':'So 10.1.','2027-01-11':'Mo 11.1.','2027-01-25':'Mo 25.1.'}
 ERSATZ=[('Nudelsalat steht an Silvester auf jedem Buffet, und dieser hier ist als Erstes leer:','Diesen Nudelsalat bereitest du ganz bequem am Vorabend vor:'),('Er lässt sich am Vortag vorbereiten und schmeckt durchgezogen noch besser.','Durchgezogen schmeckt er noch besser.'),('Mehr braucht es nicht für die Vorspeise, um die sich an Silvester alle versammeln.','Mehr braucht es nicht für ein Abendessen, um das sich alle versammeln.'),('Als Snack für den Silvesterabend oder als schnelles Abendessen','Als Snack oder als schnelles Abendessen'),('Kartoffelpuffer wie vom Weihnachtsmarkt, nur ohne Fettbad','Kartoffelpuffer wie von der Kirmes, nur ohne Fettbad'),('Für das Silvester-Buffet stehst du nicht eine Stunde am Herd und wendest Frikadellen:','Für eine große Runde musst du keine Stunde am Herd stehen und Frikadellen wenden:'),('Ein Snack für Silvester, bei dem keiner an Gemüse denkt:','Ein Snack, bei dem keiner an Gemüse denkt:')]
+ERSATZ.append(('Auf dem Silvester-Buffet schmecken sie warm und kalt:','Sie schmecken warm und kalt:'))
+# neu geschnittene Gewinner: Hook und Sprecher ohne Saison-Wort
+NEU={'SpinatFetaPuffs':{'hook':'Feta übrig? Mach Puffs daraus 🧀','sprecher':'Feta übrig? Mach Puffs daraus. Spinat, Feta, körnigen Frischkäse, Eier und etwas Mehl verrühren, ab ins Muffinblech und goldbraun backen. Ein Puff hat nur 95 Kalorien.'}}
 def neu(t):
     for a,b in ERSATZ: t=t.replace(a,b)
     return t
 out=[]
 for key,quelle,fass,datum,tags,hinweis in (
-    ('BlumenkohlGanz','trextra_texte.json','D','2027-01-10T07:00:00','#blumenkohl #überbacken #ofengericht #fitmitkev','Zusatz-Probe-Reel vom Do 31.12. 16:05, Fassung D'),):
+    ('BlumenkohlGanz','trextra_texte.json','D','2027-01-10T07:00:00','#blumenkohl #überbacken #ofengericht #fitmitkev','Zusatz-Probe-Reel vom Do 31.12. 16:05, Fassung D'),
+    ('SpinatFetaPuffs','tr3112_texte.json','D','2027-01-09T07:00:00','#spinat #feta #fingerfood #fitmitkev','Probe-Reel T151 vom 31.12., Fassung D, neu geschnitten ohne Saison-Wort (plan_gewinner0101.json)'),):
     S=json.load(open(T+'testreels/'+quelle,encoding='utf-8'))[key]
+    if key in NEU: S.update(NEU[key])
     S['frage']=S['frage'].replace('mit Käse überbacken oder','mit Käse oder'); text=schutz.beitrag(f"{S['hook']} {S['kcal']} kcal {S['portion']} statt {S['vs']}.\n\n{S['frage']}\n\nRezept im 1. Kommentar ⤵️\n\n{tags}")
     out.append(dict(key=key+'FB',date=datum,titel=S['titel'],kcal=int(S['kcal']),netze=['facebook'],medien=dict(fb=f'gewinner0101/{key}_{fass}_folgen.mp4'),
         text=text,fc=neu(S['fc']),sprecher=S['sprecher'],hinweis=hinweis+'; lief auf Instagram schon als Probe-Reel'))
 for o in out:
     low=(o['text']+o['fc']).lower()
-    for w in VERBOTEN: assert w not in low or (w=='silvester' and o['date']<'2027'),(o['key'],w)
+    for w in VERBOTEN: assert (not re.search(r'\bgta\b',low) if w=='gta' else w not in low) or (w=='silvester' and o['date']<'2027'),(o['key'],w)   # „gta“ nur als ganzes Wort (sonst trifft es „Blätterteigtasche“)
     assert not re.search(r'\busa\b',low), o['key']
     assert '0' not in re.sub(r'https?://\S+|#\w+','',o['text']+o['fc']), o['key']
     assert o['fc'].count('🔄 Tauschen:')<=1,(o['key'],'Tauschen')
