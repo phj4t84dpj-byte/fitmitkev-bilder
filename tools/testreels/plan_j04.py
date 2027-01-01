@@ -10,7 +10,7 @@
 #   EierReisPfanne         Ei nur 0,05–1,05 (danach wandert das Kännchen) · Sojasoße nur bis 12,05 (Löffel in der Ecke) · Schluss nur Bilder mit Frühlingszwiebel
 #   CurrywurstBlech        Wurstscheiben nur 7,8–9,05 (danach verschmiert)
 #   CevapciciBlech         Wender nur 1,3–2,3 (davor fliegt ein Röllchen) · Mischen nur 2,8–4,05 (rosa Finger) · Schluss aus dem Nachdreh N1 (Gabel dippt)
-#   CheeseburgerKartoffeln Gurkenwürfel erst ab 12,8 (davor Rot am oberen Rand)
+#   CheeseburgerKartoffeln Gurkenwürfel erst ab 12,8 (davor Rot am oberen Rand) · Gurken-Szene nur der untere Teil (oben graue Wand)
 #   QuarkKloesschen        zwischen Rühren und glattem Teig harter Schnitt
 #   OfenDonuts             Teig nur als Schneebesen-Szene 2,8–4,05
 #   SuesserNudelauflauf    Löffel nur 12,3–13,05 (danach bewegt sich die Portion ohne Löffel) · Schluss aus dem Nachdreh N1 (Portion auf dem Teller, Gabel)
@@ -28,6 +28,8 @@ E, ENDE, AN = "ende", "ende", "anfang"
 NAH = [0.10, 0.16, 0.90, 0.96]      # zweite Verwendung einer Szene, näher heran
 O12 = [0.06, 0.12, 0.94, 1.0]       # oben 12 % weg
 O10 = [0.05, 0.10, 0.95, 1.0]       # oben 10 % weg
+U76 = [0.12, 0.24, 0.88, 1.0]       # unterer Teil (oben 24 % weg: graue Wand über dem Blech)
+U64 = [0.18, 0.36, 0.82, 1.0]       # unterer Teil, näher
 P = {
  # Ofen · Käsefäden näher · rühren · Teig · Teig näher · Soße verstreichen · Schinken und Käse · Ofen näher · Wender kippt Schnecke an · Gabel zieht auf
  "PizzaSchnecken": {"D": [s(10.3, 12.3, 2), s(1.2, 2.3, 3, crop=NAH), s(2.8, 3.55, zeit=3.2), s(3.8, 4.6, 7), s(3.8, 4.8, 9, crop=NAH), s(5.3, 7.3, 12), s(7.55, 9.8, 17, crop=O12),
@@ -35,21 +37,21 @@ P = {
  # Ofen · Wender kippt Rand näher · Creme · Zwiebelringe · Schinkenwürfel · Ofen näher · Schnittlauch · Wender kippt Rand · Schnittlauch näher
  "FlammkuchenWrap": {"D": [s(10.05, 12.05, 4), s(0.8, 2.3, 7, crop=NAH), s(3.3, 5.05, 10), s(5.9, 7.05, 12), s(8.0, 9.8, 14, crop=O10), s(10.5, 12.05, 16, crop=NAH),
                            s(13.3, 14.8, 18), s(0.05, 2.3, d=2.0), s(13.3, 14.8, ENDE, crop=NAH)]},
- # Ofen · Löffel näher · Gabel legt Ananas · Eiermilch · Käse · Ofen näher · Löffel bricht an · Gabel auf dem Teller · Stück näher
- "ToastHawaiiAuflauf": {"D": [s(7.3, 9.55, 4), s(10.2, 11.8, 8, crop=NAH), s(2.8, 4.8, 13), s(0.05, 1.3, 15), s(5.6, 7.05, 17), s(7.6, 9.55, 20, crop=NAH),
-                              s(9.8, 11.8, d=2.5), s(12.55, 13.05, d=0.6), s(14.05, 14.8, ENDE, crop=NAH)]},
- # rühren · Ei gießen · Reis · Erbsen und Möhren · rühren näher · Sojasoße · Frühlingszwiebeln · Frühlingszwiebeln näher
- "EierReisPfanne": {"D": [s(7.8, 9.8, 6), s(0.05, 1.05, 9), s(3.4, 4.8, 11), s(5.7, 7.3, 14), s(8.6, 9.8, 15, crop=NAH), s(10.05, 12.05, 18), s(12.55, 14.8, zeit=10.6),
+ # Ofen · Löffel näher · Eiermilch · Eiermilch näher · Gabel legt Ananas (im Rohvideo NACH der Eiermilch) · Käse · Ofen näher · Löffel bricht an · Gabel auf dem Teller · Stück näher
+ "ToastHawaiiAuflauf": {"D": [s(7.3, 9.55, 4), s(10.2, 11.8, 8, crop=NAH), s(0.05, 1.3, zeit=4.1), s(0.05, 1.3, zeit=5.0, crop=NAH), s(3.0, 4.4, 16), s(5.6, 7.05, 18),
+                              s(7.8, 9.55, 21, crop=NAH), s(9.8, 11.8, d=2.5), s(12.55, 13.05, d=0.62), s(14.05, 14.8, ENDE, crop=NAH)]},
+ # rühren (erst ab 8,5: davor springt der Pfannenwender) · Ei gießen · Ei näher · Reis · Erbsen und Möhren · rühren näher · Sojasoße · Frühlingszwiebeln · Frühlingszwiebeln näher
+ "EierReisPfanne": {"D": [s(8.5, 9.8, 2), s(0.05, 1.05, 6), s(0.05, 1.05, 9, crop=NAH), s(3.4, 4.8, 11), s(5.7, 7.3, 14), s(8.6, 9.8, 15, crop=NAH), s(10.05, 12.05, 18), s(12.55, 14.8, zeit=10.6),
                           s(12.55, 14.8, ENDE, crop=NAH)]},
- # Ofen · Pommes aufs Blech · Paprika rieselt · Wurstscheiben · Ofen näher · Soße über die Wurst · Currypulver · Currypulver näher
- "CurrywurstBlech": {"D": [s(10.05, 12.3, 3), s(5.6, 7.3, 6), s(2.55, 4.8, 10), s(7.8, 9.05, 12), s(10.6, 12.3, 14, crop=NAH), s(0.05, 2.3, 18), s(12.55, 14.8, zeit=12.3),
+ # Ofen · Soße näher · Paprika rieselt · Pommes aufs Blech · Wurstscheiben · Ofen näher · Soße über die Wurst · Currypulver · Currypulver näher
+ "CurrywurstBlech": {"D": [s(10.05, 12.3, 3), s(0.6, 2.3, 6, crop=NAH), s(3.0, 4.6, zeit=4.2), s(5.9, 7.3, 10), s(7.8, 9.05, 12), s(10.6, 12.3, 14, crop=NAH), s(0.05, 2.3, 18), s(12.55, 14.8, zeit=12.3),
                            s(12.55, 14.8, ENDE, crop=NAH)]},
  # Ofen · Wender schiebt · mischen · mischen näher · Paprika und Zwiebeln aufs Blech · Ofen näher · Ajvar ins Joghurt · Gabel dippt (N1) · Gabel nah (N1)
  "CevapciciBlech": {"D": [s(7.55, 10.05, 3), s(1.3, 2.3, 6), s(2.8, 4.05, zeit=4.55), s(2.8, 4.05, 12, crop=NAH), s(5.3, 7.3, 16), s(8.5, 10.05, 18, crop=NAH),
                           s(10.3, 11.55, zeit=9.85), s(16.0, 19.0, zeit=12.0), s(20.3, 21.8, ENDE)]},
  # Ofen · Soße näher · Stampfer · Hack · Cheddar · Ofen näher · Soße im Zickzack · Gurkenwürfel · Gurkenwürfel näher
  "CheeseburgerKartoffeln": {"D": [s(10.05, 11.8, 3), s(0.05, 1.8, 5, crop=NAH), s(2.55, 4.8, 9), s(6.2, 7.3, zeit=6.2), s(8.7, 9.8, 13), s(10.7, 11.8, 14, crop=NAH),
-                                  s(0.05, 1.8, 17), s(12.8, 14.8, zeit=11.7), s(12.8, 14.8, ENDE, crop=NAH)]},
+                                  s(0.05, 1.8, 17), s(12.8, 14.8, zeit=11.7, crop=U76), s(12.8, 14.8, ENDE, crop=U64)]},
  # in Bröseln wälzen · rühren · glatter Teig · Schaumkelle · Brösel rösten · Zimt · Beerensoße · Beerensoße näher · Gabel teilt · Hälften nah
  "QuarkKloesschen": {"D": [s(0.05, 2.3, 5), s(2.55, 3.8, zeit=3.75), s(4.05, 4.8, 10), s(5.05, 7.3, 14), s(8.0, 9.05, zeit=6.95), s(9.3, 10.05, 17), s(10.3, 12.3, 19),
                            s(10.3, 12.3, d=1.9, crop=NAH), s(12.55, 14.05, d=1.9), s(14.3, 14.8, ENDE, crop=NAH)]},
