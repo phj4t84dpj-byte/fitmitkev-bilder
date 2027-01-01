@@ -178,5 +178,151 @@
   "uuid": "1728215521121422117",
   "zeit": "2027-01-10T10:00:00",
   "art": "über 1:01"
+ },
+ "BlechFrikadellen": {
+  "id": 497460448,
+  "zeit": "2027-01-01T14:00:00",
+  "art": "einzeln"
+ },
+ "CordonBleuAuflauf": {
+  "id": 497460606,
+  "zeit": "2027-01-01T16:00:00",
+  "art": "einzeln"
+ },
+ "Apfelringe": {
+  "id": 497460710,
+  "zeit": "2027-01-01T20:00:00",
+  "art": "einzeln"
+ },
+ "MaisPuffer": {
+  "id": 497493872,
+  "zeit": "2027-01-02T12:00:00",
+  "art": "einzeln"
+ },
+ "ButterChicken": {
+  "id": 497493966,
+  "zeit": "2027-01-02T14:00:00",
+  "art": "einzeln"
+ },
+ "PuereeTaler": {
+  "id": 497494063,
+  "zeit": "2027-01-02T16:00:00",
+  "art": "einzeln"
+ },
+ "KaeseChips": {
+  "id": 497494153,
+  "zeit": "2027-01-02T20:00:00",
+  "art": "einzeln"
+ },
+ "GyrosNudelsalat": {
+  "id": 497494263,
+  "zeit": "2027-01-03T12:00:00",
+  "art": "einzeln"
+ },
+ "OfenFeta": {
+  "id": 497494364,
+  "zeit": "2027-01-03T14:00:00",
+  "art": "einzeln"
+ },
+ "BlumenkohlWings": {
+  "id": 497494478,
+  "zeit": "2027-01-03T19:00:00",
+  "art": "einzeln"
+ },
+ "ChipsHaehnchen": {
+  "id": 497519720,
+  "zeit": "2027-01-04T12:00:00",
+  "art": "einzeln",
+  "uuid": "8270120030767171062"
+ },
+ "Quesadilla": {
+  "id": 497519817,
+  "zeit": "2027-01-04T14:00:00",
+  "art": "einzeln",
+  "uuid": "-5868098092143590506"
+ },
+ "FlammkuchenMuffins": {
+  "id": 497519944,
+  "zeit": "2027-01-04T16:00:00",
+  "art": "einzeln",
+  "uuid": "-2165652145710216581"
+ },
+ "HalloumiPommes": {
+  "id": 497520001,
+  "zeit": "2027-01-04T20:00:00",
+  "art": "einzeln",
+  "uuid": "-1514466088674900287"
+ },
+ "Huehnerfrikassee": {
+  "id": 497525526,
+  "zeit": "2027-01-05T12:00:00",
+  "art": "einzeln",
+  "uuid": "-9056787457667412008"
+ },
+ "HaehnchenWrap": {
+  "id": 497525712,
+  "zeit": "2027-01-05T14:00:00",
+  "art": "einzeln",
+  "uuid": "5518101946500533918"
+ },
+ "BrotChips": {
+  "id": 497525832,
+  "zeit": "2027-01-05T16:00:00",
+  "art": "einzeln",
+  "uuid": "1390677678310771257"
+ },
+ "GefuellteChampignons": {
+  "id": 497525942,
+  "zeit": "2027-01-05T20:00:00",
+  "art": "einzeln",
+  "uuid": "-2372519854382888346"
+ },
+ "Rouladentopf": {
+  "id": 497526243,
+  "zeit": "2027-01-06T12:00:00",
+  "art": "einzeln",
+  "uuid": "4314970923641029694"
+ },
+ "ChickenWings": {
+  "id": 497526603,
+  "zeit": "2027-01-06T20:00:00",
+  "art": "einzeln",
+  "uuid": "-5027962424284856215"
+ },
+ "KlossteigGnocchi": {
+  "id": 497526347,
+  "zeit": "2027-01-06T14:00:00",
+  "art": "einzeln",
+  "uuid": "1917760083576508237"
+ },
+ "SchokoCrossies": {
+  "id": 497526439,
+  "zeit": "2027-01-06T16:00:00",
+  "art": "einzeln",
+  "uuid": "898893490425184277"
+ },
+ "Wuerstchengulasch": {
+  "id": 497527679,
+  "zeit": "2027-01-07T12:00:00",
+  "art": "einzeln",
+  "uuid": "-8916697294864167161"
+ },
+ "LauchSchinkenRollen": {
+  "id": 497527769,
+  "zeit": "2027-01-07T14:00:00",
+  "art": "einzeln",
+  "uuid": "1688256518594776384"
+ },
+ "OfenRisotto": {
+  "id": 497528006,
+  "zeit": "2027-01-07T20:00:00",
+  "art": "einzeln",
+  "uuid": "-1134181844048328544"
+ },
+ "Wurstsalat": {
+  "id": 497527881,
+  "zeit": "2027-01-07T16:00:00",
+  "art": "einzeln",
+  "uuid": "-3923929994387239391"
  }
 }
