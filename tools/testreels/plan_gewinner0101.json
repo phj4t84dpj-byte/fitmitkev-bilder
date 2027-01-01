@@ -1,0 +1,80 @@
+[
+ {
+  "name": "SpinatFetaPuffs",
+  "titel": "Spinat-Feta-Puffs aus dem Muffinblech · 95 kcal pro Stück",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels3112/roh/SpinatFetaPuffs.mp4",
+  "voice": null,
+  "text": "Feta übrig? Mach Puffs daraus. Spinat, Feta, körnigen Frischkäse, Eier und etwas Mehl verrühren, ab ins Muffinblech und goldbraun backen. Ein Puff hat nur 95 Kalorien.",
+  "ziel": "gewinner0101",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.77
+      ],
+      "bis": 5,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       2.9,
+       5.23
+      ],
+      "bis": 9,
+      "halt": "ganz"
+     },
+     {
+      "q": [
+       5.36,
+       7.23
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.36,
+       9.77
+      ],
+      "bis": 17,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.6,
+       2.77
+      ],
+      "bis": 20,
+      "halt": "ganz",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       9.9,
+       12.15
+      ],
+      "bis": 24,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       12.28,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang"
+     }
+    ],
+    "hook": "Feta übrig?|Mach Puffs daraus!",
+    "art": "Ofen-Zeitraffer zuerst · zwei Zeilen oben + Stimme"
+   }
+  }
+ }
+]
