@@ -32,7 +32,7 @@ P = {
  "TortelliniAuflauf": {"D": [s(10.05, 11.8, 1), s(12.05, 13.3, 3, "ganz", NAH), s(0.05, 2.3, 8), s(3.3, 4.6, 10), s(5.55, 7.3, 12), s(7.8, 9.8, 19),
                              s(10.4, 11.8, 23, "ganz", NAH), s(12.05, 14.8, ENDE)]},
  # Wenden in der Pfanne · Gabel näher · Mehl · Rühren (oben beschnitten) · Teig in die Pfanne · Wenden näher · Apfelmus · Apfelmus näher · Gabel
- "Quarkkeulchen": {"D": [s(7.55, 9.2, 2), s(12.55, 13.75, 5, "ganz", NAH), s(3.0, 4.8, 10), s(6.55, 7.3, 11, "ganz", OBEN), s(0.05, 1.45, 16), s(8.2, 9.8, 18, "ganz", NAH),
+ "Quarkkeulchen": {"D": [s(7.55, 9.2, zeit=1.75), s(12.55, 13.75, 5, "ganz", NAH), s(3.0, 4.8, 10), s(6.55, 7.3, 11, "ganz", OBEN), s(0.05, 1.45, 16), s(8.2, 9.8, 18, "ganz", NAH),
                          s(10.3, 12.3, 20), s(11.3, 12.3, 24, "ganz", NAH), s(12.55, 14.8, ENDE)]},
  # Eigelb läuft · Ofen · Schinken · Käse · Ei · Ofen näher · Eigelb näher · Schnittlauch
  "EiBroetchen": {"F": [s(0.05, 1.8, 3), s(10.55, 12.05, 6), s(3.4, 4.5, zeit=4.35), s(5.8, 7.0, 10), s(7.55, 8.8, 13), s(10.55, 12.05, 18, "ganz", NAH),
