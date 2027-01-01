@@ -5,14 +5,14 @@
 #   python3 plan_j05.py > plan_j05.json   (ohne Stimmen; die Links kommen beim HF-Job über env STIMMEN)
 # Rohvideos: HF trjan/roh/<Name>.mp4 (alle auf dem 60er-Bogen gesichtet). ZebraKuchen ist nicht dabei (lief schon als Test-Reel), dafür MohnQuarkKuchen.
 # Was ich weglasse („Keine KI-Fehler“):
-#   HotDogBlech            Schluss aus Nachdreh N1 (+15): Gabel hebt Streifen 0,8–4,8 (im ersten Rohvideo reißt das Stück bei 13,3 ruckartig ab); N1 Butter 5,05–9,8 nicht benutzen (Fingerspitze am oberen Rand) (danach fliegt ein Stück) · Käse erst ab 5,55 (davor Zange vom Schnitt)
+#   HotDogBlech            Gabel nur 12,55–14,05 (danach fliegt ein Stück) · Käse erst ab 5,55 (davor Zange vom Schnitt)
 #   BananenHaferKekse      rühren nur 5,05–6,05 (danach zweiter Löffel) · Häufchen nur 7,55–8,55 · flach drücken ohne die unteren 12 % (dunkle Blech-Ecke)
 #   ApfelCrumble           Creme nur 12,55–14,3 (danach Löffelrest am Rand)
 #   JaegerSchnitzelAuflauf Schnitzel wenden nur 2,55–3,55 (danach zweites Werkzeug)
 #   KaeseLauchAuflauf      Hack nur 3,8–4,8 (davor wechselt der Wender die Richtung)
 #   HaehnchenSuessSauer    Soße nur 1,55–2,3 (davor springt das Kännchen von links nach rechts) · rühren nur 11,05–11,8 (sonst zwei Holzwender) · Löffel neben Reis erst ab 13,05
 #   SpaghettiCarbonara     Zangen-Szene (10,05–12,3) gar nicht (zwei Zangen)
-#   FladenbrotPizza        Schluss aus Nachdreh N1 (+15): Gabel hebt Streifen 0,8–4,8 (im ersten Rohvideo reißt das Stück bei 13,3 ruckartig ab); N1 Butter 5,05–9,8 nicht benutzen (Fingerspitze am oberen Rand) (danach springt die Gabel)
+#   FladenbrotPizza        Gabel nur 12,55–14,05 (danach springt die Gabel)
 #   MohnQuarkKuchen        Schneebesen nur 5,05–6,05 (danach Sprung zur fertigen Masse)
 #   NaanPfanne             rühren nur 5,3–6,05 · Nudelholz nur bis 9,8 (danach Finger) · Schluss aus Nachdreh N1 (+15): Gabel hebt Streifen 0,8–4,8 (im ersten Rohvideo reißt das Stück bei 13,3 ruckartig ab); N1 Butter 5,05–9,8 nicht benutzen (Fingerspitze am oberen Rand)
 # Erste Einstellung höchstens 2–3 s und Bewegung ab dem ersten Bild (Kev 29.12.); keine Szene über 1,4-fach gedehnt; Schluss immer das fertige Gericht.
