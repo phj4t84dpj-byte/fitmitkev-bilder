@@ -5,7 +5,7 @@
 #   python3 plan_j01.py > plan_j01.json   (ohne Stimmen; die Links kommen beim HF-Job über env STIMMEN)
 # Rohvideos: HF trjan/roh/<Name>.mp4 (alle am Do 31.12.2026 auf dem 60er-Bogen gesichtet). Was ich weglasse oder beschneide („Keine KI-Fehler“):
 #   KnusperGnocchi   Schütten nur 0,05–1,05 (bei 1,3 evtl. Fingerkuppe oben rechts) · Wender nur 7,55–8,3 (danach springt er) · Dip rühren nur 10,05–11,05 (danach rosa am oberen Rand)
-#   Quarkkeulchen    Rühren nur 6,55–7,3 und oben beschnitten (rosa am Rand)
+#   Quarkkeulchen    Rühren nur 6,55–7,3 und oben beschnitten (rosa am Rand) · Gabel näher nur bis 13,75 (danach Bildwechsel im Rohvideo = 2 Blitz-Bilder) · Teig in die Pfanne nur bis 1,45 (danach fliegt der Löffel weg)
 #   EiBroetchen      Eigelb anstechen nur 0,05–1,8 (danach hebt der Löffel einen Faden an den Rand)
 #   PfannkuchenRolle Bestreichen nur 0,05–1,05 (danach wirkt es kurz wie zwei Messer)
 #   Klopse           Teilen 0,05–1,05 und 1,55–2,3 (Löffel springt bei 1,3) · Kapern nur bis 11,55
@@ -32,7 +32,7 @@ P = {
  "TortelliniAuflauf": {"D": [s(10.05, 11.8, 1), s(12.05, 13.3, 3, "ganz", NAH), s(0.05, 2.3, 8), s(3.3, 4.6, 10), s(5.55, 7.3, 12), s(7.8, 9.8, 19),
                              s(10.4, 11.8, 23, "ganz", NAH), s(12.05, 14.8, ENDE)]},
  # Wenden in der Pfanne · Gabel näher · Mehl · Rühren (oben beschnitten) · Teig in die Pfanne · Wenden näher · Apfelmus · Apfelmus näher · Gabel
- "Quarkkeulchen": {"D": [s(7.55, 9.2, 2), s(12.55, 14.0, 5, "ganz", NAH), s(3.0, 4.8, 10), s(6.55, 7.3, 11, "ganz", OBEN), s(0.05, 2.3, 16), s(8.2, 9.8, 18, "ganz", NAH),
+ "Quarkkeulchen": {"D": [s(7.55, 9.2, 2), s(12.55, 13.75, 5, "ganz", NAH), s(3.0, 4.8, 10), s(6.55, 7.3, 11, "ganz", OBEN), s(0.05, 1.45, 16), s(8.2, 9.8, 18, "ganz", NAH),
                          s(10.3, 12.3, 20), s(11.3, 12.3, 24, "ganz", NAH), s(12.55, 14.8, ENDE)]},
  # Eigelb läuft · Ofen · Schinken · Käse · Ei · Ofen näher · Eigelb näher · Schnittlauch
  "EiBroetchen": {"F": [s(0.05, 1.8, 3), s(10.55, 12.05, 6), s(3.4, 4.5, zeit=4.35), s(5.8, 7.0, 10), s(7.55, 8.8, 13), s(10.55, 12.05, 18, "ganz", NAH),
