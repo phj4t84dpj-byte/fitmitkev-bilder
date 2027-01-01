@@ -5,16 +5,16 @@
 #   python3 plan_j05.py > plan_j05.json   (ohne Stimmen; die Links kommen beim HF-Job über env STIMMEN)
 # Rohvideos: HF trjan/roh/<Name>.mp4 (alle auf dem 60er-Bogen gesichtet). ZebraKuchen ist nicht dabei (lief schon als Test-Reel), dafür MohnQuarkKuchen.
 # Was ich weglasse („Keine KI-Fehler“):
-#   HotDogBlech            Gabel nur 12,55–14,05 (danach fliegt ein Stück) · Käse erst ab 5,55 (davor Zange vom Schnitt)
+#   HotDogBlech            Schluss aus Nachdreh N1 (+15): Gabel hebt Streifen 0,8–4,8 (im ersten Rohvideo reißt das Stück bei 13,3 ruckartig ab); N1 Butter 5,05–9,8 nicht benutzen (Fingerspitze am oberen Rand) (danach fliegt ein Stück) · Käse erst ab 5,55 (davor Zange vom Schnitt)
 #   BananenHaferKekse      rühren nur 5,05–6,05 (danach zweiter Löffel) · Häufchen nur 7,55–8,55 · flach drücken ohne die unteren 12 % (dunkle Blech-Ecke)
 #   ApfelCrumble           Creme nur 12,55–14,3 (danach Löffelrest am Rand)
 #   JaegerSchnitzelAuflauf Schnitzel wenden nur 2,55–3,55 (danach zweites Werkzeug)
 #   KaeseLauchAuflauf      Hack nur 3,8–4,8 (davor wechselt der Wender die Richtung)
 #   HaehnchenSuessSauer    Soße nur 1,55–2,3 (davor springt das Kännchen von links nach rechts) · rühren nur 11,05–11,8 (sonst zwei Holzwender) · Löffel neben Reis erst ab 13,05
 #   SpaghettiCarbonara     Zangen-Szene (10,05–12,3) gar nicht (zwei Zangen)
-#   FladenbrotPizza        Gabel nur 12,55–14,05 (danach springt die Gabel)
+#   FladenbrotPizza        Schluss aus Nachdreh N1 (+15): Gabel hebt Streifen 0,8–4,8 (im ersten Rohvideo reißt das Stück bei 13,3 ruckartig ab); N1 Butter 5,05–9,8 nicht benutzen (Fingerspitze am oberen Rand) (danach springt die Gabel)
 #   MohnQuarkKuchen        Schneebesen nur 5,05–6,05 (danach Sprung zur fertigen Masse)
-#   NaanPfanne             rühren nur 5,3–6,05 · Nudelholz nur bis 9,8 (danach Finger) · Gabel nur 12,55–14,05
+#   NaanPfanne             rühren nur 5,3–6,05 · Nudelholz nur bis 9,8 (danach Finger) · Schluss aus Nachdreh N1 (+15): Gabel hebt Streifen 0,8–4,8 (im ersten Rohvideo reißt das Stück bei 13,3 ruckartig ab); N1 Butter 5,05–9,8 nicht benutzen (Fingerspitze am oberen Rand)
 # Erste Einstellung höchstens 2–3 s und Bewegung ab dem ersten Bild (Kev 29.12.); keine Szene über 1,4-fach gedehnt; Schluss immer das fertige Gericht.
 # Zwei Teile nacheinander OHNE Wechsel des Ausschnitts dürfen sich im Rohvideo nicht überlappen (Prüfung unten).
 import json, sys, os
@@ -61,11 +61,11 @@ P = {
                            s(0.8, 2.3, ENDE, crop=NAH)]},
  # in der Pfanne wenden · Butter pinseln · Joghurt aufs Mehl · rühren · Nudelholz · Pfanne näher · Butter näher · Gabel · Gabel näher
  "NaanPfanne": {"D": [s(0.05, 2.3, 3), s(10.55, 12.3, 6), s(3.05, 4.8, 10), s(5.3, 6.05, 11), s(8.8, 9.8, 12), s(1.05, 2.3, 16, crop=NAH), s(10.8, 12.3, 18, crop=NAH),
-                      s(12.55, 14.05, zeit=11.93), s(12.55, 14.05, ENDE, crop=NAH)]}}
+                      s(15.8, 17.8, zeit=11.93), s(17.55, 19.8, ENDE, crop=NAH)]}}
 ERST = {"HotDogBlech": {"D": "Ofen"}, "BananenHaferKekse": {"F": "Gabel bricht einen Keks"}, "ApfelCrumble": {"D": "Ofen"}, "JaegerSchnitzelAuflauf": {"D": "Ofen"},
         "KaeseLauchAuflauf": {"D": "Ofen"}, "HaehnchenSuessSauer": {"D": "Ananas gleitet in die Pfanne"}, "SpaghettiCarbonara": {"D": "Eiercreme läuft über die Spaghetti"},
         "FladenbrotPizza": {"D": "Ofen"}, "MohnQuarkKuchen": {"D": "Stück wird herausgezogen"}, "NaanPfanne": {"D": "Naan wird in der Pfanne gewendet"}}
-ROH2 = {}
+ROH2 = {"NaanPfanne": "trjan/roh/NaanPfanne_N1.mp4"}
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj05_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j05",
