@@ -43,17 +43,17 @@ P = {
  # Ofen-Zeitraffer · Kartoffelscheiben · Zwiebeln und Schinken · Mischen · Wender · Teller näher · Ofen näher · Teller mit Kräuterquark
  "BratkartoffelnBlech": {"D": [s(7.55, 10.05, 3), s(0.6, 2.0, 5), s(2.55, 4.8, 8), s(5.3, 7.3, 13), s(10.3, 12.3, 15, AN), s(12.8, 14.8, 17, "ganz", NAH),
                                s(8.3, 10.05, zeit=11.0, crop=NAH), s(12.8, 14.8, ENDE)]},
- # Klops teilen · Soße über die Klopse näher · roher Klops in die Brühe · Schaumkelle · Soße rühren · Kapern · Klops teilen 2 · Soße rühren näher · Soße über die Klopse
+ # Klops teilen · Soße über die Klopse näher · roher Klops in die Brühe · Schaumkelle · Soße rühren · Kapern · Klops teilen 2 · Schaumkelle näher · Soße über die Klopse
  "KoenigsbergerKlopse": {"F": [s(0.05, 1.05, zeit=1.2), s(12.55, 14.0, 4, "ganz", NAH), s(2.55, 4.1, zeit=3.95), s(5.3, 7.0, 10), s(7.8, 9.5, zeit=6.5), s(10.05, 11.55, zeit=8.3),
-                               s(1.55, 2.3, 19), s(7.8, 9.5, zeit=10.6, crop=NAH), s(12.55, 14.55, ENDE)]},
+                               s(1.55, 2.3, 19), s(5.3, 7.0, zeit=10.6, crop=NAH), s(12.55, 14.55, ENDE)]},
  # Teig aufs Eisen · Beeren näher · Hafermehl · Rühren · Teig aufs Eisen näher · Beeren · Gabel nah · Stück heben · Beeren näher
  "QuarkWaffeln": {"D": [s(7.8, 10.05, 3), s(10.8, 12.1, 5, "ganz", NAH), s(2.55, 4.8, zeit=4.6), s(6.3, 7.55, 12), s(8.3, 10.05, 16, "ganz", NAH), s(10.3, 12.3, 19),
                         s(12.55, 13.3, zeit=10.0), s(13.55, 14.8, zeit=11.4), s(10.9, 12.3, ENDE, "ganz", NAH)]},
  # Stück heben · Eier gleiten in die Schüssel · Rühren · Gießen · Ofen · Stück heben näher · Gabel
  "JoghurtKuchen": {"F": [s(0.05, 2.3, 5), s(2.55, 4.8, 11), s(5.05, 6.3, 12), s(7.9, 9.3, 16), s(10.05, 12.3, 19), s(0.8, 2.0, 23, "ganz", NAH), s(12.55, 14.8, ENDE)]},
- # Löffel hebt Bissen · Teig in die Form · Ofen · Kirschen · Creme · Löffel näher · Kirschen näher · Creme
- "SchwarzwaelderBowl": {"F": [s(0.05, 2.3, zeit=2.1), s(5.5, 6.8, zeit=3.0), s(8.2, 9.6, 7), s(10.05, 11.3, 9), s(12.8, 14.4, 12), s(0.05, 2.3, 15, "ganz", NAH),
-                              s(10.05, 11.3, zeit=9.3, crop=NAH), s(12.55, 14.8, ENDE)]}}
+ # Löffel hebt Bissen · Teig in die Form · Ofen · Kirschen · Creme · Löffel näher (Schokoraspel) · Ofen näher · Löffel hebt Bissen (Schluss = fertige Form)
+ "SchwarzwaelderBowl": {"F": [s(0.05, 2.3, zeit=2.1), s(5.5, 6.8, zeit=3.0), s(8.2, 9.6, 7), s(10.05, 11.3, 9), s(12.8, 14.4, 12), s(0.05, 1.5, 15, "ganz", NAH),
+                              s(8.0, 9.8, zeit=9.75, crop=NAH), s(0.05, 2.3, ENDE)]}}
 ERST = {"KnusperGnocchi": {"D": "Ofen-Zeitraffer"}, "TortelliniAuflauf": {"D": "Ofen-Zeitraffer"}, "Quarkkeulchen": {"D": "Wenden in der Pfanne"}, "EiBroetchen": {"F": "Eigelb läuft"},
         "PfannkuchenRolle": {"D": "Ofen-Zeitraffer"}, "BratkartoffelnBlech": {"D": "Ofen-Zeitraffer"}, "KoenigsbergerKlopse": {"F": "Klops wird geteilt"}, "QuarkWaffeln": {"D": "Teig aufs Waffeleisen"},
         "JoghurtKuchen": {"F": "Stück wird gehoben"}, "SchwarzwaelderBowl": {"F": "Löffel hebt einen Bissen"}}
