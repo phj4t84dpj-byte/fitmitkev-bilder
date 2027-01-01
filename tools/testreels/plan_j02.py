@@ -50,7 +50,7 @@ P = {
  "PfannenLasagne": {"D": [s(12.55, 14.6, 3), s(5.3, 7.0, 7), s(2.55, 3.35, 9), s(3.35, 4.8, 13), s(0.05, 1.7, 15), s(7.8, 8.9, zeit=8.95), s(10.3, 11.5, 19),
                           s(10.9, 12.3, zeit=11.5, crop=NAH), s(12.55, 14.8, ENDE, crop=NAH)]},
  # aufs Brot streichen · rühren · Joghurtsoße · Gurken fallen · Gurken 2 · rühren näher · Schnittlauch · streichen näher · Schnittlauch näher · fertiges Brot
- "Eiersalat": {"F": [s(0.05, 1.05, 1), s(8.3, 9.5, 3), s(5.05, 6.5, 7), s(2.55, 3.9, 10), s(3.7, 4.8, zeit=6.1), s(8.5, 9.8, 15, crop=NAH), s(10.05, 11.1, 17),
+ "Eiersalat": {"F": [s(0.05, 1.05, 1), s(8.3, 9.5, 3), s(5.05, 6.5, 7), s(2.55, 3.7, 10), s(3.7, 4.8, zeit=6.1), s(8.5, 9.8, 15, crop=NAH), s(10.05, 11.1, 17),
                      s(0.05, 1.05, 20, crop=NAH), s(10.8, 12.3, zeit=11.2, crop=NAH), s(12.55, 14.8, ENDE)]},
  # Löffel in den Kuchen · Möhren fallen · Möhren 2 · rühren · Teig in die Form · Ofen · Frischkäse verstreichen · Ofen näher · Löffel in den Kuchen näher
  "RuebliBowl": {"F": [s(0.05, 2.3, 4), s(2.55, 3.7, 6), s(3.6, 4.8, zeit=4.7), s(5.3, 6.05, 11, crop=RO88), s(7.8, 8.7, 12), s(10.3, 11.1, 13), s(12.55, 14.8, 17),
