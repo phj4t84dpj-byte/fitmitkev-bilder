@@ -6,12 +6,13 @@
 # unten den Namen des Gerichts in einer weißen Pille (eine oder zwei Zeilen). Format 1080 × 1920; Instagram zeigt im Profil nur die Mitte (3:4, y 240–1680),
 # im Feed 4:5 (y 285–1635): alles Wichtige steht zwischen y 300 und y 1620.
 # env RAW (Repo-Stand), ZIEL (Ordner auf HF), LISTE = JSON [{"nr":1,"name":["Pesto-Hähnchen"],"video":"airfryer/roh/R001k_A.mp4","t":[4.5,9.7,14.0]}, …]
+#   Statt LISTE geht LISTE_DATEI = Pfad einer JSON-Datei im Repo (z. B. tools/airfryer/cover_wahl_a.json).
 #   Mehrere Zeiten je Rezept = Auswahl-Lauf: es entstehen nur Bögen (jede Fassung mit Nummer und Sekunde beschriftet).
 #   Genau eine Zeit je Rezept = fertiges Cover: <ZIEL>/Airfryer-Cover-NNN.jpg, dazu Übersichts-Bögen.
 # env BOGEN = Name der Bögen (Standard „Cover-Bogen“), DRY=1 + FONTS=<Ordner>: Probe ohne Video und ohne Hochladen (graues Bild).
 import os, json, subprocess
 from PIL import Image, ImageDraw, ImageFont
-DRY = os.environ.get("DRY") == "1"; Z = os.environ.get("ZIEL", "aus"); L = json.loads(os.environ["LISTE"]); BOGEN = os.environ.get("BOGEN", "Cover-Bogen")
+DRY = os.environ.get("DRY") == "1"; Z = os.environ.get("ZIEL", "aus"); BOGEN = os.environ.get("BOGEN", "Cover-Bogen")
 W, H = 1080, 1920; WEISS, SCHWARZ, GELB = (255, 255, 255), (0, 0, 0), (255, 214, 48)
 HFU = "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/"
 if DRY:
@@ -23,6 +24,7 @@ else:
     def lade(u, p):
         r = requests.get(u, timeout=300); r.raise_for_status(); open(p, "wb").write(r.content)
     for n in ("SofiaSans-ExtraBold.ttf", "DynaPuff-Bold.ttf"): lade(f"{RAW}/tools/fonts/{n}", n)
+L = json.loads(os.environ["LISTE"]) if os.environ.get("LISTE") else requests.get(f"{RAW}/{os.environ['LISTE_DATEI']}", timeout=60).json()
 def F(k, g): return ImageFont.truetype(FO + {"sofia": "SofiaSans-ExtraBold.ttf", "dyna": "DynaPuff-Bold.ttf"}[k], g)
 def bild(t):
     if DRY:
