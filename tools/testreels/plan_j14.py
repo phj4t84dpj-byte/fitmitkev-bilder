@@ -11,7 +11,7 @@ def s(a, b, bis=None, halt="ganz", crop=None, d=None, zeit=None):
 ENDE = "ende"
 NAH = [0.10, 0.16, 0.90, 0.96]      # zweite Verwendung einer Szene, näher heran
 # Sekunde, in der die vorletzte Szene endet (aus zeiten_j14.py)
-Z = {"ApfelZimtWaffeln": 9.1, "JoghurtBombe": 10.0, "SchokoHaselnussCreme": 9.8, "RavioliLasagne": 10.8, "TeriyakiHaehnchen": 10.8, "HaehnchenPastete": 11.3, "RiesenCookie": 8.7, "QuarkZopf": 9.9, "PulledChickenBroetchen": 10.7, "PfefferRahmMedaillons": 11.2}
+Z = {"ApfelZimtWaffeln": 9.1, "JoghurtBombe": 10.0, "SchokoHaselnussCreme": 9.9, "RavioliLasagne": 10.8, "TeriyakiHaehnchen": 10.8, "HaehnchenPastete": 11.3, "RiesenCookie": 8.7, "QuarkZopf": 9.9, "PulledChickenBroetchen": 10.7, "PfefferRahmMedaillons": 11.2}
 P = {
  "ApfelZimtWaffeln": {"D": [s(10.55, 11.75, 2), s(0.4, 1.8, 5), s(3.1, 4.75, 11), s(5.4, 6.1, 12), s(7.8, 9.0, 14), s(11.0, 12.25, 16, crop=NAH), s(17.1, 18.4, zeit=Z["ApfelZimtWaffeln"]), s(20.9, 23.5, ENDE)]},
  "JoghurtBombe": {"D": [s(0.05, 2.25, 4), s(2.8, 3.95, 7), s(5.4, 7.25, 13), s(7.7, 9.3, 16), s(1.0, 2.2, 17, crop=NAH), s(15.7, 16.9, zeit=Z["JoghurtBombe"]), s(20.6, 23.2, ENDE)]},
