@@ -16,7 +16,7 @@ LU = [0.10, 0.10, 1.0, 1.0]        # linken und oberen Rand wegschneiden
 O25 = [0.13, 0.26, 0.87, 1.0]      # oberes Viertel wegschneiden
 RE = [0.0, 0.06, 0.88, 0.94]        # rechten Rand wegschneiden (Finger)
 O35 = [0.17, 0.34, 0.83, 1.0]      # oberes Drittel wegschneiden
-Z = {'KartoffelEiAuflauf': 11.2, 'SchokoHoernchen': 10.2, 'DoenerReisPfanne': 10.7, 'TacoPizza': 10.3, 'ZimtKnoten': 10.4, 'KaesespaetzleHack': 10.8, 'BratwurstAuflauf': 10.6, 'TiramisuBlech': 11.0, 'BiftekiAuflauf': 11.0, 'GriessAuflaufHimbeer': 10.2, 'KirschTaschen': 10.2, 'PfannkuchenTorteHack': 10.7}
+Z = {'KartoffelEiAuflauf': 11.4, 'SchokoHoernchen': 10.2, 'DoenerReisPfanne': 10.7, 'TacoPizza': 10.3, 'ZimtKnoten': 10.4, 'KaesespaetzleHack': 10.8, 'BratwurstAuflauf': 10.6, 'TiramisuBlech': 11.0, 'BiftekiAuflauf': 11.0, 'GriessAuflaufHimbeer': 10.2, 'KirschTaschen': 10.2, 'PfannkuchenTorteHack': 10.7}
 # Wort-Nummern siehe Sprechertexte in rt_v12_texte.json
 P = {
  "KartoffelEiAuflauf": {"D": [s(15.05, 17.3, 5), s(2.8, 4.72, 9), s(5.25, 6.92, 11), s(7.77, 9.49, 15), s(0.05, 1.5, 16), s(10.39, 11.67, 18), s(12.92, 14.22, 20), s(17.4, 19.9, zeit=Z["KartoffelEiAuflauf"]), s(20.77, 24.03, ENDE)]},
