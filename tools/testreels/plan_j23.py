@@ -15,7 +15,7 @@ ECKE = [0.0, 0.18, 0.82, 1.0]      # Fingerspitzen oben rechts wegschneiden
 LINKS = [0.14, 0.14, 1.0, 1.0]     # Fingerspitzen am linken Rand wegschneiden
 Z = {"CurryNudeln": 9.7, "MarryMeChicken": 10.0, "SchnelleManti": 10.1, "LoadedNachos": 10.5, "TortillaPizza": 9.5, "BBQHaehnchenKartoffeln": 11.3, "JaffaSchnitten": 9.25, "BienenstichBowl": 9.85, "DubaiSchokoDessert": 10.9, "ToffifeeSchnitten": 9.85}
 P = {
- "CurryNudeln": {"D": [s(0.05, 2.0, 3), s(15.6, 16.7, 4), s(3.6, 4.8, 7), s(5.3, 6.7, 11), s(7.8, 9.1, 15), s(0.5, 2.0, 18, crop=NAH), s(12.9, 14.3, zeit=Z["CurryNudeln"]), s(21.1, 24.0, ENDE)]},
+ "CurryNudeln": {"D": [s(0.05, 2.0, 3), s(15.6, 16.7, 4), s(3.55, 4.8, 7, crop=[0.08, 0.20, 0.88, 1.0]), s(5.35, 6.75, 11, crop=LINKS), s(7.8, 9.1, 15), s(0.5, 2.0, 18, crop=NAH), s(12.9, 14.3, zeit=Z["CurryNudeln"]), s(21.1, 24.0, ENDE)]},
  "MarryMeChicken": {"D": [s(0.05, 2.3, 3), s(21.1, 22.3, 6), s(2.8, 3.95, 10), s(0.5, 1.7, 12, crop=NAH), s(5.6, 6.8, 14), s(8.0, 9.5, 17), s(10.4, 11.7, zeit=Z["MarryMeChicken"]), s(22.1, 24.75, ENDE)]},
  "SchnelleManti": {"D": [s(7.85, 9.3, 2), s(15.5, 16.8, 4), s(5.3, 6.9, 8), s(8.3, 9.6, 10, crop=NAH), s(2.85, 4.0, 12), s(10.4, 11.7, 16, crop=NAH), s(17.0, 18.4, 18), s(12.9, 14.2, zeit=Z["SchnelleManti"], crop=NAH), s(22.1, 24.8, ENDE)]},
  "LoadedNachos": {"D": [s(0.3, 2.1, 3), s(21.05, 22.3, 5), s(2.9, 4.1, 8), s(5.2, 5.9, zeit=4.98), s(7.9, 8.8, 12), s(10.5, 11.3, 13), s(12.6, 13.7, 15), s(15.1, 16.9, 19), s(17.1, 18.4, zeit=Z["LoadedNachos"], crop=NAH), s(22.5, 24.8, ENDE)]},
