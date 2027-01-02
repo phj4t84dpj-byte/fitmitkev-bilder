@@ -18,7 +18,7 @@ Z = {"OrangenHaehnchen": 10.2, "FetaPasta": 9.5, "GyrosReisPfanne": 10.55, "Hack
 P = {
  "OrangenHaehnchen": {"D": [s(0.05, 2.0, 3), s(15.1, 16.3, 6), s(5.35, 6.7, 9), s(2.7, 4.7, 13), s(0.5, 1.6, 14, crop=NAH), s(7.7, 9.4, 18, crop=UNTEN), s(10.4, 11.7, zeit=Z["OrangenHaehnchen"]), s(21.6, 24.5, ENDE)]},
  "FetaPasta": {"D": [s(0.05, 1.3, 1), s(15.3, 16.9, 6), s(2.7, 4.2, 10), s(5.4, 6.4, 12), s(7.6, 8.5, 13), s(10.4, 11.5, 15), s(12.9, 14.5, 18), s(17.0, 18.1, zeit=Z["FetaPasta"]), s(21.3, 24.2, ENDE)]},
- "GyrosReisPfanne": {"D": [s(0.05, 2.35, 6), s(3.85, 5.05, 9, crop=UNTEN), s(6.1, 7.2, 11, crop=UNTEN), s(8.1, 9.4, 15, crop=[0.14, 0.28, 0.86, 1.0]), s(0.7, 2.0, 17, crop=NAH), s(13.1, 14.8, 19), s(32.5, 33.8, zeit=Z["GyrosReisPfanne"]), s(34.4, 37.2, ENDE)]},
+ "GyrosReisPfanne": {"D": [s(0.05, 2.35, 6), s(3.85, 5.05, 9, crop=UNTEN), s(6.1, 7.2, 11, crop=UNTEN), s(8.1, 9.4, 15, crop=[0.14, 0.28, 0.86, 1.0]), s(0.7, 2.0, 17, crop=NAH), s(13.1, 14.8, 19), s(30.1, 33.9, ENDE)]},
  "HackbaellchenSenfsosse": {"D": [s(0.05, 1.9, 3), s(15.6, 16.7, 6), s(3.7, 4.85, 9, crop=UNTEN), s(5.2, 6.5, 13), s(0.6, 1.6, 14, crop=NAH), s(10.7, 12.2, 18), s(12.7, 13.9, zeit=Z["HackbaellchenSenfsosse"]), s(21.5, 24.3, ENDE)]},
  "KartoffelsalatJoghurt": {"D": [s(0.3, 2.2, 3), s(15.35, 16.4, 5), s(5.6, 6.95, 9), s(0.6, 1.8, 10, crop=NAH), s(9.05, 9.65, 12, crop=UNTEN), s(10.3, 11.6, 14, crop=UNTEN), s(12.5, 14.1, 18), s(16.7, 17.8, zeit=Z["KartoffelsalatJoghurt"]), s(21.6, 24.3, ENDE)]},
  "AjvarNudeln": {"D": [s(0.05, 1.6, 3), s(15.35, 16.5, 4), s(2.65, 3.9, 8), s(5.85, 7.2, 11, crop=[0.28, 0.28, 1.0, 1.0]), s(0.5, 1.6, 13, crop=NAH), s(7.75, 8.5, zeit=7.2, crop=UNTEN), s(12.9, 14.3, 17), s(16.8, 17.8, zeit=Z["AjvarNudeln"]), s(21.8, 24.6, ENDE)]},
@@ -30,7 +30,7 @@ P = {
 ERST = {"OrangenHaehnchen": {"D": "Orangensoße fließt auf das Hähnchen"}, "FetaPasta": {"D": "Tomaten-Feta-Soße fließt auf die Penne"}, "GyrosReisPfanne": {"D": "Tzatziki fließt auf Gyros und Reis"}, "HackbaellchenSenfsosse": {"D": "Senfsoße fließt auf die Hackbällchen"}, "KartoffelsalatJoghurt": {"D": "Joghurtsoße fließt auf die Kartoffeln"},
         "AjvarNudeln": {"D": "Paprikasoße fließt auf die Nudeln"}, "ZupfkuchenBowl": {"D": "Vanillecreme fließt auf die Streusel"}, "SnickersBowl": {"D": "Karamell mit Erdnüssen fließt auf die Creme"}, "ZitronenMohnKuchen": {"D": "Zitronenguss fließt auf den Kuchen"}, "RoteGruetzeSchnitten": {"D": "Rote Grütze fließt auf die Creme"}}
 ROH2 = {n: f"trjan/roh/{n}_N1.mp4" for n in P}
-ROH3 = {"GyrosReisPfanne": "trjan/roh/GyrosReisPfanne_N2.mp4"}      # drittes Rohvideo, Zeiten + 30,0
+ROH3 = {"GyrosReisPfanne": "trjan/roh/GyrosReisPfanne_N3.mp4"}      # drittes Rohvideo, Zeiten + 30,0
 def jobs(namen=None):
     T = json.load(open(HIER + "/trj24_texte.json", encoding="utf-8"))
     return [{"name": n, "titel": f"{T[n]['titel']} · {T[n]['kcal']} kcal {T[n]['portion']}", "roh": ([HF + f"trjan/roh/{n}.mp4", HF + ROH2[n]] + ([HF + ROH3[n]] if n in ROH3 else []) if n in ROH2 else HF + f"trjan/roh/{n}.mp4"), "voice": None, "text": T[n]["sprecher"], "ziel": "trjan/j24",
