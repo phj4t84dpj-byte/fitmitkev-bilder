@@ -1,0 +1,106 @@
+[
+ {
+  "name": "RacletteKaesenudeln",
+  "titel": "Käsenudeln aus Raclette-Käse · 445 kcal pro Portion",
+  "roh": "https://huggingface.co/datasets/kevrsztorm/fitmitkev-bilder/resolve/main/testreels0101/roh/RacletteKaesenudeln.mp4",
+  "voice": null,
+  "text": "Raclette-Käse übrig? Mach Käsenudeln daraus. Zwiebeln goldbraun rösten, Käse in Milch schmelzen, Nudeln unterheben, Röstzwiebeln obendrauf. Eine Portion hat nur 445 Kalorien.",
+  "ziel": "gewinner0201",
+  "fassungen": {
+   "D": {
+    "teile": [
+     {
+      "q": [
+       0.05,
+       2.7
+      ],
+      "bis": 2,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       7.6,
+       9.55
+      ],
+      "bis": 5,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       2.9,
+       5.2
+      ],
+      "bis": 8,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       0.5,
+       2.7
+      ],
+      "bis": 12,
+      "halt": "ende",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       5.38,
+       7.15
+      ],
+      "bis": 14,
+      "halt": "anfang"
+     },
+     {
+      "q": [
+       9.75,
+       12.4
+      ],
+      "bis": 16,
+      "halt": "anfang",
+      "crop": [
+       0.05,
+       0.09,
+       0.95,
+       0.99
+      ]
+     },
+     {
+      "q": [
+       10.6,
+       12.4
+      ],
+      "bis": 21,
+      "halt": "anfang",
+      "crop": [
+       0.1,
+       0.16,
+       0.9,
+       0.96
+      ]
+     },
+     {
+      "q": [
+       12.6,
+       14.95
+      ],
+      "bis": "ende",
+      "halt": "anfang",
+      "crop": [
+       0.2,
+       0.35,
+       0.85,
+       1.0
+      ]
+     }
+    ],
+    "hook": "Raclette-Käse übrig?|Mach Käsenudeln daraus!",
+    "art": "Käse schmilzt in Milch zuerst · zwei Zeilen oben + Stimme"
+   }
+  }
+ }
+]
