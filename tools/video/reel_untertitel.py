@@ -152,6 +152,9 @@ def bild(woerter, pfad, W, font, gelb=None):
         else:
             cur.append(w)
     zeilen.append(cur)
+    breit = max(sum(font.getlength(w) for w, _ in z) + font.getlength(" ") * 1.6 * (len(z) - 1) for z in zeilen)
+    if breit > W * 0.92:      # ein einzelnes sehr langes Wort (z. B. „Aprikosen-Streusel-Schnitten"): Schrift nur für dieses Stück kleiner, nichts abgeschnitten
+        font = font.font_variant(size=int(font.size * W * 0.92 / breit))
     lh = int(font.size * 1.18)
     img = Image.new("RGBA", (W, lh * len(zeilen) + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
     for zi, z in enumerate(zeilen):
