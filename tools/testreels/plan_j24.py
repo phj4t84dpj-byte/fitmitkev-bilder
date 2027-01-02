@@ -14,7 +14,7 @@ NAH = [0.10, 0.16, 0.90, 0.96]      # zweite Verwendung einer Szene, näher hera
 ECKE = [0.0, 0.18, 0.82, 1.0]      # Fingerspitzen oben rechts wegschneiden
 LINKS = [0.14, 0.14, 1.0, 1.0]     # Fingerspitzen am linken Rand wegschneiden
 UNTEN = [0.08, 0.20, 0.88, 1.0]     # Löffel/Finger am oberen Rand wegschneiden
-Z = {"OrangenHaehnchen": 10.2, "FetaPasta": 9.5, "GyrosReisPfanne": 10.55, "HackbaellchenSenfsosse": 9.35, "KartoffelsalatJoghurt": 10.3, "AjvarNudeln": 9.5, "ZupfkuchenBowl": 9.5, "SnickersBowl": 9.1, "ZitronenMohnKuchen": 9.5, "RoteGruetzeSchnitten": 9.1}
+Z = {"OrangenHaehnchen": 10.2, "FetaPasta": 9.5, "GyrosReisPfanne": 10.55, "HackbaellchenSenfsosse": 9.35, "KartoffelsalatJoghurt": 10.3, "AjvarNudeln": 9.5, "ZupfkuchenBowl": 9.5, "SnickersBowl": 10.5, "ZitronenMohnKuchen": 9.5, "RoteGruetzeSchnitten": 9.1}
 P = {
  "OrangenHaehnchen": {"D": [s(0.05, 2.0, 3), s(15.1, 16.3, 6), s(5.35, 6.7, 9), s(2.7, 4.7, 13), s(0.5, 1.6, 14, crop=NAH), s(7.7, 9.4, 18, crop=UNTEN), s(10.4, 11.7, zeit=Z["OrangenHaehnchen"]), s(21.6, 24.5, ENDE)]},
  "FetaPasta": {"D": [s(0.05, 1.3, 1), s(15.3, 16.9, 6), s(2.7, 4.2, 10), s(5.4, 6.4, 12), s(7.6, 8.5, 13), s(10.4, 11.5, 15), s(12.9, 14.5, 18), s(17.0, 18.1, zeit=Z["FetaPasta"]), s(21.3, 24.2, ENDE)]},
@@ -23,7 +23,7 @@ P = {
  "KartoffelsalatJoghurt": {"D": [s(0.3, 2.2, 3), s(15.35, 16.4, 5), s(5.6, 6.95, 9), s(0.6, 1.8, 10, crop=NAH), s(9.05, 9.65, 12, crop=UNTEN), s(10.3, 11.6, 14, crop=UNTEN), s(12.5, 14.1, 18), s(16.7, 17.8, zeit=Z["KartoffelsalatJoghurt"]), s(21.6, 24.3, ENDE)]},
  "AjvarNudeln": {"D": [s(0.05, 1.6, 3), s(15.35, 16.5, 4), s(2.65, 3.9, 8), s(5.85, 7.2, 11, crop=[0.28, 0.28, 1.0, 1.0]), s(0.5, 1.6, 13, crop=NAH), s(7.75, 8.5, zeit=7.2, crop=UNTEN), s(12.9, 14.3, 17), s(16.8, 17.8, zeit=Z["AjvarNudeln"]), s(21.8, 24.6, ENDE)]},
  "ZupfkuchenBowl": {"D": [s(0.05, 1.7, 2), s(20.3, 21.6, 6), s(2.7, 4.1, 10), s(5.4, 6.7, 14), s(0.5, 1.6, 15, crop=NAH), s(15.95, 17.6, 19, crop=UNTEN), s(17.7, 18.5, zeit=Z["ZupfkuchenBowl"], crop=NAH), s(21.7, 24.6, ENDE)]},
- "SnickersBowl": {"D": [s(0.05, 1.8, 3), s(20.4, 21.6, 6), s(2.7, 4.3, 10), s(5.4, 6.6, 14), s(0.6, 1.7, 16, crop=NAH), s(7.7, 8.8, 18), s(12.75, 14.0, 20), s(21.6, 22.6, zeit=Z["SnickersBowl"]), s(22.6, 24.8, ENDE)]},
+ "SnickersBowl": {"D": [s(0.05, 1.8, 3), s(20.4, 21.6, 6), s(2.7, 4.3, 10), s(5.4, 6.6, 14), s(0.6, 1.7, 16, crop=NAH), s(7.8, 8.7, 18), s(12.75, 14.0, 20), s(21.6, 22.6, zeit=Z["SnickersBowl"]), s(22.6, 24.8, ENDE)]},
  "ZitronenMohnKuchen": {"D": [s(0.05, 1.7, 1), s(10.55, 11.75, 4), s(5.5, 6.7, 8), s(2.75, 3.8, 12), s(8.7, 9.6, 13), s(0.6, 1.8, 15, crop=NAH), s(12.9, 14.5, 18), s(21.75, 22.7, zeit=Z["ZitronenMohnKuchen"]), s(17.0, 19.7, ENDE)]},
  "RoteGruetzeSchnitten": {"D": [s(0.05, 1.35, 2), s(15.6, 16.9, 5), s(2.7, 3.9, 9), s(5.8, 6.7, 10), s(7.7, 9.1, 12), s(10.0, 11.2, 15), s(0.6, 1.9, 16, crop=NAH), s(21.4, 22.4, zeit=Z["RoteGruetzeSchnitten"]), s(17.3, 19.8, ENDE)]},
 }
