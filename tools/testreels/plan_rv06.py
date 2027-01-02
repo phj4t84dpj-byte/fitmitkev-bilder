@@ -16,10 +16,10 @@ LU = [0.10, 0.10, 1.0, 1.0]        # linken und oberen Rand wegschneiden
 O25 = [0.13, 0.26, 0.87, 1.0]      # oberes Viertel wegschneiden
 RE = [0.0, 0.06, 0.88, 0.94]        # rechten Rand wegschneiden (Finger)
 O35 = [0.17, 0.34, 0.83, 1.0]      # oberes Drittel wegschneiden
-Z = {'Eiweissbrot': 10.6, 'TiramisuBowl': 10.6, 'PizzaMuffins': 11.3, 'SchokoOhneMehl': 11.1, 'BerlinerBowl': 11.2, 'KokosWoelkchen': 11.3, 'Cremeschnitten': 10.6, 'SalamiPizza': 11.8, 'JapanKaesekuchen': 11.3, 'GedeckterApfel': 10.6, 'Schichtsalat': 10.6}
+Z = {'Eiweissbrot': 10.2, 'TiramisuBowl': 10.6, 'PizzaMuffins': 11.3, 'SchokoOhneMehl': 11.1, 'BerlinerBowl': 11.2, 'KokosWoelkchen': 11.3, 'Cremeschnitten': 10.6, 'SalamiPizza': 11.8, 'JapanKaesekuchen': 11.3, 'GedeckterApfel': 10.6, 'Schichtsalat': 10.6}
 # Wort-Nummern siehe Sprechertexte in rt_v06_texte.json
 P = {
- "Eiweissbrot": {"D": [s(15.05, 17.1, 4), s(2.9, 4.7, 8), s(5.2, 6.8, 10), s(8.05, 9.5, 14), s(0.2, 1.5, 16), s(10.8, 12.1, 18), s(12.85, 14.75, zeit=Z["Eiweissbrot"]), s(17.5, 19.6, ENDE)]},
+ "Eiweissbrot": {"D": [s(15.05, 17.1, 4), s(2.9, 4.7, 8), s(5.2, 6.8, 10), s(8.05, 9.5, 14), s(0.2, 1.5, 16), s(10.8, 12.1, 18), s(17.1, 19.2, zeit=Z["Eiweissbrot"]), s(17.9, 19.8, ENDE, crop=NAH)]},
  "TiramisuBowl": {"D": [s(0.05, 2.3, 4), s(2.6, 4.1, 8), s(7.7, 9.7, 12), s(0.2, 2.2, 16, crop=NAH), s(10.6, 12.1, 18), s(12.6, 14.7, zeit=Z["TiramisuBowl"]), s(20.6, 23.5, ENDE)]},
  "PizzaMuffins": {"D": [s(0.05, 2.3, 4), s(2.9, 4.5, 8), s(5.7, 7.2, 12, crop=O25), s(7.9, 9.5, 14), s(10.3, 11.3, 16), s(1.1, 2.2, 18, crop=NAH), s(12.9, 14.85, 20), s(15.05, 17.1, zeit=Z["PizzaMuffins"]), s(17.1, 20.4, ENDE, crop=NAH)]},
  "SchokoOhneMehl": {"D": [s(15.05, 17.3, 4), s(2.8, 4.4, 8), s(5.35, 6.95, 10), s(7.9, 9.5, 12), s(10.6, 11.9, 16), s(13.6, 14.7, 18), s(0.05, 1.55, 20), s(17.4, 19.7, zeit=Z["SchokoOhneMehl"]), s(22.3, 24.8, ENDE)]},
