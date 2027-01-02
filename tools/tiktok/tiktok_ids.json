@@ -324,5 +324,83 @@
   "zeit": "2027-01-07T16:00:00",
   "art": "einzeln",
   "uuid": "-3923929994387239391"
+ },
+ "RacletteKaesenudeln": {
+  "id": 499836681,
+  "zeit": "2027-01-08T10:00:00",
+  "art": "einzeln",
+  "uuid": "8693570978602962874"
+ },
+ "PaprikaHaelften": {
+  "id": 499838627,
+  "zeit": "2027-01-10T14:00:00",
+  "art": "einzeln",
+  "uuid": "237003682331575426"
+ },
+ "ZupfkuchenBlech": {
+  "id": 499838309,
+  "zeit": "2027-01-09T20:00:00",
+  "art": "einzeln",
+  "uuid": "2748030867904023081"
+ },
+ "NudelPizza": {
+  "id": 499838788,
+  "zeit": "2027-01-10T19:00:00",
+  "art": "einzeln",
+  "uuid": "-1680679897958757174"
+ },
+ "KasselerAuflauf": {
+  "id": 499838152,
+  "zeit": "2027-01-09T16:00:00",
+  "art": "einzeln",
+  "uuid": "8210552386287519401"
+ },
+ "BlumenkohlGanz": {
+  "id": 499837316,
+  "zeit": "2027-01-08T18:00:00",
+  "art": "einzeln",
+  "uuid": "7965951006709140410"
+ },
+ "PuddingSchnecken": {
+  "id": 499837527,
+  "zeit": "2027-01-08T20:00:00",
+  "art": "einzeln",
+  "uuid": "-2885130685106927076"
+ },
+ "Bauernfruehstueck": {
+  "id": 499837132,
+  "zeit": "2027-01-08T16:00:00",
+  "art": "einzeln",
+  "uuid": "-748008015868311057"
+ },
+ "GriessKuchen": {
+  "id": 499838486,
+  "zeit": "2027-01-10T12:00:00",
+  "art": "einzeln",
+  "uuid": "-2195726870708009837"
+ },
+ "NudelNester": {
+  "id": 499837937,
+  "zeit": "2027-01-09T14:00:00",
+  "art": "einzeln",
+  "uuid": "-719395474687836122"
+ },
+ "MiniPaprika": {
+  "id": 499836800,
+  "zeit": "2027-01-08T12:00:00",
+  "art": "einzeln",
+  "uuid": "-5471094018221784360"
+ },
+ "Kartoffelbroetchen": {
+  "id": 499836981,
+  "zeit": "2027-01-08T14:00:00",
+  "art": "einzeln",
+  "uuid": "8992996380281882696"
+ },
+ "LaugenAuflauf": {
+  "id": 499837707,
+  "zeit": "2027-01-09T12:00:00",
+  "art": "einzeln",
+  "uuid": "2151879211571953819"
  }
 }
