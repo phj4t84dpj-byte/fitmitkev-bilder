@@ -16,7 +16,7 @@ P = {
  "RindBrokkoli": {"D": [s(0.05, 2.2, 4), s(15.55, 17.5, 9), s(0.6, 2.0, 13, crop=NAH), s(3.05, 4.3, 15), s(5.5, 6.4, 17), s(10.7, 12.05, 19, crop=NAH), s(8.2, 9.6, zeit=Z["RindBrokkoli"]), s(21.0, 23.6, ENDE)]},
  "TomatenTarte": {"D": [s(0.3, 2.3, 2), s(15.8, 17.3, 5), s(2.9, 4.5, 9), s(5.5, 6.8, 11), s(1.35, 2.3, 13, crop=NAH), s(7.8, 9.5, 16), s(17.4, 18.8, zeit=Z["TomatenTarte"]), s(21.6, 24.2, ENDE)]},
  "ZucchiniPuffer": {"D": [s(0.05, 1.3, 2), s(15.6, 17.0, 6), s(2.85, 4.1, 9), s(5.6, 6.6, 11), s(8.6, 9.9, 14), s(10.95, 12.15, 16), s(17.2, 18.6, zeit=Z["ZucchiniPuffer"]), s(21.8, 24.4, ENDE)]},
- "HaehnchenLauchPfanne": {"D": [s(0.05, 1.4, 2), s(16.3, 17.8, 6), s(5.15, 6.3, 10), s(0.6, 2.0, 14, crop=NAH), s(2.6, 3.6, 17), s(8.0, 9.4, 19), s(10.4, 11.8, zeit=Z["HaehnchenLauchPfanne"]), s(21.1, 23.7, ENDE)]},
+ "HaehnchenLauchPfanne": {"D": [s(0.05, 1.4, 2), s(16.3, 17.8, 6), s(5.15, 5.75, 9), s(0.2, 2.3, 14, crop=NAH), s(2.6, 3.6, 17), s(8.0, 9.4, 19), s(10.4, 11.8, zeit=Z["HaehnchenLauchPfanne"]), s(21.1, 23.7, ENDE)]},
  "PellkartoffelnQuark": {"D": [s(0.35, 1.6, 3), s(12.6, 13.8, 7), s(2.8, 4.2, 11), s(5.4, 6.5, 13), s(8.6, 9.6, 15), s(10.75, 12.1, 19), s(16.5, 18.0, zeit=Z["PellkartoffelnQuark"]), s(21.2, 23.8, ENDE)]},
  "PistazienSchnitten": {"D": [s(0.3, 2.1, 3), s(10.3, 11.5, 6), s(5.3, 7.0, 10), s(2.8, 4.2, 14), s(0.5, 1.8, 17, crop=NAH), s(7.95, 9.25, 19), s(10.4, 11.5, zeit=Z["PistazienSchnitten"], crop=NAH), s(12.55, 14.85, ENDE)]},
  "KnusperSchnitten": {"D": [s(0.05, 2.1, 5), s(15.5, 17.0, 8), s(2.9, 4.3, 12), s(0.6, 1.7, 14, crop=NAH), s(5.7, 6.9, 16), s(8.9, 10.1, 19), s(17.2, 18.4, zeit=Z["KnusperSchnitten"]), s(21.8, 24.0, ENDE)]},
