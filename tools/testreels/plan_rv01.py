@@ -12,7 +12,7 @@ ENDE = "ende"
 NAH = [0.10, 0.16, 0.90, 0.96]      # zweite Verwendung einer Szene, näher heran
 OBEN = [0.09, 0.18, 0.91, 1.0]      # oberen Rand wegschneiden
 # Sekunde, in der die vorletzte Szene endet (aus zeiten_v01.py)
-Z = {"CurrywurstAuflauf": 10.9, "GyrosLasagne": 9.9, "CheeseburgerAuflauf": 9.9, "PizzaKartoffeln": 9.4, "SmashBurgerWrap": 9.0, "ZitronenkuchenBowl": 9.9, "NusseckenBowl": 9.9, "Franzbroetchen": 9.9, "SchwarzwaelderKuchen": 11.2, "Puddingbrezeln": 9.9}
+Z = {"CurrywurstAuflauf": 10.9, "GyrosLasagne": 9.9, "CheeseburgerAuflauf": 9.9, "PizzaKartoffeln": 9.4, "SmashBurgerWrap": 9.0, "ZitronenkuchenBowl": 9.9, "NusseckenBowl": 9.9, "Franzbroetchen": 10.1, "SchwarzwaelderKuchen": 11.2, "Puddingbrezeln": 9.9}
 P = {
  "CurrywurstAuflauf": {"D": [s(15.05, 17.2, 3), s(2.9, 4.7, 7), s(5.3, 6.55, 11, crop=OBEN), s(0.05, 1.25, 12), s(8.3, 9.7, 14), s(10.9, 12.1, 16), s(12.7, 14.4, 18, crop=OBEN), s(17.5, 19.3, zeit=Z["CurrywurstAuflauf"]), s(22.5, 24.8, ENDE)]},
  "GyrosLasagne": {"D": [s(15.05, 17.6, 6), s(2.9, 4.6, 9), s(5.6, 7.2, 13), s(0.4, 1.7, 16), s(8.1, 9.5, 18), s(11.0, 12.2, 19), s(12.9, 14.0, 22), s(17.8, 19.0, zeit=Z["GyrosLasagne"]), s(22.5, 24.8, ENDE)]},
@@ -21,7 +21,7 @@ P = {
  "SmashBurgerWrap": {"D": [s(16.2, 17.9, 4), s(2.6, 4.4, 7), s(5.3, 7.3, 13), s(8.3, 9.2, 14), s(10.4, 11.2, 15), s(18.0, 19.55, 21), s(12.55, 14.8, ENDE)]},
  "ZitronenkuchenBowl": {"D": [s(15.05, 17.2, 4), s(2.9, 4.0, 7), s(5.4, 6.6, 10), s(8.4, 9.8, 14), s(11.0, 12.0, 16), s(0.05, 2.2, 18), s(12.6, 14.8, zeit=Z["ZitronenkuchenBowl"]), s(22.3, 24.8, ENDE)]},
  "NusseckenBowl": {"D": [s(15.05, 17.2, 4), s(2.9, 4.5, 8), s(5.5, 7.0, 12), s(8.8, 9.8, 13), s(10.5, 11.9, 14), s(12.7, 13.8, 16), s(0.05, 2.0, 18), s(17.6, 19.4, zeit=Z["NusseckenBowl"]), s(22.0, 24.8, ENDE)]},
- "Franzbroetchen": {"D": [s(15.05, 17.2, 4), s(5.5, 7.1, 8), s(0.05, 2.0, 11), s(3.0, 4.5, 13), s(7.6, 9.8, 16), s(10.9, 12.3, 18), s(17.6, 18.8, zeit=Z["Franzbroetchen"]), s(21.5, 24.8, ENDE)]},
+ "Franzbroetchen": {"D": [s(15.05, 17.2, 4), s(5.5, 7.1, 8), s(2.85, 5.0, 13), s(7.6, 9.8, 16), s(10.9, 12.3, 17), s(0.05, 1.5, zeit=Z["Franzbroetchen"]), s(21.5, 24.8, ENDE)]},
  "SchwarzwaelderKuchen": {"D": [s(15.05, 17.0, 4), s(2.9, 4.6, 8), s(5.5, 6.9, 10), s(8.7, 9.8, 11), s(10.5, 12.0, 13), s(0.3, 1.8, 14), s(12.8, 14.8, 17), s(17.1, 18.25, zeit=Z["SchwarzwaelderKuchen"]), s(18.25, 19.8, ENDE, crop=NAH)]},
  "Puddingbrezeln": {"D": [s(15.05, 17.0, 4), s(2.9, 4.4, 8), s(5.3, 6.6, 10), s(0.2, 1.9, 14), s(33.0, 34.3, 16), s(35.3, 37.0, 18), s(17.1, 18.9, zeit=Z["Puddingbrezeln"]), s(22.0, 24.8, ENDE)]},
 }
