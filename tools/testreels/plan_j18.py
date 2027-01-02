@@ -21,7 +21,7 @@ P = {
  "PistazienSchnitten": {"D": [s(0.3, 2.1, 3), s(10.3, 11.5, 6), s(5.3, 7.0, 10), s(2.8, 4.2, 14), s(0.5, 1.8, 17, crop=NAH), s(7.95, 9.25, 19), s(10.4, 11.5, zeit=Z["PistazienSchnitten"], crop=NAH), s(12.55, 14.85, ENDE)]},
  "KnusperSchnitten": {"D": [s(0.05, 2.1, 5), s(15.5, 17.0, 8), s(2.9, 4.3, 12), s(0.6, 1.7, 14, crop=NAH), s(5.7, 6.9, 16), s(8.9, 10.1, 19), s(17.2, 18.4, zeit=Z["KnusperSchnitten"]), s(21.8, 24.0, ENDE)]},
  "HeidelbeerSchnitten": {"D": [s(0.05, 1.9, 3), s(15.3, 16.6, 7), s(2.8, 3.9, 11), s(6.2, 7.1, 12), s(7.8, 9.0, 14), s(0.4, 2.25, 19, crop=NAH), s(17.0, 17.9, zeit=Z["HeidelbeerSchnitten"]), s(21.6, 24.2, ENDE)]},
- "Gugelhupf": {"D": [s(0.05, 1.6, 2), s(15.7, 17.1, 5), s(2.85, 4.2, 9), s(5.4, 6.6, 13), s(8.6, 9.6, 15), s(0.4, 2.2, 18, crop=NAH), s(12.6, 13.7, zeit=Z["Gugelhupf"]), s(17.2, 19.8, ENDE)]},
+ "Gugelhupf": {"D": [s(0.05, 1.6, 2), s(15.7, 17.1, 5), s(2.85, 4.2, 9), s(5.4, 6.6, 13), s(8.6, 9.6, 15), s(0.4, 2.2, 18, crop=NAH), s(16.3, 17.2, zeit=Z["Gugelhupf"], crop=NAH), s(17.2, 19.8, ENDE)]},
  "AnanasKokosKuchen": {"D": [s(0.05, 1.8, 3), s(16.0, 17.4, 7), s(2.8, 3.4, 9), s(3.75, 4.4, 11), s(6.0, 7.1, 12), s(0.5, 1.9, 15, crop=NAH), s(8.1, 9.5, 18), s(17.6, 18.8, zeit=Z["AnanasKokosKuchen"]), s(21.5, 24.1, ENDE)]},
 }
 ERST = {"RindBrokkoli": {"D": "Dunkle Soße fließt auf das Fleisch"}, "TomatenTarte": {"D": "Tarte geht im Ofen auf"}, "ZucchiniPuffer": {"D": "Zucchini-Teig fließt in die Pfanne"}, "HaehnchenLauchPfanne": {"D": "Senf-Rahm fließt auf das Hähnchen"}, "PellkartoffelnQuark": {"D": "Kräuterquark fällt auf die Kartoffeln"},
